@@ -1,0 +1,78 @@
+# PlayRO : compile la version Windows et l'APK Android sur les Mac Intel de GitHub (si les Mac Apple silicon sont saturés).
+# À placer dans ton fork : .github/workflows/build.yml — puis onglet Actions › Build PlayRO › Run workflow.
+name: Build PlayRO (Mac Intel)
+on: workflow_dispatch
+
+env:
+  CARGO_HOME: /Users/runner/.cargo
+  RUSTUP_HOME: /Users/runner/.rustup
+
+jobs:
+  windows:
+    runs-on: macos-15-intel
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils (MinGW, CMake, Rust 1.97.1, PyYAML)
+        run: |
+          brew install mingw-w64 cmake || brew upgrade mingw-w64 cmake || true
+          pip3 install --break-system-packages pyyaml || pip3 install pyyaml
+          rustup toolchain install 1.97.1 --profile minimal --target x86_64-pc-windows-gnu
+
+      - name: Textes anglais
+        run: ios/scripts/build-english.sh
+
+      - name: Compilation Windows
+        run: windows/build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PlayRO-Windows
+          path: build/windows/PlayRO/
+
+  android:
+    runs-on: macos-15-intel
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils (JDK 21, SDK/NDK Android, Rust 1.97.1, cargo-ndk, PyYAML)
+        run: |
+          pip3 install --break-system-packages pyyaml || pip3 install pyyaml
+          if [ -n "${JAVA_HOME_21_X64:-}" ]; then
+            echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+          else
+            brew install openjdk@21
+          fi
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;28.2.13676358"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
+          rustup toolchain install 1.97.1 --profile minimal --target aarch64-linux-android
+          cargo install cargo-ndk --locked
+
+      - name: Clé de signature (pour pouvoir installer les mises à jour par-dessus)
+        env:
+          KS: ${{ secrets.PLAYRO_KEYSTORE_B64 }}
+          KP: ${{ secrets.PLAYRO_KEYSTORE_PASS }}
+        run: |
+          if [ -z "$KS" ] || [ -z "$KP" ]; then
+            echo "::error::Ajoute les secrets PLAYRO_KEYSTORE_B64 et PLAYRO_KEYSTORE_PASS (Settings › Secrets and variables › Actions)"
+            exit 1
+          fi
+          mkdir -p "$HOME/playro-key"
+          printf '%s' "$KS" | base64 --decode > "$HOME/playro-key/playro.jks"
+          printf '%s\n' "$KP" > "$HOME/playro-key/playro.jks.pass"
+          echo "PLAYRO_ANDROID_KEYSTORE=$HOME/playro-key/playro.jks" >> "$GITHUB_ENV"
+
+      - name: Textes anglais
+        run: ios/scripts/build-english.sh
+
+      - name: Compilation Android
+        run: android/build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PlayRO-Android
+          path: build/android/PlayRO-dev-android.apk
