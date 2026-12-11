@@ -1,0 +1,38 @@
+# PlayRO : version Windows seule, sur Mac Intel, avec un correctif pour MinGW (winapi.cpp utilise __try/__finally, propre à MSVC).
+name: Build PlayRO Windows (Mac Intel)
+on: workflow_dispatch
+
+env:
+  CARGO_HOME: /Users/runner/.cargo
+  RUSTUP_HOME: /Users/runner/.rustup
+
+jobs:
+  windows:
+    runs-on: macos-15-intel
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils (MinGW, CMake, Rust 1.97.1, PyYAML)
+        run: |
+          brew install mingw-w64 cmake || brew upgrade mingw-w64 cmake || true
+          pip3 install --break-system-packages pyyaml || pip3 install pyyaml
+          rustup toolchain install 1.97.1 --profile minimal --target x86_64-pc-windows-gnu
+
+      - name: Textes anglais
+        run: ios/scripts/build-english.sh
+
+      - name: Correctif MinGW (__try/__finally -> do/while)
+        run: |
+          f=server/src/common/winapi.cpp
+          sed -i '' -e 's/__try/do/' -e 's/__leave;/break;/g' -e 's/__finally/while (0);/' "$f"
+          grep -n "do$\|while (0)\|break;" "$f" | head
+
+      - name: Compilation Windows
+        run: windows/build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PlayRO-Windows
+          path: build/windows/PlayRO/
+
