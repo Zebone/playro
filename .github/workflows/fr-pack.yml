@@ -1,0 +1,43 @@
+# Prépare un petit paquet à télécharger : le patch EU (.gpf), event.grf et les textes de data.grf, + aperçu de la langue.
+name: Textes FR (paquet)
+on: workflow_dispatch
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  paquet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: isx-sortie
+          path: isx
+          run-id: 48890910635
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Paquet
+        run: |
+          sudo apt-get update && sudo apt-get install -y unshield
+          unshield -d cab x isx/eu13_u/Disk1/data1.cab > /dev/null
+          R=cab/RagnarokOnline
+          ls -la $R | head -40
+          mkdir -p paquet
+          cp $R/*.gpf $R/event.grf $R/*.txt paquet/ || true
+          python3 .github/grfx.py $R/data.grf paquet/data-textes .txt .lua .lub .xml || true
+          du -sh paquet/*
+
+      - name: Aperçu de la langue (data.grf)
+        run: |
+          find paquet/data-textes -type f -printf '%s\t%P\n' | sort -k2 | head -250
+          for f in $(find paquet/data-textes -iname 'idnum2itemdisplaynametable.txt' -o -iname 'msgstringtable.txt' -o -iname 'skillnametable.txt' -o -iname 'mapnametable.txt'); do
+            echo "======== $f"
+            sed -n '1,5p;300,312p' "$f" | iconv -f cp1252 -t utf-8 -c
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paquet-eu2009
+          path: paquet/
