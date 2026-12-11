@@ -1,0 +1,38 @@
+# Identifie le type de l'installeur EU et cherche les archives GRF dedans (sans rien exécuter).
+name: Diagnostic installeur EU
+on: workflow_dispatch
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils
+        run: sudo apt-get update && sudo apt-get install -y aria2 p7zip-full binwalk cabextract unshield innoextract
+
+      - name: Téléchargement
+        run: |
+          aria2c -q -x8 -s8 --max-tries=20 --retry-wait=15 -d dl -o eu13.exe \
+            https://archive.org/download/install-ragnarok-eu-13/InstallRagnarok_EU13.exe
+          ls -la dl
+
+      - name: Diagnostic
+        run: |
+          mkdir -p fr
+          {
+            echo "== file"; file dl/eu13.exe
+            echo "== chaînes d'installeur"
+            strings -n 6 dl/eu13.exe | grep -iE "nullsoft|inno setup|installshield|setup factory|smart install|wise install|installaware|ghost installer|clickteam|install creator|sfx|winrar|7-zip|advanced installer|msi|indigo rose|astrum|actual installer|gravity|ragnarok|langu|fran" | sort | uniq -c | sort -rn | head -80
+            echo "== binwalk"; binwalk dl/eu13.exe | head -150
+            echo "== 7z types"
+            for t in '*' nsis cab zip rar 7z xz lzma udf iso; do echo "-- $t"; 7z l -t"$t" dl/eu13.exe 2>&1 | tail -15; done
+            echo "== Master of Magic (GRF non compressées)"
+            grep -obUa "Master of Magic" dl/eu13.exe | head -20
+          } > fr/diagnostic.txt 2>&1 || true
+          cat fr/diagnostic.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostic-eu
+          path: fr/
