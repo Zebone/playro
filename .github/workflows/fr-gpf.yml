@@ -1,0 +1,57 @@
+# Ouvre les archives du client EU 2009 (data.grf, event.grf, 2009-4-22data_EU.gpf en 0x102) avec fstool et garde les textes.
+name: Textes FR (GRF du client EU)
+on: workflow_dispatch
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  textes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: isx-sortie
+          path: isx
+          run-id: 48890910635
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Outils
+        run: |
+          sudo apt-get update && sudo apt-get install -y unshield
+          rustup update stable && rustup default stable
+          cargo install fstool --version 0.4.9 --no-default-features --features gzip --locked || \
+            cargo install fstool --version 0.4.9 --no-default-features --features gzip
+
+      - name: Ouverture des archives
+        run: |
+          unshield -d cab x isx/eu13_u/Disk1/data1.cab > /dev/null
+          mkdir -p fr
+          for g in cab/RagnarokOnline/*.grf cab/RagnarokOnline/*.gpf; do
+            n="$(basename "$g")"
+            echo "== $n"
+            fstool repack "$g" "/tmp/$n.tar" || { echo "échec $n"; continue; }
+            mkdir -p "fr/$n"
+            tar -xf "/tmp/$n.tar" -C "fr/$n" --wildcards --no-anchored --ignore-case \
+              '*.txt' '*.lua' '*.lub' '*.xml' 2>/dev/null || true
+            find "fr/$n" -type f | wc -l
+            rm -f "/tmp/$n.tar"
+          done
+          cp -r cab/RagnarokOnline/*.txt fr/ 2>/dev/null || true
+          du -sh fr
+
+      - name: Aperçu des textes (pour vérifier la langue)
+        run: |
+          for f in idnum2itemdisplaynametable.txt skillnametable.txt msgstringtable.txt mapnametable.txt; do
+            find fr -iname "$f" -printf '%s\t%p\n'
+          done
+          for f in $(find fr -iname 'idnum2itemdisplaynametable.txt' -o -iname 'msgstringtable.txt' -o -iname 'skillnametable.txt'); do
+            echo "======== $f"
+            sed -n '1,4p;200,215p;600,610p' "$f" | iconv -f cp1252 -t utf-8 -c
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: textes-fr-eu2009
+          path: fr/
