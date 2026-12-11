@@ -1,0 +1,73 @@
+# Installeur EU = InstallShield X : on le déballe avec ISx (sans l'exécuter), puis on ouvre les .cab et on garde les textes.
+name: Textes FR (InstallShield)
+on: workflow_dispatch
+
+jobs:
+  deballer:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: lifenjoiner/ISx, path: isx }
+      - uses: actions/checkout@v4
+        with: { repository: richgel999/miniz, path: miniz }
+
+      - name: Compilation d'ISx
+        run: |
+          echo '#define MINIZ_EXPORT' > miniz/miniz_export.h
+          gcc -Os -s -o ISx.exe isx/ISx.c isx/inflate_tinfl.c miniz/miniz_tinfl.c -Iminiz
+          ls -la ISx.exe
+
+      - name: Téléchargement
+        run: |
+          curl -fL --retry 10 -o eu13.exe https://archive.org/download/install-ragnarok-eu-13/InstallRagnarok_EU13.exe
+          ls -la eu13.exe
+
+      - name: Déballage (ISx lit le fichier, il ne l'exécute pas)
+        run: |
+          ./ISx.exe eu13.exe || true
+          rm -f eu13.exe
+          find . -path ./isx -prune -o -path ./miniz -prune -o -type f -printf '%s\t%p\n' | sort -k2 > liste-isx.txt
+          cat liste-isx.txt | head -100
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: isx-sortie
+          path: |
+            eu13*/**
+            liste-isx.txt
+          retention-days: 1
+
+  textes:
+    needs: deballer
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: isx-sortie, path: isx }
+
+      - name: Outils
+        run: sudo apt-get update && sudo apt-get install -y unshield p7zip-full
+
+      - name: Ouverture des .cab et extraction des textes
+        run: |
+          mkdir -p cab fr
+          cp isx/liste-isx.txt fr/ || true
+          for c in $(find isx -iname 'data1.cab' -o -iname '*.cab' | sort -u); do
+            echo "== $c"; unshield -d cab x "$c" || 7z x -y -ocab "$c" || true
+          done
+          find cab isx -type f -printf '%s\t%P\n' | sort -k2 > fr/liste-fichiers.txt
+          wc -l fr/liste-fichiers.txt
+          find cab isx -type f \( -iname '*.grf' -o -iname '*.gpf' \) -print0 | while IFS= read -r -d '' g; do
+            python3 .github/grfx.py "$g" fr .txt .lua .lub .xml || true
+          done
+          find cab isx -type f \( -iname '*.txt' -o -iname '*.lua' -o -iname '*.lub' -o -iname '*.ini' -o -iname '*.xml' -o -iname '*.zip' \) -size -50M \
+            -exec cp --parents {} fr/ \;
+          du -sh fr; find fr -type f | wc -l
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: textes-client-eu
+          path: fr/
