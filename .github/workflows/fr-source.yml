@@ -1,0 +1,44 @@
+# Ouvre l'installeur Ragnarok Online Europe (Internet Archive) sans l'exécuter et garde seulement ses textes.
+name: Textes FR (client EU)
+on: workflow_dispatch
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Outils
+        run: sudo apt-get update && sudo apt-get install -y aria2 innoextract p7zip-full
+
+      - name: Téléchargement (archive.org)
+        run: |
+          aria2c -x8 -s8 --max-tries=20 --retry-wait=15 -d dl -o eu13.exe \
+            https://archive.org/download/install-ragnarok-eu-13/InstallRagnarok_EU13.exe
+          ls -la dl && file dl/eu13.exe
+
+      - name: Ouverture de l'installeur (sans l'exécuter)
+        run: |
+          mkdir x
+          innoextract -e -d x dl/eu13.exe || 7z x -y -ox dl/eu13.exe || true
+          for a in $(find x -type f \( -iname '*.7z' -o -iname '*.zip' -o -iname '*.cab' -o -iname '*.rar' \)); do
+            7z x -y -o"x/_$(basename "$a")" "$a" || true
+          done
+          find x -type f -printf '%s\t%P\n' | sort -k2 > liste-installeur.txt
+          wc -l liste-installeur.txt; sort -n liste-installeur.txt | tail -20
+
+      - name: Extraction des textes
+        run: |
+          mkdir -p fr
+          cp liste-installeur.txt fr/
+          find x -type f \( -iname '*.grf' -o -iname '*.gpf' \) -print0 | while IFS= read -r -d '' g; do
+            python3 .github/grfx.py "$g" fr .txt .lua .lub .xml || true
+          done
+          find x -type f \( -iname '*.txt' -o -iname '*.lua' -o -iname '*.lub' -o -iname '*.ini' -o -iname '*.xml' \) -size -20M \
+            -exec cp --parents {} fr/ \;
+          du -sh fr; find fr -type f | wc -l
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: textes-client-eu
+          path: fr/
