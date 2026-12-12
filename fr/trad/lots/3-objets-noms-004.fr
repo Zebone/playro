@@ -1,0 +1,250 @@
+Pack OCP {0} ({1})
+Boîte de bâton de pieuvre {0}
+Boîte de Rappel d'Odin {0} jours
+Vieil album de cartes
+Vieille boîte verte
+Boîte de vieux minerai
+Boîte d'oridecon
+Coupon de teinture de vêtements d'origine
+Colis de l'étranger {0}
+Boîte de serre-tête Pecopeco
+Esquive parfaite+{0}
+Boîte d'œufs de familier {0}
+Boîte de tickets d'échange de familier
+Touche de piano
+Pique
+Boîte de pilules ({0})
+Bonnet rose
+Montre de poche
+Poudre toxique
+Invocateur de mercenaire pape
+Boîte de puissance {0}
+Boîte de pierre de réinitialisation premium
+Pierre de Professor (bas)
+Pierre de Professor (milieu)
+Pierre de Professor (haut)
+Tarte à la citrouille
+Boîte de chapeau chiot
+Boîte d'elunium purifié ({0})
+Boîte d'oridecon purifié ({0})
+Boîte de chapeau de cowboy violet
+Boîte de Rage de Luster
+Gâteau arc-en-ciel
+Boîte d'écharpe arc-en-ciel
+Pierre de Ranger (vêtement)
+Aile de papillon rouge
+Boîte de chapeau de ménestrel rouge
+Boîte de chapeau à ailes rouges
+Boîte de baliste raffinée
+Boîte de chapeau de Deviruchi raffiné
+Boîte d'Excalibur raffinée
+Boîte de grand diadème raffiné
+Boîte de livre relié raffiné
+Boîte d'Infiltrator raffiné
+Boîte de poing Kaiser raffiné
+Boîte de bâton puissant raffiné
+Boîte de Muramasa raffiné
+Boîte de Sakkat raffiné
+Boîte de toucher impie raffiné
+Potion de régénération
+Carte Repair Robot Turbo
+Boîte de parchemins de réparation d'arme ({0})
+Boîte de résistance {0}
+Boîte d'œil robot
+Boîte d'oridecon brut ({0})
+Carte Rudo
+Pierre de Rune Knight (vêtement)
+Absorption de SP {0}
+Parchemin sacré
+Boîte d'anneau de sécurité
+Sagittaire
+Boîte de couronne du Scorpion
+Boîte de diadème du Scorpion
+Carte Scrap Robot
+Boîte de protection du dieu de la mer {0}
+Carte Dracula scellée
+Palme collante assaisonnée
+Graine d'expérience
+Pâtisserie au sésame
+Pierre de Shadow Chaser (vêtement)
+Boîte de chapeau de chaman
+Boîte de chapeau requin
+Boîte de chapeau mouton
+Boîte de calot
+Potion bleue de siège
+Parchemin de téléportation sur carte de siège II ({0})
+Potion blanche de siège
+Boîte d'ailes de Sigrun
+Étui à munitions d'argent
+Boîte de clés d'argent ({0})
+Délai de compétence - {0}%
+Crâne
+Boîte de capuche crâne
+Boîte de chapeau paresseux
+Petite potion de défense
+Boîte de petites potions de défense ({0})
+Boîte de petites potions de défense {0}
+Boîte de petits cœurs
+Petite potion de vie
+Boîte de petites potions de vie {0}
+Petite potion de défense magique
+Boîte de petites potions de défense magique ({0})
+Boîte de petites potions de défense magique {0}
+Boîte de petites potions de défense magique ({0})
+Boîte de petites potions de défense physique ({0})
+Intelligence vive de Yorscalp Lv {0}
+Nouilles onctueuses
+Pierre de Sniper (bas)
+Pierre de Sniper (milieu)
+Pierre de Sniper (haut)
+Boîte de poudre de neige
+Boîte de chapeau bonhomme de neige
+Carte Soheon
+Boîte d'épée solaire
+Pierre de Sorcerer (vêtement)
+Vitesse de Yorscalp Lv {0}
+Bao frit épicé
+Boîte de pointe
+Boîte d'écharpe à pointes
+Cristal spirituel
+Anneau spirituel
+Bâton de survie
+Pierre de Stalker (bas)
+Pierre de Stalker (milieu)
+Pierre de Stalker (haut)
+Livre de réinitialisation des stats
+Pack de démarrage Steam {0}
+Aile de chauve-souris à la vapeur dans une citrouille
+Pinces de crabe à la vapeur
+Boîte d'acier
+Carte Step
+Mucus collant
+Boîte de chapeau Sting
+Fragment de pierre
+Pierre du sage
+Force de Yorscalp Lv {0}
+Boîte joyeuse d'été
+Game Master de soutien
+Réacteur de soutien ASPD
+Réacteur de soutien attaque
+Réacteur de soutien DEF
+Réacteur de soutien gel
+Réacteur de soutien INT
+Réacteur de soutien magie
+Réacteur de soutien MaxHP
+Réacteur de soutien MaxSP
+Réacteur de soutien parfait
+Réacteur de soutien STR
+Pierre de Sura (vêtement)
+Patate douce
+Carte T W O
+Taureau
+Boîte de diadème du Taureau
+Gratin de tentacules au fromage
+Boîte de masque de tigre
+Jeton de Siegfried
+Boîte de bonbons Toktok ({0})
+Boîte de casquette à rune triangulaire
+Boîte de chapeau tortue
+Hache à deux mains
+Boîte VIP {0} jours
+Boîte de chapeau de vacances
+Boîte cadeau de la Saint-Valentin
+Boîte d'épingle à cheveux de Vane
+Boîte de chapeau de Vanilmirth
+Engrenage de Vesper {0}
+Vierge
+Boîte de couronne de la Vierge
+Fleur vitale
+Pierre de Warlock (vêtement)
+Carte Watcher
+Boîte de couronne de nénuphar
+Réacteur d'élément Eau
+Réacteur de résistance à l'Eau
+Boîte d'accessoire de Whisper
+Pierre de Whitesmith (bas)
+Pierre de Whitesmith (milieu)
+Pierre de Whitesmith (haut)
+Réacteur d'élément Vent
+Réacteur de résistance au Vent
+Orbe du loup (délai après attaque) Lv {0}
+Orbe du loup (archer expert) Lv {0}
+Orbe du loup (esprit combatif) Lv {0}
+Orbe du loup (récupération de HP) Lv {0}
+Orbe du loup (puissance magique) Lv {0}
+Bois
+Papier d'emballage
+Boîte de tickets d'échange de Zherlthsh
+Carte Zombie Guard
+Parchemin RWC {0}
+Boîte du {0}e anniversaire
+Participation au {0}e quiz
+Pièce de bronze
+Cancer
+Bougie
+Costume chapeau de poulet
+Anneau critique
+Fiole de potion vide
+Bourreau
+Gant
+Abonnement de gym
+Boîte de {0} oridecon HD
+Parchemin d'Halloween
+Light Epsilon
+Boîte de pièces de Midgard
+Collier
+Hache d'arme
+Parchemin de réparation d'arme
+Insigne de Rok Star
+Rosaire
+Tomahawk
+Épée à deux mains
+Boîte de baies d'Yggdrasil
+Marteau d'affinage d'armure Gaebolg +{0}
+Gant d'AGI
+Boîte de {0} abrasifs
+Délai après compétence Lv {0}
+Délai après compétence Lv {0}
+Délai après compétence Lv{0}
+Boîte d'Ahlspiess
+Parchemin d'ange
+Bouclier anti-démon
+Heaume d'Anubis
+Boîte de pomme d'archer
+Verseau
+Baguette arc
+Archevêque {0}
+Boîte de couronne du Bélier
+Boîte de diadème du Bélier
+Pop-corn aromatique
+Soupe du dragon ascendant
+Boîte de {0} parchemins d'Aspersio
+Brochettes variées
+Boîte de {0} parchemins d'Assumptio
+Boîte d'Asura
+Vitesse d'attaque Lv {0}
+Potion d'éveil
+Œuf de Bacsojin
+Baliste
+Boîte de baliste
+Casquette de baseball
+Épée bâtarde
+Hache de bataille
+Manuel de combat
+Boîte de soutien au débutant ({0})
+Potion berserk
+Lame
+Boîte de {0} parchemins de Bénédiction
+Soda au goût de sang
+Boulet de fer sanglant
+Boîte de Rugissement sanglant
+Coquille sanglante
+Piège cassé
+Serre-tête lapin
+Buster
+Masque papillon
+Certificat
+Chaîne
+Récompense de l'ensemble Chaos {0}
+Chapeau poussin
+Gratin de crevettes au piment
