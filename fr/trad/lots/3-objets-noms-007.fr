@@ -1,0 +1,250 @@
+Pierre d'ASPD (haut)
+ATK +{0}
+ATK Lv {0}
+ATK+{0}% (bas)
+Carte Abandoned Bear Doll
+Machine abandonnée
+Carte Abandoned Teddy Bear
+Œuf d'Abandoned Teddy Bear
+Fleur d'aubergine abondante
+Carte Abysmal Knight
+Pierre de Abyss Chaser II (vêtement)
+Pierre de Abyss Chaser (vêtement)
+Album de cartes d'accessoire
+Parchemin d'œuf de familier carte d'accessoire
+Boîte de parchemins d'œuf de familier carte d'accessoire
+Parchemin de carte d'accessoire
+Boîte de parchemins de carte d'accessoire
+Boîte de {0} bombes acides
+Fiole d'acide
+Guide de création de fioles d'acide
+Âme d'Acolyte
+Gland
+Gelée de gland
+Épée de l'amiral
+Billet d'entrée pour le duel
+Brassard avancé
+Boîte d'arme avancée
+Boîte de ravitaillement WoE avancée
+Carte d'aventure A
+Carte d'aventure B
+Pack d'aventurier
+Boîte de soutien au retour de l'aventurier
+Sac à dos d'aventurier
+Tenue d'aventurier
+Armure d'Aegir
+Heaume d'Aegir
+Chaussures d'Aegir
+Parchemin du chant de feu d'Aeon
+Boîte d'afro
+Délai après compétence {0} bas
+Délai après compétence {0} milieu
+Délai après compétence {0} haut
+Agate
+Carte Agav
+Pierre d'agilité (haut)
+Carte Agnes
+Carte Agony of Royal Knight
+Ahlspiess
+Boîte de purificateur d'air
+Carte Airship Raid
+Akaraje
+Pack gashapon d'Akiba
+Carte Alarm
+Masque d'Alarm
+Alca Bringer
+Boîte de cartes d'Alchemist
+Alcool
+Carte Alice
+Poupée d'Alice
+Œuf d'Alice
+Boîte de tickets d'échange d'Alice
+Boîte de livres d'invocation d'Alice ({0})
+Tablier d'Alice
+Carte Alicel
+Carte Aliot
+Carte Aliza
+Carte Alligator
+Anneau d'Allysia
+Tout-puissant
+Amande
+Chocolat aux amandes
+Aloès
+Feuille d'aloès
+Aloe vera
+Boîte de costume d'Alora
+Carte Alphoccio
+Altaïr et Arès
+Carte Am Mut
+Œuf d'Am Mut
+Perle d'Amatsu (B)
+Aile de papillon d'Amatsu
+Album photo complet d'Amatsu
+Perle d'Amatsu (A)
+Carte Ambernite
+Carte Amdarais
+Ticket d'échange d'Amelit
+Penta de chasse américain
+Améthyste
+Sac d'Amistr
+Étui à munitions
+Carte Amon Ra
+Parchemin d'amplification
+Amulette
+Carte Anacondaq
+Parchemin arc-en-ciel d'Anael
+Biscuit aux anchois
+Clé de la cité antique
+Oreilles d'elfe antiques
+Rancune antique
+Boîte de cornes antiques
+Carte Ancient King Groza
+Document en langue ancienne
+Lèvres antiques
+Carte Ancient Mimic
+Carte Ancient Mummy
+Œuf d'Ancient Mummy
+Relique antique
+Corde antique
+Pierre runique brute antique
+Dent antique
+Carte Ancient Tree
+Boîte en bois d'arbre ancien
+Carte Ancient Worm
+Ancilla
+Carte Andre
+Carte Andre Egg
+Carte Andre Larva
+Anneau d'Andvari
+Bénédiction d'ange
+Pack d'anneau d'ange
+Boîte cadeau de l'école des anges
+Esprit angélique
+Oreilles d'aile d'ange
+Bénédiction de l'ange
+Carte Angelring
+Œuf d'Angeling
+Potion d'Angeling
+Boîte de potions d'Angeling
+Colère du brave
+Carte Angra Mantis
+Excréments d'animal
+Viscères d'animal
+Parchemin animal
+Peau d'animal
+Œuf Animaux II
+Boîte de l'extravagance d'anniversaire
+Caisse de l'extravagance d'anniversaire
+Boîte porte-bonheur d'anniversaire
+Caisse porte-bonheur d'anniversaire
+Anodyne
+Carte Anolian
+Peau d'Anolian
+Carte Anopheles
+Mâchoire de fourmi
+Corne d'antilope
+Peau d'antilope
+Boîte d'antenne
+Décharge d'antenne
+Antenne de crevette
+Boîte de bouclier anti-démon
+Antidote
+Carte Antique Book
+Boîte de pipe antique
+Heaume à bois de cerf
+Carte Antonio
+Carte Anubis & Teddy Bear
+Carte Anubis
+Carte Apocalipse
+Pomme
+Bombe-pomme
+Salade pomme-carotte
+Jus de pomme
+Pudding aux pommes
+Boîte d'aventure d'avril
+Calendrier d'avril
+Boîte cadeau d'avril
+Pack groove d'avril
+Panier porte-bonheur d'avril
+Caisse porte-bonheur d'avril
+Boîte cadeau d'avril
+Carte Aqua Elemental
+Aigue-marine
+Boîte de couronne du Verseau
+Boîte de diadème du Verseau
+Parchemin du Verseau
+Pierre du Verseau
+Arbalète lourde
+Carte Arc Angelring
+Carte Arc Elder
+Pierre de Arch Mage (vêtement)
+Boîte d'ailes d'archange
+Carte Archbishop Margaretha
+Carte Archbishop Margaretha(MVP)
+Cube d'ombre d'Archbishop
+Pierre de Archbishop II (vêtement)
+Pierre de Archbishop II (bas)
+Pierre de Archbishop II (milieu)
+Pierre de Archbishop II (haut)
+Pierre de Archbishop (vêtement)
+Pierre de Archbishop (bas)
+Pierre de Archbishop (milieu)
+Pierre de Archbishop (haut)
+Carte Archdam
+Carte Archer Skeleton
+Âme d'Archer
+Permis d'archives
+Carte Arclouze
+Parchemin d'ardeur
+Pièce d'arène
+Carte Argiope
+Carte Argos
+Carte Arhi
+Parchemin d'Aributa
+Bélier
+Parchemin du Bélier
+Brassard
+Carte Armeyer Dinze
+Brassard d'obéissance
+Album de cartes d'armure
+Parchemin d'œuf de familier carte d'armure
+Boîte de parchemins d'œuf de familier carte d'armure
+Parchemin de carte d'armure
+Boîte de parchemins de carte d'armure
+Pièce d'armure de Dullahan
+Parchemin d'armure
+Étui à munitions perforantes
+Balle perforante
+Carte Arnoldi & Bigfoot
+Album photo arrangé
+Boîte de menottes d'arrestation
+Flèche
+Flèche contre le mal
+Flèche d'ombre
+Flèche de vent
+Parchemin de tempête scellé
+Sandwich du désert d'Arunafeltz
+Fruit d'Asai
+Parchemin d'Asgard
+Cendres des ténèbres
+Collier cendré
+Pierre runique Asir
+Boîte de parchemins d'Aspersio
+Boîte de morceaux d'Asprika
+Carte Assassin Cross
+Pierre de Assassin Cross II (bas)
+Pierre de Assassin Cross II (milieu)
+Pierre de Assassin Cross II (haut)
+Pierre de Assassin Cross (bas)
+Pierre de Assassin Cross (milieu)
+Pierre de Assassin Cross (haut)
+Dague d'assassin
+Dague d'assassin gravée
+Masque d'assassin
+Chaussures d'assassin
+Carte Assaulter
+Carte Aster
+Chaussures d'astronome
+Carte Atroce
+Pierre d'attaque (bas)
+Pierre d'attaque (haut)
