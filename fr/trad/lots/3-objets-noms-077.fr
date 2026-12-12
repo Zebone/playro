@@ -1,0 +1,250 @@
+[Campagne de sécurité] Boisson énergisante spéciale
+[Rang S] Sceau de Genetic
+[Rang S] Sceau de Guillotine Cross
+[Rang S] Sceau de Shadow Chaser
+[Rang S] Sceau du chant
+[Été {0}] Boîte de force d'affinage Plalock
+[{0} jours] Manuel de combat et chewing-gum
+[{0}] Ticket BitCash
+[{0}] Boîte d'huile de luxe
+[{0}] Boîte de force d'affinage Plarock
+[{0}] Autocollants d'œuf réimprimés
+[{0}e] Boîte de sceaux d'œuf réimprimés
+Chapeau du {0}e anniversaire de bRO
+Carte fff Jitterbug
+Carte fff Jitterbug (jRO)
+Boîte de costume d'octobre iRO {0} {1}
+Sac à dos de iROGM{0}
+placeholder
+Boîte de costume d'avril {0}
+Boulon {0}
+Boîte cadeau booster {0}
+Boîte cadeau d'objectif booster atteint {0}
+Trousse de premiers secours {0}
+Boîte de tickets de donjon {0} heures
+Boîte de costume de juillet {0}
+Boîte de remerciement de réservation de saut {0}
+Boîte de trèfle à {0} feuilles en bouche R
+Boîte de trèfle à {0} feuilles en bouche R II
+J'aime papa {0}
+Boîte de costume de mars {0}
+Cube d'ombre de matériau {0}
+Boîte de costume de mai {0}
+Parchemin du Nouvel An {0}
+Pagdayaw {0}
+Boîte de costume à points {0}
+Clé Poring {0}
+Pack commémoratif promotionnel {0} I
+Pack commémoratif promotionnel {0} II
+Boîte de récompense du quiz {0}
+Boîte de participation au RTC Ragnarok {0}
+Œuf de sélection {0}
+Boîte de collection de costumes récompense de printemps {0}
+Boîte de sélection de costume récompense de printemps {0}
+Ticket Superstar R {0}
+Boîte de tickets Superstar R {0}
+Boîte de potions amincissantes blanches {0}
+Boîte d'encouragement des sports mondiaux {0}
+Boîte de potions berserk infinies {0} jours
+Boîte de manuels de combat {0}%
+{0}UP
+Ailes du purgatoire à {0} voies
+Parchemin de combinaison d'ailes du purgatoire à {0} voies
+Chapeau du {0}e anniversaire
+Pack mensuel du {0}e anniversaire I
+Pack mensuel du {0}e anniversaire II
+Pack mensuel du {0}e anniversaire III
+Pack mensuel du {0}e anniversaire IV
+Emblème commémoratif {0}e rang
+Ticket de {0}e changement de métier
+Anneau de célébration du {0}e anniversaire
+Boîte cadeau du {0}e anniversaire
+Ticket de {0}e changement de métier
+Boîte de tickets de {0}e changement de métier
+Boîte de pierre {0}e (bas)
+Boîte de pierre {0}e (milieu)
+Boîte de pierre {0}e (haut)
+Passe de la {0}e épreuve
+Boîte de collection de costumes de la veille du {0}er anniversaire
+Boîte de sélection de costume de la veille du {0}er anniversaire
+Boîte cadeau du {0}er anniversaire
+Ticket de {0}er changement de métier
+Insigne du {0}e anniversaire
+Œuf de costume du {0}e anniversaire
+Couronne du {0}e anniversaire
+Effet du {0}e anniversaire
+Effet du {0}e anniversaire (milieu)
+Oreilles de fée du {0}e anniversaire
+Carte commémorative du {0}e anniversaire
+Lettre de remerciement du {0}e anniversaire
+Cube d'option aléatoire des compétences de {0}e classe
+Guide du {0}e changement de métier étendu
+Bandana du {0}e anniversaire de bRO
+Bouclier non identifié
+Pierre de modification booster (physique)
+Preuve maudite de l'Orc Hero
+Armure non identifiée
+Marteau d'affinage +{0} pour PNJ
+AC-B{0}-OS
+AC-B{0}-OSAD
+Soutane d'AGI
+Potion d'ASPD améliorée
+Bouclier d'ombre d'absorption
+Arme d'ombre d'absorption
+Queue de renard de soin abondant
+Hache des abysses
+Lame des abysses
+Fouet-lame des abysses
+Livre des abysses
+Griffe des abysses
+Claymore des abysses
+Dague des abysses
+Boucle d'oreille d'ombre de Flamme abyssale
+Pendentif d'ombre de Flamme abyssale
+Queue de renard des abysses
+Mitrailleuse Gatling des abysses
+Lance-grenades des abysses
+Pistolet des abysses
+Huuma Shuriken des abysses
+Katar des abysses
+Armure rugissante du lac des abysses
+Armure rugissante du lac des abysses-LT
+Lance de cavalerie des abysses
+Masse des abysses
+Fusil des abysses
+Bouclier des abysses
+Fusil à pompe des abysses
+Lance des abysses
+Bâton des abysses
+Hache à deux mains des abysses
+Violon des abysses
+Baguette des abysses
+Aile des abysses
+Arc de l'académie
+Couteau Eti de l'académie
+Couteau de l'académie
+Masse de l'académie
+Baguette de l'académie
+Puce accélératrice
+Luth de l'accolade
+As de trèfle en bouche (défense)
+As de carreau en bouche (physique à distance)
+As de cœur en bouche (physique au corps à corps)
+As de pique en bouche (magique)
+Massue booster canon acide
+Boucle d'oreille d'ombre acidifiée
+Pendentif d'ombre acidifié
+Livre de base d'Acolyte
+Adamantinend Lv{0}
+Adamantinend {0} Lv
+Baguette d'addiction
+Baguette booster d'Adonus
+Boucle d'oreille d'ombre d'Adora
+Pendentif d'ombre d'Adora
+Arme d'ombre d'Adora
+Bâton Adorare
+Boîte de parchemins d'adrénaline {0}
+Arc de visée Fides adultéré
+Hache Fides adultérée
+Baliste Fides adultérée
+Bible Fides adultérée
+Corde-chaîne Fides adultérée
+Chakram Fides adultéré
+Griffe Fides adultérée
+Huuma Shuriken en croix Fides adultéré
+Arbalète Fides adultérée
+Dague Fides adultérée
+Baguette sombre Fides adultérée
+Modèle de queue de renard Fides adultéré
+Baguette queue de renard Fides adultérée
+Mitrailleuse Gatling Fides adultérée
+Lance gardienne Fides adultérée
+Épée gardienne Fides adultérée
+Harpe Fides adultérée
+Huuma Shuriken Fides adultéré
+Katar Fides adultéré
+Poing Fides adultéré
+Lance de cavalerie Fides adultérée
+Lanceur Fides adultéré
+Masse Fides adultérée
+Livre de magie Fides adultéré
+Livre lunaire Fides adultéré
+Livre du poison Fides adultéré
+Rapière Fides adultérée
+Revolver Fides adultéré
+Ruban Fides adultéré
+Fusil Fides adultéré
+Baguette Fides adultérée
+Sceptre Fides adultéré
+Fusil à pompe Fides adultéré
+Bâton d'âme Fides adultéré
+Livre de poussière d'étoile Fides adultéré
+Bâton à deux mains Fides adultéré
+Épée à deux mains Fides adultérée
+Violon Fides adultéré
+Baguette Fides adultérée
+Manuel de terrain avancé
+Boîte de manuels de terrain avancés
+Masque à oxygène avancé
+Bottes du paradis avancées
+Casquette du paradis avancée
+Gants du paradis avancés
+Chapeau du paradis avancé
+Anneau magique du paradis avancé
+Manteau du paradis avancé
+Cache-nez du paradis avancé
+Collier du paradis avancé
+Anneau du paradis avancé
+Robe du paradis avancée
+Armure d'ombre du paradis avancée
+Boucle d'oreille d'ombre du paradis avancée
+Pendentif d'ombre du paradis avancé
+Bouclier d'ombre du paradis avancé
+Chaussures d'ombre du paradis avancées
+Chaussures du paradis avancées
+Tenue du paradis avancée
+Armure d'ombre de Piège avancé
+Chaussures d'ombre de Piège avancé
+Trèfle d'aventure
+Chapeau d'aventurier
+Collier d'Aegir
+Anneau d'Aegir
+Armure d'Aegirnien
+Épée gardienne d'Aegirnien
+Heaume d'Aegirnien
+Manteau d'Aegirnien
+Collier d'Aegirnien
+Anneau d'Aegirnien
+Chaussures d'Aegirnien
+Bâton d'Aeon
+Chapeau d'après l'école (N-OSM)
+Lanceur d'agent
+Épée d'Agni
+Agudo Filo
+Boucle d'oreille d'ombre de visée
+Pendentif d'ombre de visée
+Arme d'ombre de visée
+Arc de visée
+Armure du dirigeable
+Bottes du dirigeable (jRO)
+Manteau du dirigeable (jRO)
+Tenue du dirigeable
+Tenue du dirigeable (jRO)
+Anneau tout-en-un
+Manteau du commandant allié
+Armure de la bête alpha
+Chapeau d'Altaïr
+Perle d'Amatsu !
+Perle d'Amatsu (Tsu)
+Perle d'Amatsu A
+Perle d'Amatsu Bo
+Perle d'Amatsu Jam
+Perle d'Amatsu Ma
+Perle d'Amatsu Ree
+Perle d'Amatsu Tsu
+Perle d'Amatsu (Tsu)
+Grâce incroyable
+Béret d'Amistr
+Casquette d'Amistr
+Chapeau d'Amistr
+Couronne du dragon antique
