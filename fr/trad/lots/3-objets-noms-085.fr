@@ -1,0 +1,250 @@
+Robe booster par défaut
+Chaussures booster par défaut
+Boucle d'oreille d'ombre de Coup adroit
+Pendentif d'ombre de Coup adroit
+Modèle de queue de renard délicat
+Bouclier de chasse aux démons
+Chaussures de chasse aux démons
+Tir du pourfendeur de démons
+Tir du pourfendeur de démons-LT
+Familier du démon
+Griffe démoniaque
+Revolver booster de tir Desperado
+Bâton du destin
+Bottes du destructeur
+Hache de destruction
+Bâton détecteur
+Deus Ex Machina
+Griffe du diable
+Épée maudite du diable
+Manteau de flamme du diable
+Bâton du dieu diable
+Épée gardienne du diable
+Chasseur de diables
+Lanceur du seigneur diable
+Anneau du diable Rakshasa
+Aile du diable
+Bâton à aile du diable
+Aile du diable
+Bible du diable
+Bible du diable Drive
+Balle du diable
+Aile de Diabolus
+Boucle d'oreille d'ombre de diamant
+Pendentif d'ombre de diamant
+Chaussures de diamant
+Tenue de Diane-LT
+Journal du grand sage
+Armure du glacier sombre
+Hache du glacier sombre
+Couteau basique du glacier sombre
+Épée basique du glacier sombre
+Livre du glacier sombre
+Bottes du glacier sombre
+Arc du glacier sombre
+Queue de renard du glacier sombre
+Mitrailleuse Gatling du glacier sombre
+Lance-grenades du glacier sombre
+Huuma Shuriken du glacier sombre
+Katar du glacier sombre
+Poing du glacier sombre
+Lance de cavalerie du glacier sombre
+Masse du glacier sombre
+Manteau du glacier sombre
+Hache de Mechanic du glacier sombre
+Masse de Mechanic du glacier sombre
+Cache-nez du glacier sombre
+Revolver du glacier sombre
+Fusil du glacier sombre
+Robe du glacier sombre
+Couteau de Rogue du glacier sombre
+Chaussures du glacier sombre
+Fusil à pompe du glacier sombre
+Lance du glacier sombre
+Bâton du glacier sombre
+Épée du glacier sombre
+Épée à deux mains du glacier sombre
+Violon du glacier sombre
+Baguette du glacier sombre
+Fouet du glacier sombre
+Jambières de combat du monde dimensionnel
+Bottes du bourreau du monde dimensionnel
+Bottes de chasse du monde dimensionnel
+Chaussures magiques du monde dimensionnel
+Chaussures de sort du monde dimensionnel
+Carte Dimensional Sanctuary Norht
+Carte Dimensional Sanctuary North
+Clé du vagabond dimensionnel
+Porte-clés du vagabond dimensionnel
+Serrure du vagabond dimensionnel
+Arc abyssal dimensionnel
+Baguette arc dimensionnelle
+Bâton arc dimensionnel
+Sceptre biologique dimensionnel
+Épée biologique dimensionnelle
+Lance de cavalerie dragon dimensionnelle
+Épée dragon dimensionnelle
+Livre de magie élémentaire dimensionnel
+Livre de sorts élémentaires dimensionnel
+Livre lunaire de l'empereur dimensionnel
+Livre solaire de l'empereur dimensionnel
+Hyper baguette dimensionnelle
+Lance impériale dimensionnelle
+Épée impériale dimensionnelle
+Griffe du jugement dimensionnelle
+Poing du jugement dimensionnel
+Hache mécanique dimensionnelle
+Masse mécanique dimensionnelle
+Huuma Shuriken clair de lune dimensionnel
+Shuriken roue clair de lune dimensionnel
+Harpe musicale dimensionnelle
+Ruban musical dimensionnel
+Corde musicale dimensionnelle
+Violon musical dimensionnel
+Lanceur de nuit dimensionnel
+Fusil de nuit dimensionnel
+Bible sainte dimensionnelle
+Baguette sainte dimensionnelle
+Chakram d'ombre dimensionnel
+Katar d'ombre dimensionnel
+Baguette d'âme dimensionnelle
+Bâton d'âme dimensionnel
+Queue de renard spirituelle dimensionnelle
+Modèle de queue de renard spirituelle dimensionnel
+Arc du vent dimensionnel
+Arbalète du vent dimensionnelle
+Parchemin de déguisement
+Disque en bouche
+Queue de renard de diva
+Mitrailleuse Gatling de diva
+Pistolet-grenade de diva
+Fusil de diva
+Fusil à pompe de diva
+Lance de diva
+Hache à deux mains de diva
+Buster divin
+Gants divins
+Masse divine
+Bouclier de protection divine
+Armure d'ombre de Divinus Flos
+Chaussures d'ombre de Divinus Flos
+Document d'Acolyte
+Document d'Archer
+Document de Mage
+Document de Merchant
+Document de Swordman
+Document de Thief
+Officier chien
+Bible du destin funeste
+Arme d'ombre du paradis avancée Doram
+Cape Doram
+Armure d'ombre magique Doram
+Chaussures d'ombre magiques Doram
+Manteau de vison Doram
+Armure d'ombre physique Doram
+Chaussures d'ombre physiques Doram
+Bouclier Doram
+Chaussures Doram
+Tenue Doram
+Armure d'ombre de double coup
+Chaussures d'ombre de double coup
+Tissu de dragon
+Vêtements de dragon
+Lance mangeuse de dieu dragon
+Bottes en écailles de dragon
+Capuche en écailles de dragon
+Pourfendeur draconique
+Pourfendeur draconique-LT
+Boucle d'oreille d'ombre de Percée draconique
+Pendentif d'ombre de Percée draconique
+Mouton rouge rêveur
+Robe de la grande nature
+Manchot Chuni tombant
+Dolor de Thanatos tombant
+Dolor de Thanatos tombant-LT
+Goutte aux sept couleurs
+Elly tombante
+Cape du monde des deux ombres
+Bouton étoile de la poupée canard
+Pirate de Duggan
+Armure d'ombre de Double lumière
+Bouclier d'ombre de Double lumière
+Chaussures d'ombre de Double lumière
+Masse booster Dupledex
+Bouclier d'ombre durable
+Arme d'ombre durable
+Masque de Dullahan
+Tombe de poussière
+Armure d'ombre de poussière
+Bouclier d'ombre de poussière
+Chaussures d'ombre de poussière
+Oreille d'esprit
+Oreilles des abysses
+Anneau de terre
+Anneau de terre
+Arc d'Eden I
+Arc d'Eden II
+Arc d'Eden III
+Dague d'Eden I
+Dague d'Eden II
+Dague d'Eden III
+Dictionnaire d'Eden I
+Queue de renard d'Eden I
+Queue de renard d'Eden II
+Queue de renard d'Eden III
+Bottes du groupe Eden I
+Bottes du groupe Eden II
+Bottes du groupe Eden III
+Bottes du groupe Eden IV
+Chapeau du groupe Eden
+Chapeau du groupe Eden II
+Manteau du groupe Eden
+Manteau du groupe Eden II
+Collier de dextérité du groupe Eden I
+Collier de dextérité du groupe Eden II
+Collier de dextérité du groupe Eden III
+Collier de dextérité du groupe Eden IV
+Collier de dextérité du groupe Eden V
+Collier de magie du groupe Eden I
+Collier de magie du groupe Eden II
+Collier de magie du groupe Eden III
+Collier de magie du groupe Eden IV
+Collier de magie du groupe Eden V
+Collier de récupération du groupe Eden I
+Collier de récupération du groupe Eden II
+Collier de récupération du groupe Eden III
+Collier de récupération du groupe Eden IV
+Collier de récupération du groupe Eden V
+Collier de force du groupe Eden I
+Collier de force du groupe Eden II
+Collier de force du groupe Eden III
+Collier de force du groupe Eden IV
+Collier de force du groupe Eden V
+Anneau de dextérité du groupe Eden I
+Anneau de dextérité du groupe Eden II
+Anneau de dextérité du groupe Eden III
+Anneau de dextérité du groupe Eden IV
+Anneau de dextérité du groupe Eden V
+Anneau de magie du groupe Eden I
+Anneau de magie du groupe Eden II
+Anneau de magie du groupe Eden III
+Anneau de magie du groupe Eden IV
+Anneau de magie du groupe Eden V
+Anneau de récupération du groupe Eden I
+Anneau de récupération du groupe Eden II
+Anneau de récupération du groupe Eden III
+Anneau de récupération du groupe Eden IV
+Anneau de récupération du groupe Eden V
+Anneau de force du groupe Eden I
+Anneau de force du groupe Eden II
+Anneau de force du groupe Eden III
+Anneau de force du groupe Eden IV
+Anneau de force du groupe Eden V
+Uniforme du groupe Eden I
+Uniforme du groupe Eden II
+Uniforme du groupe Eden III
+Uniforme du groupe Eden IV
+Guitare d'Eden I
+Huuma Shuriken d'Eden I
+Katar d'Eden I
+Poing d'Eden I
