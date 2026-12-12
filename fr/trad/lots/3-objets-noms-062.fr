@@ -1,0 +1,250 @@
+Vieux livre de magie
+Vieux morceau de métal
+Vieux chapeau de la chanson du ménestrel
+Vieille boîte bleu marine
+Vieux papiers
+Vieille ombrelle
+Vieille sphère empoisonnée
+Boîte de vieux pudding
+Vieille boîte rouge {0}
+Vieil artisanat d'ombre
+Vieux bouclier
+Vieille balle d'argent
+Vieux livre de sorts (Éclair en chaîne)
+Vieux livre de sorts (Trait de glace)
+Vieux livre de sorts (Comète)
+Vieux livre de sorts (Roche écarlate)
+Vieux livre de sorts (drain de vie)
+Vieux livre de sorts (Pique de terre)
+Vieux livre de sorts (Faille terrestre)
+Vieux livre de sorts (Trait de feu)
+Vieux livre de sorts (Jupitel Thunder)
+Vieux livre de sorts (Trait de foudre)
+Vieux livre de sorts (Seigneur vermillon)
+Vieux livre de sorts (Tempête de météores)
+Vieux livre de sorts (Bourrasque)
+Vieux livre de sorts (Tétra vortex)
+Vieux livre de sorts (Thunderstorm)
+Vieux livre de sorts (Boule d'eau)
+Vieille armure de Tatenashi
+Vieille cravate
+Vieille carapace de tortue
+Vieil arrosoir
+Carte One Eye Dollocaris
+Cube de remodelage Un ciel un soleil
+Cornes d'oni
+Onigiri
+Onimaru
+Dispositif de réglage de Une seule balle
+Liquide opaque
+Masque d'opéra
+Gant d'opération
+Empreinte de l'opération Phénix
+Carte Ophois
+Opor ayam
+Chewing-gum orange
+Chewing-gum orange
+Serre-tête lapin orange
+Chocolat à l'orange
+Ruban orange
+Orange en bouche
+Oranite
+Arc d'Orc Archer
+Arc d'Orc Archer
+Œuf d'Orc Hero
+Écharpe d'Orc Hero
+Parchemin d'Orc Hero
+Boîte de heaume d'Orc Hero
+Jeton d'Orc Hero
+Parchemin d'Orc Lord
+Parchemin d'Orc Lord
+Boîte cadeau de parchemins d'Orc Lord
+Jeton d'Orc Lord
+Cristal magique orque
+Jeton d'Orc Warrior
+Serre-tête orchidée
+Bon orque
+Armure ordinaire
+Journal de l'enfant ordinaire
+Farine biologique
+Pâtisserie orientale
+Épée orientale
+Cube de remodelage d'épée orientale
+Robe d'Orlean
+Collier d'Orlean
+Serveur d'Orlean
+Lot d'Orleans C
+Biscuits faits main d'Orleans
+Masque d'Orochimaru
+Suzerain
+Colis de l'étranger II
+Colis de l'étranger III
+Colis de l'étranger IV
+Colis de l'étranger V
+Colis de l'étranger VI
+Colis de l'étranger VII
+Colis de l'étranger VIII
+Colis de l'étranger X
+Colis de l'étranger XI
+Colis de l'étranger XII
+Colis de l'étranger XIII
+Colis de l'étranger XIV
+Colis de l'étranger XIX
+Colis de l'étranger XVI
+Colis de l'étranger XVII
+Colis de l'étranger XVIII
+Colis de l'étranger XX
+Colis de l'étranger XXI
+Colis de l'étranger XXII
+Colis de l'étranger XXIII
+Colis de l'étranger XXIV
+Colis de l'étranger XXV
+Colis de l'étranger XXVI
+Colis de l'étranger XXVII
+Colis de l'étranger XXVIII
+Colis de l'étranger XXX
+Bouteille d'oxygène
+Bouteille d'oxygène
+Masque à oxygène
+Boîte dorée PC Café
+Boîte normale PC Café
+Boîte platine PC Café
+Boîte de pièces d'anniversaire premium PC Café
+Boîte en bois PC Café
+Boîte de costume à points salle PC
+Assistance POW
+Renforcement POW
+Potion de réduction de POW
+POW+{0}
+Boîte cadeau PRO
+Boîte cadeau PRO
+Armure PRO {0}e
+Casquette PRO {0}e
+Robe PRO {0}e
+Chaussures PRO {0}e
+Tétine
+Pala
+Casquette de garde du palais
+Parchemin de combinaison de casquette de garde du palais
+Ballon panda
+Empreinte panda basique
+Empreinte panda basique (vêtement)
+Pièce de collaboration panda
+Empreinte panda colorée
+Empreinte panda colorée (vêtement)
+Boîte de sélection d'empreintes panda
+Chapeau panda
+Modèle de main en papier
+Carte Papila Cae
+Carte Papila
+Carte Papila Ruba
+Chapeau de parade
+Pièce du paradis
+Insigne de mérite du paradis
+Chapeau colis
+Chapeau de justicier parfait
+Enveloppe d'emploi de vendeur temporaire (expert) {0} jour
+Enveloppe d'emploi de vendeur temporaire (expert) {0} jours
+Enveloppe d'emploi de vendeur temporaire (normal) {0} jour
+Enveloppe d'emploi de vendeur temporaire (normal) {0} jours
+Enveloppe d'emploi de vendeur temporaire (novice) {0} jour
+Enveloppe d'emploi de vendeur temporaire (novice) {0} jours
+Reçu de travail temporaire
+Certificat d'emploi d'étudiant acheteur temporaire (expert)
+Enveloppe d'emploi d'étudiant acheteur temporaire (expert) {0} jour
+Enveloppe d'emploi d'étudiant acheteur temporaire (expert) {0} jours
+Certificat d'emploi d'étudiant acheteur temporaire (normal)
+Enveloppe d'emploi d'étudiant acheteur temporaire (normal) {0} jour
+Enveloppe d'emploi d'étudiant acheteur temporaire (normal) {0} jours
+Certificat d'emploi d'étudiant acheteur temporaire (novice)
+Enveloppe d'emploi d'étudiant acheteur temporaire (novice) {0} jour
+Enveloppe d'emploi d'étudiant acheteur temporaire (novice) {0} jours
+Certificat d'emploi d'étudiant vendeur temporaire (expert)
+Certificat d'emploi d'étudiant vendeur temporaire (normal)
+Certificat d'emploi d'étudiant vendeur temporaire (novice)
+Parchemin d'Assumptio de groupe
+Parchemin d'Assumptio de groupe {0}
+Boîte de parchemins d'Assumptio de groupe {0}
+Ballon de fête
+Boîte de Bénédiction de groupe
+Parchemin de Bénédiction de groupe
+Parchemin de Bénédiction de groupe {0}
+Boîte de parchemins de Bénédiction de groupe {0}
+Chapeau de recruteur de groupe
+Carte Paruson
+Boîte de chapeau football passion
+Boîte de fragments des héros du passé
+Pâtisserie
+Cube breveté du héros antique
+Boîte d'arme brevetée du héros antique
+Sac à dos patriotique
+Épaulière
+Patte de chat
+Boîte de récompense de promotion de paiement
+Carte Payon Soldier & Payon Patrol
+Carte Payon Soldier et Payon Patrol (jRO)
+Plume de paon
+Rênes de Peco Peco
+Boîte de bandeau Pecopeco
+Oreilles ailes de Pecopeco
+Carte Peeping
+Armure d'ombre sans égale
+Armure d'ombre sans égale II
+Chaussures d'ombre sans égales
+Insigne de pégase
+Barbe à papa pégase
+Œuf de pégase
+Collier de pégase
+Parchemin de pégase
+Oreilles ailes de pégase
+Gemme pendentif de force
+Pendentif du chaos
+Pendentif du gardien
+Pendentif de l'harmonie
+Pendentif du maelström
+Parchemin de combinaison d'ombre de pénétration
+Cube d'ombre de pénétration I
+Cube d'ombre de pénétration II
+Boucle d'oreille d'ombre de pénétration
+Pendentif d'ombre de pénétration
+Bouclier d'ombre de pénétration
+Chaussures d'ombre de pénétration
+Statue de manchot
+Coiffe fleur de pivoine
+Carte Pere & Kiss Me Pere
+Carte Pere et Kiss Me Pere (jRO)
+Esquive parfaite +{0}
+Rune parfaite
+Boîte d'armure d'ombre de taille parfaite
+Boîte de sélection d'ombre de taille parfaite
+Grimoire d'ombre de taille parfaite
+Boîte de coup d'ombre de taille parfaite
+Boîte d'arme d'ombre de taille parfaite
+Parchemin d'œuf de familier perforé
+Armure de combat d'artiste
+Bottes de combat d'artiste
+Persica
+Masque de démon pervers
+Carte Peska
+Boîte d'œufs de familier
+Boîte de coup d'œuf de familier
+Marteau de familier
+Anneau d'âme de familier
+Nouilles queue de Petite
+Carte Phantom of Antirrhinum
+Invitation du fantôme
+Fouet des phénomènes
+Parchemin de combinaison de tenue ailée de Phreeoni
+Ailes de Phreeoni
+Bonnet phrygien
+Boîte de modificateur automatique physique
+Boîte d'ombre boucle d'oreille physique
+Anneau amplificateur physique
+Formule de réglage physique
+Boîte d'ombre physique-magique
+Boîte de coup physique-magique
+Permis de modification physique
+Armure d'ombre physique
+Parchemin de combinaison d'ombre physique
+Boucle d'oreille d'ombre physique
+Pack d'ombre physique
