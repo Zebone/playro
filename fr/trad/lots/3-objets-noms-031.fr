@@ -1,0 +1,250 @@
+Boucle d'oreille d'ombre d'Acolyte
+Pendentif d'ombre d'Acolyte
+Livre d'Acolyte
+Boule de chocolat au gland
+Boîte de costume chat actinidia
+Fruit de chat actinidia
+Boîte de fruits de chat actinidia ({0})
+Boule de chocolat actinidia
+Pierre actoplasmique
+Cube d'ombre d'Adora
+Boîte de {0} parchemins de Poussée d'adrénaline
+Boîte de {0} parchemins d'adrénaline
+Boîte de modification d'arme d'Adulter
+Armure d'ombre d'Adurate
+Chaussures d'ombre d'Adurate
+Chaussures d'ombre d'Adurate II
+Dispositif d'amélioration automatique avancé (magique)
+Dispositif d'amélioration automatique avancé (physique)
+Potion d'enduit avancée
+Chapeau avancé du seigneur serpent noir
+Guide avancé des arts élémentaires
+Enveloppe de certificat d'affinage avancé
+Bouclier d'ombre avancé
+Chaussures d'ombre avancées
+Dispositif de modification d'arme avancé (magie)
+Dispositif de modification d'arme avancé (physique)
+Boîte de sac à dos d'aventurier
+Parchemin de combinaison de sac à dos d'aventurier
+Sac d'aventurier
+Serviette fidèle de l'aventurier
+Manteau d'Aegir
+Mante d'Aegir
+Boîte de puissance magique d'Aegir
+Boîte de puissance d'Aegir
+Boîte d'Aegirnien
+Carte Aferde
+Coiffure afro
+Perruque afro
+Fèves de cacao vieillies
+Robe d'agenda
+Katar d'agent
+Plume agile
+Fragment de météorite agile
+Poudre de météorite agile
+Pierre d'agilité (milieu)
+Pierre d'agilité (milieu)
+Carte Agnes Lugenburg
+Carte Agnes Roegenburgs
+Poche Agrade
+Vêtements agricoles
+Ahura Mazdah
+Bracelet floral d'Aigu
+Micro floral d'Aigu
+Cube d'ombre de visée
+Clé de la forteresse aérienne
+Bottes du dirigeable
+Parchemin d'Aka
+Parchemin d'Akuma
+Lampe d'Aladin
+Boîte d'Alchemist
+Boîte de sélection d'Alchemist
+Armure d'ombre d'Alchemist
+Chaussures d'ombre d'Alchemist
+Gant d'alchimie
+Guide de création d'alcool
+Guide de création d'alcool
+Insigne d'Algol
+Contrat d'Alice
+Livre d'invocation d'Alice
+Boîte cadeau de livre d'invocation d'Alice
+Boîte d'invocation d'Alice ({0})
+Boîte d'invocation d'Alice {0}
+Chapeau d'Alice Von Friesinger {0}
+Œuf d'Alicel
+Âme d'Alitea (Griffe alpha)
+Âme d'Alitea (Croc frénétique)
+Âme d'Alitea (Éclat glaciaire)
+Âme d'Alitea (Tir d'aileron)
+Âme d'Alitea (Lance de plume)
+Âme d'Alitea (Perceur rugissant)
+Âme d'Alitea (Récolte tellurique)
+Pierre d'Alitea (vêtement)
+Œuf d'Aliza
+Bouclier d'ombre toutes races
+Chaussures d'ombre toutes races
+Cube d'ombre universel
+Potion de buff tout-en-un
+Potion de soin tout-en-un
+Boîte toute-puissante
+Pack tout-puissant
+Pack tout-puissant ({0})
+Boîte toute-puissante plus
+Boîte toute-puissante plus II
+Boîte toute-puissante plus II ({0})
+Boîte toute-puissante plus III
+Boîte toute-puissante plus III ({0})
+Boîte toute-puissante plus IV
+Boîte toute-puissante plus IV ({0})
+Boîte toute-puissante plus ({0})
+Boucle d'oreille d'ombre toute-puissante
+Boîte de boucle d'oreille d'ombre toute-puissante
+Pendentif d'ombre tout-puissant
+Boîte de pendentif d'ombre tout-puissant
+Grimoire d'ombre tout-puissant
+Boîte de sélection de grimoire tout-puissant
+Souvenir d'Alphoccio
+Carte Alpuring
+Altea Ares
+Perle d'Amatsu (!)
+Perle d'Amatsu (festival)
+Perle d'Amatsu (grande)
+Perle d'Amatsu (coquillage)
+Perle d'Amatsu (printemps)
+Perle d'Amatsu (Ma)
+Ambre
+Emblème du dieu soleil
+Carte Amdarais's Phantom
+Œuf d'Amerit
+Fragment d'améthyste
+Boîte de fragments d'améthyste
+Parchemin de combinaison de béret d'Amistr
+Boîte d'Amistr
+Boîte de casquette d'Amistr
+Parchemin de combinaison de casquette d'Amistr
+Parchemin d'Amistr
+Carte Amitera
+Œuf porte-bonheur d'Amora
+Plan d'amplification (lance bloquante)
+Plan d'amplification (broyeur à boulons)
+Plan d'amplification (revolver à boulons)
+Plan d'amplification (tireur à boulons)
+Plan d'amplification (épée griffe)
+Plan d'amplification (bâton détecteur)
+Plan d'amplification (hache broyeuse)
+Plan d'amplification (Huuma Shuriken broyeur)
+Plan d'amplification (détecteur de joyaux Mk{0})
+Plan d'amplification (détecteur de métaux MK{0})
+Plan d'amplification (détecteur de métaux MK{0}-{1})
+Plan d'amplification (marteau en caoutchouc)
+Plan d'amplification (queue de renard de sécurité)
+Plan d'amplification (poing de sécurité)
+Plan d'amplification (luth de sécurité)
+Plan d'amplification (manuel de sécurité)
+Plan d'amplification (sabre de sécurité)
+Plan d'amplification (fouet de sécurité)
+Plan d'amplification (hache-scie)
+Plan d'amplification (baguette de soudure)
+Amulette de l'érudit polyvalent
+Amulette de bonne santé
+Amulette de prospérité commerciale
+Heaume d'amiral antique
+Armure antique de la faille
+Chapeau d'homme civil antique
+Pièce antique
+Dague antique
+Décoration antique de la faille
+Parchemin elfique antique
+Ornement en or antique
+Sagesse du héros antique
+Ticket d'affinage +{0} de bottes de héros antique
+Cube de remodelage de bottes de héros antique
+Sceau-année du héros antique
+Ticket d'affinage +{0} d'arme de héros antique
+Boîte d'arme de héros antique
+Cube de modification d'arme de héros antique
+Boîte de sélection d'arme de héros antique I
+Boîte de sélection d'arme de héros antique II
+Boîte de sélection d'arme de héros antique III
+Boîte de sélection d'arme de héros antique IV
+Boîte de sélection d'arme de héros antique V
+Boîte de sélection d'arme de héros antique VI
+Boîte de sélection d'arme de héros antique VII
+Cornes antiques
+Œuf d'Ancient Icewind
+Couronne du roi antique
+Magie antique
+Carte Ancient Megalith
+Sandales antiques
+Armure d'ombre antique
+Argent antique
+Carte Ancient Stalactic Golem
+Carte Ancient Stone Shooter
+Carte Ancient Tao Gunka
+Canne en bois d'arbre ancien
+Carte Ancient Tri Joint
+Carte Ancient Wootan Defender
+Carte Ancient Wootan Fighter
+Carte Ancient Wootan Shooter
+Manteau d'Andhrimnir
+Carte Anemone
+Masque d'Anemos
+Bouclier d'Anemos
+Boucles d'oreilles d'ange
+Plume d'ange
+Puissance magique d'ange
+Pack d'ange
+Bottes d'Angel Poring
+Boîte de bottes d'Angel Poring
+Boîte de pierres de bottes d'Angel Poring
+Casquette de l'école des anges
+Carte Angel Slug
+Récompense d'activation de l'escargot ange
+Récompense d'achèvement de l'escargot ange
+Récompense de l'ensemble escargot ange {0}
+Escalier de l'ange
+Ailes d'ange
+Rêve d'ange
+Robe d'ange
+Œuf d'ange
+Baiser d'ange
+Réincarnation d'ange
+Chant d'ange
+Symbole d'ange
+Queue d'ange
+Carte Angelgolt
+Œuf d'Angelgolt
+Cardigan angélique
+Garde angélique
+Heaume angélique
+Protection angélique
+Anneau angélique
+Dague à aile angélique
+Ballon d'Angeling
+Bulle d'Angeling
+Chapeau en fourrure d'Angeling
+Épingle à cheveux d'Angeling
+Chapeau d'Angeling
+Bonnet en laine d'Angeling
+Carte Anger of Thanatos
+Angra Mainyu
+Bouche en colère
+Chapeau scorpion en colère
+Grognement en colère
+Œuf Animaux
+Œuf Animaux III
+Bracelet de cheville
+Œuf d'anniversaire
+Chapeau d'anniversaire
+Chapeau de voleur d'anniversaire
+Boîte de costume d'anniversaire {0}
+Masque agacé
+Invitation anonyme
+Antennes de fourmi
+Pattes de fourmi
+Mâchoire de fourmi
+Antenne
+Buff antigel
+Combinaison anti-magie
+Moment Anti-Payne
+Pipe antique
