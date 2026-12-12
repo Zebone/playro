@@ -1,0 +1,250 @@
+Carte Sweet Roda Frog
+Sauce sucrée
+Pièce du festival des douceurs
+Boîte de brise-épée
+Carte Sword Guardian
+Carte Swordfish
+Âme de Swordman
+Boîte de sylphe
+Symbole de bravoure
+Symbole de foi
+Symbole du renard
+Symbole de paix
+Symbole de richesse
+Symbole des neuf royaumes
+Chaussures d'ombre TAgile {0}
+Arme d'ombre TDex {0}
+Boîte de potions TE
+Potion blanche TE
+Potion amincissante blanche TE
+Armure d'ombre TForce {0}
+Pendentif d'ombre TInt {0}
+Bouclier d'ombre TLuk {0}
+Boucle d'oreille d'ombre TVital {0}
+Taecheongdan
+Plaque Taeguk
+Carte Taffy
+Fouet-queue
+Queue de scorpion d'acier
+Ticket d'échange de Taini
+Pack de takoyaki ({0} pièces)
+Talisman de l'âme
+Serre
+Serre de griffon
+Coffret cadeau d'apprivoisement
+Carte Tamruan
+Chaînes emmêlées
+Nouilles tantan
+Carte Tao Gunka
+Parchemin de Tao Gunka
+Boîte de parchemins de Tao Gunka
+Carte Tappy
+Carte Tarou
+Pompon
+Boîte de pompon pour durumagi
+Ration rose savoureuse
+Chapeau fraise savoureux
+Ration blanche savoureuse
+Carte Tatacho
+Vêtements en lambeaux
+Boîte de couronne du Taureau
+Parchemin du Taureau
+Pierre du Taureau
+Gaz lacrymogène
+Carte Teddy Bear
+Œuf de Teddy Bear
+Parchemin de Teddy Bear
+Boîte de parchemins de Teddy Bear ({0})
+Téléportation
+Boîte d'ombre de téléportation
+Pierre de téléportation (bas)
+Boîte de chapeau poupée qui parle
+Carte Temperance
+Tempête
+Billet de loterie du temple
+Bottes d'AGI temporelles
+Cristal temporel
+Bottes de DEX temporelles
+Bottes d'INT temporelles
+Bottes de LUK temporelles
+Bottes de STR temporelles
+Bottes de VIT temporelles
+Soupe de gâteau de riz tentante
+Tenchi
+Tendon
+Satay de tendon
+Boîte de chapeau de Tendrilion
+Carte Tendrillion
+Carte Tengu
+Nez de tengu
+Tenkaippin épais
+Tenkaippin croustillant
+Tentacule
+Carte Terrible Report
+Réactif d'essai
+Test {0}
+Merci
+Ticket d'investissement de remerciement
+Pack groove de Thanksgiving
+Carte Thara Frog
+Carte The Chariot
+Le corbeau du destin
+Carte The Devil
+Carte The Emperor
+Les glandes du nain
+Carte The Hermit
+Carte The Hierophant
+Carte The Lovers
+Carte The Moon
+Carte The Paper
+Carte The Star
+Boîte de chapeau de pique-nique d'été
+Manuel de combat épais
+Poitrine de porc épaisse
+Bandana de voleur
+Carte Thief Bug
+Vêtements de voleur
+Âme de Thief
+Carte Thiefbug Egg
+Anneau fin
+Tronc fin
+Prix de la troisième étape
+Shuriken aiguille d'épine
+Graine de plante épineuse
+Flûte de vigne épineuse
+Fil de la déesse
+Tête de dragon à trois têtes
+Chose noire à lancer
+Boost {0} à lancer
+Cure Free à lancer
+Ragoût d'herbe de Drosera à lancer
+Jus de Celermine enrichi à lancer
+Potion blanche enrichie Z à lancer
+Falmons (F) à lancer
+Full SwingK à lancer
+Potion d'augmentation de HP (petite) à lancer
+Mana Plus à lancer
+Petite poitrine de bœuf à lancer
+Muramura (M) à lancer
+Barbecue sauvage à lancer
+Thé glacé Siroma à lancer
+Vitata {0} à lancer
+Cocktail de sang de warg à lancer
+Huuma Shuriken lune de tonnerre
+Potion de résistance au tonnerre
+Tiare
+Boîte cadeau de tickets II
+Ticket spécial RO{0}
+Ticket d'identification
+Ticket pour Bossnia
+Tickets du royaume de glace
+Boîte de masque d'Arhat tigre
+Masque de tigre
+Culotte de tigre
+Peau de tigre
+Peau de patte de tigre
+Lettre hermétiquement scellée
+Collants
+Ceinture de Tikbalang
+Carte Tikbalang
+Œuf de Tikbalang
+Épine dorsale épaisse de Tikbalang
+Entier temporel
+Carte Time Keeper
+Parchemin de voyage temporel
+Carte Timeholder
+Plume picotante
+Toute petite boîte
+Petite queue de souris
+Boîte de bonnet de Tiraya
+Carte Tiyanak
+Carte Toad
+Jeton de l'apôtre
+Jeton du roi
+Boîte de {0} jetons de Siegfried
+Jeton d'union
+Jeton de la guerre de la victoire
+Boîte de jetons de Ziegfried ({0})
+Jeton du bœuf
+Tom yum goong
+Langue
+Lame-dent
+Roche-dent de Fire Golem
+Dent de chauve-souris
+Dent de Jitterbug
+Carte Top Blade Rider
+Carte Top Round Rider
+Document top secret
+Carte Top Side Rider
+Œuf de Topalit
+Ticket d'échange de Topalit
+Topaze
+Livre de magie déchiré
+Morceau de papier déchiré
+Parchemin déchiré
+Carte Toucan
+Tige écailleuse résistante
+Vignes résistantes
+Serviette souvenir
+Carte Tower Keeper
+Épée de ville
+Gaz toxique
+Récompense de l'ensemble symptôme toxique {0}
+Toxine
+Clé jouet
+Biscuit traditionnel
+Gâteau de riz traditionnel
+Carte Trance Spore
+Fragment d'énergie tranquille
+Bonbon trans-bleu
+Bonbon trans-vert
+Bonbon trans-rouge
+Bonbon trans-jaune
+Boîte de {0} parchemins de transformation (Banshee)
+Boîte de {0} parchemins de transformation (Deviruchi)
+Boîte de {0} parchemins de transformation (Golem)
+Boîte de {0} parchemins de transformation (Marduk)
+Boîte de {0} parchemins de transformation (Mavka)
+Boîte de {0} parchemins de transformation (Poring)
+Boîte de {0} parchemins de transformation (R Archer)
+Parchemin de transformation (Banshee)
+Parchemin de transformation (Deviruchi)
+Parchemin de transformation (Gazeti)
+Parchemin de transformation (Golem)
+Parchemin de transformation (Horn Scaraba)
+Parchemin de transformation (Kobold Archer)
+Parchemin de transformation (Marduk)
+Parchemin de transformation (Mavka)
+Parchemin de transformation (Necromancer)
+Parchemin de transformation (Poring)
+Parchemin de transformation (Wanderer)
+Parchemin de transformation (Wind Ghost)
+Langue ancienne traduite
+Robe céleste transparente
+Piège
+Feuille du voyageur
+Livre d'invocation de coffre au trésor
+Coffre au trésor invoqué II
+Boîte édition trésor
+Boîte de heaume édition trésor
+Goutte d'arbre
+Rondin
+Racine d'arbre
+Carte Trentini
+Carte Tri Joint
+Pierre runique Pertz d'essai
+Pierre runique Rhydo d'essai
+Pierre runique Verkana d'essai
+Bouquet d'hommage
+Tristram {0}
+Banane tropicale
+Sograt tropical
+Pierre de Troubadour et Trouvère II (vêtement)
+Pierre de Troubadour et Trouvère (vêtement)
+Vrai tout-puissant
+Carte True Alphoccio Basil
+Carte True Cecil Damon
+Carte True Celia Aldea
+Carte True Chen Liu
+Vraie potion d'ASPD améliorée
+Carte True Eremes Guile
