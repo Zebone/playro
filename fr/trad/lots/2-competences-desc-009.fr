@@ -1,0 +1,250 @@
+[Lv {0}] : ^777777Retire l'élément^000000
+[Lv {0}] : ^777777Invoque un frelon géant,
+[Lv {0}] : ^777777Invoque une Luciola Vespa,
+[Lv {0}] : ^777777Invoque {1} boules de feu^000000
+[Lv {0}] : ^777777Invoque {1} boules de foudre^000000
+[Lv {0}] : ^777777Invoque {1} boules de pierre^000000
+[Lv {0}] : ^777777Invoque {1} boules d'eau^000000
+[Lv {0}] : ^777777Mur uniquement, mur : {1}%, {2} SP/{3} s.^000000
+[Lv {0}] : ^777777{1} coups, ^00A100Mort-vivant^777777 +{2}%,
+[Lv {0}] : ^777777{1} coups^000000
+[Lv {0}] : ^777777{1} SP par seconde, déplacement impossible^000000
+[Lv {0}] : ^777777{1}% de Grenade de base/durée : {2} secondes^000000
+[Lv {0}] :^777777 Permet {1} points de mémo ^000000
+[Lv {0}] :^777777 Niveau {1}^000099 Boule de feu ^000000
+[Lv {0}] :^777777 {1} attaques, {2} s ^000000
+[Lv {0}] :^777777 Portée de {1} cases, {2}% de dégâts ^000000
+[Lv {0}] :^777777 {1} s, {2} attaques ^000000
+[Lv {0}] :^777777 Vitesse de régénération des HP et SP x{1} ^000000
+[Lv {0}] :^777777ATK {1}% par coup
+l'effet ^0000FFBénédiction des quatre directions^777777 est actif.
+^0000FFBénédiction du Nord^777777 ou
+^0000FFRéconfort ou Démon du Soleil, de la Lune et des étoiles^777777,
+^0000FFMarqueur écarlate^777777 dans la zone ciblée,
+compétences de ^0000FFdanse^777777.
+l'état ^0000FFEsprits explosifs^777777.
+^0000FFPoussée infernale^777777, ^0000FFGravitation au sol^777777
+^0000FFExplosion de midi^777777, ^0000FFExplosion du coucher de soleil^777777,
+^0000FFPiège amorcé^777777 est actif. Lance un ^0000FFPiège solide^777777
+^0000FFTroisième flamme d'exorcisme^777777 est actif.
+l'état ^0000FFVérité du vent^777777 ou ^0000FFVérité de la terre^777777.^000000
+les monstres de race ^00A100Mort-vivant^777777.
+^777777Alt+({0}~{1}) et Ctrl+({2},-,=.)
+^990099Chaque incantation nécessite assez de matériaux pour
+^990099Pierre runique Lux Anima^777777 : son effet est prioritaire.)
+^990099Nécessite un bouclier.^000000
+^990099épée à deux mains^777777.^000000
+^CC3399Prérequis : Dague de l'abîme {0},\nMaîtrise de la dague et de l'arc {1}^000000
+^CC3399Prérequis : Adoramus {0}, Framen {1}^000000
+^CC3399Prérequis : Piège avancé {0}^000000
+^CC3399Prérequis : Trait visé {0}^000000
+^CC3399Prérequis : Posture d'attaque {0}^000000
+^CC3399Prérequis : Sort automatique {0}^000000
+^CC3399Prérequis : Piétinement à la hache {0}^000000
+^CC3399Prérequis : Entraînement à la hache {0}^000000
+^CC3399Prérequis : Point de bannissement {0}^000000
+^CC3399Prérequis : Maîtrise bionique {0},\nPharmacie bionique {1}^000000
+^CC3399Prérequis : Pharmacie bionique {0}^000000
+^CC3399Prérequis : Arrêt de lame {0}^000000
+^CC3399Prérequis : Hurlement sanglant {0}^000000
+^CC3399Prérequis : Action en chaîne {0}^000000
+^CC3399Prérequis : Mue de la cigale {0}^000000
+^CC3399Prérequis : Plante grimpante {0}^000000
+^CC3399Prérequis : Trait croissant {0}^000000
+^CC3399Prérequis : Roche écarlate {0}^000000
+^CC3399Prérequis : Desperado {0}^000000
+^CC3399Prérequis : Détonateur {0}^000000
+^CC3399Prérequis : Porte dimensionnelle {0}^000000
+^CC3399Prérequis : Document du Soleil, de la Lune et des étoiles {0},\nAvènement de l'Empereur des étoiles {1}^000000
+^CC3399Prérequis : Esquive {0}^000000
+^CC3399Prérequis : Double coup de bowling {0}^000000
+^CC3399Prérequis : Double tir {0}^000000
+^CC3399Prérequis : Drain de vie {0}^000000
+^CC3399Prérequis : Bourgeon de terre {0}^000000
+^CC3399Prérequis : Lame enchantée {0}^000000
+^CC3399Prérequis : Enchantement de poison {0}^000000
+^CC3399Prérequis : Augmentation de la limite de poids {0}^000000
+^CC3399Prérequis : Envenimement {0}^000000
+^CC3399Prérequis : Epiclesis {0}, Expiatio {1}^000000
+^CC3399Prérequis : FAW Tireur d'argent {0}^000000
+^CC3399Prérequis : Foi {0}^000000
+^CC3399Prérequis : Recherche feu et terre {0}^000000
+^CC3399Prérequis : Puissance de la première foi {0}^000000
+^CC3399Prérequis : Graffiti de drapeau {0}^000000
+^CC3399Prérequis : Flash {0}^000000
+^CC3399Prérequis : Saut périlleux {0}^000000
+^CC3399Prérequis : Chemin de fleurs ardentes {0}^000000
+^CC3399Prérequis : Brume glaciale {0}^000000
+^CC3399Prérequis : Paradis des gangsters {0}^000000
+^CC3399Prérequis : Toucher délicat - Gain d'énergie {0}^000000
+^CC3399Prérequis : Maîtrise des grenades {0}^000000
+^CC3399Prérequis : Posture de garde {0}^000000
+^CC3399Prérequis : Cachette {0}^000000
+^CC3399Prérequis : Frappe et glissade {0}^000000
+^CC3399Prérequis : Lévitation {0}^000000
+^CC3399Prérequis : Totem de glace {0}^000000
+^CC3399Prérequis : Illusion - Envoûtement {0}^000000
+^CC3399Prérequis : Augmentation d'agilité {0}^000000
+^CC3399Prérequis : Intimidation {0}^000000
+^CC3399Prérequis : Main de fer {0},\nAppel des esprits {1}^000000
+^CC3399Prérequis : Trempe du fer {0}^000000
+^CC3399Prérequis : Juge {0}^000000
+^CC3399Prérequis : Poing propulsé {0}^000000
+^CC3399Prérequis : Kunai - Distorsion {0}^000000
+^CC3399Prérequis : Bouche d'égout {0}^000000
+^CC3399Prérequis : Fabrication de machine {0}^000000
+^CC3399Prérequis : Son métallique {0}^000000
+^CC3399Prérequis : Esprit du Moine {0}^000000
+^CC3399Prérequis : Maîtrise des créatures mystiques {0},\nGriffe sonique de Chulho {1}^000000
+^CC3399Prérequis : Maîtrise des créatures mystiques {0},\nBrise de Hyunrok {1}^000000
+^CC3399Prérequis : Maîtrise des créatures mystiques {0},\nJet d'eau de Kisul {1}^000000
+^CC3399Prérequis : Frappe napalm {0}^000000
+^CC3399Prérequis : Percée {0}^000000
+^CC3399Prérequis : Plagiat {0}^000000
+^CC3399Prérequis : Esprit du Prêtre {0}^000000
+^CC3399Prérequis : Lance de plume {0}^000000
+^CC3399Prérequis : Pluie de cristal {0}^000000
+^CC3399Prérequis : Compétence de base de Ranger^000000
+^CC3399Prérequis : Rhapsodie du mineur {0}^000000
+^CC3399Prérequis : Remodelage de l'unité centrale {0}^000000
+^CC3399Prérequis : Réverbération {0}^000000
+^CC3399Prérequis : Tir rythmé {0}^000000
+^CC3399Prérequis : Pièce du riche {0}^000000
+^CC3399Prérequis : Royal Guard de base^000000
+^CC3399Prérequis : Ruwach {0}^000000
+^CC3399Prérequis : Second jugement {0}^000000
+^CC3399Prérequis : Étude autonome des tactiques {0}^000000
+^CC3399Prérequis : Arme servante {0}^000000
+^CC3399Prérequis : Danse de l'ombre {0}^000000
+^CC3399Prérequis : Bond d'ombre {0}^000000
+^CC3399Prérequis : Sens de l'ombre {0}^000000
+^CC3399Prérequis : Ruée de chaîne de bouclier {0}^000000
+^CC3399Prérequis : Charge au bouclier {0}^000000
+^CC3399Prérequis : Maîtrise du bouclier {0}^000000
+^CC3399Prérequis : Sienna Execrate {0}^000000
+^CC3399Prérequis : Piège glissant {0}^000000
+^CC3399Prérequis : Forge d'épée {0}^000000
+^CC3399Prérequis : Chant du désespoir {0}^000000
+^CC3399Prérequis : Coup sonique {0}^000000
+^CC3399Prérequis : Collecte d'âmes {0}^000000
+^CC3399Prérequis : Recherche sur l'énergie de l'âme {0}^000000
+^CC3399Prérequis : Expansion d'âme {0}^000000
+^CC3399Prérequis : Faucheur d'âmes {0}^000000
+^CC3399Prérequis : Révolution de l'âme {0}^000000
+^CC3399Prérequis : Unité de l'âme {0}^000000
+^CC3399Prérequis : Esprit du Star Gladiator {0}^000000
+^CC3399Prérequis : Vol de pièces {0}^000000
+^CC3399Prérequis : Vol {0}^000000
+^CC3399Prérequis : Retrait de bouclier {0}^000000
+^CC3399Prérequis : Maîtrise des talismans {0},\nMaîtrise de l'âme {1}^000000
+^CC3399Prérequis : Talisman du Dragon azur {0},\nTalisman du Tigre blanc {1},\nTalisman du Phénix vermillon {2},\nTalisman de la Tortue noire {3}^000000
+^CC3399Prérequis : Croc de warg {0}^000000
+^CC3399Prérequis : Tempête tornade {0}^000000
+^CC3399Prérequis : Pistage {0}^000000
+^CC3399Prérequis : Transformation : homme-rapace {0}^000000
+^CC3399Prérequis : Transformation : loup-garou {0}^000000
+^CC3399Prérequis : Triple attaque {0}^000000
+^CC3399Prérequis : Maîtrise de l'épée à deux mains {0}^000000
+^CC3399Prérequis : Posture universelle {0}^000000
+^CC3399Prérequis : Bras Vulcain {0}^000000
+^CC3399Prérequis : Maîtrise du warg {0}^000000
+^CC3399Prérequis : Blocage d'arme {0}^000000
+^CC3399Prérequis : Recherche en armement {0}^000000
+^CC3399Prérequis : Volonté de foi {0}^000000
+^CC3399Prérequis : Volonté de foi {0}^000000
+^CC3399Prérequis : Moulin à vent {0}^000000
+^CC3399Prérequis : Esprit du Sorcier {0}^000000
+La ^CC6600CON^777777 influe aussi sur les dégâts supplémentaires.
+^CC6600dégâts critiques^777777 selon la chance de
+^CC6600critique^777777.^000000
+La ^CC6600récupération de HP^777777 augmente en outre selon
+^CC6600HP^777777 toutes les {0} secondes si la cible est équipée
+la ^CC6600vitesse de déplacement^777777 du lanceur et des membres du groupe
+^CC6600SP^777777 et repousse les monstres autour du
+une cible marquée par ^0000FFMarque du jugement^777777
+un moment.^000000
+selon le ^CC6600niveau de base^777777 et le ^CC6600POW^777777 du lanceur.^000000
+augmentent en outre selon le
+et du niveau de la compétence ^0000FFFidus Animus^777777.^000000
+et du niveau de la compétence ^0000FFMaîtrise du ciel^777777.^000000
+et du niveau de la compétence ^0000FFMaîtrise de la lance et de l'épée^777777.^000000
+et la quantité de ^CC6600soin^777777 augmente à chaque niveau.^000000
+et l'^CC6600INT^777777.^000000
+et aux membres du groupe à sa portée.
+et aux ennemis dans un rayon de {0}x{1} cases.
+et aux cibles proches dans un rayon de {0}x{1} cases.
+et aux ennemis alentour {0} fois.
+autour de la cible. Les cibles marquées par
+attaque, consomme {0} SP/seconde^000000
+selon le ^CC6600niveau de métier^777777 du lanceur.^000000
+selon la moitié de la chance de ^CC6600critique^777777 du lanceur.^000000
+par l'effet ^663399Cauchemar^777777
+par la résistance de la cible aux altérations d'état.
+par cette compétence. Pendant la durée de la compétence,
+de {0}%.^000000
+peut infliger des ^CC6600dégâts critiques^777777
+au lanceur et aux membres du groupe à sa portée.
+au lanceur et aux membres du groupe pendant {0} secondes.
+du niveau et des stats du lanceur et de la cible.
+en lançant la compétence, ce qui blesse la cible.
+une certaine durée. Utilisable uniquement
+la chance augmente.^000000
+change selon ^0000FFFragment de grenade^777777.^000000
+de cette classe s'assoient côte à côte,
+des dégâts à la cible et aux ennemis alentour.
+les dégâts augmentent en outre selon
+les dégâts des compétences liées à la ^00A100Garde impériale^777777
+des dégâts aux ennemis selon leur taille.^000000
+des dégâts à la cible et aux ennemis alentour
+des dégâts à la cible et aux ennemis alentour.
+des dégâts à {0} cible et aux ennemis alentour.
+des dégâts {0} fois à la cible et aux ennemis
+en infligeant des dégâts physiques à longue distance en {0} coups.
+détermine l'élément de cette attaque.
+effet, elle inflige plus de dégâts.
+les effets s'appliquent au lanceur l'un après l'autre.
+l'élément du ^990099kunai^777777 équipé.^000000
+élément. La ^990099pierre runique Lux Anima^777777 confère
+les dégâts élémentaires de {0}% pendant {1} secondes.
+des dégâts magiques élémentaires aux ennemis dans
+des dégâts magiques élémentaires à la cible
+des dégâts magiques élémentaires à la cible et
+des dégâts magiques élémentaires. Peut aussi infliger
+des dégâts magiques élémentaires.^000000
+aux ennemis de leur taille quand on est équipé d'un
+aux joueurs ennemis à portée de la compétence pendant
+tous les {0} niveaux de base, la chance
+toutes les {0} secondes pendant {1} secondes.
+toutes les {0} secondes. Peut aussi infliger
+pendant la durée de la compétence.^000000
+pendant {0} minutes.^000000
+pendant {0} secondes.
+pendant {0} secondes. Ne se cumule pas avec d'autres
+augmente encore selon le
+gagne {0} cumuls de l'effet ^0000FFCroissance^777777.
+l'attaque de la main quand les deux mains sont
+a une chance d'infliger la moitié du total des
+si la cible est déjà marquée par
+augmente selon le niveau de la compétence ^0000FFLeçon^777777.
+porte le nombre de coups à {0} et
+augmente le taux de réussite pour infliger
+augmente avec le niveau de la compétence.^000000
+augmente votre vitesse de déplacement (non cumulable avec d'autres bonus sauf le Peco Peco), confère l'effet Endurance sans coût supplémentaire, mais divise par deux votre taux de Flee et fixe TOUTES les Def ET Mdef à {0} pendant la durée de la compétence.
+en infligeant des dégâts magiques d'élément ^FF0000Feu^777777
+en infligeant des dégâts physiques au corps à corps à la cible.
+en infligeant des dégâts physiques à distance {0} fois à
+en infligeant des dégâts physiques à distance {0} fois.
+en infligeant des dégâts physiques à distance.
+inflige la moitié du total des ^CC6600dégâts critiques^777777
+inflige des dégâts physiques à distance {0} fois.
+est supérieur à {0}%.^000000
+est de {0} ou plus, les dégâts sont
+elle inflige des dégâts dans une zone de {0}x{1} et
+elle augmente la zone et la durée est doublée.
+elle devient ^0000FFBénédiction du Nord^777777.
+le niveau dépasse {0}, il y a une chance que
+des dégâts magiques aux cibles à portée.
+des dégâts magiques à la cible et aux
+marquées par ^0000FFMarque^777777 ou ^0000FFMarque du jugement^777777
+aux membres du groupe à portée de la compétence pendant {0} secondes.
+minutes de délai après utilisation.^000000
