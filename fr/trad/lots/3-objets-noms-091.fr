@@ -1,0 +1,250 @@
+Fusil de l'âme du maître
+Fusil de l'âme du maître-LT
+Tête du maître
+Boucle d'oreille d'ombre de chaîne maximale
+Pendentif d'ombre de chaîne maximale
+Potion d'augmentation de MaxSP (moyenne)
+Maxi clé plate
+Armure d'ombre de mammouth maximal
+Boucle d'oreille d'ombre de mammouth maximal
+Pendentif d'ombre de mammouth maximal
+Chaussures d'ombre de mammouth maximal
+Arme d'ombre du paradis avancée de Mechanic
+Arme d'ombre booster de Mechanic
+Bouclier d'ombre méga éclair
+Arme d'ombre méga éclair
+Boîte de {0} mégaphones
+Memento mori
+Souvenirs des nouilles d'été
+Archives de la nostalgie
+Archives des réminiscences
+Armure d'ombre de menace
+Bouclier d'ombre de menace
+Chaussures d'ombre de menace
+Vêtement de Menblatt
+Ailes de Menblatt
+Condensateur mental
+Anneau d'expansion mentale
+Queue de renard miaou-miaou
+Queue de renard miaou-miaou-LT
+Livre de base de Merchant
+Tenue de Mercure
+Tenue de Mercure-LT
+Détecteur de métaux Mk{0}
+Pioche en métal
+Bâton en métal
+Bâton en métal (jRO)
+Armure d'ombre de Furie métallique
+Chaussures d'ombre de Furie métallique
+Violon booster de réverbération métallique
+Fouet booster de réverbération métallique
+Armure d'ombre métallique
+Bouclier d'ombre métallique
+Chaussures d'ombre métalliques
+Frappeur de météore
+Frappeur de météore-LT
+Meuchler-OS
+Meuchler-OSAD
+Chaussures de chevalier de Midgard
+Parchemin porte-bonheur de Midgard
+Parchemin de Midgard
+Gloire de Midgard
+Boucle d'oreille d'ombre de coup de pied de minuit
+Pendentif d'ombre de coup de pied de minuit
+Boucle d'oreille d'ombre de tir de minuit
+Pendentif d'ombre de tir de minuit
+Armure puissante à fil noir
+Boucle d'oreille d'ombre de piétinement puissant
+Pendentif d'ombre de piétinement puissant
+Coiffure de Mileena (OSM)
+Masque de Mileena (OSM)
+Voile de Mileena (OSM)
+Gants militaires
+Parchemin de Mimic
+Pioche de mineur
+Mini-melon
+Minigun (jRO)
+Arme d'ombre booster de Minstrel et Wanderer
+Pierre miracle
+Queue de renard mirage
+Mitrailleuse Gatling mirage
+Pistolet-grenade mirage
+Fusil mirage
+Fusil à pompe mirage
+Lance mirage
+Hache à deux mains mirage
+Gémissement de corruption
+Gémissement des esprits maléfiques
+Chapeau de mage modifié
+Anneau du seigneur des flammes modifié
+Anneau de résonance modifié
+Revers du dieu lunaire
+Chaîne magique lune et étoile
+Livre booster de lumière d'étoile lunaire
+Boucle d'oreille d'ombre au clair de lune
+Pendentif d'ombre au clair de lune
+Chaussures d'ombre au clair de lune
+Châle de Morphée
+Bandana de Morphée
+Capuche de Morphée
+Manteau de Morrigan
+Manteau de Morrigane
+Cape mortelle (OSM)
+Bottes AGI de mortalité (MaxSP)
+Bottes DEX de mortalité (MaxSP)
+Bottes INT de mortalité (MaxSP)
+Anneau de mortalité (OSM)
+Bottes STR de mortalité (MaxSP)
+Bottes VIT de mortalité (MaxSP)
+Muqaddas Ayyasy
+Muqaddas Banjiiraa
+Muqaddas Baru
+Muqaddas Daablunta
+Muqaddas Dayats
+Muqaddas Jaydukhar
+Muqaddas Kahassu
+Muqaddas Kajuza
+Muqaddas Kanjar
+Muqaddas Kharawasu
+Muqaddas Kitab
+Muqaddas Mashts
+Muqaddas Naranzak
+Muqaddas Nazar
+Muqaddas Saka
+Muqaddas Sasyiir
+Muqaddas Saz
+Muqaddas Sharman
+Muqaddas Syaraq
+Muqaddas Tabanji
+Muqaddas Tabar
+Muqaddas Taliin
+Muqaddas Tasyiribatiy
+Boucle d'oreille d'ombre de tir musical
+Pendentif d'ombre de tir musical
+Queue de renard mystérieuse à la libellule posée
+Pelure de fruit mystérieuse
+Cache-nez mystérieux
+Plaque rouge mystérieuse
+Armure d'ombre de Poudre mystérieuse
+Chaussures d'ombre de Poudre mystérieuse
+Boîte d'Amplification mystique ({0})
+Boîte de {0} Amplification mystique
+Patte au clair de lune mythique
+Manteau magique en mithril
+Arc de Narcisse
+Arc de Narcisse-LT
+Chauves-souris coquines
+Armure nébuleuse de puissance
+Armure nébuleuse d'endurance
+Robe nébuleuse de sort
+Robe nébuleuse de sagesse
+Tenue nébuleuse d'agilité
+Tenue nébuleuse de chance
+Robe de nécromancien
+Miroir à main de nécromancien
+Buster de Neev
+Arbalète de Neev
+Guillotine de Neev
+Arc de chasseur de Neev
+Jamadhar de Neev
+Arc de voleur de Neev
+Jur variés de Neev
+Uniforme de Neptune-LT
+Tenue de Neptune
+Bouclier de Néron
+Chewing-gum cœur de Nettie
+Chewing-gum cœur de Nettie
+Pierre source magique neutralisée
+Pierre source magique neutralisée
+Nouvelle enveloppe cadeau
+Brioche du Nouvel An
+Chapeau Nidhoggur et Loki
+Armure d'ombre de feu nocturne
+Chaussures d'ombre de feu nocturne
+Bandeau de Nightwolf (N-OSM)
+Tasuki de Nightwolf (OSM)
+Livre de base de Ninja
+Masque bleu de ninja
+Aile de Nitara (OSM)
+Ceinture NoFear
+Ceintures NoFear
+Robe d'Adora de noblesse
+Tenue de visée de noblesse
+Tenue d'assassin de noblesse
+Bottes d'attaque de noblesse
+Manteau d'attaque de noblesse
+Anneau d'attaque de noblesse
+Armure de souffle de noblesse
+Tenue de Canon de chariot de noblesse
+Tenue de Tornade du chariot de noblesse
+Robe d'herbe à chat de noblesse
+Robe écarlate de noblesse
+Robe de Double lumière de noblesse
+Robe de poussière de noblesse
+Robe d'Eswhoo de noblesse
+Robe d'explosion de noblesse
+Tenue fatale de noblesse
+Tenue de Pluie de feu de noblesse
+Robe de givre de noblesse
+Armure de genèse de noblesse
+Armure de chevalier de noblesse
+Tenue de poing de noblesse
+Tenue de kunai de noblesse
+Bottes magiques de noblesse
+Manteau magique de noblesse
+Anneau magique de noblesse
+Tenue lunaire de noblesse
+Tenue de ninja de noblesse
+Robe de Picky de noblesse
+Robe psychique de noblesse
+Tenue de réverbération de noblesse
+Tenue roulante de noblesse
+Tenue sévère de noblesse
+Tenue tranchante de noblesse
+Armure de lance de noblesse
+Tenue de Stalker de noblesse
+Tenue solaire de noblesse
+Robe de Super Novice de noblesse
+Tenue de Super Novice de noblesse
+Tenue de tigre de noblesse
+Armure de tornade de noblesse
+Tenue de croc-en-jambe de noblesse
+Armure de Vulcan de noblesse
+Boucle d'oreille d'ombre du soleil de midi
+Pendentif d'ombre du soleil de midi
+Fleur de cerisier nostalgique
+Anneau de Novice
+Masque de casse-noisette
+Coquille de noix
+Armure d'ombre d'Oboro
+Chaussures d'ombre d'Oboro
+Patte de poulpe en bouche
+Chapeau d'officier
+Chapeau d'officier-LT
+Vieille âme ardente (jRO)
+Vieux diadème d'os (jRO)
+Vieille capuche de lapin camouflé (jRO)
+Vieil anneau de convoi
+Vieille couronne du gardien (jRO)
+Vieux bandeau de pilote (rouge)
+Vieux bandeau de pilote (rouge) (jRO)
+Vieux bandeau de pilote (jaune) (jRO)
+Vieux cygne mourant (jRO)
+Vieux chapeau de pierre magique (jRO)
+Vieux murmure de Midas (jRO)
+Vieux chapeau de la chanson du ménestrel
+Vieux chapeau de la chanson du ménestrel (jRO)
+Vieille mitre (jRO)
+Vieux châle de Morocc
+Vieux châle de Morocc
+Vieux diadème runique (jRO)
+Vieille couronne d'ombre
+Vieille couronne d'ombre (jRO)
+Vieux murmure du vent (jRO)
+Magie On Bolt
+Un ciel un soleil
+Un ciel un soleil-LT
+Casque-micro ouvert
+Orbes de survie-LT
+Heaume du successeur orque
+Tissu d'orque
