@@ -1,0 +1,250 @@
+Fruit frais
+Raisin frais
+Homard frais
+Coquillage magique frais
+Pattes de poulpe fraîches
+Plante fraîche
+Fraises fraîches
+Feuille de thé fraîche
+Pack groove frais de mai
+Lait fraîchement trait
+Poudre magique du débutant
+Boîte de poudre magique du débutant {0} jours
+Boîte de poudre du débutant
+Boîte de poudre du débutant ({0} jours)
+Boîte de bottes de Freya
+Boîte de vêtements de Freya
+Joyau de Freya
+Boîte de manteau de Freya
+Chaussures de Fricco
+Journal d'un ami
+Collerette
+Carte Frilldora
+Chapeau grenouille
+Boîte de chapeau prince grenouille
+Cristal de givre
+Sang de géant du givre
+Flèche gelée
+Arc gelé
+Noyau gelé
+Rêve gelé
+Récompense de l'ensemble corne gelée {0}
+Œuf Gelé II
+Morceau de peau gelé
+Rose gelée
+Calmar gelé
+Corbeille de fruits
+Jus de fruits
+Plateau de fruits
+Carte Fruit Pom Spider
+Salade de fruits
+Carte Frus
+Carte Fulbuk
+Seau plein
+Armure de plates
+Armure de plates complète
+Full SwingK
+Certificat de fermeture totale
+Pierre pleine d'amour
+Fourrure
+Carte Fur Seal
+Chapeau d'otarie
+Carte Furious Dracula
+Carte Furious Gazeti
+Carte Furious Hero
+Carte Furious Ice Titan
+Carte Furious Moonlight Flower
+Carte Furious Nine Tails
+Carte Furious Snowier
+Ticket d'entrée d'événement GM
+Boîte cadeau d'événement GM
+Lien max GM
+Gae Bolg
+Carte Gajomart
+Gakkung
+Carte Galapago
+Parchemin de Galapago
+Carte Galaxia Nerius
+Galbi
+Bourrasque
+Carte Galion
+Ticket de jeu
+Résidus d'ordures
+Récompense de l'ensemble administration du jardin {0}
+Cadeau de la garden-party
+Carte Gargoyle
+Garlet
+Album de cartes de vêtement
+Grenat
+Garnison
+Boîte groove de Gary
+Masque à gaz
+Carte Gaster
+Herbe cueillie
+Carte Gazeti
+Balise d'induction d'engrenage
+Lunettes de geek
+Carte Geffen Bully
+Carte Geffen Gangster
+Pièce magique de Geffen
+Pièce du tournoi magique de Geffen
+Tablette de Geffen
+Boîte de cartes de Geffenia
+Parchemin de Geheimnis Terra
+Gelerdria
+Parchemin de couronne des Gémeaux
+Carte Gemini-S{0}
+Salade sertie de gemmes
+Gemme
+Carte General Daehyon
+Pierre runique brute générale
+Cube d'ombre de Genetic
+Pierre de Genetic II (vêtement)
+Pierre de Genetic (vêtement)
+Pierre de Genetic (bas)
+Pierre de Genetic (haut)
+Carte Geneticist Flamel
+Pierre de Geneticist (vêtement)
+Lampe du génie
+Poudre du génie
+Bâton du gentleman
+Carte Geographer
+Rapport du géologue
+Carte Gertie
+Boîte de la chance
+Pièce de Ghee
+Chocolat fait maison de Ghee
+Boîte de cartes fantôme
+Frisson fantôme
+Cercueil fantôme
+Effet fantôme
+Parchemin fantôme
+Carte Ghost without Present
+Carte Ghostring
+Parchemin de Ghostring
+Boîte de parchemins de Ghostring
+Carte Ghoul
+Burrito géant
+Aile de papillon géante
+Carte Giant Hornet
+Poulpe géant
+Carte Giant Octopus
+Carte Giant Spider
+Calmar géant
+Carte Giant Whisper
+Boîte de coupons d'échange de Giant Whisper
+Carte Gibbet
+Carte Giearth
+Ensemble de buffs cadeau
+Paquet cadeau
+Carte Gift Wrapping Chief
+Cadeau de Juliette
+Cadeau de Roméo
+Carte Gig
+Peau de serpent gigantesque
+Carte Gigantes
+Boîte de chèvre majestueuse gigantesque
+Boîte gloussante
+Branchie
+Biscuit au pain d'épices
+Ginnungagap
+Ginseng
+Carte Gioia
+Bouquet de jeune fille
+Mouchoir de jeune fille
+Lettre de jeune fille
+Œuf sélection filles
+Gjallar
+Cœur glacial
+Sort de fleur glaciaire (souffle draconique)
+Récompense de l'ensemble arme glaciaire {0}
+Boîte de chapeau poupée de Glaris
+Perle de verre
+Tube de verre
+Ongle pourri de Glast
+Bouche horrible de Glast
+Gleipnir
+Enduit brillant
+Guide de création d'enduit brillant
+Coquille scintillante
+Cristal scintillant
+Boîte du festival mondial des chapeaux
+Récompense de l'ensemble mondial {0}
+Carte Gloom Under Night
+Ticket d'échange d'accessoire glorieux
+Ticket d'échange d'armure glorieuse
+Ticket d'échange d'arme glorieuse
+Cheveux brillants
+Boîte de gnome
+Boîte de costume Est-Ouest GoCash
+Carte Goat
+Carte Goblin Archer
+Carte Goblin
+Carte Goblin Leader
+Œuf de Goblin Leader
+Boîte de coupons d'échange de Goblin Leader
+Carte Goblin Steamrider
+Enclume divine
+Fourneau divin
+Marteau divin
+Boîte de matériaux divins
+Minéral divin
+Boîte du dieu de la fortune
+Pack du dieu de la fortune
+Larme de déesse
+Déesse de bénédiction
+Déesse de la perspicacité A
+Déesse de la perspicacité S
+Déesse de la justice A
+Déesse de la justice S
+Déesse de la miséricorde A
+Déesse de la miséricorde S
+Lunettes de protection
+Poudre magique Gogo
+Jambières de Goibne
+Heaume de Goibne
+Épaulières de Goibne
+Or
+Carte Gold Acidus
+Lingot d'or
+Cantaloup doré
+Carte Gold
+Coffre d'or
+Chocolat d'or
+Panier de pièces d'or
+Boîte de boucle d'oreille en or
+Minerai d'or
+Boîte PC Café or
+Boîte PC Café or {0} etc.
+Papier doré
+Pilule d'or
+Bourse d'or
+Carte Gold Queen Scaraba
+Bague en or de la Saint-Valentin
+Carte Gold Scaraba
+Accessoire doré
+Enclume dorée
+Pomme dorée
+Cloche dorée
+Boîte dorée
+Pomme charme dorée
+Parchemin de l'œuf d'or
+Plume dorée
+Engrenage doré
+Cheveux dorés
+Marteau doré
+Drapeau coréen doré
+Feuille dorée
+Masse dorée
+Ornement doré
+Pomme rôtie dorée
+Carte Golden Seal
+Carte Golden Thiefbug
+Fil d'or
+Tiare dorée
+Coffre au trésor doré
+Fleur de tulipe dorée
+Carte Golem
+Œuf de Golem
+Boîte de coupons d'échange de Golem
+Noyau de Golem
