@@ -1,0 +1,250 @@
+Gemme temporelle
+Parchemin de combinaison d'ombre de tempête
+Cube d'ombre de tempête I
+Cube d'ombre de tempête II
+Boucle d'oreille d'ombre de tempête
+Pendentif d'ombre de tempête
+Bouclier d'ombre de tempête
+Chaussures d'ombre de tempête
+Essence du temple
+Puissance magique du temple
+Amélioration magique du temple
+Rune du temple
+Boîte de runes du temple ({0})
+Enchantement de rune du temple
+Fragment de rune du temple
+Amélioration de rune du temple
+Cube d'affinage +{0} temporel
+Boîte d'armure temporelle
+Bottes temporelles
+Cube d'affinage +{0} de diadème temporel
+Fragment temporel
+Manteau temporel
+Boîte de manteau temporel
+Sort temporel
+Boîte d'ombre transcendante temporelle
+Boîte de transcendance temporelle
+Chapeau de Tendrilion
+Parchemin du tengu
+Ramen Tenkaippin
+Parchemin de combinaison d'ombre de tension
+Boucle d'oreille d'ombre de tension
+Pendentif d'ombre de tension
+Arme d'ombre de tension
+Carte Tes
+TestA
+TestB
+Masque de Thanatos Despero
+Boîte de collier de Thanatos
+Masque de Thanatos Odium
+Masque du désespoir de Thanatos
+Masque de la haine de Thanatos
+Masque du chagrin de Thanatos
+Billet de loterie de Thanksgiving
+Pack de Thanksgiving
+Boîte d'amélioration de Thanos
+Pack d'amélioration de Thanos
+Cube de réforme d'arme de Thanos (intermédiaire)
+Cube de réforme d'arme de Thanos (bas niveau)
+Cube de remodelage du Noir
+Carte The Fool
+L'esprit du général
+Carte The Hanged Man
+Le pinceau du maître
+Carte The One
+Carte The Tower
+Dispositif de réglage de Le justicier de la nuit
+Il y a... quelque chose...
+Chair épaisse
+Fragment de dent épaisse
+Boîte de cartes de Thief
+Figurine de Thief
+Menottes du voleur
+Manuel de Thief
+Pack de Thief
+Recommandation du voleur vol. {0}
+Boîte de cartes d'ensemble de Thief
+Boucle d'oreille d'ombre de Thief
+Pendentif d'ombre de Thief
+Livre de Thief
+Peau fine et résistante
+Dispositif de réglage de Third Order
+Gantelets de Thor
+Gantelet de Thor
+Chaussures épineuses
+Bâton épineux des ténèbres
+Bouclier rond épineux
+Serre-tête épineux
+Bâton épineux des ténèbres
+Nouilles résistantes
+Pack des trois maîtres
+Pack des trois maîtres II
+Pack des trois maîtres II ({0})
+Pack des trois maîtres III
+Pack des trois maîtres III ({0})
+Pack des trois maîtres IV
+Pack des trois maîtres V
+Pack des trois maîtres V ({0})
+Pack des trois maîtres IV, ensemble de {0}
+Pack des trois maîtres ({0})
+Grenade à lancer
+Boîte de grenades à lancer
+Potion d'augmentation de HP (grande) à lancer
+Potion d'augmentation de HP (moyenne) à lancer
+Potion d'augmentation de MaxHP (grande) à lancer
+Potion d'augmentation de MaxHP (moyenne) à lancer
+Potion d'augmentation de MaxHP (petite) à lancer
+Potion d'augmentation de MaxSP (grande) à lancer
+Potion d'augmentation de MaxSP (moyenne) à lancer
+Potion d'augmentation de MaxSP (petite) à lancer
+Nouilles queue de Petite à lancer
+Nouilles queue de Petite à lancer
+Potion d'augmentation de SP (grande) à lancer
+Potion d'augmentation de SP (moyenne) à lancer
+Lance de cavalerie du tonnerre
+Thunder P
+Baguette du tonnerre
+Foudre
+Arc du coup de tonnerre
+Marteau du coup de tonnerre
+Épée du coup de tonnerre
+Nuage d'orage
+Carte Tiara
+Larmes de Tiara
+Ticket pour n'importe où
+Chaussures des marées
+Tidung
+Masque d'Arhat tigre
+Cube d'ombre de Canon du tigre
+Visage de tigre
+Boîte de chapeau poupée du roi tigre
+Parchemin de combinaison de chapeau poupée du roi tigre
+Manteau de l'épée dent de tigre
+Carte Timbers
+Rune magique de dimension temporelle
+Extension de temps (compte)
+Extension de temps (personnage)
+Boîte de dague de la faille temporelle
+Boîte de Kurojin de la faille temporelle
+Marteau d'affinage de la faille temporelle
+Boîte d'arme de la faille temporelle
+Parchemin de magie temporelle
+Pierre du temps
+Œuf porte-bonheur du voyage dans le temps
+Fragment de gemme de dimension temporelle
+Joyau magique de dimension temporelle
+Œuf de Timeholder
+Petit œuf
+Petite coquille d'œuf
+Petit Jellopy
+Petite boîte de tickets
+Bonnet de Tiraya
+Tirfing
+Titan
+Boucle d'oreille d'ombre de titan
+Pendentif d'ombre de titan
+Tjungkuletti
+Jeton de gloire
+Jeton d'honneur
+Jeton de vie
+Boîte de {0} jetons de Siegfried
+Boîte de {0} jetons de Ziegfried
+Bonbon Toktok
+Nouilles à la tomate
+Nouilles à la tomate
+Charme langue
+Masque langue
+Tonique
+Cloche du marchand d'outils
+Boîte de cloche du marchand d'outils
+Échantillon de dent
+Pack de costume Krokmou I
+Pack de costume Krokmou II
+Empreinte de Krokmou
+Empreinte de Krokmou (vêtement)
+Boîte de sélection Krokmou I
+Boîte de sélection Krokmou II
+Tickets de métier supérieur
+Document déchiré
+Papier déchiré
+Hache tornade
+Cube d'ombre de tornade
+Manteau torrentiel
+Bouclier de tournoi
+Récompense d'activation du symptôme toxique
+Récompense d'achèvement du symptôme toxique
+Carte Toxious
+Carte Toxit
+Œuf coffre à jouets
+Bouclier jouet
+Parchemin de combinaison de seringue jouet
+Chaussures d'entraînement
+Cube d'ombre de stats de trait
+Grimoire d'ombre de stats de trait
+Carte Trance Spore (jRO)
+Boîte de lancement de la transcendance
+Ticket de transcendance
+Robe transcendante
+Parchemin de transformation (Raydric Archer)
+Parchemin de transformation (Raydric)
+Protège-tête transparent
+Coquille transparente
+Boîte de piège
+Chaussures trapézoèdre
+Oiseau piégé
+Lézard piégé
+Poire piégée
+Brochure de voyage [Amatsu]
+Brochure de voyage [Ayothaya]
+Brochure de voyage [Kunlun]
+Brochure de voyage [Louyang]
+Brochure de voyage Amatsu
+Brochure de voyage Ayothaya
+Brochure de voyage Kunlun
+Brochure de voyage Louyang
+Hache du voyageur
+Arc du voyageur
+Dague du voyageur
+Masse du voyageur
+Bâton du voyageur
+Épée du voyageur
+Pas de chat
+Carte Treasure Mimic
+Note au trésor
+Branche d'arbre
+Châle de l'esprit de l'arbre
+Souvenir de Trentini
+Bible d'Archbishop d'essai
+Boîte d'essai
+Katar de Guillotine Cross d'essai
+Hache à deux mains de Mechanic d'essai
+Huuma Shuriken de Ninja d'essai
+Épée à deux mains de Rune Knight d'essai
+Dague de Shadow Chaser d'essai
+Livre de magie de Sorcerer d'essai
+Queue de renard de Summoner d'essai
+Poing de Sura d'essai
+Bâton de Warlock d'essai
+Casquette à rune triangulaire
+Cube d'ombre triangulaire
+Casque trident
+Cube d'ombre de croc-en-jambe
+Chapeau triple Poring
+Boîte de chapeau triple Poring
+Carte Tris
+Fragment de carte de Tris
+Anneau du triomphe
+Pack d'affinage {0} de chasse Troi
+Kit d'artisanat magique de chasse Trois
+Kit d'artisanat physique de chasse Trois
+Chapeau fruits tropicaux
+Âme de Troubadour & Trouvere (Furie métallique)
+Âme de Troubadour & Trouvere (Tir rythmé)
+Âme de Troubadour & Trouvere (Vague rythmée)
+Âme de Troubadour & Trouvere (Floraison de roses)
+Vrai parchemin de protection brillant
+Boîte d'armure d'ombre de vraie gemme
+Boîte de boucle d'oreille d'ombre de vraie gemme
+Boîte de pendentif d'ombre de vraie gemme
+Boîte de sélection d'ombre de vraie gemme
+Boîte de chaussures d'ombre de vraie gemme
