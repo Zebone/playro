@@ -1,0 +1,250 @@
+[Lv {0}] : ^777777ATK {1}+(^0000FFDistorsion^777777 Lv x{2})% par coup,
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise des grenades^777777 Lv x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise du bouclier^777777 Lv x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise du bouclier^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}+({2}% des MaxHP)%^000000
+[Lv {0}] : ^777777ATK {1}/{2}(^0000FFExplosion de flammes massive^777777)%^000000
+[Lv {0}] : ^777777Chance d'activation : {1}%, absorption : {2}%,
+[Lv {0}] : ^777777Dégâts supplémentaires : niveau de base x{1}^000000
+[Lv {0}] : ^777777Délai après compétence +{1}%^000000
+[Lv {0}] : ^777777HP de l'image rémanente {1}^000000
+[Lv {0}] : ^777777Réduction de toutes les stats de {1} ~ {2}^000000
+[Lv {0}] : ^777777Toutes les stats bonus -{1}^000000
+[Lv {0}] : ^777777AoE : {1} cases, {2}% de chance de peur^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, +{3}% à tous les éléments
+[Lv {0}] : ^777777AoE : {1}x{2} cases, ATK {3}%,
+[Lv {0}] : ^777777AoE : {1}x{2} cases, temps d'incantation fixe -{3}%
+[Lv {0}] : ^777777AoE : {1}x{2} cases, HIT -{3}, FLEE -{4}^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, touche {3} fois^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, INT -{3}, SP -{4}%^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, rend {3}% des SP,
+[Lv {0}] : ^777777AoE : {1}x{2} cases, coût de {3} SP/seconde^000000
+[Lv {0}] : ^777777Chance de Ruée du faucon automatique +{1}%^000000
+[Lv {0}] : ^777777Portée de la glissade arrière {1} cases^000000
+[Lv {0}] : ^777777Chance d'aveuglement {1}%, baisse d'ASPD
+[Lv {0}] : ^777777Taux critique +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777Poids du chariot +{1}, HIT +{2}^000000
+[Lv {0}] : ^777777Lance une compétence de trait [Lv {1}]^000000
+[Lv {0}] : ^777777Chance d'entrer en folie : {1}%^000000
+[Lv {0}] : ^777777Consomme {1}% des MaxHP, récupère {2}% des SP^000000
+[Lv {0}] : ^777777Consomme {1}% des HP, ATK +{2}, ATK +{3}%^000000
+[Lv {0}] : ^777777Consomme {1}% des HP, {2}% de chance^000000
+[Lv {0}] : ^777777Consomme {1} makibishi/chausse-trape^000000
+[Lv {0}] : ^777777Temps de recharge : {1} secondes/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Coûte {1} SP^000000
+[Lv {0}] : ^777777Délai de contre-attaque : {1} secondes^000000
+[Lv {0}] : ^777777Critique +{1}, ASPD +{2},
+[Lv {0}] : ^777777Critique +{1}^000000
+[Lv {0}] : ^777777Chance de malédiction : {1}%/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777DEF +{1} par membre du groupe,
+[Lv {0}] : ^777777DEF +{1}, ATK -{2}^000000
+[Lv {0}] : ^777777DEF +{1}, soin +{2}%
+[Lv {0}] : ^777777DEF +{1}, HP max +{2}%, taux de récupération de HP +{3}%^000000
+[Lv {0}] : ^777777DEF +{1}, Res +{2},
+[Lv {0}] : ^777777DEF -{1}, P.ATK/S.MATK +{2}^000000
+[Lv {0}] : ^777777Dégâts +{1}%/durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts +{1}, DEF -{2}, FLEE -{3},
+[Lv {0}] : ^777777Dégâts +{1}, {2}% de vitesse de déplacement^000000
+[Lv {0}] : ^777777Réduction des dégâts : {1}%,
+[Lv {0}] : ^777777Réduction des dégâts : {1}%^000000
+[Lv {0}] : ^777777Dégâts sur les HP actuels : {1}%^000000
+[Lv {0}] : ^777777Dégâts x{1}^000000
+[Lv {0}] : ^777777Dégâts {1}%, {2} secondes^000000
+[Lv {0}] : ^777777Dégâts {1}%, {2}% de taux d'étourdissement^000000
+[Lv {0}] : ^777777Dégâts : +{1}%, membres du groupe : +{2}%^000000
+[Lv {0}] : ^777777Def +{1}%/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Résistance aux démons +{1}%,
+[Lv {0}] : ^777777Souffle du dragon et
+[Lv {0}] : ^777777Draine {1}% des SP/s, durée : {2} secondes^000000
+[Lv {0}] : ^777777Durée : {1} minutes, dégâts de Terre +{2}%^000000
+[Lv {0}] : ^777777Durée : {1} minutes, dégâts de Feu +{2}%^000000
+[Lv {0}] : ^777777Durée : {1} minutes, dégâts d'Eau +{2}%^000000
+[Lv {0}] : ^777777Durée : {1} minutes, dégâts de Vent +{2}%^000000
+[Lv {0}] : ^777777Durée : {1} secondes, AGI +{2},
+[Lv {0}] : ^777777Durée : {1} secondes, chance de bris : {2}%^000000
+[Lv {0}] : ^777777Durée : {1} secondes, temps de recharge : {2} secondes^000000
+[Lv {0}] : ^777777Durée : {1} secondes, coût de {2} SP/seconde^000000
+[Lv {0}] : ^777777Durée : {1} secondes, {2}% de chance,
+[Lv {0}] : ^777777Durée : {1} secondes/AoE : {2}x{3}, coups : {4}^000000
+[Lv {0}] : ^777777Durée : {1} secondes/AoE : {2}x{3}^000000
+[Lv {0}] : ^777777Durée de l'effet : {1} secondes,
+[Lv {0}] : ^777777FLEE +{1}, vitesse d'attaque +{2}%
+[Lv {0}] : ^777777FLEE +{1}, chance d'esquive {2}%^000000
+[Lv {0}] : ^777777FLEE +{1}, durée : {2} secondes
+[Lv {0}] : ^777777FLEE {1}/vitesse d'attaque {2}^000000
+[Lv {0}] : ^777777Feu +{1}%, Neutre +{2}%^000000
+[Lv {0}] : ^777777Dégâts de Feu +{1}%, ATK/MATK +{2}^000000
+[Lv {0}] : ^777777Temps d'incantation fixe +{1} secondes,
+[Lv {0}] : ^777777Temps d'incantation fixe -{1}%,
+[Lv {0}] : ^777777Gagne {1} énergie d'âme toutes les {2} secondes^000000
+[Lv {0}] : ^777777Dégâts de magie Fantôme x{1},
+[Lv {0}] : ^777777Donne le niveau d'Apogée {1}^000000
+[Lv {0}] : ^777777HIT +{1}, toutes les stats +{2}, MaxHP +{3}%,
+[Lv {0}] : ^777777HIT +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777HIT +{1}, dégâts physiques des coups +{2}%
+[Lv {0}] : ^777777Ratio de HP : {1}%^000000
+[Lv {0}] : ^777777Taux de récupération de HP +{1}%^000000
+[Lv {0}] : ^777777Chance de récolte : {1}%,
+[Lv {0}] : ^777777Puissance de soin x{1}, coût en SP {2}%^000000
+[Lv {0}] : ^777777Quantité de soin x{1}^000000
+[Lv {0}] : ^777777Dégâts physiques des coups/dégâts critiques +{1}%,
+[Lv {0}] : ^777777Coups : {1}, consommation de SP : {2}^000000
+[Lv {0}] : ^777777Dégâts de magie Sacrée +{1}%,
+[Lv {0}] : ^777777Ignore la Mres : {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Ignore {1}% de la défense,
+[Lv {0}] : ^777777Bond de {1} cases^000000
+[Lv {0}] : ^777777MATK +{1} +(^0000FFLeçon^777777 Lv)^000000
+[Lv {0}] : ^777777MATK +{1}%, MDEF -{2}%^000000
+[Lv {0}] : ^777777MATK +{1}, MaxHP +{2}, MaxSP +{3},
+[Lv {0}] : ^777777MATK +{1}, temps d'incantation variable -{2}%,
+[Lv {0}] : ^777777MATK {1} +
+[Lv {0}] : ^777777MATK {1}% + dégâts de piège supplémentaires,
+[Lv {0}] : ^777777MATK {1}% élémentaire x{2}/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777MATK {1}% élémentaire x{2}^000000
+[Lv {0}] : ^777777MATK {1}% par coup, cases d'eau : {2}x{3}^000000
+[Lv {0}] : ^777777MATK {1}%(^FF0000Feu^777777)/{2}%(^009999Ombre^777777),
+[Lv {0}] : ^777777MATK {1}%, AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777MATK {1}%, bourgeons : {2}/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777MATK {1}%, coups : {2}/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777MATK {1}%, nombre de rochers : {2},
+[Lv {0}] : ^777777MATK {1}%, résistance au poison : -{2}%^000000
+[Lv {0}] : ^777777MATK {1}%, portée : {2} cases^000000
+[Lv {0}] : ^777777MATK {1}%, {2}% de chance de gel^000000
+[Lv {0}] : ^777777MATK {1}%, {2}% de chance de givre, {3} coup^000000
+[Lv {0}] : ^777777MATK {1}%/{2}% (explosion),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFArdor^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFApogée^777777)^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFDiluvio^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFSymphonie mystique^777777)
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFNuage empoisonné^777777)^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFProcella^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFSerpens^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFMarque sonore^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFTerremotus^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^663399givre^777777)^000000
+[Lv {0}] : ^777777MATK {1}+((^0000FFMaîtrise^777777 Lv x{2}) x^990099énergie d'âme^777777)%
+[Lv {0}] : ^777777MATK {1}+(^0000FFFidus Animus^777777 Lv x{2})% par coup
+[Lv {0}] : ^777777MATK {1}+(^0000FFFidus Animus^777777 Lv x{2})%/
+[Lv {0}] : ^777777MATK {1}+(^0000FFFidus Animus^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777MATK {1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777MDEF +{1}%, +{2}% de résistance^000000
+[Lv {0}] : ^777777Dégâts magiques +{1}%/
+[Lv {0}] : ^777777HP de la sphère marine : {1}^000000
+[Lv {0}] : ^777777Durée de la marque : {1} secondes^000000
+[Lv {0}] : ^777777Connexions max. : {1},
+[Lv {0}] : ^777777MaxHP +{1}%, DEF +{2},
+[Lv {0}] : ^777777MaxHP +{1}%, MaxSP +{2}%,
+[Lv {0}] : ^777777MaxHP +{1}%, RES +{2},
+[Lv {0}] : ^777777MaxHP +{1}%, récupère {2}% des HP
+[Lv {0}] : ^777777MaxHP +{1}, P.ATK et S.MATK +{2}^000000
+[Lv {0}] : ^777777MaxSP +{1}%/récupération de SP +{2}%^000000
+[Lv {0}] : ^777777Énergie d'âme maximale : {1}^000000
+[Lv {0}] : ^777777Sphères spirituelles maximales : {1}^000000
+[Lv {0}] : ^777777Quantité fabriquée maximale : {1}^000000
+[Lv {0}] : ^777777Quantité créée maximale : {1}^000000
+[Lv {0}] : ^777777Dégâts physiques au corps à corps +{1}%^000000
+[Lv {0}] : ^777777Vitesse de déplacement +{1}%, dégâts +{2}^000000
+[Lv {0}] : ^777777Vitesse de déplacement : {1}%^000000
+[Lv {0}] : ^777777P.ATK +{1}/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777P.ATK +{1}/critique +{2}^000000
+[Lv {0}] : ^777777P.ATK +{1}/durée : {2} secondes^000000
+[Lv {0}] : ^777777POW, CRT, CON +{1},
+[Lv {0}] : ^777777POW,CRT,CON +{1}
+[Lv {0}] : ^777777Esquive parfaite +{1} pendant {2} secondes,
+[Lv {0}] : ^777777Résistance au poison -{1}%^000000
+[Lv {0}] : ^777777Chance d'empoisonnement {1}%, HIT +{2}^000000
+[Lv {0}] : ^777777Portée {1} cases, {2}% de dégâts^000000
+[Lv {0}] : ^777777Portée : {1} cases^000000
+[Lv {0}] : ^777777Dégâts à distance -{1}%,
+[Lv {0}] : ^777777Dégâts physiques à distance +{1}%/
+[Lv {0}] : ^777777Dégâts physiques à distance +{1}%^000000
+[Lv {0}] : ^777777Dégâts physiques à distance x{1}^000000
+[Lv {0}] : ^777777Récupère toutes les {1} secondes^000000
+[Lv {0}] : ^777777Récupère {1}% des HP toutes les {2} secondes^000000
+[Lv {0}] : ^777777Rend ({1} +{2}% des MaxHP) HP et
+[Lv {0}] : ^777777Rend des AP : {1}^000000
+[Lv {0}] : ^777777Rend {1} SP^000000
+[Lv {0}] : ^777777Rend {1}% des HP/SP,
+[Lv {0}] : ^777777Rend {1}% des HP/{2}% des SP par seconde^000000
+[Lv {0}] : ^777777Rend : {1}% des HP, durée : {2} secondes^000000
+[Lv {0}] : ^777777Amplification de la récupération +{1}%,
+[Lv {0}] : ^777777Réduit les dégâts de {1}%, coûte {2}% des HP^000000
+[Lv {0}] : ^777777SP réduits : {1}%, chance de réussite : {2}%^000000
+[Lv {0}] : ^777777Res +{1}/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Résistance +{1}, dégâts +{2}^000000
+[Lv {0}] : ^777777Rend {1}% des MaxHP,
+[Lv {0}] : ^777777Rend {1}% des MaxHP^000000
+[Lv {0}] : ^777777Ranimé avec {1}% des HP^000000
+[Lv {0}] : ^777777S.MATK +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777S.MATK +{1}/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777S.MATK +{1}/durée : {2} secondes^000000
+[Lv {0}] : ^777777SP +{1}%^000000
+[Lv {0}] : ^777777Absorption de SP : {1}%^000000
+[Lv {0}] : ^777777Consommation de SP : {1}%^000000
+[Lv {0}] : ^777777La régénération de SP dure {1} secondes^000000
+[Lv {0}] : ^777777SPL, WIS, STA +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777SPL,WIS,STA +{1}
+[Lv {0}] : ^777777STR +{1}/LUK +{2}/HIT +{3}^000000
+[Lv {0}] : ^777777STR et INT +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777Chance de blessure d'ombre : {1}%^000000
+[Lv {0}] : ^777777Temps de recharge de la compétence : {1} secondes^000000
+[Lv {0}] : ^777777Taux de sommeil : {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Chance de retrait : {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Taux de réussite {1}%
+[Lv {0}] : ^777777Def du thon : {1}% des MaxHP du lanceur^000000
+[Lv {0}] : ^777777Dégâts d'Eau +{1}%, MaxHP +{2}%^000000
+[Lv {0}] : ^777777Dégâts de Vent +{1}%, FLEE +{2}^000000
+[Lv {0}] : ^777777dégâts renvoyés subis -{1}%^000000
+[Lv {0}] : ^777777{1} dégâts fixes/s,
+[Lv {0}] : ^777777{1} SP^000000
+[Lv {0}] : ^777777{1} emplacements^000000
+[Lv {0}] : ^777777{1} sphères spirituelles, ATK +{2} pendant {3} secondes^000000
+[Lv {0}] : ^777777Portée de glissade de {1} cases, durée : {2} secondes^000000
+[Lv {0}] : ^777777{1} cases, {2} secondes^000000
+[Lv {0}] : ^777777{1} coups, {2} SP/s, durée {3} secondes^000000
+[Lv {0}] : ^777777{1}% d'ATK, portée : {2} cases^000000
+[Lv {0}] : ^777777{1}% de vitesse d'attaque^000000
+[Lv {0}] : ^777777{1}% de chance de blocage^000000
+[Lv {0}] : ^777777{1}% de chance, compteur de rage max. {2}^000000
+[Lv {0}] : ^777777{1}% de chance^000000
+[Lv {0}] : ^777777{1}% de chance de malédiction/AoE : {2}x{3} cases,
+[Lv {0}] : ^777777{1}% de dégâts, AoE de {2}x{3},
+[Lv {0}] : ^777777{1}% d'efficacité, potion rouge condensée^000000
+[Lv {0}] : ^777777{1}% des HP|SP drainés/s pendant {2} secondes^000000
+[Lv {0}] : ^777777{1}% de MATK, vitesse de déplacement
+[Lv {0}] : ^777777Barrière de {1}% des MaxHP, {2} coups
+[Lv {0}] : ^777777Drain de {1}% des MaxSP, durée : {2} secondes^000000
+[Lv {0}] : ^777777{1}% de vitesse de déplacement,
+[Lv {0}] : ^777777{1}% de vitesse de déplacement, Endurance {2}
+[Lv {0}] : ^777777{1}% de chance d'empoisonnement,
+[Lv {0}] : ^777777{1}% de chance de réussite,
+[Lv {0}] : ^777777{1}% de taux de réussite^000000
+[Lv {0}] : ^777777{1}% par coup^000000
+[Lv {0}] : ^990099Gatling^777777 :
+[Lv {0}] : ^990099Gatling^777777 : ATK {1}+
+[Lv {0}] : ^990099Lance-grenades^777777 :
+[Lv {0}] : ^990099Fusil^777777 : ATK {1}+(^0000FFCompteur de visée^777777 x{2})%
+[Lv {0}] : ^990099Fusil à pompe^777777 : ATK {1}+
+[Lv {0}] :^777777 + {1}% / {2}% / {3} ^000000
+[Lv {0}] :^777777 +{1} Atk, +{2} Def ^000000
+[Lv {0}] :^777777 +{1} CRIT, +{2}% de dégâts ^000000
+[Lv {0}] :^777777 +{1} de dégâts ^000000
+[Lv {0}] :^777777 +{1} Int/ +{2} Str ^000000
+[Lv {0}] :^777777 +{1} pendant {2} s ^000000
+[Lv {0}] :^777777 +{1}% de dégâts, HIT +{2} ^000000
+[Lv {0}] :^777777 +{1}% de taux d'expérience ^000000
+[Lv {0}] :^777777 - {1} - {2}% ^000000
+[Lv {0}] :^777777 - {1}% - {2}% - {3} s / {4} s ^000000
+[Lv {0}] :^777777 Atk {1}%, temps de pose {2} s ^000000
+[Lv {0}] :^777777 Dégâts * {1} ^000000
+[Lv {0}] :^777777 Draine {1} SP toutes les {2} s ^000000
+[Lv {0}] :^777777 Élémentaire {1}%, altérations {2}% ^000000
+[Lv {0}] :^777777 Feu +{1}%, Neutre +{2}% ^000000
+[Lv {0}] :^777777 Hit +{1}, Atk +{2}%, Def -{3}% ^000000
+[Lv {0}] :^777777 Trait LV {1} ^000000
+[Lv {0}] :^777777 Matk +{1}% Mdef -{2}% ^000000
+[Lv {0}] :^777777 Coût en SP de toutes les compétences -{1}% ^000000
+[Lv {0}] :^777777 Temps de pose {1} s, {2}% de chance de sommeil ^000000
+[Lv {0}] :^777777 Temps de pose {1} s ^000000
+[Lv {0}] :^777777 Portée de glissade {1} cases, temps de pose {2} s ^000000
+[Lv {0}] :^777777 Str et Int +{1}, {2} s ^000000
