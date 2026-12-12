@@ -8,8 +8,8 @@ Carte Abandoned Teddy Bear
 Œuf d'Abandoned Teddy Bear
 Fleur d'aubergine abondante
 Carte Abysmal Knight
-Pierre de Abyss Chaser II (vêtement)
-Pierre de Abyss Chaser (vêtement)
+Pierre d'Abyss Chaser II (vêtement)
+Pierre d'Abyss Chaser (vêtement)
 Album de cartes d'accessoire
 Parchemin d'œuf de familier carte d'accessoire
 Boîte de parchemins d'œuf de familier carte d'accessoire
@@ -177,19 +177,19 @@ Pierre du Verseau
 Arbalète lourde
 Carte Arc Angelring
 Carte Arc Elder
-Pierre de Arch Mage (vêtement)
+Pierre d'Arch Mage (vêtement)
 Boîte d'ailes d'archange
 Carte Archbishop Margaretha
 Carte Archbishop Margaretha(MVP)
 Cube d'ombre d'Archbishop
-Pierre de Archbishop II (vêtement)
-Pierre de Archbishop II (bas)
-Pierre de Archbishop II (milieu)
-Pierre de Archbishop II (haut)
-Pierre de Archbishop (vêtement)
-Pierre de Archbishop (bas)
-Pierre de Archbishop (milieu)
-Pierre de Archbishop (haut)
+Pierre d'Archbishop II (vêtement)
+Pierre d'Archbishop II (bas)
+Pierre d'Archbishop II (milieu)
+Pierre d'Archbishop II (haut)
+Pierre d'Archbishop (vêtement)
+Pierre d'Archbishop (bas)
+Pierre d'Archbishop (milieu)
+Pierre d'Archbishop (haut)
 Carte Archdam
 Carte Archer Skeleton
 Âme d'Archer
@@ -232,12 +232,12 @@ Pierre runique Asir
 Boîte de parchemins d'Aspersio
 Boîte de morceaux d'Asprika
 Carte Assassin Cross
-Pierre de Assassin Cross II (bas)
-Pierre de Assassin Cross II (milieu)
-Pierre de Assassin Cross II (haut)
-Pierre de Assassin Cross (bas)
-Pierre de Assassin Cross (milieu)
-Pierre de Assassin Cross (haut)
+Pierre d'Assassin Cross II (bas)
+Pierre d'Assassin Cross II (milieu)
+Pierre d'Assassin Cross II (haut)
+Pierre d'Assassin Cross (bas)
+Pierre d'Assassin Cross (milieu)
+Pierre d'Assassin Cross (haut)
 Dague d'assassin
 Dague d'assassin gravée
 Masque d'assassin
