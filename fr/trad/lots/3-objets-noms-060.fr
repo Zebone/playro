@@ -1,0 +1,250 @@
+Module de modification (temps d'incantation fixe)
+Module de modification (récupération de HP)
+Module de modification (soin)
+Module de modification (INT)
+Module de modification (LUK)
+Module de modification (drain de vie)
+Module de modification (Lucky Strike)
+Module de modification (défense magique)
+Module de modification (soin magique)
+Module de modification (puissance magique)
+Module de modification (âme magique)
+Module de modification (Over Power)
+Module de modification (récupération de SP)
+Module de modification (STR)
+Module de modification (tireur d'élite)
+Module de modification (drain d'âme)
+Module de modification (Spell Buster)
+Module de modification (sort)
+Module de modification (esprit)
+Module de modification (endurance)
+Module de modification (rapide)
+Module de modification (Unlimited Vital)
+Module de modification (VIT)
+Orbe de modification (au-dessus de tout)
+Orbe de modification (délai après compétence)
+Orbe de modification (puissance d'attaque)
+Orbe de modification (incantateur)
+Orbe de modification (critique)
+Orbe de modification (défense)
+Orbe de modification (Fatal Flash)
+Orbe de modification (Firing Shot)
+Orbe de modification (temps d'incantation fixe)
+Orbe de modification (récupération de HP)
+Orbe de modification (soin)
+Orbe de modification (drain de vie)
+Orbe de modification (Lucky Strike)
+Orbe de modification (défense magique)
+Orbe de modification (soin magique)
+Orbe de modification (puissance magique)
+Orbe de modification (âme magique)
+Orbe de modification (Over Power)
+Orbe de modification (récupération de SP)
+Orbe de modification (tireur d'élite)
+Orbe de modification (drain d'âme)
+Orbe de modification (Spell Buster)
+Orbe de modification (esprit)
+Orbe de modification (endurance)
+Orbe de modification (rapide)
+Orbe de modification (Unlimited Vital)
+Cardigan d'ange modifié
+Baiser d'ange modifié
+Réincarnation d'ange modifiée
+Garde angélique modifiée
+Protection angélique modifiée
+Masque d'assassin modifié
+Jumelles modifiées
+Heaume d'os modifié
+Chapeau de Bongun modifié
+Serre-tête lapin modifié
+Corsair modifié
+Heaume à nageoire modifié
+Chapeau du dieu soleil modifié
+Heaume d'ange modifié
+Marteau d'affinage d'arme du héros modifié I
+Marteau d'affinage d'arme du héros modifié II
+Marteau d'affinage d'arme du héros modifié III
+Marteau d'affinage d'arme du héros modifié IV
+Pack de marteaux d'affinage d'arme du héros modifié I
+Pack de marteaux d'affinage d'arme du héros modifié II
+Pack de marteaux d'affinage d'arme du héros modifié III
+Pack de marteaux d'affinage d'arme du héros modifié IV
+Pack de marteaux d'affinage d'arme du héros modifié V
+Pack de marteaux d'affinage d'arme du héros modifié VI
+Marteau d'affinage d'arme du héros modifié S
+Marteau d'affinage d'arme du héros modifié V
+Marteau d'affinage d'arme du héros modifié VI
+Joker bouffon modifié
+Masque de kitsune modifié
+Chapeau de Munak modifié
+Masque du fantôme de l'opéra modifié
+Chapeau coquille d'œuf oreilles de lapin modifié
+Anneau de sécurité modifié
+Carte Modified Senior Rgan
+Marteau d'affinage de Thanos modifié
+Masque de soudeur modifié
+Œuf Mofu Mofu
+Masque mohawk
+Bonbon du monastère
+Poing de moine
+Armure d'ombre de Monk
+Chaussures d'ombre de Monk
+Diadème de singe
+Chapeau en fourrure de singe
+Pain de monstre
+Masque à oxygène de monstre
+Ensemble de transformation en monstre A
+Ensemble de transformation en monstre B
+Ensemble de transformation en monstre C
+Pierre de monstre
+Dent de monstre
+Œuf Monstres II
+Œuf Monstres III
+Cellule monstrueuse
+Tentacules monstrueux
+Ticket d'observation du mois
+Pack de buffs mensuel I
+Pack de buffs mensuel II
+Pack de buffs mensuel III
+Pack mensuel de manuels de combat
+Pack Nyangvine mensuel
+Pack de buffs premium mensuel
+Pack de ravitaillement mensuel I
+Pack de ravitaillement mensuel II
+Pack de ravitaillement mensuel III
+Pack de soutien mensuel
+Fragment de carte de la lune
+Cache-œil lune
+Parfum de lune
+Œuf de costume lapin lunaire
+Chapeau lapin lunaire
+Ticket d'observation de la lune
+Chapeau de Moonlight Flower
+Parchemin de combinaison de chapeau de Moonlight Flower
+Lotus au clair de lune
+Boîte d'affinage au clair de lune
+Anneau au clair de lune
+Cube d'ombre au clair de lune
+Carte Morbang
+Rosée matinale d'Yggdrasil
+Carte Morocc's Servant
+Ceinture de Morrigan
+Heaume de Morrigan
+Pendentif de Morrigan
+Ceinture de Morrigane
+Heaume de Morrigane
+Pendentif de Morrigane
+Parchemin de combinaison d'ombre de coup mortel
+Boucle d'oreille d'ombre de coup mortel
+Pendentif d'ombre de coup mortel
+Arme d'ombre de coup mortel
+Bottes LUK de mortalité (MaxSP)
+Clé Poporing de Moscovia
+Carte Mosquilo
+Serpentin anti-moustiques
+Serpentin anti-moustiques pour {0} utilisations
+Cœur de mère
+Bonté de mère
+Moustache
+Parchemin de déplacement (commodité)
+Parchemin de déplacement (zones dangereuses)
+M. Cri
+Boîte de cache-nez
+Cache-nez de bravoure
+Cache-nez
+Pièce Munch
+Pack de cartes porte-bonheur Munchie
+Enchantement d'équipement de Muqaddas
+Affinage {0}~{1} d'équipement de Muqaddas
+Dalle de Muqaddas (Ayyasy)
+Dalle de Muqaddas (Banjiiraa)
+Dalle de Muqaddas (Baru)
+Dalle de Muqaddas (Daablunta)
+Dalle de Muqaddas (Dayatas)
+Dalle de Muqaddas (Garz)
+Dalle de Muqaddas (Jaydukhar)
+Dalle de Muqaddas (Kahassu)
+Dalle de Muqaddas (Kajuza)
+Dalle de Muqaddas (Kanjar)
+Dalle de Muqaddas (Kharawasu)
+Dalle de Muqaddas (Kitab)
+Dalle de Muqaddas (Mashts)
+Dalle de Muqaddas (Naranzak)
+Dalle de Muqaddas (Nazar)
+Dalle de Muqaddas (Saka)
+Dalle de Muqaddas (Sasyiir)
+Dalle de Muqaddas (Saz)
+Dalle de Muqaddas (Sharman)
+Dalle de Muqaddas (Syaraq)
+Dalle de Muqaddas (Tabanji)
+Dalle de Muqaddas (Tabar)
+Dalle de Muqaddas (Taliin)
+Dalle de Muqaddas (Tasyiribatiy)
+Muramash
+Insigne de meurtrier
+Coupe-muscles
+Boîte de voyage des chevaliers musclés
+Sève de champignon
+Carte Mushy Ant Egg
+Œuf du festival de musique
+Bandeau à notes de musique
+Musika
+Chapeau de mousquetaire
+Carte Muspellskoll
+Récompense d'activation du mutant
+Récompense d'achèvement du mutant
+Carte Mutated Khalitzburg
+Carte Mutated White Knight
+Œuf de White Knight muté
+Myosotis
+Carte Myosotis
+Boîte de sélection de costume de personnage mystérieux
+Lot de parchemins de combinaison mystérieux
+Carte Mysterious Decorative Tree
+Œuf mystérieux III
+Fruit mystérieux
+Boîte de fruits mystérieux ({0})
+Potion de vie mystérieuse
+Boîte de potions de vie mystérieuses (fille)
+Boîte de potions de vie mystérieuses (mort-vivant)
+Boîte de potions de vie mystérieuses ({0})
+Masse magique mystérieuse
+Plumes de pie mystérieuses
+Médaille mystérieuse
+Grue de médaille mystérieuse
+Tirelire de médaille mystérieuse
+Minerai mystérieux
+Pendentif mystérieux
+Morceau de pierre mystérieux
+Sac plastique mystérieux
+Chapeau citrouille mystérieux
+Sève mystérieuse
+Eau de vie mystérieuse
+Livre de magie mystérieux
+Arc mystique
+Yeux de démon mystique
+Œuf mystique
+Rose mystique
+Fiole mystique
+Boîte de costume mystique
+Plume mystique
+Masque de lion mythique
+Clé de mithril
+Armure du coffre en mithril
+Chaussures du coffre en mithril
+Tissu de Nab
+Capuche de Nab
+Anneau de Nab
+Chaussures de Nab
+Carte Nadoyo
+Fragment de carte de Nadoyo
+Âme de Naght Sieger
+Nakagayokunaru
+Carte Namuni
+Carte Namunse
+Carte Napeo
+Naqsi
+Cube de remodelage d'arc de Narcisse
+Vêtements naturels
+Chapeau d'officier de marine
+Piercing au nombril
