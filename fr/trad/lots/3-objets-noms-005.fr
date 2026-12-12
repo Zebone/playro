@@ -1,0 +1,250 @@
+Œuf en chocolat
+Boîte à musique de Noël
+Parchemin de Noël
+Carte du centre-ville
+Claymore
+Boîte d'esprit fermé
+Boîte de coupons de teinture de vêtements II
+Gourdin
+Échantillon collecté
+Couteau de combat
+Arc composite
+Potion de concentration
+Concentration de Varmundt Lv {0}
+Conque
+Boîte de {0} miroirs convexes
+Ticket du couloir fantôme {0}F
+Corsair
+Partenaires Costama
+Carte Coyote
+Créativité de Varmundt Lv {0}
+Critique Lv{0}
+Boîte d'anneau critique
+Pierre critique (haut)
+Arbalète
+Boîte de chapeau corbeau
+Cure Free
+Cutter
+Gant de DEX
+Boîte de dague de riposte
+Damascus
+Œillères sombres
+Goutte de ténèbres
+Boîte de branches mortes ({0})
+Boîte cadeau de décembre
+Réduit l'incantation variable
+Défense Lv {0}
+Boîte de parchemins de défense
+Pierre de défense (milieu)
+Essence de démon AGI {0}
+Essence de démon concentration {0}
+Essence de démon DEX {0}
+Essence de démon puissance {0}
+Essence de démon INT {0}
+Essence de démon intelligence {0}
+Essence de démon LUK {0}
+Essence de démon chance {0}
+Essence de démon STR {0}
+Essence de démon vitesse {0}
+Essence de démon VIT {0}
+Essence de démon vitalité {0}
+Dirk
+Corne de Dokkaebi
+Liste des donateurs Fenrir {0}
+Liste des donateurs Sarah {0}
+Doom Slayer
+Boîte de {0} cocktails souffle du dragon
+Boîte de {0} cocktails souffle du dragon
+Corne de dragon
+Lapin tombant
+Parchemin de téléportation de donjon
+Boîte de boucle d'oreille
+Boîte de propriétaire de Zonda d'Edward ({0} jours)
+Boîte EX de propriétaire de Zonda d'Edward ({0} jours)
+Carte Eggring
+Couronne élémentaire
+Boîte de ravitaillement de siège d'élite
+Boîte d'oreilles d'elfe
+Boîte de propriétaire de Zonda d'Elysée ({0} jours)
+Boîte EX de propriétaire de Zonda d'Elysée ({0} jours)
+Œuf d'Emelit
+Parchemin d'appel d'urgence niveau {0}
+Boîte de parchemins d'appel d'urgence niveau {0}
+Parchemin d'urgence niveau {0}
+Boîte de fioles vides ({0})
+Boîte de fioles vides {0}
+Boîte de {0} elunium enrichi
+Boîte de {0} oridecon enrichi
+Boîte toute-puissante d'événement ({0})
+Carte Evil
+Carte Evil Eye of Amdarais
+Excalibur
+Boîte d'Excalibur
+Fauchon
+Carte Fenrir
+Boîte de manuels de terrain
+Fire Brand
+Goutte de feu
+Poing
+Fléau
+Flamberge
+Biscuit Flora
+Trèfle à quatre feuilles
+Boîte de trèfle à quatre feuilles
+Poisson frais
+Full Metal Jacket
+Boîte de chapeau de Garuda
+Gémeaux
+Boîte de couronne des Gémeaux
+Boîte de diadème des Gémeaux
+Boîte d'ombre de gemme
+Chèvre majestueuse gigantesque
+Gladius
+Glaive
+Boîte de {0} verres d'illusion
+Boîte de gant
+Sort gris (combattant) Lv {0}
+Sort gris (magie) Lv {0}
+Sort gris (tireur) Lv {0}
+Sort gris (guerrier) Lv {0}
+Grand arc
+Boîte de {0} parchemins de Cupidité
+Carte Guillotine Cross Eremes
+Guisarme
+Guitare
+Boîte d'abonnement de gym
+Boîte de {0} elunium HD
+Boîte de minerai d'affinage HD
+Boîte de minerai d'affinage HD III
+HP Lv {0}
+Hallebarde
+Marteau
+Ballon joyeux
+Œil de faucon
+Jus de fruit céleste
+Ailes célestes
+Boîte de {0} parchemins d'armure sacrée
+Corne de Hillslion
+Huuma Shuriken roue géante
+Boîte de {0} toniques de Hwergelmir
+Boîte de {0} toniques de Hwergelmir
+Gant d'INT
+Pierre de glace
+Infiltrator
+Boîte d'ailes de mouche infinies ({0} jours)
+Jamadhar
+Livre japonais {0}
+Javelot
+Carte Jitterbug
+Boîte de {0} cartes Kafra
+Katana
+Marque du roi
+Jeton du roi
+Couteau
+Gant de LUK
+Plongée glaciale niveau {0}
+Balance
+Parchemin de la Balance
+Boîte de ruban de vie
+Goutte de lumière
+Boîte de booster de puissance limité
+Boîte de booster de puissance limité ({0})
+Pièces du pays perdu ({0}S{1})
+Parchemin d'amour
+Porte-bonheur
+Yeux magiques
+Magique Lv {0}
+Pierre magique
+Main gauche
+Manteau
+Manteau de survie
+Manteau du déchu
+Marlin
+Boîte de bâton puissant
+Mini-hélice
+Carte Minstrel Alphoccio
+Gâteau Mont-Blanc
+Épée au clair de lune
+Étoile du matin
+Muramasa
+Boîte de Muramasa
+Boîte de carte de changement de nom
+Nébuleuse d'archer expert Lv {0}
+Nébuleuse de combat Lv {0}
+Nébuleuse de soin Lv {0}
+Nébuleuse de santé Lv {0}
+Nébuleuse tranchante Lv {0}
+Nébuleuse de sort Lv {0}
+Boîte de collier
+Neev d'AGI Lv {0}
+Neev d'agilité {0} Lv
+Neev de DEX Lv {0}
+Neev de dextérité {0} Lv
+Neev d'INT Lv {0}
+Neev d'intellect {0} Lv
+Neev de LUK Lv {0}
+Neev de chance {0} Lv
+Neev de STR Lv {0}
+Neev de force {0} Lv
+Neev de VIT Lv {0}
+Neev de vitalité {0} Lv
+Résistance Neutre Lv {0}
+Résistance Neutre Lv{0}
+Boîte du nouveau départ
+Boîte de sélection de costume de Niflheim {0}
+Boîte de {0} plats de Nine Tail
+Boîte de {0} plats de Nine Tail
+Nokia {0}
+Boîte cadeau de novembre
+Figurine de Novice
+Aile de mouche de Novice
+Poulpe
+Soupe de gâteau de riz au poulpe
+Vieille boîte rouge
+Vieille boîte jaune
+Heaume orque
+Hache orque
+Boîte de coupons de teinture de vêtements d'origine
+Parade Lv {0}
+Partizan
+Chapeau de docteur
+Physique Lv {0}
+Fiole de poison
+Boîte de fioles de poison
+Boîte de hache d'arme
+Chapeau gâteau Poring
+Lunettes de soleil Poring
+Puissance de Varmundt Lv {0}
+Insigne de Prontera
+Chapeau chiot
+Livre de cartes RJC{0}
+Pétard de célébration RWC
+Collier RWC
+Chapeau de lapin magique
+Course (Archbishop) Lv {0}
+Course (Archbishop) {0} Lv
+Course (Genetic) Lv {0}
+Course (Geneticist) {0} Lv
+Course (Guillotine Cross) Lv {0}
+Course (Guillotine Cross) {0} Lv
+Course (Gunslinger) Lv {0}
+Course (Gunslinger) {0} Lv
+Course (Mechanic) Lv {0}
+Course (Mechanic) {0} Lv
+Course (Ninja) Lv {0}
+Course (Ninja) {0} Lv
+Course (Ranger) Lv {0}
+Course (Ranger) {0} Lv
+Course (Royal Guard) Lv {0}
+Course (Royal Guard) {0} Lv
+Course (Rune Knight) Lv {0}
+Course (Rune Knight) {0} Lv
+Course (Shadow Chaser) Lv {0}
+Course (Shadow Chaser) {0} Lv
+Course (Sorcerer) Lv {0}
+Course (Sorcerer) {0} Lv
+Course (Soul Linker) Lv {0}
+Course (Star Gladiator) Lv {0}
+Course (Summoner) Lv {0}
+Course (Summoner) {0} Lv
+Course (Super Novice) Lv {0}
