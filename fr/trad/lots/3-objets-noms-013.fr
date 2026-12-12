@@ -1,0 +1,250 @@
+Ticket d'événement
+Coffre au trésor d'événement
+Événement : boîte de bons beauté
+Événement : boîte de changement de nom
+Événement : boîte de coupons de teinture de vêtements
+Événement : boîte de coupons de teinture de vêtements II
+Baguette d'os maléfique
+Carte Evil Druid
+Carte Evil Dwelling Box
+Carte Evil Fanatic
+Corne maléfique
+Incarnation du mal
+Chapeau de marche maléfique
+Carte Evil Nymph
+Boîte de coupons d'échange d'Evil Nymph
+Carte Evil Shadow
+Os d'esprit maléfique
+Poisson bleu évolué
+Serre-tête lapin évolué
+Boîte de chat tombant évolué
+Boîte de casque de héros orque évolué
+Chèvre majestueuse évoluée
+Paire de rubans rouges évolués
+Pipe évoluée
+Boîte de bandeau de lapins évolué
+Rapport de l'excavateur
+Boîte excitante
+Carte Executioner
+Moufle du bourreau
+Boîte de prix d'expédition
+Rapport d'expédition
+Boîte de parchemins d'expérience
+Pierre d'expérience (bas)
+Pierre d'expérience (haut)
+Archer expert
+Carte Exploration Rover Robot
+Carte Exploration Rover Turbo
+Carte Explosion
+Livre de recherche sur l'augmentation explosive de la santé
+Kunai explosif
+Poudre explosive
+Papier d'emballage raffiné
+Gouttes pour les yeux
+Œil d'Hellion
+Yeux du Kraken
+Boîte d'elunium béni F
+Boîte d'oridecon béni F
+Carte Fabre
+Tissu
+Cuisine fabuleuse
+Peinture faciale
+Carte Faceworm
+Carte Faceworm Egg
+Carte Faceworm Larva
+Carte Faceworm Queen
+Musique fanée (bleu)
+Musique fanée (vert)
+Musique fanée (violet)
+Musique fanée (rouge)
+Biscuit de la fortune raté
+Larme de fée (malédiction)
+Larme de fée (ténèbres)
+Larme de fée (gel)
+Larme de fée (silence)
+Larme de fée (sommeil)
+Larme de fée (pétrification)
+Larme de fée (étourdissement)
+Carte Faithful Manager
+Flûte de faucon
+Nourriture pour faucon
+Bénédiction de l'ange déchu
+Ailes d'ange déchu
+Chaussures de l'ange déchu
+Parchemin des ailes de l'ange déchu
+Carte Fallen Bishop
+Fragment d'énergie déchue
+Falmons (F)
+Carte False Angel
+Fausse aile d'ange
+Faux anneau céleste
+Carte Familiar
+Portrait de famille
+Kit de remodelage d'éventail
+Éventail du vent
+Carte Fanat
+Boîte de bal costumé
+Boîte fantaisie
+Ailes de fée fantaisie
+Croc
+Croc de Hatii
+Fanta raisin
+Fanta orange
+Fanta Zero citron
+Kit de cuisine fantastique
+Perruque fantastique
+Fleur d'adieu
+Boîte de lunettes de mode
+Lunettes à la mode
+Fatal
+Fatal grand
+Fatal Nemesis
+Fatal petit
+Fatal (vêtement)
+Fatal (bas)
+Fatal (haut)
+Boîte cadeau pour papa
+Rose pour papa
+Ver de terre gras et dodu
+Plume
+Béret à plume
+Bonnet à plumes
+Plume d'aile d'ange
+Plume d'oiseau
+Calendrier de février
+Boîte cadeau de février
+Douceurs de février
+Boîte cadeau de février
+Carte Fei Kanavian
+Kunai au poison cruel
+Carte Female Thiefbug
+Jus de raisin fermenté
+Biscuit grande roue
+Biscuit Festie
+Boîte de serre-tête lapin du festival
+Boîte de grand diadème du festival
+Masque du festival
+Ticket du festival
+Biscuit festif
+Gâteau arc-en-ciel festif
+Permis de seigneur féodal
+Boîte de pack de manuels de terrain (A)
+Boîte de pack de manuels de terrain (B)
+Pelle de terrain
+Cacao intense {0}%
+Prix de la cinquième étape
+Feuille de figuier
+Chemise à dossiers
+Boîte de chapeau de Filir
+Pennes de Filir
+Nageoire
+Belle poupée de Chonchon
+Gravier fin
+Nouilles fines
+Sable fin
+Thé fin
+Tronc à grain fin
+Doigt
+Amulette de feu
+Flèche de feu
+Carquois de flèches de feu
+Carte Fire Condor
+Boîte de convertisseurs de feu
+Écaille de dragon de feu
+Élément Feu (armure)
+Carte Fire Frilldora
+Carte Fire Golem
+Carte Fire Sandman
+Panier de pétards
+Carte Firelock Soldier
+Potion de résistance au feu
+Bois de chauffage
+Cheveux fermes
+Trousse de premiers secours
+Premier chapitre du morceau de lettre
+Prix de la première étape
+Soupe de galettes de poisson
+Boîte de tranches de poisson
+Queue de poisson
+Poisson au dos bleu
+Boîte d'anneau du pêcheur
+Boîte de chaussures d'ombre du pêcheur
+Parchemin du pêcheur
+Temps d'incantation fixe - {0}%
+Kit de réparation
+Œuf de Flail Goblin
+Anneau de Flail Goblin
+Boîte d'apprivoisement de Flail Goblin
+Cœur de flamme
+Huuma Shuriken lune de flamme
+Carte Flame Skull
+Poulpe grillé à la flamme
+Carte Flamel
+Boîte d'aile d'ange battante
+Boîte d'ailes d'ange battantes
+Balle éclairante
+Pack de sphères éclairantes
+Flèche éclair
+Grenade éclair
+Pack de grenades éclair
+Lampe éclair
+Shuriken éclair
+Lampe torche
+Alcool aromatisé
+Tube flexible
+Graine retournée
+Inondation
+Carte Flora
+Farine
+Œuf du jardin fleuri
+Fleur d'Alfheim
+Masque anti-grippe
+Peluche
+Nuage duveteux
+Liquide fluorescent
+Aile de mouche
+Poisson volant
+Boîte de poissons volants
+Éventail pliant du chat fantôme
+Boîte de costume nourriture
+Ticket d'échange de nourriture
+Folie de l'aveugle
+Gâteau ballon de football
+Bougie rouge interdite
+Art secret interdit
+Aloyau de flanc avant
+Cristal du temps oublié (zone {0})
+Hot-dog du fort
+Corne de la fortune
+Épée de la fortune
+Boîte d'épée de la fortune
+Boîte de trèfle à quatre feuilles en bouche R III
+Prix de la quatrième étape
+Perle de renard
+Chapeau renard
+Ticket de quête du renard
+Fragment
+Fragment d'agonie
+Fragment de ténèbres
+Fragment de désespoir
+Fragment de Gigantes
+Fragment de haine
+Fragment de mémoire
+Fragment de misère
+Fragment d'image
+Fragment d'esprit vicieux
+Fragments de flamme
+Fragments de Maryokukai
+Fragments de poulpe en pot
+Boîte de bouclier d'ombre de garde de cadre
+Cache de coupons gratuits
+Ticket gratuit pour le stockage Kafra
+Ticket gratuit pour le transport Kafra
+Ticket gratuit pour monter un Peco
+Ticket gratuit pour le service de chariot
+Boîte de cartes de gel
+Carte Freezer
+Balle gelante
+Étui à munitions gelantes
+Poudre de neige gelante
+Pack de sphères gelantes
