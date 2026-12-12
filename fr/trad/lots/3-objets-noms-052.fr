@@ -1,0 +1,250 @@
+Aile de téléportation vers le village du loup gris
+Grande hache
+Carte Great Elder Irene
+Carte Great Elder Irene (jRO)
+Bravoure du grand héros
+Sagesse du grand héros
+Tenue de la grande nature
+Carte Greater Aries
+Grande boîte de manuels de combat
+Carte Greater Bellare
+Carte Greater Broken Gardener Beta
+Grand talisman lapin
+Grande corne de Dracul
+Carte Greater Dried Rafflesia
+Grand talisman feuille
+Carte Greater Papila Cae
+Carte Greater Papila
+Carte Greater Papila Ruba
+Grande bouteille de plante
+Grand rituel de purification
+Grande potion de récupération
+Carte Greater Red Pepper
+Carte Greater Research Assistant Bot
+Carte Greater Sanare
+Carte Greater Special Alnoldi
+Grande boîte du gardien du temps
+Grand talisman thon
+Sac d'Amistr de cupidité
+Broche de cupidité
+Armure d'ombre de cupidité
+Boucle d'oreille d'ombre de cupidité
+Pendentif d'ombre de cupidité
+Bouclier d'ombre de cupidité
+Chaussures d'ombre de cupidité
+Arme d'ombre de cupidité
+Guitare de l'acre vert
+Chewing-gum vert
+Chewing-gum vert
+Serre-tête lapin vert
+Collier trèfle vert
+Orbe du dragon vert
+Antenne verte
+Queue de renard verte
+Extrait magique frontalier vert
+Sac à joyaux vert
+Dentelle verte
+Cristal de terre verte
+Carte Green Lucky
+Blouse d'opération verte
+Carte Green Pitaya
+Queue de pitaya verte
+Épingle à cheveux Poring vert
+Sifflet vert
+Récompense d'activation de l'administration de la serre
+Récompense d'achèvement de l'administration de la serre
+Récompense d'activation des terres sauvages grises
+Récompense d'achèvement des terres sauvages grises
+Poupée fille
+Naïveté de la fille
+Poisson grillé
+Saucisse artisanale grillée
+Brochettes suspectes grillées
+Brochettes de légumes grillés
+Faucheuse
+Carte Grim Reaper Ankou
+Fragment de carte de la Faucheuse
+Grimtooth
+Carte Grote
+Accessoire de puissance magique de croissance
+Potion de croissance (avancée)
+Potion de croissance (moyenne)
+Potion de croissance (petite)
+Potion de croissance (supérieure)
+Pack de soutien à la croissance
+Bracelet de rancune
+Chapeau griffon
+Guano
+Première preuve du garde
+Quatrième preuve du garde
+Deuxième preuve du garde
+Troisième preuve du garde
+Récompense d'activation du gardien
+Canon du gardien
+Bottes du gardien
+Récompense d'achèvement du gardien
+Moteur du gardien
+Heaume du gardien
+Anneau gardien du roi
+Unité gardienne
+Baguette du gardien de la lumière
+Gardien de l'amour
+Récompense de l'ensemble gardien {0}
+Première preuve du gardien
+Quatrième preuve du gardien
+Invitation du gardien
+Deuxième preuve du gardien
+Troisième preuve du gardien
+Carte Guerrero
+Guidance de l'ange
+Guide du {0}e changement de métier
+Carte Guide of Dead
+Chapeau de recruteur de guilde
+Guillotine
+Lame de guillotine
+Armure de combat de Guillotine Cross
+Bottes de combat de Guillotine Cross
+Carte Guillotine Cross Eremes (jRO)
+Bouclier d'ombre de Guillotine Cross
+Arme d'ombre de Guillotine Cross
+Âme de Guillotine Cross
+Ticket VIP de Guillotine Cross
+Katar guillotine
+Cheveux de Gumming
+Peau de Gumming
+Gun Moon Gom
+Ticket premium Gun Petit
+Boîte de tickets premium Gun Petit
+Boîte de Gunslinger
+Manuel de Gunslinger
+Bouclier d'ombre de Gunslinger
+Arme d'ombre de Gunslinger
+Livre de Gunslinger
+Fragment de carte de Gunter
+Gusli
+Carte Gutsy Familiar
+Carte Gutsy Giearth
+Peau de Gwiber
+Pièce du {0}e anniversaire G
+Chapeau du {0}e anniversaire G
+Carte Günter
+Pack de bradium HD limité au compte
+Pack de bradium HD
+Pack de carnium HD limité au compte
+Pack de carnium HD
+Pack d'elunium HD limité au compte II
+Pack d'elunium HD
+Bradium d'Etel HD
+Carnium d'Etel HD
+Etherdeocon HD
+Etherium HD
+Pack d'oridecon HD limité au compte II
+Pack d'oridecon HD
+Boîte de minerai d'affinage HD II
+Boîte de minerai d'affinage HD IV
+Boîte de minerai d'affinage HD V
+Boîte de sélection de pierre d'affinage HD
+Boîte de minerai d'affinage HD II
+Boîte de minerai d'affinage HD IV
+Boîte de minerai d'affinage HD V
+Boîte de minerai d'affinage HD VI
+Boîte de minerai d'affinage HD VII
+Pierre d'absorption de HP (vêtement)
+Pierre d'absorption de HP (double)
+Pierre d'absorption de HP (vêtement)
+Pierre d'absorption de HP (haut)
+Pierre d'absorption de HP (haut)
+Potion d'augmentation de HP (grande)
+Potion d'augmentation de HP (moyenne)
+Potion d'augmentation de HP (petite)
+Boîte de potions de récupération de HP (avancée)
+Boîte de potions de récupération de HP (débutant)
+Boîte de potions de récupération de HP (intermédiaire)
+Boîte de potions de récupération de HP (supérieure)
+Pierre de HP (milieu)
+Pierre de HP (milieu)
+Dispositif de réglage de Taille et tranche
+Heaume d'Hadès
+Haedong Gum
+Haedonggum
+Couteau du marchandage
+Masque Hahoe
+Brosse à cheveux
+Boîte de coupon de coiffure
+Poisson-sabre
+Hal
+Demi-Asprika
+Boîte de demi-Asprika
+Boîte de demi-Asprika {0} jour
+Boîte livre BF moitié {0} - {1} jour
+Boîte livre BF moitié {0} - {1} jours
+Boîte arc BF moitié {0} - {1} jour
+Boîte arc BF moitié {0} - {1} jours
+Boîte dague BF moitié {0} - {1} jour
+Boîte dague BF moitié {0} - {1} jours
+Boîte katar BF moitié {0} - {1} jour
+Boîte katar BF moitié {0} - {1} jours
+Boîte poing BF moitié {0} - {1} jour
+Boîte poing BF moitié {0} - {1} jours
+Boîte fusil BF moitié {0} - {1} jour
+Boîte fusil BF moitié {0} - {1} jours
+Boîte fusil à pompe BF moitié {0} - {1} jour
+Boîte fusil à pompe BF moitié {0} - {1} jours
+Bâton BF moitié {0}
+Boîte épée BF moitié {0} - {1} jour
+Boîte épée BF moitié {0} - {1} jours
+Carte Half Blood Princess Meer
+Demi-Brisingamen
+Boîte de demi-Brisingamen
+Demi-Brynhild
+Boîte de demi-Brynhild
+Boîte de demi-Brynhild {0} jour
+Boîte de demi-Brisingamen {0} jour
+Demi-fleur
+Boîte de demi-Megingjord {0} jour
+Demi-Megingjord
+Boîte de demi-Megingjord
+Boîte de demi-Mjolnir {0} jour
+Boîte de demi-Mjolnir {0} jours
+Clé du hall de la vie
+Insigne sacré
+Anneau sacré
+Boîte d'anneau sacré II
+Boîte d'anneau sacré {0}
+Armure d'ombre sanctifiée
+Bouclier d'ombre sanctifié
+Œuf d'Halloween
+Œuf d'Halloween II
+Carte Hallucigenia Baby
+Carte Hallucigenia
+Auréole
+Boîte de longe {0} jours
+Kunai Hamaya
+Parchemin d'invocation de kunai Hamaya
+Main de gloire
+Mouchoir en bouche
+Chocolat fait main par l'équipe Jonda
+Biscuit fait main
+Double burger Hanmac
+Burger Masitta Hanmac
+Burger Pizzario Hanmac
+Burger triple fromage Hanmac
+Carte Hanom
+Carte Happiness Giver
+Anneau de cheveux d'ange joyeux
+Boîte joyeuse
+Œuf de costume de joyeux Noël
+Ailes d'ange battantes joyeuses
+Bouclier joyeux
+Pierre joyeuse
+Perruque joyeuse
+Carte Happy Word
+Chaussures d'ombre de champion dur
+Boîte de coup de champion dur
+Écailles de dragon dures
+Peau de dragon dure
+Dents de dragon dures
+Glace dure
+Boue dure
+Armure d'ombre dure
+Boucle d'oreille d'ombre dure
