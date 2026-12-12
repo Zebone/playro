@@ -1,0 +1,250 @@
+[Lv {0}] :^777777 {1} Atk ^000000
+[Lv {0}] :^777777 {1} de dégâts ^000000
+[Lv {0}] :^777777 {1} dégâts/s, -{2}% d'ASPD, {3} s ^000000
+[Lv {0}] :^777777 {1} SP, durée de {2} s ^000000
+[Lv {0}] :^777777 {1} s d'incantation, {2} SP ^000000
+[Lv {0}] :^777777 Durée de {1} s ^000000
+[Lv {0}] :^777777 Portée de glissade de {1} cases, {2} s ^000000
+[Lv {0}] :^777777 Portée de {1} cases ^000000
+[Lv {0}] :^777777 {1} s, {2} cases ^000000
+[Lv {0}] :^777777 {1}% - {2} s ^000000
+[Lv {0}] :^777777 {1}% / {2}% / {3}% ^000000
+[Lv {0}] :^777777 {1}% de chance de renvoi ^000000
+[Lv {0}] :^777777 {1}% de chance de gel ^000000
+[Lv {0}] :^777777 {1}% de chance d'étourdissement ^000000
+[Lv {0}] :^777777 {1}% de Matk, portée des dégâts {2} cases ^000000
+[Lv {0}] :^777777 {1}% de Matk, chance de gel {2}% ^000000
+[Lv {0}] :^777777 {1}% de Matk, {2}x{3} cases ^000000
+[Lv {0}] :^777777 Drain de {1}% des MaxSP, durée de {2} s ^000000
+[Lv {0}] :^777777 {1}% de vitesse de déplacement,
+[Lv {0}] :^777777 {1}% de chance de réussite ^000000
+[Lv {0}] :^777777 {1}% de dégâts par attaque ^000000
+[Lv {0}] :^777777 {1}% de dégâts, +{2}% de taux critique ^000000
+[Lv {0}] :^777777 {1}% de dégâts, chance de saignement {2}% ^000000
+[Lv {0}] :^777777 {1}% de dégâts, chance d'immobilisation {2}% ^000000
+[Lv {0}] :^777777 {1}% de dégâts, durée de {2} s ^000000
+[Lv {0}] :^777777 {1}% de dégâts, {2} zenys ^000000
+[Lv {0}] :^777777 {1}% de dégâts, {2}% d'étourdissement ^000000
+[Lv {0}] :^777777 {1}% d'efficacité, potion rouge condensée ^000000
+[Lv {0}] :^777777 {1}% de la vitesse normale ^000000
+[Lv {0}] :^777777 {1}% des HP convertis ^000000
+[Lv {0}] :^777777 {1}% par personne dans le groupe ^000000
+[SP {0}~{1}%] : ^777777-{2}% de dégâts,
+^0000FFCompetentia^777777 :
+^0000FFMalédiction de l'esprit maléfique^777777 :
+niveau de la compétence ^0000FFMaîtrise des esprits élémentaires^777777.
+^0000FFCarte cachée^777777 : ^990099Gatling^777777 : {0}% par coup
+^0000FFCarte cachée^777777 : ^990099Lance-grenades^777777 : {0}% par coup
+^0000FFCarte cachée^777777 : ^990099Revolver^777777 : {0}% par coup
+^0000FFCarte cachée^777777 : ^990099Fusil^777777 : {0}% par coup
+^0000FFCarte cachée^777777 : ^990099Fusil à pompe^777777 : {0}% par coup
+^0000FFMinuit^777777 : ATK {0}+(^0000FFMaîtrise du ciel^777777 Lv x{1})%
+^0000FFCoucher de lune^777777 : ATK {0}+(^0000FFMaîtrise du ciel^777777 Lv x{1})%
+^0000FFMarque sonore^777777 : ATK {0}%/{1}% (zone)
+^0000FFTroisième flamme d'exorcisme^777777 : HP absorbés {0}%^000000
+^47C83EFolie (niveau {0})^777777
+^8041D9Folie (niveau {0})^777777
+^990099Lance-grenades^777777 : ATK {0}+
+^990099Pistolet^777777 :
+^990099Fusil^777777 : ATK {0}+(^0000FFCompteur de visée^777777 x{1})%
+^990099Fusil à pompe^777777 : ATK {0}+
+^CC3399Prérequis : Danse disgracieuse {0}^000000
+^CC723DFolie (niveau {0})^777777
+et les dégâts de la compétence augmentent selon
+et {0}% des SP toutes les {1} secondes^000000
+selon les stats du lanceur et
+pendant la durée de la compétence.
+est renforcé selon son niveau :
+les dégâts magiques de {0}% et augmente les dégâts
+dégâts physiques au corps à corps à la cible
+selon le ^CC6600niveau de base^777777 et la ^CC6600CON^777777 du lanceur.
+réduit une quantité fixe de MaxHP^000000
+sur une ^990099Mado Gear^777777.
+l'état de la cible.^000000
+la compétence consomme tout le ^990099compteur de visée^777777
+du niveau de la compétence ^0000FFMaîtrise des créatures mystiques^777777,
+de la quantité de ^990099compteur de visée^777777 consommée.
+au ^CC6600niveau de base^777777 et à la ^CC6600CON^777777 du lanceur,
+au ^CC6600niveau de base^777777 et à la ^CC6600STR^777777 du lanceur.^000000
+sous l'effet de ^0000FFBénédiction des quatre directions^777777.
+dans une zone de {0}x{1} cases.
+{0} SP/{1} s, +{2} STR après {3} secondes. ^000000
+{0} SP/{1} s, +{2} STR après {3} secondes.^000000
+{0} fois à la cible et aux ennemis
+{0}% de chance d'absorption^000000
+{0}% de chance d'activation^000000
+{0}% de chance d'infection^000000
+{0}% de chance d'étourdissement et de brûlure^000000
+{0}% de chance de saignement^000000
+{0}% de chance d'activer l'élément Sacré,
+{0}%(^0000FFFolie^777777 niveau {1}) par coup
+{0}%(^0000FFFolie^777777 niveau {1}) par coup^000000
+{0}%(^0000FFRapport de recherche^777777) par coup/AoE : {1}x{2} cases^000000
+{0}%(^990099lances^777777)^000000
+{0}^CC3399Prérequis : Soin {1} ^000000
+ Mains guérisseuses +{0}%^000000
+((^0000FFTalisman^777777+^0000FFMaîtrise de l'âme^777777 Lv) x{0})% par coup
+(les ^990099pièges en alliage spécial^777777 consommés par cette compétence
+ATK {0}+ (^0000FFCompteur de visée^777777 x{1})% par coup/
+Intervalle de la sphère abyssale : {0} secondes^000000
+AoE : {0}x{1} cases, coups : {2}^000000
+La portée d'attaque et la durée du piège augmentent
+Berserk automatique
+Garde automatique
+Coup puissant
+Coup de bowling
+Lance tournoyante
+Flèche de charge
+Consomme {0} ^008800pièges^777777. ^000000
+Consomme {0} ^990099capsule ABR^777777.^000000
+Consomme {0} ^990099grande bouteille de plante^777777.^000000
+Dégâts critiques +{0}%^000000
+Description : ^777777Attaque un ennemi avec un
+Description : ^777777Utilisable uniquement en ^0000FFPosture d'attaque^777777.
+Description : ^777777Utilisable uniquement pendant
+Description : ^777777Change votre âme en
+Description : ^777777Consomme {0} ^990099convertisseur élémentaire
+Description : ^777777Confère à un membre du groupe
+Description : ^777777Augmente la ^CC6600puissance d'attaque^777777
+Description : ^777777Augmente la ^CC6600vitesse de déplacement^777777
+Description : ^777777Les monstres qui marchent sur ce
+Description : ^777777Pose un piège qui inflige
+Description : ^777777Prépare votre posture pour
+Description : ^777777Protège l'allié ciblé
+Description : ^777777Augmente temporairement
+Durée : {0} secondes + (^0000FFCroc de warg^777777 Lv)^000000
+L'effet est renforcé en état de ^8041D9Phase apex^777777 :
+Élément : ^bb00bbFantôme ^000000
+Piège gelant
+Si ^0000FFCommunion avec Kisul^777777 a été apprise,
+Si la compétence est utilisée pendant l'effet ^0000FFCroissance^777777
+Si l'état ^0000FFApogée^777777 est actif,
+Si vous avez un ^990099compteur de visée^777777 actif,
+Augmente la vitesse de déplacement pendant {0} s^000000
+Mine terrestre
+Lex Divina
+Magnum Break
+Remarque : compétence exclusive pouvant être lancée via
+Parade
+Percée
+Provocation
+Portée : ^777777{0} cases autour du lanceur^000000
+Récupère {0}% des MaxHP^000000
+Quantité de HP/SP récupérée toutes les {0} secondes
+Bouclier réfléchissant
+Retrait de piège
+Marchand de sable
+Vision
+Piège glissant
+Forme : ^339900Active ^000000^777777, type Ka- ^000000
+Forme : ^339900Active, enchantement de zone ^000000
+Forme : ^339900Récupération ^000000
+Forme : ^339966Active (AP)^000000
+Forme : ^6666CCSoutien, maître de guilde uniquement ^000000
+Forme : ^FF0000Animal (offensive)^000000
+Cible : ^6666CCChamp de vision du lanceur^000000
+Cible : ^6666CCÉlémentaire^000000
+Cible : ^6666CCGuilde^000000
+Cible : ^6666CCHomunculus^000000
+Cible : ^6666CCMembre du groupe^000000
+Cible : ^6666CCJoueur^000000
+Type : ^FF0000Physique^000000
+Quand ^0000FFPiège avancé^777777 est appris,
+Quand un joueur est touché par cette compétence,
+[Lv {0}] : ^777777ASPD +{1}, ATK +{2}%
+[Lv {0}] : ^777777ATK +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}% +(^0000FFRotations de la lame roulante^777777),
+[Lv {0}] : ^777777ATK {1}% par coup, {2} coups^000000
+[Lv {0}] : ^777777ATK {1}%/glissade : {2} cases^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise ABR^777777 Lv x{2})% par coup^000000
+[Lv {0}] : ^777777ATK/MATK +{1}^000000
+[Lv {0}] : ^777777CRIT +{1}, vitesse d'attaque +{2}%,
+[Lv {0}] : ^777777Temps d'incantation : {1} secondes, portée : {2} cases^000000
+[Lv {0}] : ^777777Consomme {1} SP toutes les {2} secondes^000000
+[Lv {0}] : ^777777DEF +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777Défense +{1}, limite de surchauffe {2}^000000
+[Lv {0}] : ^777777Durée : {1} secondes, {2} esquives^000000
+[Lv {0}] : ^777777HIT +{1}, ATK +{2}%, DEF -{3}%^000000
+[Lv {0}] : ^777777MATK {1}%, {2} enchaînements^000000
+[Lv {0}] : ^777777MATK {1}%, {2}% des dégâts absorbés,
+[Lv {0}] : ^777777SP max +{1}%, récupération de SP +{2}%
+[Lv {0}] : ^777777Ranime avec {1}% des HP max^000000
+[Lv {0}] : ^777777Chance de réussite {1}%, MaxHP +{2}%^000000
+[Lv {0}] : ^777777Délai : {1} secondes, absorption de SP : {2}%^000000
+[Lv {0}] : ^777777Soin [Lv {1}]~{2}
+[Lv {0}] : ^777777{1} min {2} secondes^000000
+[Lv {0}] : ^777777{1} min^000000
+[Lv {0}] : ^777777{1} coups de bec, dégâts +{2}%^000000
+[Lv {0}] : ^777777{1} renvoi(s), temps d'incantation : {2} secondes,
+[Lv {0}] : ^777777{1} cases, ATK {2}%^000000
+[Lv {0}] : ^777777{1}% de dégâts/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777{1}% d'efficacité, potion jaune condensée^000000
+[Lv {0}] :^777777 - {1}% de chance
+[Lv {0}] :^777777 -{1}% de dégâts, -{2}% d'ASPD ^000000
+[Lv {0}] :^777777 Soin ({1} ~ {2}) - ^ff0000{3}%^777777 / ^cc0099{4}%^777777 / {5}% ^000000
+[Lv {0}] :^777777 Ranime avec {1}% des HP ^000000
+[Lv {0}] :^777777 {1} s, {2} joueurs ^000000
+[Lv {0}] :^777777 {1}% de taux de réussite ^000000
+[Lv {0}] :^777777 {1}% d'efficacité, potion jaune condensée ^000000
+^000099Abracadabra^777777.^000000
+^0000FFLibération^777777 selon le
+^0000FFesprits^777777 invoqués.
+^0000FFesprits^777777. Confère à votre arme
+^008800Consomme {0} pièce. ^000000
+^47C83EApogée de niveau {0}^777777 : augmente les dégâts
+les objets ^990099convertisseur élémentaire^777777 de l'élément
+^990099Pistolet^777777 : ATK {0}+(^0000FFCompteur de visée^777777 x{1})%^000000
+l'effet ^990099Retrait^777777 pendant la durée de la compétence.
+^CC3399Prérequis : Dissonance {0}^000000
+^CC3399Prérequis : Geneticist de base^000000
+^CC3399Prérequis : Leçon {0}^000000
+^CC3399Prérequis : Permis Mado Gear {0}^000000
+^CC3399Prérequis : Maîtrise des créatures mystiques {0}^000000
+^CC3399Prérequis : Piège amorcé {0}^000000
+^CC3399Prérequis : Action simple {0}^000000
+^CC3399Prérequis : Sixième sens {0}^000000
+^CC3399Prérequis : Maîtrise du ciel {0}^000000
+^CC3399Prérequis : Maîtrise de la lance {0}^000000
+^CC3399Prérequis : Bille de lutin {0}^000000
+^CC3399Prérequis : Maîtrise des talismans {0}^000000
+^CC3399Prérequis : Compétence de base de Warlock^000000
+Le gain d'^CC6600AP^777777 augmente de {0}.
+^CC6600niveau de base^777777 et ^CC6600niveau de métier^777777.^000000
+selon le niveau de la compétence.
+est activée à la place.
+une version ^0000FFrenforcée^777777 de la compétence est utilisée,
+et du niveau de la compétence ^0000FFPiège avancé^777777.^000000
+et la ^CC6600DEX^777777 du lanceur ainsi que
+et les ennemis alentour dans un rayon de {0}x{1} cases
+peut aussi infliger la moitié des ^CC6600dégâts critiques^777777 totaux
+ne peuvent pas être récupérés par ^0000FFRetrait de piège^777777, etc.)
+en consommant continuellement des ^CC6600SP^777777 pour
+un ^990099buff d'âme^777777 différent actif.
+pendant l'effet ^0000FFUnité céleste^777777.
+et peut échouer.^000000
+élément. Mais toutes les cibles qui sont
+élément. À l'inverse, réduit de {0}%
+compétences élémentaires. Peut invoquer jusqu'à {0}
+élémentaire. N'affecte pas les monstres de type ^00A100Boss^777777
+ennemis de {0}% quand vous avez {1}
+pendant la durée de la compétence.^000000
+au sol dans un rayon de {0}x{1} cases. Récupère {2}% des
+dans la zone de la compétence subissent {0} fois plus de dégâts
+à la place. Augmente les dégâts quand on utilise
+est terminé, la compétence ^0000FFFloraison du sol^777777 sera
+est doublé.^000000
+est libéré à la fin de la durée et
+monstres ou joueurs.
+sur les monstres, cette compétence va temporairement
+d'une cible. En PVP, le personnage ciblé
+au fil du temps pendant la durée du piège.
+dégâts physiques {0} fois à la cible
+compétences de {0}%.^000000
+la chance de réussite et la ^CC6600DEX^777777 de la cible réduit
+le niveau de la compétence ^0000FFApogée^777777 :
+la durée de l'effet ^0000FFRetrait^777777.^000000
+le ^CC6600niveau de base^777777 et le ^CC6600SPL^777777 du lanceur.^000000
+l'effet change selon
+le niveau des compétences ^0000FFMaîtrise ABR^777777 et
+la ^CC6600DEX^777777 de la cible affecte la
+il y a une faible chance qu'une zone acide
