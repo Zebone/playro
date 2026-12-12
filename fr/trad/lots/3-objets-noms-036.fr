@@ -1,0 +1,250 @@
+Parchemin du {0}e anniversaire d'IdRO
+Boîte de diffusion
+Brocca
+Boîte de Brocca
+Flèche brisée
+Pièces de poupée automatique cassées
+Gemme de biosphère brisée (Dragon Fishing)
+Gemme de biosphère brisée (Execu-sect)
+Gemme de biosphère brisée (Exor-scissor)
+Gemme de biosphère brisée (Hunting Divine)
+Gemme de biosphère brisée (Vibra-rupt)
+Puce cassée (verte)
+Puce cassée (rouge)
+Carte Broken Cleaner
+Carte Broken Cleaning Robot Omega
+Noyau de poupée cassée
+Œuf cassé
+Carte Broken Gardener Beta
+Carte Broken Guard Beta
+Carte Broken Memory of Thanatos
+Pétale cassé
+Morceau de bouclier brisé
+Trident brisé
+Arme brisée
+Broche de cupidité
+Bonnet marron
+Chapeau de Deviruchi marron
+Chapeau sac en papier marron
+Queue de rat brun
+Ticket de Brownie
+Carte Brutal Murderer
+Bouclier d'ombre brutal
+Bénédiction de la brute
+Carte Brute Haase
+Brynhild
+Boîte de chewing-gum en bouche
+Boîte de chewing-gum en bouche {0}
+Boîte de chewing-gum bas
+Chewing-gum {0} heures
+Chewing-gum {0} h
+Boîte de chewing-gum+
+Chewing-gum {0} heures
+Chewing-gum {0} h
+Ticket de buff
+Cornes de buffle
+Bandeau ampoule
+Carte Bulgasari
+Heaume de taureau
+Sac Bun Buster
+Botte d'herbes séchées
+Bouclier bunker
+Bouclier bunker
+Chapeau oreilles de lapin
+Coquille d'œuf de lapin
+Chaussons lapin
+Puissance du dragon ardent
+Œuf ardent
+Récompense d'activation du croc ardent
+Carte Burning Fang
+Récompense d'achèvement du croc ardent
+Cheveux ardents
+Burning Har
+Carte Burning Night
+Guitare de la passion ardente
+Rose ardente
+Épée ardente
+Tunique ardente
+Carte Bushring
+Moustache touffue
+Parchemin de Buster
+Boîte d'ailes de papillon
+Épingle à cheveux papillon
+Autocollant papillon
+Boîte d'ailes de papillon (petite)
+Boîte d'ailes de papillon ({0})
+Boîte d'ailes de papillon colorées
+Oreille aile de papillon
+Boîte de {0} ailes de papillon
+Boîte d'ailes de papillon colorées
+Tatouage Agimat de Buwaya
+Toile de sac de Buwaya
+Toile de sac de Buwaya (Bayani)
+Bon de travail temporaire de boutique d'achat
+Planche Buzzy BOL
+Chewing-gum Buzzy BOL
+Sac de pièces de rang C
+CD en bouche
+Assistance CON
+Renforcement CON (magique)
+Renforcement CON (physique)
+Potion de réduction de CON
+CON+{0}
+Assistance CRT
+Renforcement CRT
+Potion de réduction de CRT
+CRT+{0}
+Cacalapy
+Chapeau cactus
+Bouclier d'ombre de Cadi
+Chapeau gâteau
+Calapy
+Boîte de sélection de costume du calendrier
+Souci
+Carte Calendula
+Veau Deathadder
+Appel de Nemesis
+Carte Calmaring
+Épingle à cheveux camélia
+Générateur de camouflage
+Boîte de tickets de quête de campagne
+Chapeau feu de camp
+Œuf de costume de camping
+Chapeau du festival du campus
+Chapeau canette
+Couronne du Cancer
+Fragment du Cancer
+Bougie TW
+Bâton sucre d'orge
+Sucre d'orge en bouche
+Chapeau bonbon
+Pack de bonbons
+Parchemin de combinaison de sac à bonbons
+Sac à bonbons (physique)
+Parchemin de bénédiction du sac à bonbons (magie)
+Parchemin de bénédiction du sac à bonbons (physique)
+Parchemin de bénédiction du sac à bonbons (distance)
+Boîte de sac à bonbons
+Boîte de sac à bonbons (magie)
+Boîte de sac à bonbons (physique)
+Boîte de sac à bonbons (distance)
+Carte Canibaclouse
+Lasagnes en conserve
+Boîte de boulets de canon
+Cube d'ombre de chariot-canon
+Lance-canon
+Bonnet d'aveuglement
+Couronne du Capricorne
+Diadème du Capricorne
+Boîte de chapeau de capitaine
+Carte Captain of Ghost Ship
+Manteau du capitaine
+Pipe du capitaine
+Anneau de Caracas
+Boîte d'anneau de Caracas
+Eau gazeuse
+Âme de Cardinal (Arbitrium)
+Âme de Cardinal (Divinus Flos)
+Âme de Cardinal (Flamen)
+Âme de Cardinal (Petitio)
+Cardo
+Masse de Carga
+Bouquet d'œillets
+Serre-tête œillet
+Couronne d'œillets
+Diadème de carnaval
+Chapeau de carnaval
+Joker bouffon de carnaval
+Fouet carotte
+Carotte en bouche
+Cube d'ombre de Tornade du chariot
+Dispositif de réglage de Tornade du chariot
+Œuf sculpté
+Armure d'ombre d'incantateur
+Armure d'ombre d'incantateur II
+Boucle d'oreille d'ombre d'incantateur
+Pendentif d'ombre d'incantateur
+Bouclier d'ombre d'incantateur
+Chaussures d'ombre d'incantateur
+Arme d'ombre d'incantateur
+Âme d'incantation
+Journal décontracté
+Arc de chat - crabe
+Gourdin de chat
+Dague de chat - thon
+Béret oreilles de chat
+Boîte de béret oreilles de chat
+Boîte de béret oreilles de chat
+Jeton de joueur chat
+Gant patte de chat
+Parchemin de combinaison de coiffe de chat
+Panier cadeau de coiffe de chat
+Katar de chat - thon
+Serre-tête en dentelle de chat
+Épingle à cheveux patte de chat
+Parchemin du chat
+Pas de chat
+Épée à deux mains de chat - poisson-tigre
+Catalogue
+Catapulte
+Épaulière catapulte
+Catharina Von Brad {0}e
+Carte Catherine
+Carte Catherine Gaebolg
+Souvenir de Catherine
+Cube d'ombre d'herbe à chat
+Cauda Daemonica
+Sanglier capturé
+Carte Cave Calmaring
+Carte Cave Flower
+Souvenir de Cecil
+Moufle du célébrant
+Anneau de célébration
+Pack de cartes de célébrités
+Céleste
+Boîte de hache céleste
+Flamme sombre céleste
+Fleur de la femme céleste
+Souvenir de Celia
+Carte Celia(MVP)
+Œuf de Celine Kimi
+Violoncelle
+Barre de censure
+Fleur sentimentale
+Boîte de capture de mille-pattes
+Boîte de capture de mille-pattes
+Épée de cérémonie
+Poche Cgrade
+Cube d'ombre de Chain Press
+Cube d'ombre de chaîne
+Chaîne de sceaux
+Ours en peluche enchaîné
+Carte Chairman Rekenber
+Chakram
+Armure caméléon
+Insigne de champion
+Insigne de champion
+Chaussures d'ombre de Champion
+Couronne de champion
+Boîte commémorative de canalisation II
+Boîte commémorative de canalisation III
+Boîte commémorative de canalisation IV
+Boîte commémorative de canalisation I
+Œuf de Chao
+Carte Chaos Acolyte
+Récompense d'activation du chaos
+Carte Chaos Baphomet
+Carte Chaos Baphomet Jr.
+Œuf de Chaos Baphomet Jr.
+Récompense d'achèvement du chaos
+Carte Chaos Ghostring
+Carte Chaos Hunter Fly
+Carte Chaos Killer Mantis
+Carte Chaos Mantis
+Carte Chaos Poporing
+Carte Chaos Sidewinder
+Carte Chaos Stem Worm
+Essence magique chaotique
+Rune magique chaotique
+Fragment de rune d'énergie magique chaotique
+Carte Character Slot Expansion
