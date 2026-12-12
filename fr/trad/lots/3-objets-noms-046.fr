@@ -1,0 +1,250 @@
+Boîte d'oreille d'Ifrit
+Parchemin de combinaison d'oreilles d'Ifrit
+Fiole d'acide de terre
+Lot d'amulettes de terre
+Parchemin d'armure de terre
+Manteau du dragon de terre
+Convertisseur élémentaire de terre
+Fleur de la déesse de la terre
+Immunité à la terre
+Armure d'ombre de Pique de terre
+Armure de l'esprit de terre
+Pierre de terre
+Coquille d'œuf de Pâques
+Rage du typhon d'Ebecee
+Armure d'ébène
+Chapeau éclipse
+Échantillon d'environnement écologique (mort)
+Échantillon d'environnement écologique (terre)
+Échantillon d'environnement écologique (froid extrême)
+Échantillon d'environnement écologique (usine)
+Échantillon d'environnement écologique (jungle)
+Échantillon d'environnement écologique (âme)
+Échantillon d'environnement écologique (temple)
+Échantillon d'environnement écologique (vallée)
+Échantillon d'environnement écologique (venin)
+Échantillon d'environnement écologique (volcan)
+Pièce d'Eden
+Insigne de mérite d'Eden
+Tranchant
+Edger
+Propriétaire de Zonda d'Edward
+Boîte de propriétaire de Zonda d'Edward
+Boîte de propriétaire de Zonda d'Edward ({0} jour)
+Propriétaire de Zonda d'Edward EX
+Boîte de propriétaire de Zonda d'Edward EX
+Boîte de propriétaire de Zonda d'Edward EX ({0} jour)
+Œuf sinistre
+Récompense d'activation du champ de fleurs sinistre
+Récompense d'achèvement du champ de fleurs sinistre
+Œuf en équilibre
+Œuf de sagesse
+Coquille d'œuf
+Anneau d'Egir
+Poche Egrade
+Cotte d'égrégore
+Pack de costume égyptien I
+Pack de costume égyptien II
+Pack de costume égyptien III
+Boîte de minerai d'Einbech
+Boîte d'arme d'Einbeck
+Armure d'Einherjar
+Main élastique
+Couronne de l'ancien
+Cornes de diable ancien
+Esprit de l'ancien
+Bâton de l'ancien
+Carte Eldest
+Anguille électrique
+Effet électrique (bas)
+Effet électrique (milieu)
+Effet électrique (milieu)
+Poing électrique
+Guitare électrique
+Lunettes de soleil électriques
+Fil électrique
+Manteau Doram élégant
+Chaussures Doram élégantes
+Tenue Doram élégante
+Parchemin de combinaison d'ombre élégante
+Boucle d'oreille d'ombre élégante
+Pendentif d'ombre élégant
+Arme d'ombre élégante
+Serviette élémentaire
+Boîte de booster élémentaire
+Vêtements élémentaires
+Convertisseur élémentaire [terre]
+Convertisseur élémentaire [feu]
+Convertisseur élémentaire [eau]
+Convertisseur élémentaire [vent]
+Parchemin de combinaison de couronne élémentaire
+Boîte de goutte élémentaire
+Manteau élémentaire
+Âme d'Elemental Master (Embrasement)
+Âme d'Elemental Master (Tempête de diamants)
+Âme d'Elemental Master (Terre de foudre)
+Âme d'Elemental Master (Poussée tellurique)
+Âme d'Elemental Master (Marais de venin)
+Robe élémentaire
+Épée élémentaire
+Carte Elena
+Bon d'échange d'œuf d'éléphant
+Chapeau modèle éléphant
+Œuf d'Eliot
+Tenue d'archer d'élite
+Carte Elite Bellare
+Armure d'ingénieur d'élite
+Anneau de gardien d'élite
+Jeton de chasseur d'élite
+Tenue de tireur d'élite
+Nouilles étirées
+Bandeau elfique
+Arc elfique
+Lunettes de soleil elfiques
+Bottes d'Elvira
+Bonbon d'Elvira
+Pendentif d'Elvira
+Propriétaire de Zonda d'Elysée
+Boîte de propriétaire de Zonda d'Elysée
+Boîte de propriétaire de Zonda d'Elysée ({0} jour)
+Propriétaire de Zonda d'Elysée EX
+Boîte de propriétaire de Zonda d'Elysée EX
+Boîte de propriétaire de Zonda d'Elysée EX ({0} jour)
+Radar d'Elyumina
+Emblème du pégase floral
+Emblème du manchot empereur
+Emblème du dieu soleil
+Boucle d'oreille en émeraude
+Bague en émeraude
+Boîte de parchemins d'appel d'urgence niveau {0}
+Clé d'urgence
+Mado Gear d'urgence (combinaison de renfort)
+Œuf Emil Chronicle Online
+Carte Empathizer
+Fragment de carte de l'empereur
+Couronne de l'empereur
+Couronne de laurier de l'empereur
+Boucle d'oreille d'ombre enchanteresse
+Pendentif d'ombre enchanteur
+Arme d'ombre enchanteresse
+Ticket d'enchantement
+Parchemin de combinaison de ticket d'enchantement
+Enveloppe de ticket d'enchantement
+Carte Encroached Dimik
+Carte Encroached Exploration Robot
+Fruit envahi
+Cristal magique envahi
+Pierre source magique envahie
+Carte Encroached Repair Robot
+Carte Encroached Tan
+Récompense d'activation de l'envahissement
+Récompense d'achèvement de l'envahissement
+Encyclopédie
+End Sektura
+Fin de l'horizon
+Attente sans fin
+Sac d'Amistr d'endurance
+Boîte de parchemins énergiques des Poissons ({0})
+Boîte de {0} parchemins énergiques des Poissons
+Énergie <chasse au dragon>
+Énergie <frappe fatale>
+Énergie <Gekifu>
+Énergie <dragon gardien>
+Énergie <magie>
+Énergie <fort>
+Énergie <Valkyrie>
+Débris d'énergie
+Fragment d'énergie
+Garde runique d'énergie
+Énergie de l'automne
+Énergie de la terre
+Énergie élémentaire
+Énergie du feu
+Énergie du printemps
+Énergie de l'été
+Énergie de l'eau
+Énergie du vent
+Énergie de l'hiver
+Manteau de l'exécuteur
+Chaussures de l'exécuteur
+Cotte d'ingénieur
+Armure gravée
+Arme d'ombre de force améliorée
+Pierre d'absorption de HP améliorée (vêtement)
+Pierre d'absorption de HP améliorée (haut)
+Pierre d'absorption de HP améliorée (vêtement)
+Pierre d'absorption de HP améliorée (haut)
+Livre en métal amélioré
+Arc en métal amélioré
+Dague en métal améliorée
+Huuma Shuriken en métal amélioré
+Katar en métal amélioré
+Lance de cavalerie en métal améliorée
+Masse en métal améliorée
+Revolver en métal amélioré
+Bâton en métal amélioré
+Hache à deux mains en métal améliorée
+Épée à deux mains en métal améliorée
+Pierre d'absorption de SP améliorée (vêtement)
+Pierre d'absorption de SP améliorée (haut)
+Pierre d'absorption de SP améliorée (vêtement)
+Pierre d'absorption de SP améliorée (haut)
+Arme d'ombre d'âme améliorée
+Chaussures variantes améliorées
+Carte Enjoy Word
+Pack d'elunium enrichi limité au compte
+Pack d'elunium enrichi limité au compte II
+Boîte cadeau d'elunium enrichi ({0})
+Etherdeocon enrichi
+Etherium enrichi
+Baguette queue de renard enrichie
+Boîte de minerais enrichis
+Pack d'oridecon enrichi limité au compte
+Pack d'oridecon enrichi limité au compte II
+Boîte cadeau d'oridecon enrichi ({0})
+Boîte de sélection de pierre d'affinage enrichie
+Carte Entangled Intermediate Rgan
+Cotte d'entomologiste
+Récompense d'activation de l'équipement magique entrelacé
+Récompense d'achèvement de l'équipement magique entrelacé
+Singularité entrelacée
+Armure d'ombre de Envenimement
+Bouclier d'ombre de Envenimement
+Carte Epesto Walther Megas
+Fragment de carte Epesto Walther Megas
+Brisingamen éphémère
+Megingjord éphémère
+Boîte d'échange de Megingjord éphémère
+Mjolnir éphémère
+Sleipnir éphémère
+Parchemin des héros épiques
+Boîte de module épique
+Coupon de fin de quête d'épisode
+Pack de clés de l'épisode {0}
+Clé Poporing de l'épisode {0}
+Clé Poring de l'épisode {0}
+Album de cartes de boss de l'épisode {0}-{1}
+Livre de cartes de boss de l'épisode {0}-{1}
+Lance de l'écuyer
+Gomme
+Erde
+Souvenir d'Eremes
+Erhu
+Ernst Von Wolf {0}e
+Lame d'érosion
+Carte Erzsebet
+Œuf porte-bonheur d'Erzulie
+Cube d'ombre d'Es
+Manteau d'esprit
+Chaussures d'esprit
+Essence du dieu forgeron
+Boîte d'essence du dieu forgeron
+Boîte d'essence du dieu forgeron ({0})
+Essence du dieu forgeron
+Carte Est
+Ambre d'Etel
+Améthyste d'Etel
+Aigue-marine d'Etel
+Bradium d'Etel
+Carnium d'Etel
+Poussière d'Etel
