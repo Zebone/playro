@@ -1,0 +1,250 @@
+Course (Super Novice) {0} Lv
+Course (Sura) Lv {0}
+Course (Sura) {0} Lv
+Course (Wanderer & Minstrel) Lv {0}
+Course (Wanderer & Minstrel) {0} Lv
+Course (Warlock) Lv {0}
+Course (Warlock) {0} Lv
+Anneau radar
+Distance Lv {0}
+Fouet Rante
+Rapière
+Goutte de récupération
+Réduit l'incantation variable
+Boîte de pomme d'archer raffinée
+Boîte d'Ashura raffiné
+Boîte de boulet de fer sanglant raffiné
+Boîte de Rugissement sanglant raffiné
+Boîte de broche raffinée
+Boîte de serre-tête lapin raffiné
+Boîte d'anneau critique raffiné
+Boîte de boucle d'oreille raffinée
+Boîte d'oreilles d'elfe raffinées
+Boîte de gant raffiné
+Boîte de collier raffiné
+Boîte d'anneau raffiné
+Boîte de fleur romantique raffinée
+Boîte de rosaire raffiné
+Boîte d'anneau de sécurité raffiné
+Boîte de journal du sage raffiné
+Boîte de bottes de renfort
+Boîte de garde de renfort
+Boîte de bouclier de renfort
+Boîte de chaussures de renfort
+Boîte de parchemins de réparation d'arme
+Boîte d'anneau
+Baguette
+Boîte de rosaire
+Carte Royal Guard Randel
+Carte Rune Knight Seyren
+Gant de STR
+Sabre
+Boîte de journal du sage
+Boîte de heaume d'os satanique
+Économie Lv {0}
+Économie Lv{0}
+Cimeterre
+Scorpion
+Carte Beelzebub scellée
+Carte Pharaoh scellée
+Boîte cadeau de septembre
+Boîte de {0} parchemins d'armure d'ombre
+Carte Shadow Chaser Gertie
+Cube d'ombre
+Mue Lv{0}
+Chapeau mouton
+Œuf de Shinobi
+Ailes de Sigrun
+Balle d'argent
+Slayer
+Potion de lenteur
+Smasher
+Biscuit de neige
+Épée solaire
+Carte Sorcerer Celia
+Parchemin d'âme
+Croix du Sud
+Toast spécial
+Potion de vitesse
+Sort de Varmundt Lv {0}
+Chapeau sphinx
+Esprit Lv {0}
+Esprit d'union
+Énergie du printemps (Lv{0})
+Boîte de poudre magique écureuil
+Bâton de soin
+Endurance de Varmundt Lv {0}
+Amas d'étoiles de concentration Lv {0}
+Amas d'étoiles de créativité Lv {0}
+Amas d'étoiles de puissance Lv {0}
+Amas d'étoiles de sort Lv {0}
+Amas d'étoiles d'endurance Lv {0}
+Amas d'étoiles de sagesse Lv {0}
+Alligator à la vapeur aux légumes
+Boîte de {0} scorpions à la vapeur
+Boîte de {0} langues à la vapeur
+Boîte de {0} langues à la vapeur
+Boîte de fleur d'acier
+Boîte de {0} ragoûts d'immortalité
+Stylet
+Boulette de riz à la fraise
+Assommoir
+Fraîcheur de l'été (Lv{0})
+Ticket du festival d'été
+Chaleur de l'été (Lv{0})
+Boîte de ravitaillement
+Carte Sura Chen
+Crêpe sucrée
+Épée-masse
+Brise-épée
+Boîte de couronne du Taureau
+Joyau temporel (AGI) Lv {0}
+Joyau temporel (DEX) Lv {0}
+Joyau temporel (INT) Lv {0}
+Joyau temporel (LUK) Lv {0}
+Joyau temporel (STR) Lv {0}
+Joyau temporel (VIT) Lv {0}
+Le Signe
+Joyau de dimension temporelle (agilité) Lv {0}
+Joyau de dimension temporelle (concentration) Lv {0}
+Joyau de dimension temporelle (dextérité) Lv {0}
+Joyau de dimension temporelle (intelligence) Lv {0}
+Joyau de dimension temporelle (chance) Lv {0}
+Joyau de dimension temporelle (esprit) Lv {0}
+Joyau de dimension temporelle (vitalité) Lv {0}
+Joyau de dimension temporelle (sagesse) Lv {0}
+Trident
+Tsurugi
+Thon
+Toucher impie
+Boîte illimitée
+Boîte de tenue d'aventurier améliorée
+Boîte de broche améliorée
+Boîte de manteau long amélioré
+Boîte de capuche améliorée
+Boîte de cotte de mailles améliorée
+Boîte de manteau amélioré
+Boîte de cache-nez amélioré
+Boîte de robe sainte améliorée
+Gant de VIT
+Incantation variable (magique) Lv {0}
+Incantation variable (physique) Lv {0}
+Baguette
+Carte Wanderer Trentini
+Chaleur du printemps (Lv{0})
+Goutte d'eau
+Parchemin d'œuf de familier carte d'arme
+Boîte de parchemins d'œuf de familier carte d'arme
+Parchemin de carte d'arme
+Boîte de parchemins de carte d'arme
+Ticket d'échange d'arme
+Oreilles de chat noir de Wickebine
+Boîte de {0} parchemins de Marche du vent
+Biscuit d'hiver
+Sagesse de Varmundt Lv {0}
+Carte Wolf
+Orbe du loup (AGI) Lv {0}
+Orbe du loup (au-dessus de tout) Lv {0}
+Orbe du loup (incantateur) Lv {0}
+Orbe du loup (DEX) Lv {0}
+Orbe du loup (défense) Lv {0}
+Orbe du loup (rapide) Lv {0}
+Orbe du loup (incantation fixe) Lv {0}
+Orbe du loup (attaque guidée) Lv {0}
+Orbe du loup (soin) Lv {0}
+Orbe du loup (santé) Lv {0}
+Orbe du loup (INT) Lv {0}
+Orbe du loup (LUK) Lv {0}
+Orbe du loup (défense magique) Lv {0}
+Orbe du loup (force magique) Lv {0}
+Orbe du loup (puissance mentale) Lv {0}
+Orbe du loup (contre-miroir) Lv {0}
+Orbe du loup (force physique) Lv {0}
+Orbe du loup (puissant) Lv {0}
+Orbe du loup (rejet de réflexion) Lv {0}
+Orbe du loup (robuste) Lv {0}
+Orbe du loup (récupération de SP) Lv {0}
+Orbe du loup (STR) Lv {0}
+Orbe du loup (tireur) Lv {0}
+Orbe du loup (VIT) Lv {0}
+Orbe du loup (guerrier) Lv {0}
+Clé à molette
+Boîte de clé à molette
+Boîte de serment de mariage écrit
+Boîte spéciale {0}
+Parchemin spécial {0}
+(null)
+Pomme d'archer
+Chapeau de Boitata
+Boîte de Nine Tail cuit ({0})
+Journal du grand sage
+Coquille d'œuf
+Gemme de flamme
+Ailes d'ange battantes
+Rancune
+Boîte de déménageur
+Lance de chasse
+Boîte de ragoûts d'immortalité ({0})
+Hache niveau {0}
+Livre niveau {0}
+Arc niveau {0}
+Dague niveau {0}
+Mitrailleuse Gatling niveau {0}
+Lance-grenades niveau {0}
+Huuma Shuriken niveau {0}
+Instrument niveau {0}
+Katar niveau {0}
+Poings niveau {0}
+Masse niveau {0}
+Lance à une main niveau {0}
+Épée à une main niveau {0}
+Revolver niveau {0}
+Fusil niveau {0}
+Fusil à pompe niveau {0}
+Bâton niveau {0}
+Hache à deux mains niveau {0}
+Lance à deux mains niveau {0}
+Bâton à deux mains niveau {0}
+Épée à deux mains niveau {0}
+Fouet niveau {0}
+Brise-mailles
+Couronne du phénix
+Arc de Rudra
+Anneau de sécurité
+Anneau crâne
+Fleur de neige
+Boîte de {0} ragoûts d'immortalité
+Parchemin d'avril de Taïwan
+Tube à essai non identifié
+Œuf biscuit délicieux
+Emblème commémoratif {0}e rang
+Pack de nourriture de base +{0}
+Cube de sélection d'affinage +{0}
+<Laiton>
+<Chaos>
+<Force maudite>
+<Aube>
+<Écaille de dragon>
+<Crépuscule>
+<Surcadençage>
+<Récupération>
+<Lotus rouge>
+<Bras rigide>
+<Bras rigide transcendant>
+<Argent>
+Boîte ?
+Pièce de classe A
+Un rapport à approuver
+Une paire de vieux anneaux
+A-Flee
+A-Hit
+A-Tolérance
+Bâtonnet biscuit d'AGI
+Pierre de conversion d'AGI (bas)
+Potion de réduction d'AGI
+Boîte de potions de réduction d'AGI
+AGI+{0} LUK-{1}
+AGI+{0} STR-{1}
+Boîte de potions d'ASPD améliorées
+Boîte de potions d'ASPD améliorées
+Pierre d'ASPD (vêtement)
