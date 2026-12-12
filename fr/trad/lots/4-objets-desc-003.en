@@ -1,0 +1,250 @@
+^0000CCInsert into:^000000 Accessory(Left)
+^0000FFFor every {0} Refine Levels:^000000
+A helm with the power of faith.
+A specially prepared box for beginners.
+All Transcendent classes except Novice
+Class:^6666CC Book^000000
+Class:^6666CC Whip^000000
+Increases Damage of ^009900Aimed Bolt^000000 by {0}%.
+Increases HP Recovery Amount of ^009900Healing^000000 skills and ^0033CCRestorative items^000000 by {0}%.
+Increases item drop rate by {0}%.
+It has the effect of amplifying the effects of Vivatus and Adulter weapons.
+Jobs:^6666CC Acolyte^000000
+Jobs:^6666CC Assassin^000000
+Jobs:^6666CC Swordman, Merchant and Thief Classes^000000
+[Grade D]: Ranged Physical Damage +{0}%.
+[Grade D]: S.MATK +{0}
+^0000CCHeal:^000000 {0}% HP
+^0000CCType:^000000 Ammo
+^ff0000If you open this item, it is not refundable anymore.^000000
+<NAVI>[Cat Salesman Nyarom]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>,
+Base ^CC6600VIT^000000 at least ^0000FF{0}^000000:
+Class:^6666CC Monster Egg^000000
+Class:^6666CC Two-Handed Sword^000000
+Ignores magical defense of every race, except ^FF0000Players^000000, by {0}%.
+Increases Damage of ^009900Catnip Meteor^000000 by {0}%.
+Increases HP and SP Recovery Rate by {0}%.
+Increases Physical Damage against enemies of every class by {0}%.
+It resonates with Ancient Hero's Boots.
+POW +{0}
+You can enchant it with Ice Flower Magic Stones for special abilities.
+[Grade B]: Melee Physical Damage +{0}%.
+<NAVI>[Rune Energy Equipment Technology Manager]<INFO>ba_in{0},{1},{2},{3}</INFO></NAVI>
+<TIPBOX>[Depth of Varmundt's Biosphere]<INFO>{0}</INFO></TIPBOX>
+A spell scroll which was made by the essence of ancient magic.
+Class:^0000FF Usable^000000
+Decreases Damage taken from Ranged Physical Damage by {0}%.
+Decreases ^009900Severe Rainstorm^000000 skill cooldown by {0} seconds.
+If enchanted ^990099Equipment^000000's Grade is ^CC3D3DD^000000 or higher:
+Ignores magical resistance of every race, except ^FF0000Players^000000, by {0}%.
+Increases Damage of ^009900Reverberation^000000 by additional {0}%.
+Increases Damage of ^009900Reverberation^000000 by {0}%.
+Increases Damage of ^009900Triangle Shot^000000 by additional {0}%.
+Increases Physical Damage against enemies of all size enemies by {0}%.
+Jobs:^6666CC Novice^000000
+Star Emperor
+Warning: If no town is selected, the item will disappear.
+[Grade A]: Physical Damage against enemies of every element +{0}%.
+[Grade B]: Physical Damage against enemies of every race +{0}%.
+[Grade C]: Magical Damage against enemies of every size +{0}%.
+^CC6600Base Level^000000 is below ^0000FF{0}^000000:
+^ff0000(This item will be removed at the last regular inspection in December {0}.)^000000
+{0}x Booster Pack({1})
+ATK +{0} (Applies up to Base Level {1})
+Class:^6666CC Taming Item^000000
+Increases Damage of ^009900Crimson Rock^000000 by {0}%.
+Increases Damage of ^009900Duple Light^000000 by additional {0}%.
+Increases Damage of ^009900Duple Light^000000 by {0}%.
+Increases Damage of ^009900Genesis Ray^000000 by {0}%.
+Increases Damage of ^009900Metallic Fury^000000 by additional {0}%.
+Increases Damage of ^009900Tiger Cannon^000000 by {0}%.
+Location:^6666CC Middle, Lower^000000
+Physical attacks have a {0}% chance to absorb {1}% of the inflicted damage as SP.
+Usable via:
+^000088Rental Items^000000
+^0000CCType:^000000 Sling Item
+by using Nyangvine or Zeny.
+A ring that has special power ineach shape.
+Base ^CC6600LUK^000000 at least ^FF0000{0}^000000:
+CON +{0}
+Decreases Damage taken from all elemental attacks by {0}%.
+Duration: {0} Days after opening.
+Element:^777777 Holy^000000
+For each ^0000FF{0}^000000 base ^CC6600SPL^000000:
+Increases Damage of ^009900Arrow Storm^000000 by additional {0}%.
+Increases Damage of ^009900Cross Impact^000000 by {0}%.
+Increases Physical Damage against monsters of every race, except ^FF0000Players^000000, by {0}%.
+Increases resistance against ^663399Curse^000000 status by {0}%.
+Location:^6666CC Upper, Middle, Lower^000000
+Location:^6666CC Upper, Middle^000000
+MaxSP -{0}%
+Transcendent {0}nd classes
+^0000CCInsert into:^000000 Accessory(Right)
+^0000CCType:^000000 Essential
+^0000CCType:^000000 Pet Food
+^FF6633[Item Effect]^000000
+^ff0000Can be enchanted in Malangdo.^000000
+^ff0000Can only be stored.^000000
+^ff0000The Refine Level of the materials does not affect the result.^000000
+{0}x Booster Coin
+(If the refining fails, the Refine Level decreases by {0}.)
+Can be hatched by
+Class:^6666CC Claw^000000
+Class:^6666CC One-Handed Spear^000000
+Enables the use of Level {0} ^0000FFHiding^000000.
+For each ^0000FF{0}^000000 base ^CC6600STA^000000:
+For each ^0000FF{0}^000000 base ^CC6600WIS^000000:
+Ignores magical defense of enemies of all race, except ^FF0000Players^000000, by {0}%.
+Increases Damage of ^009900Rampage Blaster^000000 by {0}%.
+Increases Damage of ^009900Swirling Petal^000000 by {0}%.
+Increases HP Recovery Amount of ^009900Healing^000000 skills by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^FF0000Angel^000000 and ^FF0000Dragon^000000 race by {0}%.
+MaxHP +{0}, MaxSP +{1}.
+Minstrel and Wanderer
+Position:^6666CC Upper, Middle, Lower^000000
+RES +{0}, MRES +{1}.
+When equipped with ^990099King Schmidt's Suit^000000 and ^990099King Schmidt's Manteau^000000:
+[Grade A]: P.ATK +{0}
+^0000CCElement:^CC5500 Earth
+^0000CCRental Duration:^000000 {0}^000000 days
+using a ^33CC33Pet Incubator^000000.
+{0}rd Classes
+A weapon that only a champion of battlefield can wield.
+All classes except Novice^000000
+Can be hatched by using a ^33CC33Pet Incubator^000000.
+Decreases Damage taken from ^FF0000Boss^000000 class by {0}%.
+If refined to {0} or higher,
+Increases Damage of ^009900Arrow Vulcan^000000 by {0}%.
+Increases Damage of ^009900Cross Slash^000000 by {0}%.
+Increases Damage of ^009900Curse Explosion^000000 by additional {0}%.
+Increases Damage of ^009900Flaming Petals^000000, ^009900Freezing Spear^000000 and ^009900Wind Blade^000000 by additional {0}%.
+Increases Damage of ^009900Metallic Sound^000000 by {0}%.
+Increases Damage of ^009900Sharp Shooting^000000 by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000 element by {0}%.
+Increases Magical Damage with ^777777Ghost^000000 element by {0}%.
+Increases Physical Damage against monsters in ^0033CCDevoured Geffenia^000000 by {0}%.
+It is said to be able to add abilities by attaching various modules.
+Jobs:^6666CC Dancer^000000
+MATK +{0}, MATK +{1}%.
+[Grade A]: S.MATK +{0} per ^0000FF{1} Refine Levels^000000.
+[Grade D]: MaxHP +{0}%
+^000088When player's character KO'd, the buff effect will wear off.^000000
+^0000CCType:^000000 Container
+^0000FFFor each Refine Level above +{0}^000000:
+^0000FFFor each Refine Level^000000 above ^0000FF+{0}^000000:
+(The item is deleted at the end of the event.)
+Atk +{0}%
+Base ^CC6600DEX^000000 at least ^FF0000{0}^000000:
+Class:^6666CC Musical Instrument^000000
+Class:^6666CC Projectile^000000
+DEF +{0}.
+Decreases Damage taken from ^FF0000Insect^000000 race by {0}%.
+Decreases SP Consumption by additional {0}%.
+For each ^0000FF{0}^000000 base ^CC6600CRT^000000:
+Increases Damage of ^009900Adoramus^000000 by additional {0}%.
+Increases Damage of ^009900Aimed Bolt^000000 by additional {0}%.
+Increases Damage of ^009900Hundred Spear^000000 by {0}%.
+Increases Damage of ^009900Rose Blossom^000000 by additional {0}%.
+Increases Magical Damage against enemies of every size by additional {0}%.
+Increases Melee and Ranged Physical Damage by additional {0}%.
+Jobs:^6666CC Ninja^000000
+Magic Power can be drawn out by reading the words written in this book.
+Party Hard Pack {0}%
+[Grade C]: P.ATK +{0}, S.MATK +{1}
+^0000CCType:^000000 Arrow
+^33CC33Cordial/Loyal Bonus^000000 When summoned,
+{0}x Physical Magic Tuning Formula
+*Effects in WoE & PVP area
+- Butterfly Wings (Unlimited)
+<NAVI>[Root Gold Exchanger]<INFO>ygg_fruit,{0},{1},{2}</INFO></NAVI>
+A certified kingdom equipment for adventurer.
+A costume belong to Novice player.
+Blacksmith Blessing x{0} {1}%
+Bloody Branch x{0} {1}%
+C.RATE +{0}
+Clicking the name below will start the navigation.
+Decreases Damage taken from ^FF0000Plant^000000 race by {0}%.
+Decreases Damage taken from reflected damage by additional {0}%.
+Hair for costumes where you can feel a different hairstyle when you put it on your hair.
+Increases Damage of ^009900Cannon Spear^000000 by {0}%.
+Increases Damage of ^009900Spiral Shooting^000000 by additional {0}%.
+Increases Movement Speed.
+Increases Physical Damage against monsters of ^FF0000Boss^000000 class by {0}%.
+It seems to have to be handled in a different way from the existing Glacier weapons.
+MaxHP/MaxSP +{0}%
+New abilities that had not been discovered before began to emerge.
+Novice, Swordsman, Merchant and Thief classes
+Soul Reaper
+The flatter dream life, the legendary master of the three! What it says on the box.
+[Grade B]: ATK +{0}%.
+[Grade B]: P.ATK +{0}, S.MATK +{1}.
+^0000CCType:^000000 Forging material
+^0000FFRefine Level^000000 of equipped ^990099Garment^000000 is ^0000FF+{0} or higher^000000:
+^ff0000Cannot be traded to other accounts.^000000
+{0}x [NotForSale] Power Booster
+Contains the following items.
+Decreases Damage taken from ^777777Shadow^000000 elemental attacks by {0}%.
+Decreases Damage taken from ^FF0000Undead^000000 race by {0}%.
+Drains {0} HP every {1} seconds.
+Hit +{0}
+Increases Damage against monsters of all elements by {0}%.
+Increases Damage of ^009900Cart Cannon^000000 by additional {0}%.
+Increases Damage of ^009900Cart Tornado^000000 by additional {0}%.
+Increases Damage of ^009900Only One Bullet^000000 by {0}%.
+Increases Physical Damage against enemies of ^FF0000Brute^000000 race by {0}%.
+It resonates with Great Hero's Boots.
+Ninja classes
+Position: Upper Weight: {0}
+Reduces cast time by {0}%.
+The list of all jobs.
+[Grade A]: ATK +{0}%, P.ATK +{1} per ^0000FF{2} Refine Levels^000000.
+[Grade D]: ^0000FFRefine Level +{0}^000000: Physical Damage against enemies of every element +{1}%.
+a {0} minute duration.
+{0}x [NotForSale] Almighty
+- Battle Manual ({0} hours)
+- Bubble Gum ({0} minutes, twice a day)
+- Initialize Skill Tree
+- Initialize Status
+- JOB Battle Manual ({0} hours)
+- JOB Battle Manual ({0} minutes, twice a day)
+- You can sell your own items
+<NAVI>[Hot Beer More]<INFO>ygg_fruit,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Hugin's Magician]<INFO>glast_{0},{1},{2},{3}</INFO></NAVI>
+A reward box containing {0}x Imperfect Rune and {1}x Pure Diamond.
+Base ^CC6600VIT^000000 at least ^FF0000{0}^000000:
+Box Weight:^009900 {0}^000000
+Class:^6666CC Taming item^000000
+Costume Enchant Stone Box {0}
+Decreases Damage taken from ^777777Holy^000000 elemental attacks by {0}%.
+Decreases Damage taken from ^FF0000Dragon^000000 race by {0}%.
+Each time it is used, {0} Blacksmith's Blessings are consumed as materials.
+Element:^FF0000 Fire^000000
+If enchanted ^990099Equipment^000000's Grade is ^CC3D3DC^000000 or higher:
+Ignores magical defense of enemies of all race, except ^FF0000Players^000000, by additional {0}%.
+Increases Damage of ^009900Arm Cannon^000000 by {0}%.
+Increases Damage of ^009900Counter Slash^000000 by {0}%.
+Increases Damage of ^009900Dragon Breath^000000 and ^009900Dragon Breath - Water^000000 by {0}%.
+Increases Damage of ^009900Gale Storm^000000 by {0}%.
+Increases Damage of ^009900Knuckle Arrow^000000 by {0}%.
+Increases Damage of ^009900Metallic Fury^000000 by {0}%.
+Increases Damage of ^009900Overbrand^000000 by {0}%.
+Increases Damage of ^009900The Vigilante at Night^000000 by additional {0}%.
+Increases Physical Attack Strength towards ^6666CCDemihuman^000000 monsters by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fire^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^FF0000Undead^000000 race by {0}%.
+Jobs:^6666CC Mage and Soul Linker^000000
+List of donors who have donated part of their property to help those in need.
+Prevents ^663399Blind^000000 status.
+Providing more efficient services for growth:
+We offer the following services at special prices. (Consumes Nyangvine):
+When compounded with ^990099Labyrinth Dracula Card^000000:
+When equipped with ^990099Imperial Attack Manteau, Imperial Attack Boots^000000 and ^990099Imperial Attack Ring^000000:
+When the ringtone rings, it appears in front of the customer anytime, anywhere.
+^0000CCEffect:^000000
+^0000CCHeal:^000000
+^0000FFRefine Level^000000 of ^990099Nidhogur and Loki Hat^000000 is ^0000FF+{0} or higher^000000:
+^32CD32[Required Materials]^000000
+^FF6633[Base Effect]^000000
+{0}x [NotForSale] Life Potion Box({1})
+Perfect HIT +{0}

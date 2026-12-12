@@ -1,0 +1,250 @@
+Adds certain chance of dropping 'Ice Cream', 'Carrot Juice', 'Banana Juice' or 'Apple Juice' when defeating a monster.
+Adds certain chance of dropping 'Old Candy' when defeating a monster.
+Adds certain chance of dropping 'Rune stone ingredients' when defeating a monster.
+Adds certain chance of dropping 'Silver Bullet Ammo Case', 'Gong Bug Pocket' or 'Blood Ammo Case' when defeating a monster.
+Adds certain chance of dropping 'Steel', 'Iron' or 'Brigan' when defeating a monster.
+Adds certain chance of dropping 'Surface Paint Box' or 'Face Paint Box' when defeating a monster.
+Adds certain chance of dropping 'Witherless Rose', '{0} carat Diamond' or 'Immortal Heart' when defeating a monster.
+Adds certain chance of dropping Elemental Converter ingredints when defeating a monster.
+Adds certain chance of dropping Yellow, Blue or Red Gemstone when defeating a monster.
+Adds chance of inflicting ^663399Curse^000000 status on target when dealing physical attack.
+Adds chance to auto cast Level {0} Sonic Blow when dealing melee physical attacks.
+Adds chance to cause abnormal state in {0}x{1} cells, every Refine Increases the chance.
+Adds enchantment on garment slot costume.
+Adds enchantment on lower slow costume.
+Adds enhancement on {0}th sloth of Costume Lower Headgear.
+Adds enhancement on {0}th sloth of upper costume.
+Adds immunity against Frozen status
+Adds immunity against ^663399Sleep^000000 status.
+Adds immunity against ^FF0000Silence^000000 status.
+Adds immunity to the Knockback effect.
+Adds resistance to physical attacks in all elements by {0}%.
+Adds the chance of auto casting ^008800Level {0} Bowling Bash^000000 skill on enemy while fighting.
+Adds the chance of auto casting level {0} Impositio Manus on its wearer when physically attacking.
+Adds the chance of gaining a certain amount of Zeny each time a monster is killed.
+Adds {0} AGI for every {1} points of base LUK.
+Adds {0} DEX for every
+Adds {0} INT for every
+Adds {0} LUK for every {1} points of base AGI.
+Adds {0} STR for every {1} points of base INT.
+Adds {0} VIT for every {1} points of base DEX.
+Adds {0}% additional
+Adds {0}% additional chance of dropping Meat each time a Brute monster is killed.
+Adds {0}% atk speed and reduces casting speed by {1}%
+Adds {0}% chance a defeated ^6666CCBrute^000000 monster will drop ^6666CCMeat^000000.
+Adds {0}% chance of absorb {1}% damage inflicted into HP.
+Adds {0}% chance of adding splash damage on basic attacks for {1} seconds when dealing physical damage.
+Adds {0}% chance of autocast Level {1} Fire Bolt on each physical attack.
+Adds {0}% chance of autocasting Level {1} Hammerfall when worn by Whitesmith or Proffesor.
+Adds {0}% chance of autocasting Level {1} Magnum Break when using Hammer Fall skill.
+Adds {0}% chance of autocasting Level {1} Sonic Blow (Or activate based on learned skill level) when dealing physical attack.
+Adds {0}% chance of autocasting Level {1} ^008800Full Strip^000000 on target when dealing physical attack.
+Adds {0}% chance of decreasing target's SP amount by {1}% when dealing physical damage.
+Adds {0}% chance of dropping cooked dishes when killing ^6666CCBrute^000000, ^6666CCPlant^000000 or ^6666CCFish^000000 monsters.
+Adds {0}% chance of enabling protection from skill cast interruption for {1} seconds when dealing magical attack (Upon activation, you will shout \"This is the Truth!!\").
+Adds {0}% chance of gaining Endure effect for {1} seconds when dealing melee physical attacks.
+Adds {0}% chance of gaining {1}% of the damage against target as SP when dealing physical damage.
+Adds {0}% chance of gaining {1}% of the damage inflicted on target as HP with each attack.
+Adds {0}% chance of gaining {1}% of the damage inflicted on target as SP with each attack.
+Adds {0}% chance of getting possessed by Archer Skeleton for {1} seconds when dealing physical damage.
+Adds {0}% chance of getting possessed by Bongun for {1} seconds when dealing melee physical attacks.
+Adds {0}% chance of getting possessed by Moonlight Flower for {1} seconds when dealing melee physical attacks.
+Adds {0}% chance of getting possessed by Munak for {1} seconds when dealing melee physical attacks.
+Adds {0}% chance of getting possessed by Nine Tails for {1} seconds when dealing melee physical attacks.
+Adds {0}% chance of getting possessed by Sohee for {1} seconds when dealing magical damage.
+Adds {0}% chance of increasing ASPD by {1} for {2} sec when dealing physical damage
+Adds {0}% chance of inflicting Coma status on Brute monsters when dealing physical attack.
+Adds {0}% chance of inflicting Coma status on Demon monsters when dealing physical attack.
+Adds {0}% chance of inflicting Coma status on ^6666CCDemihuman^000000 monsters when dealing physical attack.
+Adds {0}% chance of inflicting Level {1} ^663399Critical Wound^000000 status to enemy when dealing physical attack.
+Adds {0}% chance of inflicting Stun status on target when dealing physical attack.
+Adds {0}% chance of inflicting ^663399Bleeding^000000 status on target when dealing physical attack.
+Adds {0}% chance of inflicting ^663399Bleeding^000000 status on wielder when dealing physical attack.
+Adds {0}% chance of inflicting ^663399Frozen^000000 status on attacker when receiving physical damage.
+Adds {0}% chance of inflicting ^663399Stun^000000 status to target when dealing physical attack.
+Adds {0}% chance of inflicting ^FF0000Curse^000000 status on target when dealing physical attack.
+Adds {0}% chance of inflicting ^FF0000Frozen^000000 status target when dealing physical attack.
+Adds {0}% chance of inflicting ^FF0000Silence^000000 status on target when dealing physical attack.
+Adds {0}% chance of inflicting ^FF0000Sleep^000000 status on target when dealing physical attack.
+Adds {0}% chance of inflicting abnormal status on {1}x{2} cells when dealing physical attack.
+Adds {0}% chance of reducing Damage taken from Player by {1}% for {2} seconds when receiving physical damage.
+Adds {0}% chance of reflecting magic damage for {1} seconds when wielder receive magical attack.
+Adds {0}% chance of reflecting magic damage.
+Adds {0}% chance of reflecting magical attack
+Adds {0}% chance of reflecting magical attacks for {1} seconds when wielder receive magical attack.
+Adds {0}% chance of reflecting magical attacks for {1} seconds when wielder receive magical attacks.
+Adds {0}% chance of reflecting magical attacks.
+Adds {0}% chance to absorb {1}% damage given to target as HP.
+Adds {0}% chance to absorb {1}% damage given to target as SP.
+Adds {0}% chance to absorb {1}% of physical damage inflicted into HP.
+Adds {0}% chance to absorb {1}% of the physical damage against target by the wearer as HP.
+Adds {0}% chance to auto-cast ^009900Abyss Flame^000000 lv.{1} when dealing Melee Physical Damage.
+Adds {0}% chance to auto-cast ^009900Rock Down^000000 lv.{1} when dealing Melee Physical Damage.
+Adds {0}% chance when using ^009900Double Strafe^000000, increases ATK and HIT by {1} for {2} seconds.
+Adds {0}% chance when using ^009900Throw Stone^000000, increases ATK and FLEE by {1} for {2} seconds.
+Adds {0}% damage to the ^6666CCDragon^000000 monster.
+Adds {0}% of increase ^009900Healing^000000 skills by {1}% for {2} seconds when using ^009900Heal^000000, ^009900Potion Pitcher^000000 or ^0000FFSanctuary^000000 skills.
+Adds {0}% resistance to Magical Attacks for {1} minutes.
+Adds {0}% resistance to Physical Attacks for {1} minutes.
+Adds {0}% resistance to ^FF0000Stun^000000.
+Adds {0}% resistance to the Silence status.
+Adds {0}% resistance to the ^880000Silence^000000 status.
+Adds {0}% resistance to the ^FF0000Stun^000000 and ^FF0000Silence^000000 if base AGI is {1} or higher.
+Adds {0}% resistance to the status effects of:
+Adds {0}% tolerance to
+Adds {0}% tolerance to Stun and Freeze statuses.
+Adds {0}% tolerance to ^663399Stone Curse^000000 status.
+Adds {0}% tolerance to ^663399Stone^000000, ^FF0000Freeze^000000, and ^FF0000Stun^000000.
+Adds {0}% tolerance to ^6666CCDemihuman^000000 monsters.
+Adds {0}% tolerance to the Poison, ^663399Curse^000000, ^663399Silence^000000,
+Adjustable parts that can installed on clockwork devices.
+Adora Shadow Earring
+Adora Shadow Pendant
+Adora Shadow Weapon
+Adorable candy-shaped hair.
+Adorare Staff, Volar,
+Adrenaline Rush has
+Adulter Fides Aiming Bow
+Adulter Fides Axe
+Adulter Fides Ballista
+Adulter Fides Bible
+Adulter Fides Chain Rope
+Adulter Fides Chakram
+Adulter Fides Claw
+Adulter Fides Cross Huuma Shuriken
+Adulter Fides Crossbow
+Adulter Fides Dagger
+Adulter Fides Dark Wand
+Adulter Fides Foxtail Model
+Adulter Fides Foxtail Wand
+Adulter Fides Gatling Gun
+Adulter Fides Guardian Spear
+Adulter Fides Guardian Sword
+Adulter Fides Harp
+Adulter Fides Huuma Shuriken
+Adulter Fides Katar
+Adulter Fides Knuckle
+Adulter Fides Lance
+Adulter Fides Launcher
+Adulter Fides Mace
+Adulter Fides Magic Book
+Adulter Fides Moon Book
+Adulter Fides Poison Book
+Adulter Fides Rapier
+Adulter Fides Revolver
+Adulter Fides Ribbon
+Adulter Fides Rifle
+Adulter Fides Rod
+Adulter Fides Scepter
+Adulter Fides Shotgun
+Adulter Fides Soul Stick
+Adulter Fides Stardust Book
+Adulter Fides Two-Handed Staff
+Adulter Fides Two-Handed Sword
+Adulter Fides Violin
+Adulter Fides Wand
+Adurate
+Advance Battle Manual x{0},
+Advance Battle Manual, OCA, OMC, OCA (Helmet), OCA (Weapon), one is packed.
+Advanced Battle Manual and two new MVP boss cards are packaged in one random.
+Advanced Dark Snake Lord Hat. You can read vaguely words written by the emperor.
+Advanced Glistening Coat
+Advanced Plant Bottle
+Advanced Refinement Certificate Envelope
+Advanced plant disease cultured by improving existing plant disease.
+Advanced sandals summer in a well-ventilated area. Good report is made easily attend.
+Adventure in april with with this lucky box!
+Adventurer Pack can not be
+Adventurer Travel Box
+Adventurer's Backpack,
+Adventurer's Spirit [{0}]
+Aegir's shoes, it looks suppporting your capacity.
+Aegirnian Armor[{0}]
+Aegirnian Helm[{0}]
+Aegirnian Manteau[{0}]
+Aegirnian Necklace[{0}]
+Aegirnian Ring[{0}]
+Aegirnian Shoes[{0}]
+Afro for funky and soulful outfits where fashionable power has blossomed.
+After Attack Delay Lv{0}~{1}, Spell, ATK, MATK, MaxHP or MaxSP will be enchanted randomly on the {2}rd slot. Additionally, DelayAfterAttack or Spell can be upgraded to Lv{3}. One Young Leaf of World Tree Enchantment Ticket will be consumed.
+After cast delay reduced by {0}%.
+After losing his heart and being corrupted,
+After restoration, they regained their original beauty and power.
+After restored to its original state, it gains its true ability.
+After the magic amplification effect was added to a lot of cases other than the intended use.
+After use, it can transform into a Boiled Rice monster for {0} minute.
+After use, it changes ^990099Fallen Angel Wings^000000 to ^990099[Kachua] Fallen Angel Wings^000000 and the card and Refine Level are reset.
+After used, recover HP & SP by {0}%, enable ^0000FFEndure^000000 Lv{1}.
+After using this item you must logout to the Character Select menu and Right-Click on the character and choose 'Move Slot'
+After using this item you must logout to the Character Select menu and Right-Click on the character and choose '^FF0000Move Slot^000000'
+Agi +{0}, Auto casts Lv{1} Increase Agi when user receives physical damage.
+Agi +{0}, FLEE +{1}
+Agi +{0}, Flee +{1}
+Agi +{0}, Int +{1}
+Agi +{0}, Perfect Dodge +{1}.
+Agi +{0}, Reduces after attack delay by {1}%, every {2} sec SP - {3}.
+Agi +{0}, Vit +{1}
+Agi +{0}, Vit +{1}, Mdef +{2}.
+Agi +{0}, when equipped on Thief class,
+Agi +{0}. Adds a chance to cast Lv {1} Increase Agi when user receives physical damage.
+Agi +{0}. MaxHP +{1}%,
+Agility Stone(Mid)
+Agility Stone(Upper)
+Agimat Tattoo with a dragon swallowing the moon pattern. It is told that the one who owns this tattoo will possess extreme power.
+Agimat Tattoo with a huge Alligator pattern. It is told that the one who owns this tattoo will possess extreme power.
+Agimat Tattoo with a plump lady pattern. It is told that the one who owns this tattoo will possess extreme power.
+Agriculture Clothes [{0}]
+Agudo Filo, Maxi Spanner,
+Aimed Shadow Earring
+Aimed Shadow Pendant
+Aimed Shadow Weapon
+Aiming Bow, Falken Shooter,
+Airships and Guardians. It glows with a strange
+Al Crispinette decorated with flowers and ribbons.
+Alarm Mask, Opera Phantom Mask, Geek Glasses, Machoman's Glasses,
+Alberta
+Alchemist
+Alchemist Da Lucia's endless research of health improvement has finally completed!
+Alchemist Darcia's endless study of improvement in strength has finally been accomplished!
+Alchemist Monthly 'Best of' series. [HP of you & me Vol.{0}]
+Alchemist Monthly 'Best of' series. [SP of Dream Vol.{0}]
+Alchemist Shadow Armor
+Alchemist Shadow Shoes
+Alexander and Cassandra's favorite egg.
+Aliot doll look despondent. When worn, also depressed mood and figure of the wearer.
+Alitea
+All Base Stats +{0}
+All Basic Stats +{0} at Job Level {1}.
+All Basic Stats +{0} for {1} minute duration.
+All Basic Stats +{0} for {1} minute.
+All Basic Stats +{0} for {1} seconds.
+All Basic Stats +{0}, ASPD +{1}.
+All Basic Stats +{0}, ATK +{1}%, MATK +{2}%.
+All Basic Stats +{0}, ATK +{1}, MATK +{2}
+All Basic Stats +{0}, ATK and MATK +{1} for {2} minutes.
+All Basic Stats +{0}, All Triat Stats +{1}.
+All Basic Stats +{0}, Critical +{1}, MDEF +{2}
+All Basic Stats +{0}, Decreases Damage taken from Demihuman monsters by {1}%.
+All Basic Stats +{0}, HIT +{1}, MDEF +{2}
+All Basic Stats +{0}, Increases Attack Delay by {1}%
+All Basic Stats +{0}, MDEF +{1}
+All Basic Stats +{0}, MDEF +{1}.
+All Basic Stats +{0}, MaxHP +{1}%.
+All Basic Stats +{0}, Trait Stats +{1} and increases Damage against enemies of every element by {2}% for {3} minutes.
+All Basic Stats bonuses can't be less than {0}.
+All Basic Status +{0}
+All In One Ring Rent box
+All Jobs except Acolyte classes, Taekwon, Star Gladitor, Gunslinger classes and Summoner (Doram)
+All Refine Levels of the Shield and Circlet adds to MDEF ^770000Instead^000000 of DEF.
+All Stats +{0}, ATK +{1}.
+All Traits +{0} for {1} minutes.
+All Transcendent classes
+All Transcendent classes except High Novice
+All attacks have a {0}% chance of increasing STR by {1} and POW by {2} for {3} seconds.
+All cards will be returned but the item that they are slotted in will be destroyed forever.
+All classes except Summoner
+All classes except except Novice
+All items below are included:
+All jobs^000000
+All of the gifts below are included.
+All of the items below are included.

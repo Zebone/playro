@@ -1,0 +1,250 @@
+MATK +{0}%, ATK +{1}%
+MATK +{0}%, ATK +{1}%.
+MATK +{0}%, Increases Magical Damage with every element by {1}%.
+MATK +{0}%, MaxSP +{1}%.
+MATK +{0}%, MaxSP -{1}%.
+MATK +{0}%, Reduces After Attack Delay by {1}%
+MATK +{0}%, SPL +{1}, S.MATK +{2}.
+MATK +{0}, -{1}% Fixed Casting.
+MATK +{0}, ATK +{1}.
+MATK +{0}, CON +{1}, SPL +{2}.
+MATK +{0}, Increases Healing skills by {1}%.
+MATK +{0}, Increases Magical Damage with every element by {1}%.
+MATK +{0}, MATK +{1}%, ASPD +{2}.
+MATK +{0}, MATK +{1}%, INT +{2}.
+MATK +{0}, MATK +{1}%, S.MATK +{2}.
+MATK +{0}, MDEF +{1}.
+MATK +{0}, MaxHP +{1}%.
+MATK +{0}, MaxSP +{1}%
+MATK +{0}, MaxSP +{1}%, MDEF +{2}.
+MATK +{0}, SPL +{1}, ASPD +{2}.
+MATK +{0}, decreases Fixed Casting Time by {1}% and protects from skill cast interruption. Drains {2} SP every {3} seconds.
+MATK Increases according to Base Lv, (BaseLv {0}/{1}, Maxmimum Lv{2}), EXP from monster +{3}%.
+MATK increased by (RefineLv*RefineLv)/{0}
+MATK increases depending on the Refine Level.
+MAXSP +{0}, At base Level {1} Increases MAXSP by {2}%.
+MDEF +{0} multiplied by every {1} skill levels of ^0033CCMinstrel^000000's exclusive skills:
+MDEF +{0} multiplied by every {1} skill levels of ^0033CCWanderer^000000's exclusive skills:
+MDEF +{0}, AGI +{1}
+MDEF +{0}, C.RATE +{1}.
+MDEF +{0}, FLEE +{1}
+MDEF +{0}, INT +{1}, SPL +{2}.
+MDEF +{0}, MATK +{1}%
+MDEF +{0}, MaxHP +{1}%
+MDEF +{0}, MaxHP +{1}%, MaxSP +{2}%,
+MDEF +{0}, MaxSP +{1}
+MDEF +{0}, MaxSP +{1}%.
+MDEF +{0}. MaxHP +{1}. Cannot be Frozen.
+MDEF +{0}. Slot [{1}].
+MDEF -{0}%
+MDEF increases based on the Refine Level.
+MDef -{0}
+MH-P{0}-OS, Virtual Bow-OS,
+MH-P{0}-OSAD
+MHP +{0}%, MSP +{1}%.
+MHP +{0}, Mdef +{1},
+MHP +{0}, Mdef +{1}.
+MHaxP +{0}
+MRES +{0}, MDEF +{1}.
+MRES +{0}, S.MATK +{1}.
+MRES +{0}.
+MSP +{0}.
+MVP monsters cannot
+MaHP +{0}%.
+Mace for Genetics who are more or less used to handling blunt weapons.
+Mace imbued with Vicious Mind.
+Mace imbued with vicious mind.
+Mace specially made for beginner mechanic.
+Mace that emitting red aura.
+Mace that world tour travelers want to have.
+Mace with a pendulum shining with blue light.
+Machine Capsule: ^000088{0}x Mini Furnace +{1}x Oridecon Hammer +{2}x Magic Gear Fuel^000000
+Machine component found in the last room. Take it to Fruit to find out what it is.
+Machinery parts with unknown usage.
+Mad Bunny
+Mad Bunny Scroll II for limited time.
+Mad Bunny Special[{0}]
+Mad Bunny-LT
+Made based of fantastic weather fenomena.
+Made by a designer called Bichka.
+Made for costumes by modeling the wings that were said to have fallen off when the angel who once ruled part of heaven was exiled to the demon world.
+Made for the best surfer.
+Made for those who want to feel like a legendary dragon.
+Made from a scale of Ryorin.
+Made from high-quality materials, it is lighter than it looks.
+Made from the finest gelatin, it keeps your skin moisturized.
+Made in dark brown reminiscent of chocolate.
+Made of Blue Herb, can be used to dye the fabric or hair Blue.
+Made of Blue Herb,can be used to dye the fabric or hair Blue.
+Made of Green Herb, can be used to dye the fabric or hair Green.
+Made of Green Herb,can be used to dye the fabric or hair Green.
+Made of Red Herb, can be used to dye the fabric or hair Red.
+Made of Red Herb,can be used to dye the fabric or hair Red.
+Made of Red and Blue Herb, can be used to dye the fabric or hair Purple.
+Made of Red and Blue Herb,can be used to dye the fabric or hair Purple.
+Made of Red and Yellow Herb, can be used to dye the fabric or hair Orange.
+Made of Red and Yellow Herb,can be used to dye the fabric or hair Orange.
+Made of White Herb, can be used to dye the fabric or hair White.
+Made of White Herb,can be used to dye the fabric or hair White.
+Made of Yellow Herb, can be used to dye the fabric or hair Yellow.
+Made of Yellow Herb,can be used to dye the fabric or hair Yellow.
+Made of a special material thinner than a strand of hair.
+Made of many kinds of Herbs, can be used to dye the fabric or hair Black.
+Made of many kinds of Herbs,can be used to dye the fabric or hair Black.
+Made out of a Wolf King's fur and feels like you're surrounded by a dignified force when worn but basically worn for its looks.
+Made similar to a Giant's shield that was an Ancient Temple guardian.
+Made to commemorate the World Cup.
+Made with amateur workmanship. No other word to describe.
+Made with delicious autumn chestnuts, this Mont Blanc cake is delicious and will make you feel happy.
+Mado Sword Remodeling Cube
+Maero Mask {0}%
+Magdonium Booster
+Mage's Manteau
+Mage, Archer, Acolyte classes: increase INT by Job Level/{0}.
+Magic Absolver
+Magic Attack strength to ^6666CCDemihuman^000000 monsters +{0}%.
+Magic Barrier Cloth [{0}] {1}%
+Magic Barrier Cloth [{0}] {1}%,
+Magic Barrier Manteau
+Magic Barrier Muffler
+Magic Card Album x{0}
+Magic Cat Hand can be obtained from
+Magic Corrupted
+Magic Corrupted Exorcist Shadow Armor,
+Magic Corrupted Exorcist Shadow Weapon
+Magic Corrupted Exorcist Shadow Weapon.
+Magic Corrupted Shadow Weapon,
+Magic Dragon Killer
+Magic Dragon Killer Shadow Weapon,
+Magic Executioner
+Magic Executioner Holy Water Shadow Armor,
+Magic Executioner Holy Water Shadow Weapon
+Magic Executioner Holy Water Shadow Weapon,
+Magic Executioner Shadow Weapon,
+Magic Exorcist
+Magic Exorcist Shadow Weapon,
+Magic Fishing
+Magic Fishing Insect Net Shadow Armor,
+Magic Fishing Insect Net Shadow Weapon
+Magic Fishing Insect Net Shadow Weapon,
+Magic Fishing Shadow Weapon,
+Magic Holy Water
+Magic Holy Water Shadow Weapon,
+Magic Hunting
+Magic Hunting Shadow Weapon,
+Magic Insect Net
+Magic Insect Net Shadow Weapon,
+Magic Intensifier Ring
+Magic Mushroom
+Magic Piercing Shadow Weapon Thump Box.
+Magic Power Stone(Dual)
+Magic Power Stone(Dual), Melee Stone(Dual), Variable Casting Stone(Dual), ASPD Stone(Dual), etc. have been added.
+Magic Protector Robe
+Magic Recipe which will teach you how to make a cool chocolate drink.
+Magic Recipe which will teach you how to make a fierce Cacao {0}.
+Magic Scissor Hunting Shadow Armor,
+Magic Scissor Hunting Shadow Weapon
+Magic Scissor Hunting Shadow Weapon,
+Magic Scissor Shadow Weapon
+Magic Scissor Shadow Weapon,
+Magic Scroll item.^000000
+Magic Spirit Executioner Shadow Weapon
+Magic Spirit Executioner Shadow Weapon,
+Magic Stone(Upper)
+Magic Vesper Gear
+Magic Vibration
+Magic Vibration Dragon Killer Shadow Armor,
+Magic Vibration Dragon Killer Shadow Weapon
+Magic Vibration Dragon Killer Shadow Weapon,
+Magic Vibration Shadow Weapon,
+Magic ability will be increased.
+Magic attack increases with each refine level.
+Magic attack rate +{0}%
+Magic cards for actual games produced by the Magician's Guild.
+Magic defense and recovery ability will be increased.
+Magic ribbon used to wrap gifts in Lutie. Don't use it on light weight gift or you will be in trouble.
+Magic scroll that contains Cold Armor. Those who use it will wear water armor.
+Magic scroll that contains Earth Armor. Those who use it will wear Earth armor.
+Magic scroll that contains Fire Armor. Those who use it will wear fire armor.
+Magic scroll that contains Wind Armor. Those who use it will wear wind armor.
+Magical Attack increases depending on the Refine Level.
+Magical Attack increases depending on the degree of refining.
+Magical Attacks have a {0}% chance to auto-cast Level ^009900Vituperatum^000000.
+Magical Attacks have a {0}% chance to auto-cast Level {1} ^009900Telekinesis Intense^000000.
+Magical Attacks have a {0}% chance to transform into ^FF0000Celine Kimi^000000 for {1} seconds.
+Magical Booster Box
+Magical Booster Remote Control can be obtained from
+Magical Cloth {0}%
+Magical Ring
+Magical Ring [{0}]
+Magical Shadow Armor
+Magical Shadow Earring
+Magical Shadow Earring, Magical Shadow Weapon, Magical Shadow Pendant
+Magical Shadow Pendant
+Magical Shadow Shield
+Magical Shadow Shoes
+Magical Shadow Weapon
+Magical Stone(Mid)
+Magical attack has chance to restore HP and SP.
+Magical attacks have a cenrtain chance ({0}%) to recover {1}HP per second for {2} seconds.
+Magical attacks have a cenrtain chance ({0}%) to recover {1}SP per second for {2} seconds.
+Magical attacks have a certain chance ({0}%) to increase INT +{1}, SPL +{2}, WIS +{3} for {4} seconds.
+Magical attacks have a certain chance ({0}%) to recover {1} SP {2} times every {3} seconds for {4} seconds.
+Magical attacks have a certain chance to auto-cast Level {0} ^009900Kaahi^000000 on yourself for {1} seconds.
+Magical attacks have a certain chance to auto-cast Level {0} ^009900Poison Buster^000000 for {1} seconds.
+Magical attacks have a certain chance to cause ^663399Stun^000000 status on your target.
+Magical attacks have a certain chance to ignore magical defense of all race, except ^FF0000Players^000000, by {0}% for {1} seconds.
+Magical attacks have a certain chance to increase Magical Damage against monsters of every race by {0}% for {1} seconds.
+Magical attacks have a certain chance to increase Magical Damage with ^0000BBWater^000000 and ^FF0000Fire^000000 element by {0}% for {1} seconds.
+Magical attacks have a certain chance to increase Magical Damage with ^777777Holy^000000 element by {0}% for {1} seconds.
+Magical attacks have a certain chance to increase Magical Damage with ^CC5500Fire^000000 element by {0}% for {1} seconds.
+Magical attacks have a certain chance to recover {0} HP every second for {1} seconds.
+Magical attacks have a certain chance to recover {0} SP every second for {1} seconds.
+Magical attacks have a certain chance to recover {0} SP per second for {1} seconds.
+Magical attacks have a chance to activate ^0000FFWarrant of Bailiff^000000 for {0} seconds.
+Magical attacks have a chance to activate ^32CD32Divine Willpower^000000 effect for {0} seconds.
+Magical attacks have a chance to increase MATK by additional {0}% for {1} seconds.
+Magical attacks have a chance to increase Magical Damage with ^33CC00Wind^000000 and ^CC5500Earth^000000 element by {0}% for {1} seconds.
+Magical attacks have a chance to increase Magical Damage with ^777777Holy^000000 element by {0}% for {1} seconds.
+Magical attacks have a chance to increase Magical Damage with ^FF0000Fire^000000 and ^777777Shadow^000000 element by {0}% for {1} seconds.
+Magical attacks have a chance to increase ^FF0000Fire^000000 and ^777777Neutral^000000 elemental magic damage by additional {0}% for {1} seconds.
+Magical attacks have a chance to recover {0}SP per second for {1} seconds.
+Magical attacks have a chance to restore HP and SP.
+Magical attacks have a chance to transform you into a Lunatic for {0} seconds.
+Magical attacks have a low chance to increase INT by {0} for {1} seconds while draining {2} SP every second.
+Magical attacks have a random chance to auto-cast Level {0} ^009900Frost Joker^000000.
+Magical attacks have a random chance to increase INT by {0} for {1} seconds.
+Magical attacks have a random chance to increase Magical Damage with ^CC5500Fire^000000 element by {0}% for {1} seconds.
+Magical attacks have a random chance to recover {0} SP per {1} seconds for {2} times.
+Magical attacks have a {0}% chance to activate ^4D4DFF[Evil Spell Power]^000000 effect for {1} seconds.
+Magical attacks have a {0}% chance to auto-cast Level {1} ^009900Mystical Amplification^000000.
+Magical attacks have a {0}% chance to gain additional effects for {1} seconds.
+Magical attacks have a {0}% chance to ignore magical defense by {1}% for {2} seconds.
+Magical attacks have a {0}% chance to recover {1} HP and SP {2}.
+Magical attacks have a {0}% chance to recover {1} HP per second for {2} seconds.
+Magical attacks have a {0}% chance to restore {1} HP per {2} seconds for {3} times.
+Magical attacks have a {0}% chance to restore {1} SP per {2} seconds for {3} times.
+Magical attacks have a {0}% chance to restore {1}HP per {2} seconds for {3} times.
+Magical attacks have a {0}% chance to restore {1}SP per {2} seconds for {3} times.
+Magical attacks will inflict ^663399Jump Impedance^000000 status on the target for {0} seconds.
+Magical options can be bestowed to Level {0} Illusion Weapons.
+Magical options can be given to one of the {0} of Patent Hero Weapons.
+Magical ring that Decreases Damage towards the wearer.
+Magical shoes imbued with the power of the {0}th attribute, along with fire, water, wind, and earth.
+Magicala attacks have a {0}% chance to absorb {1} SP.
+Magician Class,
+Magician Class/Soul Linker^000000
+Magician Knit Hat
+Magician classes
+Magician's Gloves [{0}]
+Magician, Acolyte Class and Soul Linker
+Magician, Acolyte and Soul Linker^000000
+Magician, Archer, Acolyte classes: Increases INT by Job Level/{0}.
+Magnificent Artworks have been painted with this brush.
+Magnum Break Amistr Bag
+Magnus Exorcismus Damage +{0}%
+Magnus Shadow Earring
+Magnus Shadow Pendant
+Magnus Shadow Weapon
+Maintains Grade/Refining/Enchantment
+Majesty of Yggdrasil [{0}] {1}%

@@ -1,0 +1,250 @@
+[Grade A]: P.ATK +{0}, Melee Physical Damage +{1}%.
+[Grade A]: P.ATK +{0}, S.MATK +{1}, Melee Physical Damage +{2}%, Magical Damage with every elemecnt +{3}%.
+[Grade A]: P.ATK +{0}, S.MATK +{1}, Ranged Physical Damage +{2}%, Magical Damage with every elemecnt +{3}%.
+[Grade A]: P.ATK +{0}, S.MATK +{1}, ^0000FFRefine Level +{2}^000000: Fixed Casting Time -{3} seconds.
+[Grade A]: P.ATK +{0}, ^0000FFRefine Level +{1}^000000: Damage of ^009900Frenzy Shot^000000 +{2}%, ^009900Chasing Shot^000000 skill cooldown -{3} seconds.
+[Grade A]: P.ATK +{0}, ^0000FFRefine Level +{1}^000000: Damage of ^009900Mayhemic Thorns^000000 +{2}%, ^009900Mayhemic Thorns^000000 skill cooldown -{3} seconds.
+[Grade A]: P.ATK +{0}, ^0000FFRefine Level +{1}^000000: ^009900Midnight Fallen^000000 skill cooldown -{2} seconds.
+[Grade A]: P.ATK +{0}, ^0000FFRefine Level +{1}^000000: ^009900Radiant Spear^000000 skill cooldown -{2} seconds.
+[Grade A]: P.ATK +{0}, ^0000FFRefine Level +{1}^000000: ^009900Sky Moon^000000 skill cooldown -{2} seconds.
+[Grade A]: POW + {0}, CRT +{1} per ^0000FF{2} Refine Levels^000000.
+[Grade A]: POW +{0} per ^0000FF{1} Refine Levels^000000. 
+[Grade A]: POW +{0} per ^0000FF{1}^000000 base ^CC6600STR^000000.
+[Grade A]: Physical Damage +{0}%, Physical Damage against monsters in ^0033CCDevoured Geffenia^000000 +{1}%.
+[Grade A]: Physical Damage against enemies of every race +{0}%.
+[Grade A]: Physical Damage against monsters of every race, except ^FF0000Players^000000, +{0}%.
+[Grade A]: Physical attacks have {0}% chance to auto-cast Level {1} ^009900Ray of Genesis^000000.
+[Grade A]: RES +{0}, MRES+{1}.
+[Grade A]: Ranged Damage against enemies of every element +{0}%.
+[Grade A]: Ranged Physical Damage +{0}%, Physical Damage against monsters in ^0033CCDevoured Geffenia^000000 +{1}%.
+[Grade A]: Ranged Physical Damage +{0}%, Physical attacks have a {1}% chance of increasing STR by {2} and POW by {3} for {4} seconds.
+[Grade A]: Ranged Physical Damage +{0}%, Perfect HIT +{1}%.
+[Grade A]: Ranged Physical Damage +{0}%.
+[Grade A]: S.MATK +{0}, After Skill Delay of ^009900Genesis Ray^000000 -{1} seconds.
+[Grade A]: S.MATK +{0}, Damage of ^009900Elemental Buster^000000 +{1}%,
+[Grade A]: S.MATK +{0}, MATK +{1}% per ^0000FF{2} Refine Levels^000000.
+[Grade A]: S.MATK +{0}, ^0000FFRefine Level +{1}^000000:
+[Grade A]: SPL +{0} per ^0000FF{1}^000000 base ^CC6600INT^000000.
+[Grade A]: SPL +{0}, Enables the use of Level {1} ^0000FFRecognized Spell^000000.
+[Grade A]: Variable Casting Time -{0}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Arrow Storm^000000 and ^009900Severe Rainstorm^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Cart Cannon^000000 and ^009900Arm Cannon^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Cross Impact^000000 and ^009900Fatal Menace^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Dragonic Breath^000000 and ^009900Madness Crusher^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Ignition Break^000000 and ^009900Cannon Spear^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Magazine for One^000000, ^009900Basic Grenade^000000 and ^009900Hasty Fire in the Hole^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Damage of ^009900Psychic Wave^000000 and ^009900Chain Lightning^000000 +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Fixed Casting Time -{1} second.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Ignores physical defense of all races, except ^FF0000Players^000000, by {1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: Ranged Physical Damage +{1}%.
+[Grade A]: ^0000FFRefine Level +{0}^000000: amage of ^009900Metallic Sound^000000 +{1}%.
+[Grade A]: ^0000FFRefine Levels +{0}:^000000 Damage against enemies of every race +{1}%.
+[Grade A]: ASPD +{0}% per ^0000FF{1} Refine Levels^000000, Ranged Physical Damage +{2}% per ^0000FF{3} Refine Levels^000000, P.ATK +{4} per ^0000FF{5} Refine Levels^000000.
+[Grade B] Damage against enemies of every size +{0}%.
+[Grade B]: ASPD +{0}, After Attack Delay -{1}%.
+[Grade B]: ATK +{0}% per ^0000FF{1} Refine Levels^000000, Melee Physical Damage +{2}% per ^0000FF{3} Refine Levels^000000, P.ATK +{4} per ^0000FF{5} Refine Levels^000000
+[Grade B]: ATK +{0}%, After Skill Delay -{1}%.
+[Grade B]: ATK +{0}%, C.RATE +{1}.
+[Grade B]: ATK +{0}%, MATK +{1}%.
+[Grade B]: ATK +{0}%, Physical Damage against monsters of every race, except ^FF0000Players^000000, +{1}%.
+[Grade B]: ATK/MATK +{0}%, Physical Damage +{1}%, Magical Damage with every element +{2}%.
+[Grade B]: After Skill Delay -{0}%, DEF +{1}, MDEF +{2}.
+[Grade B]: After Skill Delay -{0}%, RES +{1}, MRES +{2}.
+[Grade B]: All Trait Stats +{0}.
+[Grade B]: C.RATE +{0}, Damage of ^009900Radiant Spear^000000 +{1}%.
+[Grade B]: CTR +{0} per ^0000FFRefine Level^000000. Base ^CC6600STA^000000 at least ^FF0000{1}^000000: RES +{2}. Base ^CC6600WIS^000000 at least ^FF0000{3}^000000: MRES +{4}.
+[Grade B]: Critical +{0}, C.RATE +{1}.
+[Grade B]: Critical +{0}, Critical Damage +{1}%.
+[Grade B]: Critical Damage +{0}% per ^0000FF{1} Refine Levels^000000, CRI.Rate +{2}, P.ATK +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade B]: Critical Damage +{0}%.
+[Grade B]: DEF +{0}.
+[Grade B]: Damage against enemies of ^777777Neutral^000000 and ^663399Poison^000000 element +{0}%.
+[Grade B]: Damage against enemies of ^FF0000Large^000000 size +{0}%.
+[Grade B]: Damage against enemies of every element +{0}%.
+[Grade B]: Damage against enemies of every size +{0}%.
+[Grade B]: Damage of ^009900Abyss Square^000000 +{0}%.
+[Grade B]: Damage of ^009900Acidified Zone (Fire/Water/Wind/Ground)^000000 +{0}%.
+[Grade B]: Damage of ^009900Acidified Zone (Fire/Wind)^000000 +{0}%.
+[Grade B]: Damage of ^009900Arbitrium^000000 +{0}%.
+[Grade B]: Damage of ^009900Arbitrium^000000 +{0}%. ^009900Healing^000000 effectiveness +{1}%.
+[Grade B]: Damage of ^009900Arm Cannon^000000 +{0}%, P.ATK +{1}.
+[Grade B]: Damage of ^009900Arrow Storm^000000 +{0}%.
+[Grade B]: Damage of ^009900Axe Stomp^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Axe Tornado^000000 +{0}%.
+[Grade B]: Damage of ^009900Cart Tornado^000000 +{0}%.
+[Grade B]: Damage of ^009900Chasing Break^000000 by +{0}%.
+[Grade B]: Damage of ^009900Chulho Battering^000000 +{0}%.
+[Grade B]: Damage of ^009900Chulho Sonic Claw^000000 +{0}%.
+[Grade B]: Damage of ^009900Conflagration^000000 +{0}%.
+[Grade B]: Damage of ^009900Conflagration^000000 and ^009900Lightning Land^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Conflagration^000000 and ^009900Lightning Land^000000 +{0}%.
+[Grade B]: Damage of ^009900Crescive Bolt^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Crimson Arrow^000000 +{0}%.
+[Grade B]: Damage of ^009900Crimson Arrow^000000 and ^009900Frozen Slash^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Crystal Impact^000000 +{0}%.
+[Grade B]: Damage of ^009900Darkening Cannon^000000 +{0}%.
+[Grade B]: Damage of ^009900Deft Stab^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Deft Stab^000000 +{0}%.
+[Grade B]: Damage of ^009900Diamond Storm^000000 and ^009900Terra Drive^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Earth Shaker^000000, ^009900Rampage Blaster^000000 and ^009900Gate of Hell^000000 +{0}%.
+[Grade B]: Damage of ^009900Exorcism of Malicious Soul^000000 +{0}%.
+[Grade B]: Damage of ^009900Explosion Blaster^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Explosion Blaster^000000 +{0}%.
+[Grade B]: Damage of ^009900Explosive Powder^000000 +{0}%.
+[Grade B]: Damage of ^009900Flamen^000000 +{0}%. ^009900Healing^000000 effectiveness +{1}%.
+[Grade B]: Damage of ^009900Floral Flare Road^000000 and ^009900Stratum Tremor^000000 +{0}%.
+[Grade B]: Damage of ^009900Framen^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Framen^000000 +{0}%.
+[Grade B]: Damage of ^009900Frenzy Shot^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Frenzy Shot^000000 +{0}%.
+[Grade B]: Damage of ^009900Frozen Slash^000000 and ^009900Crimson Arrow^000000 +{0}%.
+[Grade B]: Damage of ^009900Gale Storm^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Glacial Shard^000000 +{0}%.
+[Grade B]: Damage of ^009900Golden Dragon Cannon^000000 +{0}%.
+[Grade B]: Damage of ^009900Hack and Slasher^000000 +{0}%.
+[Grade B]: Damage of ^009900Hawk Boomerang^000000 +{0}%.
+[Grade B]: Damage of ^009900Howling of Chulho^000000 and ^009900Hogogong Strike^000000 +{0}%.
+[Grade B]: Damage of ^009900Hundred Spear^000000 and ^009900Ray of Genesis^000000 +{0}%.
+[Grade B]: Damage of ^009900Huuma Shuriken - Grasp^000000 +{0}%.
+[Grade B]: Damage of ^009900Hyunrok Breeze^000000 and ^009900Hyunrok Cannon^000000 +{0}%.
+[Grade B]: Damage of ^009900Hyunrok Cannon^000000 +{0}%.
+[Grade B]: Damage of ^009900Hyunrok Cannon^000000 and ^009900Hyunrok Breeze^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Ignition Break^000000 and ^009900Fatal Menace^000000 +{0}% per ^0000FF{1} Refine Levels^000000.
+[Grade B]: Damage of ^009900Impact Crater^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Imperial Pressure^000000 +{0}%.
+[Grade B]: Damage of ^009900Jupitel Thunderstorm^000000 +{0}%.
+[Grade B]: Damage of ^009900Kunai - Refraction^000000 +{0}%.
+[Grade B]: Damage of ^009900Kunai - Rotation^000000 and ^009900Kunai - Refraction^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Lightning Land^000000 +{0}%.
+[Grade B]: Damage of ^009900Madness Crusher^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Madness Crusher^000000 +{0}%.
+[Grade B]: Damage of ^009900Madness Crusher^000000 and ^009900Hack And Slasher^000000 +{0}%.
+[Grade B]: Damage of ^009900Magazine for One^000000 +{0}%.
+[Grade B]: Damage of ^009900Meteor Storm Buster^000000 and ^009900Jack Frost Nova^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Meteor Storm Buster^000000 and ^009900Jupitel Thunderstorm^000000 +{0}%.
+[Grade B]: Damage of ^009900Midnight Kick^000000 +{0}%.
+[Grade B]: Damage of ^009900Mighty Smash^000000 +{0}%.
+[Grade B]: Damage of ^009900Only One Bullet^000000 +{0}%.
+[Grade B]: Damage of ^009900Only One Bullet^000000 and ^009900Magazine for One^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Only One Bullet^000000 and ^009900Spiral Shooting^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Overslash^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Petitio^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Pinion Shot^000000^000000 +{0}%.
+[Grade B]: Damage of ^009900Psychic Wave^000000 +{0}%.
+[Grade B]: Damage of ^009900Quill Spear^000000^000000 +{0}%.
+[Grade B]: Damage of ^009900Ray of Genesis^000000 +{0}%.
+[Grade B]: Damage of ^009900Rhythm Shooting^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Rising Sun^000000 +{0}%.
+[Grade B]: Damage of ^009900Rose Blossom^000000 and ^009900Rhythm Shooting^000000 +{0}%.
+[Grade B]: Damage of ^009900Rush Strike^000000 +{0}%.
+[Grade B]: Damage of ^009900Second Faith^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Second Judge^000000 and ^009900Second Faith^000000 +{0}%.
+[Grade B]: Damage of ^009900Severe Rainstorm^000000 +{0}%.
+[Grade B]: Damage of ^009900Shadow Dance^000000 +{0}%.
+[Grade B]: Damage of ^009900Shadow Stab^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Shadow Stab^000000 +{0}%.
+[Grade B]: Damage of ^009900Shield Chain Rush^000000 and ^009900Double Bowling Bash^000000 +{0}%. POW +{1}
+[Grade B]: Damage of ^009900Shield Chain^000000 +{0}%.
+[Grade B]: Damage of ^009900Soul Vulcan Strike^000000 +{0}%.
+[Grade B]: Damage of ^009900Spark Blaster^000000 +{0}%.
+[Grade B]: Damage of ^009900Spiral Shooting^000000 and ^009900Wild Fire^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Star Light Kick^000000 +{0}%.
+[Grade B]: Damage of ^009900Storm Cannon^000000 and ^009900Rock Down^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Storm Slash^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Storm Slash^000000 +{0}%.
+[Grade B]: Damage of ^009900Sunset Blast^000000 and ^009900Dawn Break^000000 +{0}%, POW +{1}.
+[Grade B]: Damage of ^009900Talisman of Black Tortoise^000000 +{0}%.
+[Grade B]: Damage of ^009900Talisman of Four Bearing God^000000 +{0}%.
+[Grade B]: Damage of ^009900Talisman of Soul Stealing^000000 +{0}%.
+[Grade B]: Damage of ^009900Talisman of Soul Stealing^000000 and ^009900Exorcism of Malicious Soul^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Terra Drive^000000 +{0}%.
+[Grade B]: Damage of ^009900The Vigilante at Night^000000 and ^009900Magazine for One^000000 +{0}%, CON +{1}.
+[Grade B]: Damage of ^009900Third Consecration^000000 and ^009900Third Punish^000000 +{0}%.
+[Grade B]: Damage of ^009900Third Flame Bomb^000000 +{0}%.
+[Grade B]: Damage of ^009900Third Punish^000000 +{0}%.
+[Grade B]: Damage of ^009900Thundering Cannon^000000 and ^009900Golden Dragon Cannon^000000 +{0}%, SPL +{1}.
+[Grade B]: Damage of ^009900Wild Fire^000000 +{0}%.
+[Grade B]: Damage taken from enemies of every element -{0}%.
+[Grade B]: Damage taken from every element -{0}%, Physical Damage against enemies of every size +{1}%.
+[Grade B]: Damage taken from every element attacks -{0}%.
+[Grade B]: Experience gained from ^FF0000Angel^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Brute^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Demi-Human^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Demon^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Dragon^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Fish^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Formless^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Insect^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Plant^000000 race monsters +{0}%.
+[Grade B]: Experience gained from ^FF0000Undead^000000 race monsters +{0}%.
+[Grade B]: Experience gained from monsters +{0}%.
+[Grade B]: Fixed Casting Time by -{0} seconds.
+[Grade B]: Ignores magical defense of every race by {0}%.
+[Grade B]: Ignores physical and magical resistance of monsters of ^FF0000Dragon^000000 and ^FF0000Angel^000000 race +{0}%.
+[Grade B]: Increases Damage of ^009900Cross Rain^000000 by {0}%, SPL +{1}.
+[Grade B]: Increases Damage of ^009900Shield Shooting^000000 by {0}, POW +{1}, SPL +{2}
+[Grade B]: Increases Melee and Ranged Physical Damage by {0}%.
+[Grade B]: MATK +{0}%
+[Grade B]: MATK +{0}% per ^0000FF{1} Refine Levels^000000, Magical Damage with every element +{2}% per ^0000FF{3} Refine Levels^000000, S.MATK +{4} per ^0000FF{5} Refine Levels^000000.
+[Grade B]: MATK +{0}, MATK +{1}% per ^0000FF{2} Refine Levels^000000.
+[Grade B]: Magical Damage against monsters of every race, except ^FF0000Players^000000, +{0}%.
+[Grade B]: Magical Damage with ^0000BBWater^000000 and ^33CC00Wind^000000 element +{0}%
+[Grade B]: Magical Damage with ^0000BBWater^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade B]: Magical Damage with ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade B]: Magical Damage with ^777777Ghost^000000 element +{0}%.
+[Grade B]: Magical Damage with ^777777Neutral^000000 and ^777777Holy^000000 element +{0}%
+[Grade B]: Magical Damage with ^777777Neutral^000000 and ^777777Holy^000000 element +{0}%.
+[Grade B]: Magical Damage with ^777777Shadow^000000 and ^777777Ghost^000000 element +{0}%.
+[Grade B]: Magical Damage with ^CC5500Earth^000000 and ^0000BBWater^000000 element +{0}%.
+[Grade B]: Magical Damage with ^CC5500Earth^000000 and ^FF0000Fire^000000 element +{0}%
+[Grade B]: Magical Damage with ^CC5500Earth^000000 and ^FF0000Fire^000000 element +{0}%.
+[Grade B]: Magical Damage with ^FF0000Fire^000000 and ^0000BBWater^000000 element +{0}%.
+[Grade B]: Magical Damage with ^FF0000Fire^000000 and ^33CC00Wind^000000 element +{0}%.
+[Grade B]: Magical Damage with ^FF0000Fire^000000 and ^777777Neutral^000000 element +{0}%.
+[Grade B]: Magical Damage with ^FF0000Fire^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade B]: Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000 and ^777777Ghost^000000 element +{0}%.
+[Grade B]: Magical Damage with every Element +{0}%.
+[Grade B]: Magical Damage with every element +{0}%, MaxSP +{1}%.
+[Grade B]: MaxHP +{0}% per ^0000FF{1} Refine Levels^000000, RES +{2} per ^0000FF{3} Refine Levels^000000.
+[Grade B]: MaxHP +{0}%.
+[Grade B]: MaxSP +{0}% per ^0000FF{1} Refine Levels^000000, MRES +{2} per ^0000FF{3} Refine Levels^000000, H.PLUS +{4}% per ^0000FF{5} Refine Levels^000000.
+[Grade B]: MaxSP +{0}%, H.PLUS +{1}
+[Grade B]: Melee Physical Damage +{0}%, Perfect HIT +{1}%.
+[Grade B]: P.ATK +{0}, ATK +{1}%.
+[Grade B]: P.ATK +{0}, Critical +{1}.
+[Grade B]: P.ATK +{0}, MaxHP +{1}%.
+[Grade B]: P.ATK +{0}, RES +{1}
+[Grade B]: P.ATK +{0}, S.MATK +{1}
+[Grade B]: P.ATK, S.MATK +{0}.
+[Grade B]: P.ATK/S.MATK +{0} per ^0000FF{1} Refine Levels^000000.
+[Grade B]: POW +{0}, SPL +{1}, P.ATK +{2}, S.MATK +{3}.
+[Grade B]: Perfect HIT +{0}%
+[Grade B]: Physical Damage against monsters of every race, except ^FF0000Players^000000, +{0}%.
+[Grade B]: Ranged Damage against enemies of every race +{0}%.
+[Grade B]: Ranged Physical Damage +{0}%, Magical Damage with every element +{1}%.
+[Grade B]: Ranged Physical Damage +{0}%, Perfect HIT +{1}%.
+[Grade B]: S.MATK +{0} per ^0000FF{1} Refine Levels^000000,
+[Grade B]: S.MATK +{0}, MATK +{1}%.
+[Grade B]: S.MATK +{0}, MRES +{1}
+[Grade B]: S.MATK +{0}, P.ATK +{1}
+[Grade B]: S.MATK +{0}, RES +{1}.
+[Grade B]: SPL +{0}, CON +{1}.
+[Grade B]: STA +{0} per ^0000FFRefine Level^000000. Base ^CC6600CON^000000 at least ^FF0000{1}^000000: RES +{2}. Base ^CC6600CRT^000000 at least ^FF0000{3}^000000: MRES +{4}.
+[Grade B]: STA +{0} per ^0000FFRefine Level^000000. Base ^CC6600POW^000000 at least ^FF0000{1}^000000: RES +{2}. Base ^CC6600SPL^000000 at least ^FF0000{3}^000000: MRES +{4}.
+[Grade B]: STA +{0}, WIS +{1}
+[Grade B]: There\'s a {0}% chance to auto-cast Level {1} ^009900Vampire Gift^000000 when inflicting physical damage.
+[Grade B]: VIT +{0} per ^0000FF{1} Refine Levels^000000,
+[Grade B]: Variable Casting Time -{0}%, Damage of ^009900Midnight Fallen^000000 +{1}%.
+[Grade B]: Variable Casting Time -{0}%, Melee Physical Damage +{1}%.
+[Grade B]: Variable Casting Time of ^009900Ray of Genesis^000000 and ^009900Adoramus^000000 -{0}%.
+[Grade B]: ^0000FFRefine Level +{0}^000000: After Skill Delay -{1}%, Enables the use of Level {2} ^0000FFEmpty Shadow^000000 and Level {3} ^0000FFDistorted Crescent^000000.
+[Grade B]: ASPD +{0}% per ^0000FF{1} Refine Levels^000000, Ranged Physical Damage +{2}% per ^0000FF{3} Refine Levels^000000, P.ATK +{4} per ^0000FF{5} Refine Levels^000000.
+[Grade C] RES +{0}, MRES +{1}.
+[Grade C]: ATK +{0} and ATK +{1}% per ^0000FF{2} Refine Levels^000000, Melee Physical Damage +{3}% per ^0000FF{4} Refine Levels^000000
+[Grade C]: ATK +{0} per ^0000FF{1} Refine Levels^000000, Critical Damage +{2}% and Critical +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade C]: ATK +{0}%, C.RATE +{1}, Critical Damage +{2}%.
+[Grade C]: ATK +{0}%, MATK +{1}%.
+[Grade C]: ATK +{0}, MATK +{1}.
+[Grade C]: ATK +{0}, ASPD +{1}% and ATK +{2}% per ^0000FF{3} Refine Levels^000000.
+[Grade C]: ATK/MATK +{0}, ATK +{1}%, MATK +{2}%, Physical Damage +{3}%, Magical Damage with every element +{4}%.
+[Grade C]: After Attack Delay -{0}%.

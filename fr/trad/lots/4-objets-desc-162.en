@@ -1,0 +1,250 @@
+Random chance to ignore physical defense of ^FF0000Normal^000000 class monsters for {0} seconds.
+Random chance to ignore physical defense of enemies by {0}% for {1} seconds when dealing physical damage.
+Random chance to increase AGI by {0} for {1} seconds when receiving physical damage.
+Random chance to increase AGI by {0} when receiving physical damage.
+Random chance to increase AGI when dealing physical attack,
+Random chance to increase ASPD by {0} for {1} sec on each physical attack.
+Random chance to increase ASPD by {0} for {1} sec when dealing physical damage.
+Random chance to increase ASPD by {0} for {1} seconds when dealing physical attacks.
+Random chance to increase ASPD by {0} on wearer for {1} seconds when using ^009900Concentration^000000 skill.
+Random chance to increase ATK by {0} and Ranged Physical Damage by {1}% for {2} sec when using ^009900Fire Dance^000000.
+Random chance to increase ATK by {0} and reducing FLEE by {1} for {2} seconds when attacking enemy.
+Random chance to increase ATK by {0} dealing physical attack.
+Random chance to increase ATK by {0} for {1} seconds when dealing melee physical attacks.
+Random chance to increase ATK by {0} for {1} seconds when dealing physical attacks.
+Random chance to increase ATK by {0} for {1} seconds when receiving physical damage..
+Random chance to increase ATK by {0} when using ^009900Quick Draw Shot^000000.
+Random chance to increase ATK by {0}% for {1} seconds when dealing melee physical attacks.
+Random chance to increase All Basic Stats by {0} for {1} seconds when receiving physical or magical damage.
+Random chance to increase Critical +{0} and Ranged Physical Damage by {1}% for {2} sec when using Heat Barrel.
+Random chance to increase Critical by {0} and ATK by {1} for {2} seconds when dealing physical damage.
+Random chance to increase Critical by {0} for {1} seconds when dealing melee physical attacks.
+Random chance to increase Critical by {0} for {1} seconds when dealing physical attacks.
+Random chance to increase Critical by {0} for {1} seconds when receive physical attack.
+Random chance to increase Critical by {0} {1} seconds when dealing melee physical attacks.
+Random chance to increase Critical by {0}, FLEE by {1}, Physical attack damage by {2}% and MATK by {3}% for {4} seconds when dealing physical damage.
+Random chance to increase DEF by {0} and MDEF by {1} for {2} seconds when wearer receiving physical or magical attack.
+Random chance to increase DEF by {0} for {1} seconds when receiving physical or magical attack.
+Random chance to increase DEX +{0} and Ranged Physical Damage by {1}% for {2} sec when dealing physical damage.
+Random chance to increase DEX and AGI by {0} for {1} seconds when dealing physical damage.
+Random chance to increase DEX by {0} and Bow class weapon damage by {1}% for {2} sec when dealing physical damage.
+Random chance to increase DEX by {0} and Bow class weapon damage by {1}% for {2} seconds when dealing physical damage.
+Random chance to increase DEX by {0} and bow damage by {1}% for {2} seconds when dealing physical damage.
+Random chance to increase DEX by {0} for {1} seconds when dealing physical damage.
+Random chance to increase FLEE by {0} for {1} second when dealing physical damage.
+Random chance to increase FLEE by {0} for {1} seconds when dealing physical damage.
+Random chance to increase FLEE by {0} for {1} seconds when wielder receiving physical attack.
+Random chance to increase FLEE by {0} when dealing physical damage.
+Random chance to increase Fire elemental magic damage by {0}% for {1} sec when dealing magical damage
+Random chance to increase HIT by {0} for {1} seconds when dealing physical damage.
+Random chance to increase Healing skills by {0}% for {1} sec on when using Healing skills.
+Random chance to increase INT by ({0}*Refine Level) for {1} seconds when dealing magical attacks.
+Random chance to increase INT by {0} and MATK by {1}% for {2} sec when dealing physical damage.
+Random chance to increase INT by {0} and MATK by {1}% for {2} seconds when dealing physical damage.
+Random chance to increase INT by {0} and Magical Damage with ^777777Ghost^000000 element by {1}% for {2} seconds when dealing magical damage.
+Random chance to increase INT by {0} for {1} seconds when dealing magical damage.
+Random chance to increase LUK +{0} and critical damage +{1}% for {2} sec when dealing physical damage.
+Random chance to increase LUK by {0}, ATK and MATK by {1}% for {2} sec when dealing physical or magical damage.
+Random chance to increase MATK +{0} and Magical Damage with ^CC5500Fire^000000 element by {1}% for {2} sec when dealing magical attacks.
+Random chance to increase MATK +{0} and Magical damage against all size monsters by {1}% for {2} sec when dealing physical attacks.
+Random chance to increase MATK by ({0}*Refine Level) for {1} sec when dealing magical damage.
+Random chance to increase MATK by {0} for {1} seconds when dealing physical attacks.
+Random chance to increase MATK by {0}% and decreases SP Constumption by {1}% for {2} seconds when dealing magical damage.
+Random chance to increase MATK by {0}% for {1} seconds when dealing magical damage.
+Random chance to increase Magical Damage with ^663399Poison^000000 element by {0}% when dealing physical attacks.
+Random chance to increase Magical Damage with ^777777Holy^000000 element by {0}% for {1} seconds when dealing magical attacks.
+Random chance to increase Magical Damage with ^CC5500Fire^000000 element by {0}% for {1} sec when dealing magical damage.
+Random chance to increase MaxHP by {0}% for {1} seconds when receiving physical damage.
+Random chance to increase Perfect Dodge by {0} for {1} seconds when dealing physical damage.
+Random chance to increase Perfect Dodge by {0} for {1} seconds when receiving physical or magical attack.
+Random chance to increase Perfect dodge by {0} for {1} seconds when dealing physical attacks.
+Random chance to increase STR +{0} and ATK by {1}% for {2} sec when dealing physical attacks.
+Random chance to increase STR by {0} and ATK by {1}% for {2} sec when dealing physical damage.
+Random chance to increase STR by {0} and ATK by {1}% for {2} sec when dealing physical or magical attacks.
+Random chance to increase STR by {0} and long Ranged Physical Damage by {1}% for {2} sec when dealing physical damage.
+Random chance to increase STR by {0} for {1} seconds when dealing physical damage.
+Random chance to increase attack by {0} for {1} seconds when dealing physical damage.
+Random chance to increase critical damage by {0}% for {1} seconds when receiving physical damage.
+Random chance to increase damage inflicted with ^009900Meteor Storm^000000 by {0}% for {1} seconds.
+Random chance to increase damage of ^009900Fire Bolt^000000, ^009900Cold Bolt^000000, ^009900Lightning Bolt^000000 and ^009900Earth Spike^000000 by {0}% for {1} seconds when receiving physical damage.
+Random chance to increase magical damage by {0}% for {1} seconds when dealing magical damage.
+Random chance to increase movement speed for {0} second when dealing magical damage.
+Random chance to increase movement speed for {0} seconds and AGI by {1} but at the same time lose {2} SP when dealing physical damage.
+Random chance to inflict Blind status on the target when dealing physical damage.
+Random chance to inflict Curse status on the target when receiving physical damage.
+Random chance to inflict Curse status on the targets within {0}x{1} cells when dealing physical damage
+Random chance to inflict Fear status on the target when dealing magical damage.
+Random chance to inflict Freeze status to all enemies in {0}x{1} cells when wearer receiving physical or magical attack.
+Random chance to inflict Freezing status.
+Random chance to inflict Hell Power on the user or target when dealing physical damage.
+Random chance to inflict Level {0} Critical Wound on attacker when receiving physical damage.
+Random chance to inflict Level {0} Critical Wound when attacking.
+Random chance to inflict Level {0} ^009900Critical Wound^000000 on attacker when receiving physical damage.
+Random chance to inflict Level {0} ^663399Critical Wound^000000 status on the target when using ^009900Mammonite^000000 skill.
+Random chance to inflict Level {0} ^663399Critical Wound^000000 status to enemy when dealing physical damage.
+Random chance to inflict Level {0} ^663399Critical Wound^000000 when dealing physical damage.
+Random chance to inflict Stone Curse status on the target when dealing physical damage.
+Random chance to inflict ^663399Bleeding^000000 or Level {0} Critical Wound when dealing physical damage.
+Random chance to inflict ^663399Bleeding^000000 status on attacker or wearer when receiving physical damage.
+Random chance to inflict ^663399Bleeding^000000 status on the target when receiving physical damage.
+Random chance to inflict ^663399Bleeding^000000 status on the targets within a {0}x{1} cell area around wearer when receiving physical damage.
+Random chance to inflict ^663399Bleeding^000000 status on wielder when dealing physical damage.
+Random chance to inflict ^663399Bleeding^000000 status on {0}x{1} cells when dealing physical damage
+Random chance to inflict ^663399Bleeding^000000 status on {0}x{1} cells when receiving physical damage.
+Random chance to inflict ^663399Bleeding^000000 status or Level {0} Critical Wound while attacking.
+Random chance to inflict ^663399Bleeding^000000 status to all enemies in a {0}*{1} cell area.
+Random chance to inflict ^663399Bleeding^000000 status to enemies on {0}x{1} cells when dealing physical damage.
+Random chance to inflict ^663399Bleeding^000000 status to the wearer.
+Random chance to inflict ^663399Bleeding^000000 status when using ^009900Back Stab^000000.
+Random chance to inflict ^663399Blind^000000 status on the target when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Blind^000000 status on the target when dealing magical damage.
+Random chance to inflict ^663399Blind^000000 status on the target.
+Random chance to inflict ^663399Blind^000000 status on wearer dealing physical attack.
+Random chance to inflict ^663399Blind^000000 status when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Blind^000000 status when dealing magical damage.
+Random chance to inflict ^663399Burning^000000 status on the enemy when wearer receiving physical or magical attack.
+Random chance to inflict ^663399Burning^000000 status on the target or wielder when dealing physical damage.
+Random chance to inflict ^663399Burning^000000 status on the target when dealing physical or magical attack.
+Random chance to inflict ^663399Coma^000000 on the target when dealing physical damage.
+Random chance to inflict ^663399Coma^000000 status on ^FF0000Brute^000000 race monster when dealing physical damage.
+Random chance to inflict ^663399Coma^000000 status on ^FF0000Demon^000000 monster when dealing physical damage.
+Random chance to inflict ^663399Coma^000000 status on ^FF0000Undead^000000 race.
+Random chance to inflict ^663399Coma^000000 status on enemies during physical attacks.
+Random chance to inflict ^663399Coma^000000 status to ^FF0000Demi-Human^000000 race.
+Random chance to inflict ^663399Confuse^000000 status on all targets in {0}x{1} cells when wearer attacked by physical or magical attack.
+Random chance to inflict ^663399Confuse^000000 status on attacker and wearer when receiving physical damage.
+Random chance to inflict ^663399Confuse^000000 status on the attacker when receiving physical damage.
+Random chance to inflict ^663399Confuse^000000 status on the target when using ^009900Body Paint^000000.
+Random chance to inflict ^663399Confuse^000000 status on {0}*{1} AoE when receiving physical damage.
+Random chance to inflict ^663399Confuse^000000 status to all enemies within a {0}*{1} cell area.
+Random chance to inflict ^663399Confusion^000000 status on your enemy when receiving magical damage.
+Random chance to inflict ^663399Critical Wound^000000 on the target when dealing physical damage.
+Random chance to inflict ^663399Crystalisation^000000 status on the target when dealing melee physical attacks.
+Random chance to inflict ^663399Crystallization^000000 status on the target or wielder when dealing physical damage.
+Random chance to inflict ^663399Curse^000000 on attacker when receiving magical damage.
+Random chance to inflict ^663399Curse^000000 on attacker when receiving physical damage.
+Random chance to inflict ^663399Curse^000000 on the target when dealing magical damage.
+Random chance to inflict ^663399Curse^000000 on wearer when dealing Physical and Magical Damage.
+Random chance to inflict ^663399Curse^000000 status on all targets in screen when dealing physical damage.
+Random chance to inflict ^663399Curse^000000 status on attacker when wearer receiving melee physical attacks.
+Random chance to inflict ^663399Curse^000000 status on the target when dealing magical damage.
+Random chance to inflict ^663399Curse^000000 status on the target when dealing melee physical attacks.
+Random chance to inflict ^663399Curse^000000 status on the target when dealing physical attacks.
+Random chance to inflict ^663399Curse^000000 status on the target.
+Random chance to inflict ^663399Curse^000000 status on wearer or attacker when receiving melee physical attacks.
+Random chance to inflict ^663399Curse^000000 status on wielder when dealing physical and magical attack.
+Random chance to inflict ^663399Curse^000000 status on your enemy when receiving physical damage.
+Random chance to inflict ^663399Curse^000000 status to all targets within {0}x{1} cells when dealing physical damage.
+Random chance to inflict ^663399Curse^000000 status when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Deadly Poison^000000 status on the target when dealing physical damage.
+Random chance to inflict ^663399Deep Sleep^000000 status on the enemy when wearer receiving physical or magical attack.
+Random chance to inflict ^663399Deep Sleep^000000 status on the target when dealing physical damage.
+Random chance to inflict ^663399Fatal Wound^000000 status on enemies in {0}x{1} cells around an enemy when receiving magical damage.
+Random chance to inflict ^663399Fear^000000 and ^663399Curse^000000 status on wearer when receiving physical or magical attack.
+Random chance to inflict ^663399Fear^000000 status on the enemy when wearer receiving physical or magical attack.
+Random chance to inflict ^663399Freeze^000000 status on the enemy when receiving physical damage.
+Random chance to inflict ^663399Freeze^000000 status when dealing physical damage.
+Random chance to inflict ^663399Freezing^000000 status on attacker when receiving physical attacks.
+Random chance to inflict ^663399Frozen^000000 status on attacker when wearer receive melee physical attacks.
+Random chance to inflict ^663399Frozen^000000 status on the enemy when wearer receiving physical or magical attack.
+Random chance to inflict ^663399Frozen^000000 status on the target when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Frozen^000000 status on wielder when dealing physical damage.
+Random chance to inflict ^663399Frozen^000000 status to target attacking.
+Random chance to inflict ^663399Frozen^000000 status to target when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Frozen^000000 status when using Throw Arrow.
+Random chance to inflict ^663399Poison^000000 on the target when dealing physical damage.
+Random chance to inflict ^663399Poison^000000 on wielder when wielder receiving physical attack.
+Random chance to inflict ^663399Poison^000000 status on attacker and wearer when receiving physical damage.
+Random chance to inflict ^663399Poison^000000 status on attacker when receiving physical damage.
+Random chance to inflict ^663399Poison^000000 status on the target when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Poison^000000 status on the target when using Raid skill.
+Random chance to inflict ^663399Poison^000000 status on the target.
+Random chance to inflict ^663399Poison^000000 status on your enemy when using ^009900Makibishi^000000.
+Random chance to inflict ^663399Silence^000000 status on attacker when attacked by physical or magical attack.
+Random chance to inflict ^663399Silence^000000 status on the target when dealing magical damage.
+Random chance to inflict ^663399Silence^000000 status on wearer when receives physical attack.
+Random chance to inflict ^663399Silence^000000 status to all enemies within a {0}*{1} cell area when dealing physical damage.
+Random chance to inflict ^663399Sleep^000000 status on all targets on {0}*{1} AoE when receiving physical or magical attack.
+Random chance to inflict ^663399Sleep^000000 status on the targets within a {0}x{1} cell area around wearer when attacke by magical attack.
+Random chance to inflict ^663399Sleep^000000 status to all targets within {0}x{1} cells when receiving physical or magical damage.
+Random chance to inflict ^663399Sleep^000000, ^663399Stone Curse^000000 or ^663399Curse^000000 status on enemies in {0}x{1} cells around yourself when receiving physical damage.
+Random chance to inflict ^663399Stone Curse^000000 on attacker when receiving physical damage.
+Random chance to inflict ^663399Stone Curse^000000 on the targets within a {0}x{1} cell area around wearer when receiving magical attack.
+Random chance to inflict ^663399Stone Curse^000000 status on attacker when receiving physical damage.
+Random chance to inflict ^663399Stone Curse^000000 status on attacker when wearer receive physical attack.
+Random chance to inflict ^663399Stone Curse^000000 status on your enemy when receiving magical damage.
+Random chance to inflict ^663399Stone Curse^000000 status to enemies in a {0}*{1} cell area when you are taking physical or magical attack.
+Random chance to inflict ^663399Stun, ^663399Curse^000000, ^663399Silence^000000, Poison^000000 or ^663399Bleeding^000000 on the target when dealing Melee Physical Damage.
+Random chance to inflict ^663399Stun^000000 on the target when dealing physical damage.
+Random chance to inflict ^663399Stun^000000 status for {0} seconds when dealing melee physical attacls.
+Random chance to inflict ^663399Stun^000000 status on attacker when wielder receive physical attacks.
+Random chance to inflict ^663399Stun^000000 status on the enemy with each Physical Melee Attack.
+Random chance to inflict ^663399Stun^000000 status on the target when dealing Ranged Physical Damages.
+Random chance to inflict ^663399Stun^000000 status on the target when using Musical Strike.
+Random chance to inflict ^663399Stun^000000 status on the target when using ^009900Raid^000000 skill.
+Random chance to inflict ^663399Stun^000000 when dealing physical damage.
+Random chance to inflict ^663399Stun^000000, ^663399Blind^000000, ^663399Poison^000000
+Random chance to inflict ^663399Stun^000000, ^663399Blind^000000, ^663399Poison^000000 or ^663399Frozen^000000 statuses with each attack.
+Random chance to inflict ^663399Stun^000000, ^663399Curse^000000, ^663399Blind^663399 or ^663399Stone Curse^663399 statuses on attacker when wearer attacked with melee physical attacks.
+Random chance to inflict ^663399Stun^000000, ^663399Curse^000000, ^663399Silence^000000, ^663399Poison^000000 or ^663399Bleeding^000000 status on the target when dealing physical damage.
+Random chance to inflict ^663399Stun^000000, ^663399Poison^000000, ^663399Silence^000000, ^663399Curse^000000 status on the target when dealing physical damage.
+Random chance to inflict ^663399Stunned^000000, ^663399Curse^000000, ^663399Silence^000000, ^663399Poison^000000, ^663399Wound^000000 status during physical attacks.
+Random chance to inflict ^FF0000Frozen^000000 status when dealing physical damage.
+Random chance to inflict ^FF0000Stone Curse^000000 status when dealing physical damage.
+Random chance to inflict abnormal statuses to enemies in {0}*{1} cells when wielder receive physical attacks.
+Random chance to inflict damage to all targets within {0}x{1} cells around wielder and recovers {2}% of HP.
+Random chance to inflict physical attack to all targets within {0}*{1} cell area and knock them {2} cells backward when dealing physical damage.
+Random chance to inflict splash damage for {0} seconds when dealing melee physical attacks.
+Random chance to invoke Suiten for {0} seconds when dealing physical or magical damage.
+Random chance to nullifie weapon damage penalty resulting from monster's size for {0} second when dealing physical attacks.
+Random chance to obtain certain amount of Zeny when defeating a monster.
+Random chance to pierce Normal monster's physical defense by {0}% for {1} sec when dealing physical damage.
+Random chance to pierce magical defense of ^FF0000Normal^000000 class by {0}% for {1} seconds when dealing physical damage.
+Random chance to pierce magical defense of target for {0} seconds when dealing magical damage.
+Random chance to pierce physical defense of ^FF0000Normal^000000 class by {0}% for {1} seconds when dealing physical damage.
+Random chance to pierce {0}% magical defense of target for {1} seconds when dealing magical damage.
+Random chance to prevent the auto-cast of ^009900Land Protector^000000 around the user when receiving magical damage.
+Random chance to receive Level {0} ^009900Unlimit^000000 effect for {1} seconds.
+Random chance to receive the following effect for {0} seconds when receiving magical damage:
+Random chance to receive the following effect for {0} seconds when revieving physical damage:
+Random chance to receive the following effects for {0} seconds when receiving physical damage:
+Random chance to recover {0} HP and {1} SP per second for {2} seconds when dealing damage.
+Random chance to reflect magical attack when receiving magical attack.
+Random chance to resist ^663399Blind^000000 and ^663399Curse^000000 status.
+Random chance to restore HP by {0} and SP by {1} every {2} seconds for {3} seconds when wearer receiving physical or magical attack.
+Random chance to restore HP by {0} per second for {1} sec by when dealing physical damage.
+Random chance to restore SP by {0} when using ^009900Heal^000000.
+Random chance to restore some HP and SP when dealing magical damage.
+Random chance to restore {0} HP per second for {1} seconds when dealing physical damage.
+Random chance to restore {0} HP per second for {1} seconds when dealing physical or magical attack
+Random chance to revieve the following effect for {0} seconds when receiving physical damage:
+Random chance to revieve the following effect for {0} seconds when receiving physical or magical damage:
+Random chance to transform Normal monster into another monster when dealing physical damage.
+Random chance to transform into Fallen Orc Hero for {0} seconds when receiving physical damage.
+Random chance to transform into Naga for {0} seconds when dealing physical attacks.
+Random chance to transform into a Golem for {0} seconds when receiving Melee Physical Damage.
+Random chance to transform user into Awaken Pere for {0} seconds when dealing physical or magical attack.
+Random chance to transform user into Golem for {0} seconds when dealing physical damage.
+Random chance to transform user into Sarah for {0} sec when dealing physical attacks.
+Random chance to transform user into YSF{0} spirit for {1} seconds wearer when receiving physical damage.
+Random chance to transform user to Demon Baphomet for {0} seconds when dealing physical attacks.
+Random chance to transform wearer into Bacsojin when dealing or receiving magical attack. While in transform, you will lose {0} SP per sec but you will gain more magical power. Higher Refine Level will Increases the transform duration and magical power.
+Random chance to transform wearer into Eddga when dealing or receiving physical attack .
+Random chance to transform wearer into Eddga when dealing or receiving physical attack. During transformation: Drains {0} SP per sec but gains a brutal power for a while.
+Random chance to transform wearer into Eremes Guile, Seyren Windsor, Howard Alt-Eisen, Margaretha Sorin, Kathryne Keyron or Cecil Damon.
+Random chance to transform wearer into King Tiger when dealing or receiving physical attack.
+Random chance to transform wearer into Loki for {0} sec when dealing physical damage.
+Random chance to transform wearer into Sock Smokie.
+Random chance to use {0} ^0033CCGreen Ale^000000 when dealing physical damage.
+Random item from the scroll.
+Random options can be given with the 'Pendant Gemstone of Force' item.
+Randomly Gives one of the following
+Randomly Gives one of the {0} Marching hats.
+Randomly a defeated ^6666CCFish^000000 monster will drop ^6666CCSushi^000000.
+Randomly a defeated ^6666CCInsect^000000 monster will drop ^6666CCBox of Thunder^000000.
+Randomly a defeated ^6666CCPlant^000000 monster will drop ^008800Box of Gloom^000000.
+Randomly a defeated monster will drop ^6666CCAnodyne^000000.
+Randomly a defeated monster will drop ^6666CCCookie Bag^000000.
+Randomly a defeated monster will drop ^6666CCJewelry items^000000.
+Randomly a defeated monster will drop ^6666CCOre items^000000.
+Randomly a defeated monster will drop ^6666CCSteel Arrow^000000.

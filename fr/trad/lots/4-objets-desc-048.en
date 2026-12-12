@@ -1,0 +1,250 @@
+Decreases Damage taken from ^FF0000Small^000000 and ^FF0000Medium^000000 size by {0}%.
+Decreases Damage taken from ^FF0000Undead^000000 elemental by {0}%.
+Decreases Damage taken from ^FF0000Undead^000000 race by additional {0}%.
+Decreases Damage taken from ^FF0000Undead^000000 race by an additional {0}%.
+Decreases Damage taken from all elemental attacks, except ^777777Neutral^000000 element, by {0}%.
+Decreases Damage taken from all elements by {0}%.
+Decreases Damage taken from all elements except ^777777Neutral^000000 and ^0000BBWater^000000 elemental attacks by {0}%.
+Decreases Damage taken from all monster races by additional {0}%.
+Decreases Damage taken from enemies of ^0000FFDemi-Human^000000 race by {0}%
+Decreases Damage taken from enemies of ^0000FFPlayer^000000 race by {0}%
+Decreases Damage taken from enemies of ^CC5500Earth^000000 element by {0}%.
+Decreases Damage taken from enemies of ^FF0000Medium^000000 size by {0}%.
+Decreases Damage taken from enemies of ^FF0000Normal^000000 and ^FF0000Boss^000000 class by {0}%.
+Decreases Damage taken from enemies of ^FF0000Normal^000000 class by {0}%.
+Decreases Damage taken from enemies of every element by {0}%.
+Decreases Damage taken from enemies of every race by {0}%.
+Decreases Damage taken from enemies of every race, except ^FF0000Players^000000, by {0}%.
+Decreases Damage taken from every class by {0}%.
+Decreases Damage taken from long range physical attacks by additional {0}%.
+Decreases Damage taken from monsters in ^0033CCDestroyed Valkyrie Realm^000000 by {0}%.
+Decreases Damage taken from monsters of ^777777Neutral^000000 element by {0}%.
+Decreases Damage taken from monsters of ^FF0000Insect^000000 race by {0}%.
+Decreases Damage taken from monsters of every element by {0}%.
+Decreases Damage taken from monsters of every race by {0}%.
+Decreases Damage taken from {0}Holy^000000 elemental attacks by {1}%.
+Decreases Damage taken from^0000BBWater^000000 elemental attacks by {0}%.
+Decreases Damage taken from^33CC00Wind^000000 elemental attacks by {0}%.
+Decreases Damage taken from^CC5500Earth^000000 elemental attacks by {0}%.
+Decreases Damage taken fron ^FF0000Demi-Human^000000 race by {0}%.
+Decreases Demihuman
+Decreases Fixed Casting Time by {0} additional seconds.
+Decreases Fixed Casting Time by {0} seconds for every {1} Levels of ^009900Auto Guard^000000.
+Decreases Fixed Casting Time by {0} seconds for every {1} Levels of ^009900Mystical Amplification^000000.
+Decreases Fixed Casting Time of ^009900Aimed Bolt^000000 by {0}%.
+Decreases Fixed Casting Time of ^009900Dangerous Soul Collect^000000 by {0}%.
+Decreases Fixed Casting Time of ^009900Double Casting^000000 by {0} seconds.
+Decreases Fixed Casting Time of ^009900Feeling of the Sun, Moon and Stars^000000 and ^009900Hatred of the Sun, Moon and Stars^000000 by {0}%.
+Decreases Fixed Casting Time of ^009900Refresh^000000 by {0}%.
+Decreases Fixed Casting Time of ^009900Sharp Shooting^000000 by {0} seconds.
+Decreases Fixed Casting Time of ^009900Storm Blast^000000 by {0}%.
+Decreases Fixed Casting time of ^009900Reverberation^000000 by {0} seconds.
+Decreases HIT by a value equal to {0}/{1} of the character's base DEX.
+Decreases HP Recovery Rate by {0}%.
+Decreases Physical and Magical Damage against ^FF0000Players^000000 by {0}%.
+Decreases Physical and Magical Damage from against enemies of all elements by {0}%.
+Decreases Physical and Magical Damage from all race by {0}% (Except Players).
+Decreases Physical and Magical Damage taken from ^777777Ghost^000000 elemental by {0}%.
+Decreases Physical and Magical Damage taken from ^777777Holy^000000 elemental by {0}%.
+Decreases Physical and Magical Damage taken from ^777777Shadow^000000 elemental by {0}%.
+Decreases Physical and Magical Damage taken from ^777777Undead^000000 elemental by {0}%.
+Decreases Physical and Magical Damage taken from ^FF0000Dragon^000000, ^FF0000Demon^000000 and ^FF0000Brute^000000 race by {0}%.
+Decreases Physical and Magical Damage taken from ^FF0000Players^000000 by {0}%.
+Decreases Physical and Magical Damage taken from all race by {0}% (Except Players).
+Decreases Physical and Magical Damage taken from all size monsters by {0}%.
+Decreases Physical and Magical Damage taken from monsters of ^FF0000Normal^000000 and ^FF0000Boss^000000 class enemies by {0}%.
+Decreases Ranged Physical Damage taken from ^FF0000Players^000000 by {0}%.
+Decreases SP Consumption by {0} with every upgrade above Level {1}.
+Decreases SP Consumption of Coluseo Heal by {0}.
+Decreases SP Consumption of ^009900Banishing Buster^000000 by {0}%.
+Decreases SP Consumption of ^009900Banishing Point^000000 by {0}.
+Decreases SP Consumption of ^009900Bash^000000 by {0}.
+Decreases SP Consumption of ^009900Bowling Bash^000000 by {0}.
+Decreases SP Consumption of ^009900Crimson Rock^000000 by {0}.
+Decreases SP Consumption of ^009900Fatal Menace^000000 by {0}.
+Decreases SP Consumption of ^009900Genesis Ray^000000 by {0}%.
+Decreases SP Consumption of ^009900Genesis Ray^000000 by {0}.
+Decreases SP Consumption of ^009900Judex^000000 by {0}%.
+Decreases SP Consumption of ^009900Rampage Blaster^000000 by {0}%.
+Decreases SP Consumption of ^009900Rampage Blaster^000000 by {0}.
+Decreases SP Consumption of ^009900Reverberation^000000 and ^009900Metallic Sound^000000 by {0}%.
+Decreases SP Consumption of ^009900Throw Huuma Shuriken^000000 by {0}.
+Decreases SP Consumption of ^009900Triangle Shot^000000 by additional {0}.
+Decreases SP Consumption of ^009900Triangle Shot^000000 by {0}.
+Decreases SP Consumption of ^009900Warg Strike^000000 by {0}.
+Decreases SP Consumption of ^009900Windmill Rush^000000 by {0}.
+Decreases SP Consumption of skills by {0}%.
+Decreases Variable Casting Time by a percentage according to the Staff's Refine Level.
+Decreases Variable Casting Time by {0}% and increases SP Consumption by {1}%.
+Decreases Variable Casting Time by {0}% for {1} minutes.
+Decreases Variable Casting Time by {0}% for {1} seconds.
+Decreases Variable Casting Time of ^009900Aimed Bolt^000000 by {0} second.
+Decreases Variable Casting Time of ^009900Animal^000000-type skills by additional {0}%.
+Decreases Variable Casting Time of ^009900Axe Boomerang^000000 by {0} seconds.
+Decreases Variable Casting Time of ^009900Fire Bolt^000000, ^009900Cold Bolt^000000, ^009900Lightning Bolt^000000 and ^009900Earth Spike^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Magnus Exorcismus^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Mandragora Howling^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Meteor Assault^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Oratio^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Psychic Wave^000000 by additional {0} seconds.
+Decreases Variable Casting Time of ^009900Psychic Wave^000000 by {0} seconds.
+Decreases Variable Casting Time of ^009900Spore Explosion^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Stoop^000000 and ^009900Lope^000000 by {0}%.
+Decreases Variable Casting Time of ^009900Wind Cutter^000000 by {0}%.
+Decreases Variable Casting Time of skill by {0}%.
+Decreases Variable Casting Time of skills by {0}%
+Decreases Variable Casting time by {0}%.
+Decreases ^0000FFComet^000000 skill cooldown by {0} seconds.
+Decreases ^009900ABR - Dual Cannon^000000 skill cooldown by {0} seconds.
+Decreases ^009900Anti-Material Blast^000000 skill cooldown by {0} seconds.
+Decreases ^009900Arm Cannon^000000 skill cooldown by {0} seconds.
+Decreases ^009900Basilica^000000 skill cooldown by {0} second.
+Decreases ^009900Clearance^000000, ^009900Lauda Agnus^000000 and ^009900Lauda Ramus^000000 skill cooldown by {0} seconds.
+Decreases ^009900Conflagration^000000 skill cooldown by {0} seconds.
+Decreases ^009900Crazy Weed^000000 skill cooldown by {0} second.
+Decreases ^009900Deft Stab^000000 skill cooldown by {0} seconds.
+Decreases ^009900Diamond Dust^000000 and ^009900Earth Grave^000000 skill cooldown by {0} seconds.
+Decreases ^009900Diamond Dust^000000 skill cooldown by {0} seconds.
+Decreases ^009900Earth Drive^000000 skill cooldown by {0} second.
+Decreases ^009900Earth Grave^000000 skill cooldown by {0} second.
+Decreases ^009900Earth Grave^000000 skill cooldown by {0} seconds.
+Decreases ^009900Expiatio^000000 skill cooldown by {0} second.
+Decreases ^009900Explosive Powder^000000 skill cooldown by {0} seconds.
+Decreases ^009900Fire Rain^000000 skill cooldown by {0} seconds.
+Decreases ^009900Frost Misty^000000 skill cooldown by {0} seconds.
+Decreases ^009900Hack And Slasher^000000 skill cooldown by {0} seconds.
+Decreases ^009900Heat Barrel^000000 skill cooldown by {0} second.
+Decreases ^009900Hell Inferno^000000 skill cooldown by {0} seconds.
+Decreases ^009900Hundred Spear^000000 skill cooldown by {0} second.
+Decreases ^009900Hundred Spears^000000 skill cooldown by {0} second.
+Decreases ^009900Illusion - Shadow^000000 skill cooldown by {0} seconds.
+Decreases ^009900Jupitel Thunderstorm^000000 skill cooldown by {0} seconds.
+Decreases ^009900Killing Cloud^000000 skill cooldown by {0} seconds.
+Decreases ^009900Lope^000000 skill cooldown by {0} seconds.
+Decreases ^009900Mayhemic Thorns^000000 skill cooldown by {0} seconds.
+Decreases ^009900Nyang Grass^000000 skill cooldown by {0} seconds.
+Decreases ^009900Power Absorb^000000 skill cooldown by {0} seconds.
+Decreases ^009900Psychic Stream^000000 skill cooldown by {0} seconds.
+Decreases ^009900Psychic Wave^000000 skill cooldown by additional {0} second.
+Decreases ^009900Rich's Coin^000000 skill cooldown by {0} seconds.
+Decreases ^009900Severe Rainstorm^000000 and ^009900Metallic Sound^000000 skill cooldown by {0} second.
+Decreases ^009900Shield Press^000000 skill cooldown by {0} second.
+Decreases ^009900Soul Cutter^000000 skill cooldown by {0} second.
+Decreases ^009900Soul Harvest^000000 skill cooldown by {0} seconds.
+Decreases ^009900Soul Vulcan Strike^000000 skill cooldown by {0} seconds.
+Decreases ^009900Spirit of Savage^000000 skill cooldown by {0} second.
+Decreases ^009900Stoop^000000 skill cooldown by {0} seconds.
+Decreases ^009900Storm Blast^000000 re-use delay by {0} seconds.
+Decreases ^009900Sun Moon Star Record^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tiger Cannon^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tuna Party^000000 and ^009900Tasty Shrimp Party^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tuna Party^000000 skill cooldown by {0} seconds.
+Decreases ^009900Warmer^000000 skill cooldown by {0} second.
+Decreases ^990099Genesis Ray^000000 skill cooldown by {0} second.
+Decreases ^990099Pure Soul^000000 skill cooldown by {0} second.
+Decreases cast delay by {0}%.
+Decreases cooldown time for Highness Heal by {0} seconds.
+Decreases damage from turtle monsters on Turtle Island by {0}%.
+Decreases physical and magic damage from enemies of every size by additional {0}%.
+Decreases physical damage taken by ^FF0000Animal^000000 and ^FF0000Insect^000000 race by {0}%.
+Decreases resistence against ^0000BBWater^000000 elemental attacks {0}%.
+Decreases skill cooldown of ^009900Kunai - Rotation^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Savage Impact^000000 by {0} seconds.
+Decreases the fishing casting time by {0} seconds.
+Decreases the target's DEF and MDEF to {0} for {1} seconds on each physical attack. (This effect does not work with skills)
+Decreases the target's SP by {0}% on each physical attack. (This effect does not work with skills.)
+Decreases variables cast time by {0}%.
+Decreases {0}% damage from Demihumans.
+Decreases {0}% of all magical damage for {1} seconds with low chance when receiving magical attack.
+Deep-red bun buster bag.
+Def +{0} if upgraded to +{1}.
+Def +{0}, ATK +{1}.
+Def +{0}, Mdef +{1}
+Def -{0}
+Default Booster Muffler[{0}]
+Default Booster Robe[{0}]
+Default Booster Shoes[{0}]
+Defeating monsters recovers {0} HP and {1} SP.
+Defeating monsters restores {0} HP and {1} SP.
+Defeating monsters with physical attacks recovers {0} HP and {1} SP.
+Defeating monsters with physical attacks restores {0} SP.
+Defense +{0}. UnRefineable. Indestructible.
+Delicious beef specially marinated in soy sauce.
+Delicious cookies whose taste contains just a bit of liquor.
+Delicious eggs decorated with savory and sweet marzipan.
+Deliciously frosty ice cream that can cause brain freeze if you eat too much too quickly.
+Demon Slayer Shot, Spirit Pendulum
+Demon Slayer Shot-LT
+Designed to be used by outstanding warriors who have remarkable attack skills. It gives off multiple effects when compounded as a set.
+Designed to be used by responsible warriors who take charge of the survival of the guild or party.
+Designed to protect the head tightly.
+Detecting Staff
+Dex +{0}, Agi +{1}
+Dex +{0}. Can't be refined.
+Direct your view up to see a small shiny christmas tree.
+Disable the Auto-Intimidate
+Disables HP absorbing effect.
+Disables SP Recovery Rate.
+Disables the Auto-Intimidate
+Divine wings that rumored contain holy force.
+Doll keel of expression was not pleased with that one. When worn, also depressed mood and figure of the wearer.
+Doll made according to the appearance of the popular Alice.
+Doll made to look like Bakonawa. Cuter than its original.
+Doll made to look like Bangungot. Suspicious of the creator's taste.
+Doll made to look like Buwaya. Popular among Port Malaya children.
+Don't leave Ayothaya without sampling the dishes there.
+Double your flavour!
+Dracula
+Dragon Cloth [{0}]
+Dragon Scale Boots
+Dragon Scale Hood
+Dragon Slayer
+Dragon Trainer Shoes
+Dragonic Slayer
+Dragonic Slayer-LT
+Drain {0} HP and {1} SP as the Armor is unequipped.
+Drain {0} HP every {1} seconds.
+Drain {0} SP each time the user is attacking.
+Drains HP by {0} every second.
+Drains {0} HP and {1} SP as the Armor is unequipped.
+Drains {0} HP and {1} SP every {2} seconds.
+Drains {0} HP as the weapon is unequipped.
+Drains {0} SP on each attack.
+Drains {0}SP per second.
+Dream of Life Extension, Legendary Myeongsoo Soo!!! What it says on the box.
+Dried grains that are commonly used in the cuisines of many countries.
+Drinking beer after shower it is good~!!
+Drooping Eddga Hat
+Drooping Kitty Crew
+Drops Balloon
+Dry sand which can be easily found on the street.
+Due to the magical interference device installed by Illusion and his friends, it has been transformed into a demonic figure.
+Dullahan's drink this luxurious whisky.
+During Christmas, increases EXP by {0}%.
+During the Holiday Season of December {0} through January {1}, {2}.
+During the winter atmosphere I'd like to look good items!
+During this period, everyone goes on a fast and lead an acentic life.
+During your visit you should see the Beautiful ^FF0000Water Shrine^000000. The ^FF0000Lord of Amatsu^000000 is much more open
+Each Abrasive increases Critical by {0} for a {1} minute duration.
+Each Anniversary Lucky Box contains one of the following at random: 
+Each Summer Cooler will always give you {0} Fruit Baskets and contains one of the following at random: 
+Each attack drains {0} SP.
+Each attack has
+Each gives you a Level of skill can take {0} more extra weight to a maximum of {1} Levels.
+Each physical attack has a low chance of destroying an enemy's armor.
+Each potion increases the HP recovery effect of other potions and the Heal skill by {0}% for a {1} minute duration.
+Each short ranged
+Each time it is used, {0} Zelunium and {1} Blacksmith's Blessing are consumed as materials.
+Each {0} seconds lost {1} HP and {2} SP.
+Ear coverings, linked by a headband, that protect the wearer's ears from the cold.
+Ear-shaped ornaments that decorate the character you wear.
+Earring symbolizes Yin and Yang.
+Earrings with the power of heaven.
+Ears ornament known only given to a winner.
+East Costume Set :
+Effect:^006600 LUK +{0}^000000
+Egg yolk. A cooking ingredients. Can be use to make dumpling.
+Elegant fluffy rabbit ears costume.
+Element:^777777 Poison^000000
+Element:^777777 Water^000000
+Elemental Booster Muffler[{0}]

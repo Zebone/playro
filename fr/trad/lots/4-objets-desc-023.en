@@ -1,0 +1,250 @@
++{0}~{1} ATK for {2} minutes.
+- ATK does not overlap with other bonus and cannot be checked in the Status window.
+- Beginner's Manual {0}
+- Costume Charming Ribbon
+- Costume Gang Scarf
+- Costume Jumping Poring^000000
+- Costume Minstrel Hat
+- Costume Moonlight Flower Hat
+- Costume Nekomimi Cyber Headphone
+- Costume Nekomimi Hat
+- Costume Note Headphone
+- Costume Rabbit Earplug
+- Costume Skull Hood
+- Costume Sweet Bonnet
+- Costume Wickebine Ears
+- Critical does not overlap with other bonus and cannot be checked in the Status window.
+- FLEE does not overlap with other bonus and cannot be checked in the Status window.
+- HIT does not overlap with other bonus and cannot be checked in the Status window.
+- If you fail to refine a armor with a refine level of +{0} or higher, the armor is not destroyed and the refine level is decreased by {1} instead. It can't refine past +{2}. -
+- MATK does not overlap with other bonus and cannot be checked in the Status window.
+- Weapon Exchange Ticket
+- {0}x Archangel Wing
+<NAVI>[Beep Beep Ring]<INFO>icas_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[OSC{0}]<INFO>t_garden,{1},{2},{3}</INFO></NAVI>
+<NAVI>[Omega]<INFO>ba_in{0},{1},{2},{3}</INFO></NAVI>
+<URL>[Kachua Secret Box]<INFO>http://ro.gnjoy.com/news/probability/list.asp?category={0},{1}</INFO></URL>
+<URL>[Series of tasks]<INFO>http://ro.zhaouc.com/data/features/{0}.html</INFO></URL>
+A Book designed to help adventurers grow.
+A Dolor of Thanatos laying on your head. It's rumored that the doll is trying to speak with his owner.
+A Encroached Bow refined +{0} or higher.
+A Encroached Mace refined +{0} or higher.
+A Encroached Staff refined +{0} or higher.
+A Encroached Two-Handed Staff refined +{0} or higher.
+A Greek ceremonial
+A Hal specially crafted by the residents of Kindlebrook for adventurers to enhance equipment.
+A Hat worn by Cookie Xmas, 'the idol of Toy Dungeon'. It covers the ears to protect from cold weather.
+A Magical booster which activates the body energy in order to combat better.
+A Mandragora has bloomed on this hat. Don't even think about plucking the flower!
+A Moon Snack which has '{0}' written in the center in Chinese.
+A Moon Snack which has \"{0}\" written in the center in Chinese.
+A Pinkfong Baby Shark collaboration Costume Selection Box.
+A Rod that is intended to heal people during battle.
+A Sakura-shaped hairband.
+A Seahorse looking fish that can be used in different cuisines it is frozen solid.
+A badge made out of bronze that was used in an ancient asian country.
+A bag full of candies.
+A bandana that is the mark of the lawless pirates of the oceans.
+A banner which has a word 'Sale' written on the surface.
+A beautiful bow shaped as a pair of pure white wings.
+A beautiful head ornament of a ballerina.
+A beautiful ring which contains the spirits of the deceased.
+A berret decorated with white feather.
+A big hat of legendary pirate. It's always stained in blood.
+A book containing the pain of bereavement.
+A book in which the origin and history of dragons is written.
+A book of Star Gladiators that can also be used in Herosria.
+A book that details prophesies concerning the end of the world.
+A booster that boosts power significantly by activating energy in the body.
+A bottle of cursed water.
+A bottle of potion made from ground Blue Herbs.
+A bow imbued with rune magic.
+A bow that contains the history of ancient war hero.
+A bow that is perfectly balanced in every aspect.
+A box containing Level {0} Emergency Call Scroll.
+A box containing the following items:
+A box containing {0} Almighty and {1} New Hat Scroll.
+A box containing {0} Boarding Halter.
+A box containing {0} Convex Mirrors.
+A box containing {0} Diary Magic Powder. Can be used for {1} days.
+A box containing {0} Freshman Magic Powder. Available for {1} days.
+A box containing {0} HD Elunium. Additionally, it contains {1} Mental Potions.
+A box containing {0} Level {1} Aspersio Scrolls.
+A box containing {0} Level {1} Wind Walk Scrolls.
+A box containing {0} Life Ribbon. Available for {1} hour.
+A box containing {0} Megaphones.
+A box containing {0} Premium Ration Service for Premium Buffs.
+A box containing {0} Rainbom Scarf. Available for {1} hours.
+A box containing {0} Red Glasses
+A box containing {0} Refined Drooping Cat. Please take a care because is fragile.
+A box containing {0} Scroll of Holy Armor.
+A box containing {0} Scroll of Shadow Armor.
+A box containing {0} Silvervine Fruits. These are used as currency to exchange for special items or services.
+A box containing {0} Steamed Desert Scorpions
+A box containing {0} Token of Siegfried.
+A box containing {0} Weapon Card Scroll.
+A box containing {0} egg scroll with the chance of obtaining
+A box containing {0} enchanted butterfly wings that sends its user to the island towns of Rune Midgard.
+A box containinging {0} Silvervine Fruits. A small amount of canned food is included as a bonus.
+A box contains {0} Empty Bottle
+A box has Superb Fish Slice {0}. You must careful on dealing with it.
+A box of essentials for a quickly level up.
+A box of popular items from Lucky Eggs in {0}.
+A box that can be obtained by consuming {0} points of PC Cafe mileage.
+A box that can be obtained by consuming {0} points of PC room mileage.
+A box that contains {0} Big Defense Potions.
+A box that contains {0} Big Magic Defense Potions.
+A box that contains {0} Chick Hat
+A box that contains {0} Enriched Elunium
+A box that contains {0} Enriched Oridecon
+A box that contains {0} Flapping Angel Wing
+A box that contains {0} Gym Passes
+A box that contains {0} Holy Armor Scrolls.
+A box that contains {0} Magic Rabbit Hat inside.
+A box that contains {0} Shadow Armor Scrolls.
+A box that contains {0} Small Defense Potions.
+A box that contains {0} Small Magic Defense Potions.
+A box with {0} rings inside.
+A brooch shaped like beautiful white wings for the Icarus members.
+A candle used for praying after donating to the temple.
+A candy cane which is rumored to bring luck to whomever eats it.
+A candy which is rumored to bring luck to whomever eats it.
+A cap of post man who delivers letters with heart.
+A cardboard box with a peep hole. You can show others how you can adventure solo with no problem.
+A chance of auto casting ^008800Level {0} Adrenaline Rush^000000 when attacking physically.
+A chance of auto casting ^008800Level {0} Strip Armor^000000 if ^008800Level {1} Strip Armor^000000 is learned.
+A chance of gaining 'Old Purple Box' each time a monster is killed.
+A child doll that reproduces the appearance of a Permeter.
+A circlet blessed by Freya, mother of Baldur.
+A circlet made of samambaia leaf.
+A classic hat.
+A cocktail with an unforgettable flavor as impressive as a dragon's breath.
+A coin used in a kingdom that once flourished but died overnight.
+A collectible that can be sold to Merchant.
+A colorful rice cake that is used as a party food in the far east.
+A condensed Red Potion that weighs significantly less.
+A condensed yellow potion that weighs significantly less.
+A confection of sugar, chocolate and other flavorings. Kids love it!
+A construction material used for restoration of Morocc.
+A cookie which is rumored to bring luck to whomever eats it.
+A crown adorned with gorgeous jewels that is said to be worn by a wise, ancient king who will grant his wisdom to the wearer.
+A crown decorate with jewel of love. Rumor who wear it will meet real love.
+A crown imbued with Issgard's special magic.
+A crown to celebrate {0} anniversary, it has a sacred aura.
+A cute Red Top hat with Bunny Ears!
+A cute bunny shaped talisman.
+A cute hairpin with a heart attached to it.
+A cute hat made from a hopping Poring wearing a Santa's Hat.
+A cute headgear made in the form of Filir's wings, the most popular bird-like homunclus.
+A dagger created by combining holy relics and magical powers.
+A dagger imbued with lunar spirit and the power to drain an enemy's soul.
+A dagger imbued with the abyssal magic flowing from the gap of time.
+A dagger made of Mammoth's Ivory. It is very hard to be processed due to the strong solidity of the ivory. It's sharply pointed tip makes it effective for stabbing rather than cutting.
+A dagger of Ninjas that can also be used in Herosria.
+A dagger once used by ancient wizard.
+A dagger that has
+A deceptive crown that was once used to summon monsters.
+A dentist's scalpel that is intended to treat patient's teeth, but it can also be used offensively to impend the victim's ability to speak.
+A doll made based of Arunafelt Pope in casual clothes.
+A doll resembles the fairy \"Baek-so-jin\".
+A facsimile of the mighty hammer wielded by Thor, god of thunder.
+A fairy ears to celebrate {0} anniversary with sacred aura all over it.
+A fearsome sword that has slain many a warrior in battle.
+A fearsome sword that has slain many warriors in battle.
+A festive Christmas Stocking that will open to one of the following:
+A figurine doll that resemble maid from A-larm House {0}.
+A fish fin looking helm that protects Swordmen. This doesn't help you breathe under water.
+A fish used as a cutlass for its long knife-like shape. It is cold to the touch.
+A flaming bow that seems dangerous to grasp.
+A forbidden ramen found in the ruin of Juperos. Those who wish to know the receipt will be doomed.
+A formal dress dagger, engraved with luxurious emblems, that's usually worn on special occasions.
+A foxtail of Dorams that can also be used in Herosria.
+A frozen bow whose drawstring seems too solid to be pulled.
+A gaping fish head fashioned into a hat.
+A giant one-handed sword used by ancient Korean war generals.
+A gift for a guest who has shown a lot of love throughout the year.
+A gigantic encyclopedia produced by X company in Prontera, known mostly for its sharp and hard edges.
+A glove worn by a cursed Dark Knight.
+A golden knife with brual power.
+A hair accessory which looks just like two crossed band aids.
+A hair band made by orchid and it smells like a scent of a flower.
+A hair ornament with pink feathers of a Shaman.
+A hair ornament worn by ancient queens.
+A hairpin adorned with a sunflower.
+A hairpin that looks like a spinning windmill, but it doesn't generate any power, though.
+A hairpin with a red flower attached. It helps hold hair in place.
+A hammer with special powers that can enhance Gaebolg Armor.
+A hard hammer made out of the pieces of a meteorite from space.
+A hat designed to transmit electric waves. Sometimes it receives electric waves from external worlds.
+A hat for a ritual ceremony which is made from a spiritual feather.
+A hat from eastern church that only the highest Bishop allowed to wear it.
+A hat given to standout student.
+A hat made for those who decide to become a Sura. It expresses a burning spirit.
+A hat made from animal fur. They keep your ears warm in the bitter cold of winter.
+A hat made in the image of a banana peel, the key ingredient for the most basic practical joke since time immemorial.
+A hat made to look like a husky's face. Makes you want to pet it.
+A hat made to look like a teddy bear's face. It makes a nice present.
+A hat named after the mysterious bird that sings at night.
+A hat of a cute Yoyo that you can use to disguise yourself among the apes.
+A hat of a famous minstrel. Fancy and plentiful black feathers adorn this hat.
+A hat resemble the Wild Rider.
+A hat similar to the MVP Duneyrr.
+A hat that can also be used in Herosria.
+A hat that is provided only for members of the Eden Group. It's designed to go well with a suit.
+A hat that wear on anniversary event.
+A hat used to communicate with the spirits.
+A hat which gives out a smell that mosquitos hates.
+A hat which is decorated with minerals from an unknown world that has magical power in it.
+A hat which is used for ceremonies by bishops.
+A hat which made to celebrate the festival.
+A hat which makes you feel the air of festivity. Play all over the ground with amazing vitality!!
+A hat which seems to stack a few of the most popular monster, Poring.
+A hat with High-performance laser shooter.
+A headband with two dangerously fashionable spikes.
+A headdress that resemble the god of darkness, Anubis.
+A headgear made of a book topped with an apple. Wear it to learn glamourous posture.
+A headgear that finally allows its wearer into express inner rage or slight disgust.
+A headgear which is focused on defense. It covers almost all of the face.
+A heavy Two-handed sword that can knockdown many enemies in single swing.
+A heavy steel ball attached to a shackle that was supposed to keep prisoners from escaping in an earlier era.
+A heavy, broad bladed hatchet used by butchers.
+A heavy, round headed mace intended for use in athletic competitions, but has proven to be effective in battle.
+A helmet made from a dragon's skull that provides protection against dragons.
+A helmet that has been fashioned to give its wearer the appearance of having mighty goat horns. It's a helm that evokes power!
+A high quality fish that is being used as a club since it is frozen solid.
+A high-quality bow made by the Paradise Group.
+A highly accurate and rapid firing gun that was made in the memory of all the Gunslingers that had braved the unexplored wilderness.
+A hood that is one of the three keys to the seal which binds Morpheus.
+A huge bow whose designed was inspired by the giant siege weapons used to raze entire castles.
+A huge mass of energy.
+A katar fashioned from a cold, sharp icicle.
+A kind of drink made from chocolate and milk from one of the Royal Court Dessert Specialist's recipes.
+A knife with a gold handle that is said to bring great fortune to whoever holds it.
+A knit beanie that protects from the cold. Makes some wearers look cute and gives other wearers street cred.
+A large piece of cloth, usually polka dotted, that is wrapped around goods which are then carried on the head.
+A large silver mace, made for exorcisms.
+A large, powerful bow used by Orc Archers.
+A leg iron, long time ago, it used to make don't move of panther prisoner. However, the prisoner used his leg iron as his weapon.
+A legendary dagger
+A legendary spear owned by the tragic soldier, Longinus.
+A legendary weapon with extremely sharp blades.
+A light axe imbued with the ^33CC00Wind^000000 element which can be hurled at enemies.
+A light bow that has been enhanced with the power of whirlwinds.
+A light box containing
+A light box containing {0} Giant Fly Wings.
+A limited-edition buff package featuring a special composition.
+A long piece of black satin tied together into a neat little ribbon that wards off harmful magic.
+A long piece of yellow satin tied together into a neat little ribbon that wards off harmful magic.
+A long, thin mace built like a spear.
+A lump of rice which can be eaten for lunch.
+A magic potion made with alchemy and magic.
+A magnificent crown created to pay tribute to the {0}nd sign of the zodiac, Taurus the Bull.
+A manteau which protects its wearer from the elements.
+A manual that explains the effective way of the battle. It is a very detailed and well composed manual.
+A marching hat with holy angel wings affixed to the sides made famous by a righteous Rune-Midgardian band.
+A mask designed to help adventurers grow.
+A mask of fallen shinobi.
+A mask worn by the Goblin leader. It looks so ferocious, it's ridiculous.
+A masterpiece of craftmanship which modeled after the monster Tendrillion.
+A masterpiece that brings the power of the Rifles to the max. This beautiful gun steals the heart of the Gunslingers and its high performance will put a hole through the heart of the enemy. Only downside is that, due to the fact it is lever-action oriented, the Attack Speed is somewhat poor.
+A mechanic who was born under the cursed star made this necklace to protect himself. It is enchanted with magic to harness the power of curses.

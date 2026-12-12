@@ -194,6 +194,18 @@ def memoire(dossier):
                sorted(COULEUR.findall(e)) != sorted(COULEUR.findall(fr)):
                 print(f'!! {f.name}: marqueurs différents : {e!r} -> {fr!r}'); err += 1; continue
             tm.setdefault(f.stem, {})[e] = fr
+    for fr in sorted(Path(dossier).glob('lots/*.fr')):
+        en, cat = fr.with_suffix('.en'), fr.stem.split('-', 1)[1].rsplit('-', 1)[0]
+        if not en.exists():
+            continue
+        E, F = en.read_text('utf-8').rstrip('\n').split('\n'), fr.read_text('utf-8').rstrip('\n').split('\n')
+        if len(E) != len(F):
+            print(f'!! {fr.name}: {len(F)} lignes au lieu de {len(E)}, lot ignoré'); err += 1; continue
+        for e, f in zip(E, F):
+            if sorted(re.findall(r'\{\d+\}', e)) != sorted(re.findall(r'\{\d+\}', f)) or \
+               sorted(COULEUR.findall(e)) != sorted(COULEUR.findall(f)):
+                print(f'!! {fr.name}: marqueurs différents : {e!r} -> {f!r}'); err += 1; continue
+            tm.setdefault(cat, {})[e] = f
     return tm, err
 
 

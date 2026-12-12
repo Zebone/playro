@@ -1,0 +1,250 @@
+this skill's range.^000000
+to the ^0000FFDarkening Cannon^777777 skill level,
+to the ^0000FFGrenade Mastery^777777 skill level,
+to the ^0000FFSelf Study Sorcery^777777 skill level,
+to the target and surrounding enemies {0} times.
+to the target and surrounding enemies.
+will appear on the same cell.
+{0} ^990099Special Alloy Trap^777777.^000000
+{0} seconds. For Level {1}, removes all current
+{0}+(^0000FFFidus Animus^777777 Lv x{1})%(^00A100Demon/Undead^777777),
+{0}^CC3399Requirement: Enlarge Weight Limit {1} ^000000
+{0}^CC3399Requirement: Ninja Mastery {1} ^000000
+(This skill does not remove ^0000FFSound Brand^777777.)
+AP Recovery +{0}^000000
+Arrow Shower
+Back Slide
+Blessing
+Can only be used in PvP/Siege area.
+Cart Boost
+Changes AoE to {0}x{1} cells.
+Consumes {0} ^990099Mado Gear Fuel^777777.^000000
+Damage is additionally increased according to
+Decrease Agility
+Description: ^000099Moon^777777-only skill:
+Description: ^000099Star^777777-only skill:
+Description: ^000099Sun^777777-only skill:
+Description: ^777777Calls upon the Spirit of
+Description: ^777777Can only be used when ^0000FFFirst
+Description: ^777777Empowers the skills that
+Description: ^777777Enchants an area of {0}x{1} cells
+Description: ^777777Increases the ^CC6600EXP^777777 reward
+Description: ^777777Inflicts ranged physical damage
+Description: ^777777Obtains the power of the
+Description: ^777777Strengthens your faith by
+Description: ^777777The caster and at least one
+Description: ^777777Weapon Aura skill.
+Description: ^ee0000 This skill has been dropped by Gravity. ^000000
+Devotion
+Each cast requires {0} ^008800Spirit Sphere^777777. ^000000
+Each cast requires {0} ^008800Spirit Spheres^777777. ^000000
+Element: ^cc5500Earth ^000000
+Enlarge Weight Limit
+Every time the barrier hits, it takes away {0} SP. If you do not have enough SP, the barrier will disappear without making damage. ^000000
+Fixed Casting Time -{0}%^000000
+Frost Joker
+HP Gain Chance +{0}%, {1} Min Cast Delay^000000
+If ^0000FFClimax^777777 state is active, the damage
+If ^0000FFCommune With Chulho^777777 has been learned,
+If ^0000FFCommune With Hyunrok^777777 has been learned,
+Increase Agility
+Increases number of hits to {0}.
+Increases physical ATK by {0}%.^000000
+Inflicts melee physical damage to the target
+Kyrie Eleison
+Magnificat
+Range: ^777777Guildmaster's View^000000
+Requires ^008800Revolver^777777 class weapon. ^000000
+Requires ^008800Revolver^777777 or ^008800Rifle^777777 class weapon. ^000000
+Requires ^008800Shotgun^777777 class weapon. ^000000
+Requires ^990099Cart^777777.^000000
+Requires ^990099Katar^777777.^000000
+Requires ^990099Shotgun^777777 class weapon.^000000
+Requires a ^990099Bow^777777.^000000
+Requires a ^990099Shield^777777.^000000
+Sharp Shooting
+Skill Form: ^000099Hidden trap^000000
+Skill Form: ^339900Animal(Supportive)^000000
+Skill Form: ^6666CCWedding Skill ^000000
+Spiral Pierce
+Target: ^6666CCEnemies on the screen^000000
+The element of the damage can be changed
+This skill fails automatically if there is an
+This skill is only available in PVP/Siege Mode.
+Type: ^339900FAW^000000
+Type: ^FF0000Special^000000
+When this skill is used, it creates an offensive barrier around you, affecting {0}x{1} cells centered on you. It deals {2}% damage to monsters right next to you, and push them back by {3} cells. Enemy players receive SP damage instead of HP, and no push back.
+[Ka-] Skills: ^777777Can only be used on
+[Lv {0}]: ^777777-{1}% DEF/MDEF^000000
+[Lv {0}]: ^777777ATK {1}%, Burning Chance: {2}%^000000
+[Lv {0}]: ^777777All Stats +{1}^000000
+[Lv {0}]: ^777777Attack Speed +{1}%, HIT -{2}%,
+[Lv {0}]: ^777777Chance +{1}%^000000
+[Lv {0}]: ^777777Chance of Success {1}%^000000
+[Lv {0}]: ^777777Chance: {1}%, added Spells:
+[Lv {0}]: ^777777Critical -{1}, Perfect Dodge -{2},
+[Lv {0}]: ^777777DEF/MDEF +{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Damage -{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Damage = Max HP*{1}^000000
+[Lv {0}]: ^777777Designate current map with
+[Lv {0}]: ^777777Drains {1} SP, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Duration +{1} seconds, Damage +{2}%,
+[Lv {0}]: ^777777Duration: {1} Min, Attack Power +{2}%
+[Lv {0}]: ^777777FLEE +{1}/Katar: Critical +{2} (^990099Katar^777777),
+[Lv {0}]: ^777777FLEE -{1}, Variable Cast Time +{2}%,
+[Lv {0}]: ^777777MaxHP -{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Move {1} cells^000000
+[Lv {0}]: ^777777Nullify Chance {1}%^000000
+[Lv {0}]: ^777777Number of Attacks +{1}~{2},
+[Lv {0}]: ^777777Prevents movement for {1} seconds,
+[Lv {0}]: ^777777SP Recovery: {1}^000000
+[Lv {0}]: ^777777{1} Hit, SP Consumption: {2}^000000
+[Lv {0}]: ^777777{1} Min Duration {2} Min Cast Delay^000000
+[Lv {0}]: ^777777{1} Reflections, Casting Time: {2} seconds,
+[Lv {0}]: ^777777{1} SP per sec, {2}% Movement^000000
+[Lv {0}]: ^777777{1} SP, Dodge +{2}%^000000
+[Lv {0}]: ^777777{1}% Basic Grenade,
+[Lv {0}]: ^777777{1}% Reduction^000000
+[Lv {0}]:^777777 +{1}% damage, {2}% leech chance ^000000
+[Lv {0}]:^777777 +{1}%, base chance x {2} ^000000
+[Lv {0}]:^777777 Explosion damage: Maximum HP*{1} ^000000
+[Lv {0}]:^777777 Level {1}^000099 Cold, Fire or Lightning Bolt ^000000
+[Lv {0}]:^777777 Level {1}^000099 Soul Strike ^000000
+[Lv {0}]:^777777 {1} * Intimacy Damage ^000000
+[Lv {0}]:^777777 {1} cells range, {2}% damage ^000000
+[Lv {0}]:^777777 {1} sec, {2} Attacks ^000000
+[Lv {0}]:^777777 {1} sec/ {2} sec ^000000
+[Lv {0}]:^777777 {1}% evade chance ^000000
+[Lv {0}]:^777777 {1}% reduction, {2} sec ^000000
+^0000FFJudgement Brand^777777, it's duration will be refreshed.
+^0000FFLesson^777777 skill level.
+^008800Consumes {0} coins. ^000000
+^00A100Boss^777777 monsters.^000000
+^990099Each cast requires {0} Trap.^000000
+^CC3399Requirement: Advanced Book {0}^000000
+^CC3399Requirement: Bionic Mastery {0}^000000
+^CC3399Requirement: Body Painting {0}^000000
+^CC3399Requirement: Call Spirits {0}^000000
+^CC3399Requirement: Cart Remodeling {0}^000000
+^CC3399Requirement: Divine Protection {0}^000000
+^CC3399Requirement: Document of Sun Moon Star {0}^000000
+^CC3399Requirement: Dragon Combo {0}^000000
+^CC3399Requirement: Dragon Training {0}^000000
+^CC3399Requirement: Elemental Control {0}^000000
+^CC3399Requirement: Encore {0}^000000
+^CC3399Requirement: Feeling of Sun Moon Star {0}, Hatred of Sun Moon Star {1}^000000
+^CC3399Requirement: Hatred of Sun Moon Star {0}^000000
+^CC3399Requirement: Heal {0}^000000
+^CC3399Requirement: Heaven's Drive {0}^000000
+^CC3399Requirement: Mechanic Basic^000000
+^CC3399Requirement: Mediale Votum {0}, Reparatio {1}^000000
+^CC3399Requirement: Nature Logic {0}^000000
+^CC3399Requirement: Pharmacy {0},\nSpirit State^000000
+^CC3399Requirement: Research New Poison {0}^000000
+^CC3399Requirement: Shield Boomerang {0}^000000
+^CC3399Requirement: Smith Dagger {0}^000000
+^CC3399Requirement: Stage Manner {0}^000000
+^CC3399Requirement: Strip Weapon {0}^000000
+^CC6600Attack Speed^777777 for {0} seconds.
+according to ^0000FFColors of Hyunrok^777777.^000000
+and ^0000FFStage Manner^777777 skill level.
+attacks, Consume {0} SP/seconds^000000
+based on half the caster's ^CC6600Critical^777777 chance.^000000
+cast requires {0} ^990099Blue Gemstone^777777, but multiple
+cast through ^000099Abracadabra^777777.^000000
+caster's ^CC6600Base Level^777777 and ^CC6600INT^777777.
+caster's ^CC6600Base Level^777777.^000000
+caster. On other players, this skill
+casting of this skill will not consume ^990099Gemstones^777777
+consumes {0} ^990099Kunai^777777s.^000000
+continuously drain ^CC6600SP^777777.
+effectiveness when there is another performer,
+element of the equipped ^990099Kunai^777777 and
+elemental magical damage to the target
+family members and other Soul Linkers^000000
+for {0} seconds.^000000
+gain {0} stack of ^0000FFCharge^777777 effect.
+half of the total ^CC6600Critical Damage^777777
+inflicting melee physical damage to the target
+it is applied as ranged physical damage.
+per Hit, AoE: {0}x{1} cells^000000
+returns the ^990099Traps^777777.
+skill's level. However, the amount cannot exceed
+status to party members.^000000
+the caster's ^CC6600Base Level^777777 and ^CC6600CON^777777.
+the caster's ^CC6600Base Level^777777.
+the maximum value determined by the skill level.^000000
+the target, inflicting ranged physical damage
+therefore increasing the number of hits to {0}.
+through ^000099Abracadabra^777777.^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600STR^777777.
+to the caster's ^CC6600Base Level^777777,
+which is the same party, on the caster's screen.
+while this skill is active.^000000
+will be increased (regardless of ^0000FFClimax^777777 level).^000000
+will only have the push back effect and
+with the skill level. ^CC6600DEX^777777 and ^CC6600LUK^777777
+within {0}x{1} cells around the target.
+within {0}x{1} cells.
+{0} SP drained per second^000000
+{0} times to the target and surrounding enemies.
+{0}^CC3399Requirement: Earth Spike {1} ^000000
+{0}^CC3399Requirement: Earth Spike {1}^000000
+{0}^CC3399Requirement: Envenom {1} ^000000
+{0}^CC3399Requirement: Flip the Coin {1} ^000000
+{0}^CC3399Requirement: Harmonize {1}, Windmill Rush {2},\nEcho Song {3}^000000
+{0}^CC3399Requirement: Ruwach {1} ^000000
+{0}^CC3399Requirement: Single Action {1} ^000000
+{0}^CC3399Requirement: Smith Dagger {1} ^000000
+{0}^CC3399Requirement: Steal {1} ^000000
+{0}^CC3399Requirement: Swing Dance {1},\nSymphony of Lover {2}, Moonlight Serenade {3}^000000
+{0}^CC3399Requirement: Vulture's Eye {1} ^000000
+(Does not apply to ^00A100Boss^777777 class monsters.)
+(Fixed Automatic Weapon)^777777 on the ground that
+(The ^663399Nightmare^777777 effect is then canceled).
+*Also activates while the skill
+A Poem of Bragi
+A trap that has not been stepped on
+AP Cost: ^FF0000{0}~{1}^000000
+Abracadabra
+Acid Demonstration
+Acid Terror
+Activates an high speed nail attack to one target.
+Adamantium Skin
+Adaptation to Circumstances
+Adrenaline Rush
+Advanced Book
+Advanced Katar Mastery
+Alchemist Spirit
+Alchemy
+An ^0000FFEnsemble^777777 skill can only be activated
+Angelus
+Aqua Benedicta
+Arrow Crafting
+Arrow Vulcan
+Aspersio
+Assassin Cross of Sunset
+Assassin Spirit
+Assumptio
+Asura Strike
+Attack is possible as many as currently
+Aura Blade
+Auto Counter
+Auto Spell
+Available within {0} seconds after
+Axe Mastery
+Back Stab
+Basic Skill
+Basilica
+Beast Strafing
+Benedictio Sanctissimi Sacramenti
+Benediction
+Berserk
+Berserk Pitcher
+Bio Explosion
+Bioethics
+Biotechnology
+Blacksmith Spirit
+Blade Stop
+Blast Mine
+Blaze Shield

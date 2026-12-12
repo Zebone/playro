@@ -1,0 +1,250 @@
+^0000CCDiet:^000000 Whole Barbecue
+^0000CCDiet:^000000 Yellow Herb
+^0000CCEffect:^000000 ASPD +{0}
+^0000CCEffect:^000000 ATK & MATK +{0}
+^0000CCEffect:^000000 ATK +{0} for {1} minutes, MATK +{2} for {3} minutes
+^0000CCEffect:^000000 ATK +{0}%
+^0000CCEffect:^000000 Blesses equipped armor with Holy elemental.
+^0000CCEffect:^000000 Broadcasts message to all players in server
+^0000CCEffect:^000000 Cast Level {0} Blessing and Angelus
+^0000CCEffect:^000000 Cast Level {0} Crazy Uproar
+^0000CCEffect:^000000 Casts Level {0} Angelus on user
+^0000CCEffect:^000000 Casts Level {0} Blessing on user
+^0000CCEffect:^000000 Casts Level {0} Improve Concentration
+^0000CCEffect:^000000 Casts Level {0} Seismic Weapon on user
+^0000CCEffect:^000000 Casts Provoke effect on user
+^0000CCEffect:^000000 Considerably increases HP
+^0000CCEffect:^000000 Considerably increases MaxSP
+^0000CCEffect:^000000 DEF +{0}%
+^0000CCEffect:^000000 Decreases Damage taken from reflected melee damage by {0}%.
+^0000CCEffect:^000000 Enables user to detect hidden characters
+^0000CCEffect:^000000 Enchants equipped weapon with Water elemental
+^0000CCEffect:^000000 Endows equipped weapon with Earth elemental
+^0000CCEffect:^000000 Endows equipped weapon with Fire elemental
+^0000CCEffect:^000000 Endows equipped weapon with Water elemental
+^0000CCEffect:^000000 Endows equipped weapon with Wind elemental
+^0000CCEffect:^000000 Endows weapon with Water element
+^0000CCEffect:^000000 Gives EXP to guild
+^0000CCEffect:^000000 Gives a random potion item
+^0000CCEffect:^000000 Gives random Pet accesory and taming item
+^0000CCEffect:^000000 Gives random elemental arrows
+^0000CCEffect:^000000 Gives some zeny
+^0000CCEffect:^000000 Gives {0} random Magic Scroll
+^0000CCEffect:^000000 Gives {0} random accessory
+^0000CCEffect:^000000 Gives {0} random card
+^0000CCEffect:^000000 Gives {0} random food
+^0000CCEffect:^000000 Gives {0} random mask
+^0000CCEffect:^000000 HIT +{0}, Critical +{1}, HP & SP Recovery Rate +{2}%
+^0000CCEffect:^000000 HIT +{0}, FLEE +{1}
+^0000CCEffect:^000000 HIT +{0}, Reduces After Attack Delay by {1}%
+^0000CCEffect:^000000 HP Recovery Rate +{0}%
+^0000CCEffect:^000000 Hatch monster egg
+^0000CCEffect:^000000 Identifies unknown item
+^0000CCEffect:^000000 Identify unknown item
+^0000CCEffect:^000000 Increases Movement Speed for {0} minute.
+^0000CCEffect:^000000 Increases all elemental magical damage by {0}%.
+^0000CCEffect:^000000 Increases movement and attack speed
+^0000CCEffect:^000000 Increases physical melee and long range damage by {0}%.
+^0000CCEffect:^000000 Increases resistance against ^FF0000Fire^000000, ^FF0000Water^000000, ^FF0000Wind^000000 and ^FF0000Earth^000000 by {0}%.
+^0000CCEffect:^000000 Inflicts Blind and Stun
+^0000CCEffect:^000000 Inflicts Confuse and Curse
+^0000CCEffect:^000000 LUK +{0}, ATK +{1}, MATK +{2}
+^0000CCEffect:^000000 MDEF +{0}%
+^0000CCEffect:^000000 MaxHP +{0}%, HP Recovery Rate +{1}%
+^0000CCEffect:^000000 MaxSP +{0}%, Decreases SP Consumption by {1}%.
+^0000CCEffect:^000000 MaxSP +{0}%, SP Recovery Rate +{1}%
+^0000CCEffect:^000000 Moderately increases HP
+^0000CCEffect:^000000 Moderately increases MaxSP
+^0000CCEffect:^000000 Open kafra storage
+^0000CCEffect:^000000 Physical attack damage +{0}%
+^0000CCEffect:^000000 Random chance to inflict Frozen status
+^0000CCEffect:^000000 Recovers {0} SP
+^0000CCEffect:^000000 Reduces After Attack Delay by {0}%, Cast Level {1} Increase AGI
+^0000CCEffect:^000000 Reduces After Attack Delay by {0}%, SP cost -{1}%
+^0000CCEffect:^000000 Revive KO'ed character
+^0000CCEffect:^000000 SP Recovery Rate +{0}%, MaxSP +{1}%
+^0000CCEffect:^000000 STR +{0}, INT +{1}, AGI +{2}
+^0000CCEffect:^000000 Slightly increases HP
+^0000CCEffect:^000000 Slightly increases SP
+^0000CCEffect:^000000 Summons a random ^FF0000Boss^000000 monster
+^0000CCEffect:^000000 Summons {0} random monster
+^0000CCEffect:^000000 Teleport to Save Point
+^0000CCEffect:^000000 Teleport user to Eden Group
+^0000CCEffect:^000000 Teleport user to Save Point
+^0000CCEffect:^000000 Variable Casting Time -{0}%, SP cost -{1}%
+^0000CCEffect:^000000 {0}% chance of inflicting Curse status for {1} seconds
+^0000CCEffect:^000000 {0}% chance of inflicting Silence status for {1} seconds
+^0000CCElement:^000000 Holy
+^0000CCElement:^0000BB Water^000000
+^0000CCElement:^0000FFWater^000000
+^0000CCElement:^339900 Wind^000000
+^0000CCElement:^777777 Earth
+^0000CCElement:^777777 Holy^000000
+^0000CCElement:^777777 Water
+^0000CCElement:^777777 Wind
+^0000CCElement:^777777 shadow
+^0000CCElement:^CC5500 Earth^000000
+^0000CCElement:^FF0000 Fire^000000
+^0000CCHeal:^000000 Recovers about {0} HP
+^0000CCHeal:^000000 Recovers about {0} SP
+^0000CCHeal:^000000 Small amount of HP and SP
+^0000CCHeal:^000000 a lot HP
+^0000CCHeal:^000000 {0} HP(Fixed)
+^0000CCHeal:^000000 {0} HP^000000
+^0000CCHeal:^000000 {0} SP^000000
+^0000CCHeal:^000000 {0}% HP and SP^000000
+^0000CCHeal:^000000 ~ {0} HP, ~ {1} SP
+^0000CCInsert into:^000000 Any slot
+^0000CCInsert into:^000000 Any slots
+^0000CCInsert into:^000000 Wounded Heart
+^0000CCLevel Limit:^000000 {0}
+^0000CCLimit Level:^000000 {0}
+^0000CCMay Grove Pack^000000, open this up and get your prize!
+^0000CCMonster:^000000 <TIPBOX>[Pet Clock]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Disguise]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Heirozoist]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Hornet]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Ice Seahorse]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Logidogi]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 <TIPBOX>[Pet Skeggiold]<INFO>{0}</INFO></TIPBOX>
+^0000CCMonster:^000000 Alice
+^0000CCMonster:^000000 Baby Desert Wolf
+^0000CCMonster:^000000 Baphomet Jr.
+^0000CCMonster:^000000 Bongun
+^0000CCMonster:^000000 Chonchon
+^0000CCMonster:^000000 Civil Servant
+^0000CCMonster:^000000 Copo
+^0000CCMonster:^000000 Dark Priest
+^0000CCMonster:^000000 Deleter
+^0000CCMonster:^000000 Deviruchi
+^0000CCMonster:^000000 Diabolic
+^0000CCMonster:^000000 Dokkaebi
+^0000CCMonster:^000000 Drops
+^0000CCMonster:^000000 Dullahan
+^0000CCMonster:^000000 Evil Nymph
+^0000CCMonster:^000000 Familiar
+^0000CCMonster:^000000 Goblin Knife
+^0000CCMonster:^000000 Goblin Leader
+^0000CCMonster:^000000 Golem
+^0000CCMonster:^000000 Gremlin
+^0000CCMonster:^000000 Hunter Fly
+^0000CCMonster:^000000 Imp
+^0000CCMonster:^000000 Incubus
+^0000CCMonster:^000000 Isis
+^0000CCMonster:^000000 Leaf Cat
+^0000CCMonster:^000000 Loli Ruri
+^0000CCMonster:^000000 Lunatic
+^0000CCMonster:^000000 Marionette
+^0000CCMonster:^000000 Medusa
+^0000CCMonster:^000000 Miyabi Doll
+^0000CCMonster:^000000 Mummy
+^0000CCMonster:^000000 Munak
+^0000CCMonster:^000000 Nightmare Terror
+^0000CCMonster:^000000 Nine Tails
+^0000CCMonster:^000000 Novice Poring
+^0000CCMonster:^000000 Orc Warrior
+^0000CCMonster:^000000 Pecopeco
+^0000CCMonster:^000000 Petite
+^0000CCMonster:^000000 Picky
+^0000CCMonster:^000000 Poison Spore
+^0000CCMonster:^000000 Poporing
+^0000CCMonster:^000000 Poring
+^0000CCMonster:^000000 Rice Cake
+^0000CCMonster:^000000 Rocker
+^0000CCMonster:^000000 Roween
+^0000CCMonster:^000000 Santa Goblin
+^0000CCMonster:^000000 Savage Bebe
+^0000CCMonster:^000000 Shinobi
+^0000CCMonster:^000000 Smokie
+^0000CCMonster:^000000 Sohee
+^0000CCMonster:^000000 Spore
+^0000CCMonster:^000000 Steel Chonchon
+^0000CCMonster:^000000 Stone Shooter
+^0000CCMonster:^000000 Succubus
+^0000CCMonster:^000000 Teddy Bear
+^0000CCMonster:^000000 Wanderer
+^0000CCMonster:^000000 Wandering Duck Doll
+^0000CCMonster:^000000 Whisper
+^0000CCMonster:^000000 White Lady
+^0000CCMonster:^000000 Willow
+^0000CCMonster:^000000 Yoyo
+^0000CCMonster:^000000 Zherlthsh
+^0000CCPet:^000000 Baby Desert Wolf
+^0000CCPet:^000000 Bacsojin
+^0000CCPet:^000000 Baphomet Jr.
+^0000CCPet:^000000 Bongun
+^0000CCPet:^000000 Child Admin Beta
+^0000CCPet:^000000 Chonchon, Steel Chonchon, Hunter Fly
+^0000CCPet:^000000 Deviruchi
+^0000CCPet:^000000 Dokkaebi
+^0000CCPet:^000000 Evil Nymph
+^0000CCPet:^000000 Green Maiden
+^0000CCPet:^000000 Green Petite
+^0000CCPet:^000000 Gremlin
+^0000CCPet:^000000 Isis
+^0000CCPet:^000000 Lunatic
+^0000CCPet:^000000 Marin
+^0000CCPet:^000000 Miyabi Doll
+^0000CCPet:^000000 Miyabi Ningyo
+^0000CCPet:^000000 Munak
+^0000CCPet:^000000 Nine Tails
+^0000CCPet:^000000 Orc Warrior
+^0000CCPet:^000000 Peco Peco
+^0000CCPet:^000000 Phreeoni, Moonlight Flower
+^0000CCPet:^000000 Picky
+^0000CCPet:^000000 Poring, Drops, Poporing
+^0000CCPet:^000000 Rocker
+^0000CCPet:^000000 Roween
+^0000CCPet:^000000 Savage Bebe
+^0000CCPet:^000000 Scatleton
+^0000CCPet:^000000 Smokie
+^0000CCPet:^000000 Sohee
+^0000CCPet:^000000 Spore, Poison Spore
+^0000CCPet:^000000 White Lady
+^0000CCPet:^000000 Wicked Nymph
+^0000CCPet:^000000 Yoyo
+^0000CCPosition:^000000 Lower 
+^0000CCPosition:^000000 Medium 
+^0000CCPosition:^000000 Middle, lower
+^0000CCPosition:^000000 Upper and Lower
+^0000CCPosition:^000000 Uppper
+^0000CCPrice:^000000 {0}
+^0000CCRange:^000000 {0}
+^0000CCRefineable:^000000 
+^0000CCRental Duration:^000000 {0} days.
+^0000CCSuper Summer Hat Pack^000000, opening this up and get your prize! This item cannot be traded, but can be saved and opened at your leisure!
+^0000CCThis item can be traded, and stored only.^000000
+^0000CCType:^000000 Bow^000000
+^0000CCType:^000000 Constume
+^0000CCType:^000000 Granade Launcher
+^0000CCType:^000000 Lower
+^0000CCType:^000000 One-handed Sword
+^0000CCType:^000000 Pet item
+^0000CCType:^000000 Spear
+^0000CCType:^000000 Throwing Dagger
+^0000CCType:^000000 Two-handed Spear
+^0000CCType:^000000 Two-handed Staff
+^0000CCType:^000000 Two-handed Sword
+^0000CCType:^000000 Usable^000000
+^0000CCType:^000000 {0}nd Job
+^0000CCWest Costume Set :^000000
+^0000CCooldown Time:^000000 {0} Seconds
+^0000CC{0} Kafra Item Mall Prize Package^000000.
+^0000FF? Costume Griffon Hairband
+^0000FFBase Level^000000 below {0}^000000:
+^0000FFBattle Manual X{0} x {1}^000000
+^0000FFBenevolent Guardian^000000
+^0000FFBloody Branch x {0}^000000
+^0000FFBloody Dead Branch x {0}^000000
+^0000FFCrown of Deceit^000000
+^0000FFDemon Mask^000000
+^0000FFEvil Snake Lord Hat^000000
+^0000FFFilir's Pinons^000000
+^0000FFFor each Level^000000 of ^009900Chattering^000000:
+^0000FFFor each Level^000000 of ^009900Clearance^000000:
+^0000FFFor each Level^000000 of ^009900Counter Slash^000000:
+^0000FFFor each Level^000000 of ^009900Cross Impact^000000:
+^0000FFFor each Level^000000 of ^009900Knuckle Arrow^000000:
+^0000FFFor each Level^000000 of ^009900Lauda Agnus^000000 and ^009900Lauda Ramus^000000:
+^0000FFFor each Level^000000 of ^009900Lesson^000000:
+^0000FFFor each Level^000000 of ^009900Oratio^000000:

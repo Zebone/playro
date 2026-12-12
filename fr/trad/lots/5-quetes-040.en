@@ -1,0 +1,250 @@
+Zombie Zack
+Zonda
+Zonda event, i won her heart.
+^0000FFContainer for soda cans^000000 examination notes: according to Dames's statements, there should be {0} bottles of alcohol, but there were only {1}, it is possible that the culprit likes alcohol.
+^0000FFDamaged book^000000 examination notes: seemed intentionally damaged, seems to purposely create a robbery scene.
+^0000FFForeign object found on the floor^000000 examination notes: an unspeakably significant discovery was made, will have to see how things unfold, investigation may find its destiny very soon.
+^0000FFLuen^000000's statement notes: took a walk in the land of blooming flowers, saw a person with short, red hair in a hurry, unable to tell the gender, unfamiliar due to the rare hair color. Used to think that Luen was the first to discover me, but Luen's mother was actually the first one.
+^0000FFLuen^000000's statement notes: took a walk in the land of blooming flowers, saw a person with short, red hair in a hurry, unfamiliar due to the rare hair color. Used to think that Luen was the first to discover me, but Luen's mother was actually the first one.
+^0000FFMessed up table^000000 examination notes: according to Rosa's statements, the jewelry box seems to be more expensive than the necklace, the culprit may have targeted the necklace only.
+^0000FFMessy Bookshelf^000000 examination notes: found Luen's diary, read her concerns toward her mother's opposition against her relationship with her boyfriend, and her boyfriend's desire for her mother's trust.
+^0000FFPoppy^000000 observation notes: it is violent toward strangers, strange how it was calm toward the robber, the culprit is probably either a family acquaintance or someone who deals with animals very well.
+^0000FFRosa^000000's statement notes: came back after shopping, nothing was particularly suspicious aside from the house in disarray, the necklace seems to be very important, does not suspect her family members.
+^0000FFRosa^000000's statement notes: came back after shopping, tried to help me inside, but was too scared to come back out after finding the house in disarray, does not suspect her family members.
+^0000FFStudy of Starfish language^000000 started when we settled in Malangdo but it does not achieve what I expected. A simple conversation is available but that is lack of performance.
+^0000FF¼ö»óÇÑ ÀÇ·ÚÀÎ^000000ÀÇ ¸»: ^404040¾ÆÁ÷ ¹æ½ÉÇÏ±â´Â ÀÌ¸£³×, ¾ðÁ¦ ¶Ç ´Ù½Ã ¸ó½ºÅÍµéÀÌ ÀÌ»óÇö»óÀ» º¸ÀÏÁö ¾Ë ¼ö ¾ø¾î. È¤½Ã ¸ð¸£´Ï ³»ÀÏ ´Ù½Ã ³ª¸¦ Ã£¾Æ¿Àµµ·Ï ÇÏ°Ô.^000000
+^0000FF¼ö»óÇÑ ÀÇ·ÚÀÎ^000000ÀÇ ¸»: ^404040ÀÏ´Ü ÀÌÁî·çµå ´øÀü {0}Ãþ¿¡¼­ ÀÌ»óÇö»ó¿¡ ´ëÇØ ºÐ¼®ÇÏ°í ÀÖ´Â ³» µ¿·á¸¦ ¸¸³ªº¸µµ·Ï ÇÏ°Ô.^000000
+^0000FF¼ö»óÇÑ Å½Çè°¡^000000ÀÇ ¸»: ^404040½º·ÎÆ÷, ¼¼µµ¶ó, µµÇÁ·¹Ç×¾Æ¸®¸¦ °¢°¢ {0}¸¶¸®¾¿ Ã³Ä¡ÇØÁÖ±æ ¹Ù·¡.^000000
+^0000FF¼ö»óÇÑ Å½Çè°¡^000000ÀÇ ¸»: ^404040ÀÌÁî·çµå ´øÀü ÀÔ±¸¿¡ ÀÖ´Â ¿ì¸® µ¿·á¿¡°Ô ³×°¡ µµ¿ÍÁØ »ç½ÇÀ» ¸»ÇØµÎµµ·Ï ÇÒ°Ô.^000000
+^0000ff"±× ¹ìÀ» Á¶½ÉÇÏ¼¼¿ä, »ý±ä °Í º¸´Ù ÈÎ¾À »ç³³°Åµç¿ä. ´ç½ÅÀÌ ½Ã¼±À» µ¹¸®´Â ¼ø°£ °ø°ÝÇØ ¿Ã °Å¿¹¿ä."^000000¼¼½Ç¸®¾Æ´Â Àá½Ã Å»ÁøÇÏ¿© ¾É¾Ò´ø ÀÚ¸®¿¡¼­ ÀÌ ¸ó½ºÅÍ¿¡°Ô ¹°·È½À´Ï´Ù. ±×³à´Â ¼ø½Ä°£¿¡ ¸öÀ¸·Î ÆÛÁ®³ª°£ ¸¶ºñµ¶¶§¹®¿¡ ¿òÁ÷ÀÏ ¼ö ¾ø°ÔµÇ¾ú½À´Ï´Ù.^0000ff"¹Ì±Ã¿¡¼­ ÈÞ½ÄÀ» ÃëÇÏ°í ½Í´Ù¸é ¸»¸®Áø ¾Ê°Ú¾î¿ä. ÇÏÁö¸¸ Á¦°¡ »ì¾ÆÀÖ´Â »ç¶÷ÀÌ¶ó¸é ±×°Ç Á» ÇÇÇÏ°í ½Í³×¿ä..."^000000
+^006400¹ÙÀÌ¾Æ¶õ ¼¶^000000¿¡ ¸Ó¹°°í ÀÖ´Â ^005DFFÀÌ»óÇÑ Å½Çè°¡^000000ÀÇ ºÎÅ¹À» µé¾îÁÖ±â·Î Çß´Ù.
+^006400¹ÙÀÌ¾Æ¶õ ¼¶^000000¿¡ ¸Ó¹°°í ÀÖ´Â ^005DFFÀÌ»óÇÑ Å½Çè°¡^000000ÀÇ ºÎÅ¹À» µé¾îÁÖ¾ú´Ù. ½Ã°£ÀÌ Áö³­ µÚ, ´Ù½Ã µµ¿ÍÁÖ·¯ °¥ ¼ö ÀÖ´Ù.
+^404040It seems that making the Jaty Crown is going well.^000000
+^4d4dffShawn McCurdy^000000 is at the ^4d4dfftemporary entrance to the second floor of the mine^000000. I should tell him where the ores are and follow him to the inside of the mine.
+^4d4dff·ï¾çÀÇ ¿ëÁö¼º ¾Õ^000000 ÇØº¯°¡ÀÇ ¸ð·¡°¡ ½º½º·Î ¹¶ÃÄÁ® ¸¸µé¾îÁø ¿ä±« ^4d4dff½Ä¾ç^000000À» ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ·ï¾çÀº ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¸ð½ºÄÚºñ¾Æ ±í°í ±íÀº ½£^000000¿¡ Ä¿´Ù¶õ ¼ÜÀ» Å¸°í ºøÀÚ·ç¸¦ ÈÖµÎ¸£´Â ³ëÆÄ°¡ ¸ñ°ÝµÇ¾ú½À´Ï´Ù. ¼ÜÀ» Å¸°í ºøÀÚ·ç¸¦ µç ³ëÆÄ´Â ¸¶³àÀÌ±â ¶§¹®¿¡, ÀÌ ¸¶³à ^4d4dff¹Ù¹Ù¾ß°¡^000000¸¦ ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¸ð½ºÄÚºñ¾Æ´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¸ð½ºÄÚºñ¾Æ Áö¿ª ±íÀº ½£^000000¿¡´Â ¿©·¯°¡Áö ¿äÁ¤ÀÌ Á¸ÀçÇÑ´Ù°í ÇÑ´Ù. ±× Áß ÅëÇàÀÚ¸¦ ³î·¡Å°°í ±«·ÓÈ÷´Â ^4d4dff¿ìÀÚ½º¸¦ ÅðÄ¡^000000ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¸ð½ºÄÚºñ¾Æ´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dffºê¶óÁú¸®½º ÇÊµå^000000¿¡¼­ °©ÀÛ½º·´°Ô °³Ã¼¼ö°¡ ´Ã¾î³ª ³óÀÛ¹°¿¡ ÇÇÇØ¸¦ ÁÖ°í ÀÖ´Â ^4d4dffÅõÄ­^000000ÀÇ ¼ö¸¦ Á¶ÀýÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ºê¶óÁú¸®½º´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dffºê¶óÁú¸®½º ÇÊµå^000000¿¡¼­ »ç¶÷µé¿¡°Ô °øÆ÷°¨À» ÁÖ°í ÀÖ´Â ^4d4dff¸Ó¸®¾ø´Â ¸»^000000À» ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ºê¶óÁú¸®½º´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¾Æ¸¶ÂêÀÇ ´Ù´Ù¹Ì ¹Ì±Ã^000000¿¡ µîÀåÇÏ´Â ¼ö¸¹Àº ºñ¹Ð Áß ÇÏ³ª´Â Á¤º¸ÀüÀ» ´ã´çÇß´ø, ÀÌ¹Ì Á×¾î¹ö¸° ½Ã³ëºñÀÔ´Ï´Ù. ÀÚ¾Æ¸¦ ÀÒ¾î¹ö¸®°í »ç¶÷À» °ø°ÝÇÏ´Â ^4d4dff½Ã³ëºñ^000000¸¦ Ã³Ä¡ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¾Æ¸¶Âê´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¾Æ¸¶ÂêÀÇ ´Ù´Ù¹Ì ¹Ì±Ã^000000¿¡´Â ¿¾³¯ Ä¡¿­ÇÑ ÀüÀï¿¡¼­ Èñ»ý µÈ º´»çµéÀÌ ¶°µ¹°í ÀÖ´Ù°í ÇÕ´Ï´Ù. Ãµ¼ö¼ºÀÇ ¾ÈÀüÀ» À§ÇØ ^4d4dff±¸½Ä Á¶ÃÑº´^000000¸¦ ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¾Æ¸¶Âê´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¾Æ¸¶ÂêÀÇ Ãµ¼ö°¢ ³»ºÎ¿¡ ÀÖ´Â ´Ù´Ù¹Ì ¹Ì±Ã^000000¿¡¼­ ¾Æ¸§´Ù¿î ¿Ü¸ð·Î »ç¶÷À» ÇöÈ¤½ÃÅ°´Â ¿ä¸¶, ^4d4fff¹Ì¾ßºñ^000000¸¦ ÅðÄ¡ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¾Æ¸¶Âê´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¾ß¿äÅ¸¾ß °í´ë½ÅÀü^000000¿¡¼­ ¿ø·¡ ¼öÈ£ÀÚ¿´À¸³ª, Áö±ÝÀº Âü¹è°´À» À§ÇùÇÏ´Â ^4d4dffÅ½·ç¾È^000000À» ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¾Æ¿äÅ¸¾ß´Â ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dff¿¤¸®ÀÚº£½º^000000¸¦ ÀåÂøÇÑ »óÅÂ¿¡¼­, µà ¸®¾ÈÀÌ ¹ß°ßÇß´Ù´Â ºñ´Ü¹ìÀÇ Àº½ÅÃ³¸¦ Ã£¾Æ°¡ ºñ´ÜÀ» ±¸ÇØº¸ÀÚ. Àº½ÅÃ³´Â ±Ã¼ö¸¶À» ¿¬¸øÀ» ÅëÇØ ÁøÀÔÇÒ ¼ö ÀÖ´Ù.
+^4d4dff¿ëÁö¼ºÀÇ ¿Õ¸ª^000000Àº ¸¹Àº Àü¼³°ú ºñ¹ÐÀ» Ç°°í ÀÖ½À´Ï´Ù. ÇÏÁö¸¸ ±×¸¸Å­ ¿ä±«µµ ¸¹ÀÌ ³ªÅ¸³ª °ñÄ¡¶ó°í ÇÕ´Ï´Ù. ¿Õ¸ª Á¶»ç¿¡ Æ¯È÷ ¹æÇØ°¡ µÇ´Â ^4d4dffÇý±º°ú ÀÌ¸Å¸Á·®^000000À» ÅðÄ¡ ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. ¿ëÁö¼ºÀº ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dffÄï·éÀÇ ¹«¸ªµµ¿ø^000000Àº ¸¹Àº »ç¶÷µéÀÌ ¹æ¹®ÇÏÁö¸¸ ¾Æ¸§´Ù¿î ¼±³à°¡ ³ªÅ¸³ª »ç¶÷À» °ø°ÝÇØ¼­ ¹®Á¦°¡ µÇ°í ÀÖ½À´Ï´Ù. À§ÇèÇÑ ^4d4dff¿ä¼±³à^000000ÀÇ È¾Æ÷¸¦ ¸·´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. Äï·éÀº ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dffÄï·éÀÇ ¼­¿Õ¸ð ½ÅÀü^000000¿¡ º¹¼þ¾Æ¿ä±«¿Í ¿ø¼þÀÌ ¹«¸®°¡ µîÀåÇØ °ñÄ¡¶ó°í ÇÕ´Ï´Ù. ÀúµéÀÌ ÀÚ¶ó ¼Õ¿À°øÀÌ µÇ¾î ´õ Å« ³­¸®¸¦ ºÎ¸®±â Àü¿¡ ^4d4dff»ýµµ¸ñ^000000À» ÅðÄ¡ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. Äï·éÀº ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^4d4dffÄï·éÀÇ ½Å¼±ÀÇ ¹ÙµÏÆÇ^000000ÀÇ ÅÍÁÖ´Â ´ç¿¬È÷ ½Å¼±ÀÔ´Ï´Ù¸¸ ¾îÂ¾Áö ÀÌ¹ø ½Å¼±Àº °í¾àÇÏ±â Â¦ÀÌ ¾ø½À´Ï´Ù. »ç¶÷µéÀ» ±«·ÓÈ÷±â¸¸ ÇÏ´Â ^4d4dff¿î¾Ç¼±^000000À» ÅðÄ¡ÇØ ´Þ¶ó´Â ÀÇ·ÚÀÔ´Ï´Ù. Äï·éÀº ¾Ëº£¸£Å¸¿¡¼­ ¹è¸¦ Å¸°í °¥ ¼ö ÀÖ½À´Ï´Ù.
+^6666ccThe Yggdrasilberry is everywhere.^000000 You can get easily on island Malangdo so, please bring about {0} of them.
+^8B4513Scientist Doyeon^000000¡®s Message: I need more magical power to activate the warp to the Sky Fortress. Bring me the -Dungeon Pass- or I need about {0} days to collect magic.
+^8B4513µµ¹Ì ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^8B4513¹®¾î ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^8B4513»ó¾î ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^8B4513¿¬¾î ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^8B4513Âü ´Ù¶û¾î ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^8B4513ÄÚ¸ðµµ^000000¿¡ À§Ä¡ÇÑ ^0000FFÁê½º ÇùÈ¸ È«º¸ Á÷¿ø^000000ÀÇ ¸Þ½ÃÁö: ^404040´öºÐ¿¡ ÇØº¯ÀÌ Á¡Á¡ »ì¾Æ³ª°í ÀÖ½À´Ï´Ù. ÇÏÁö¸¸ ¾ÆÁ÷µµ ÇØº¯°¡¿¡´Â ¾²·¹±â°¡ ¸¹±â ¶§¹®¿¡ °ÆÁ¤ÀÔ´Ï´Ù. {0}½Ã°£ ÈÄ¿¡ Ã£¾Æ ¿Í ÁÖ¼¼¿ä. µµ¿ÍÁÖ½Ç ÀÏÀÌ ÀÖÀ» °Í °°½À´Ï´Ù.^000000
+^8B4513ÄÚ¸ðµµ^000000¿¡ À§Ä¡ÇÑ ^0000FFÁê½º ÇùÈ¸ È«º¸ Á÷¿ø^000000ÀÇ ¸Þ½ÃÁö: ^404040Ã»Á¤ÇØº¯ ºøÀÚ·ç¸¦ ¸¸µé¾î¼­ ÇØº¯ ¾²·¹±â Ã»¼Ò¸¦ ºÎÅ¹µå¸³´Ï´Ù.^000000
+^8B4513ÇÁ·ÐÅ×¶ó^000000¿¡ À§Ä¡ÇÑ ^0000FF{0}ÁÖ³â È«º¸ ¿ä¿ø^000000ÀÇ ¸»: ^404040¸¹Àº »ç¶÷ µéÀÌ {1}ÁÖ³â¿¡ ´ëÇØ ¾Ë±â¿¡´Â ¾ÆÁ÷ È«º¸°¡ ºÎÁ·ÇÑ °Í °°¾Æ¿ä. ÇÏ·ç°¡ Áö³­ ÈÄ Àú¸¦ ´Ù½Ã Ã£¾Æ¿À¼¼¿ä, µµ¿òÀÌ µÉ ¸¸ÇÑ ÀÏÀÌ ÀÖÀ»Áö ¸ð¸£´Ï±î¿ä~!!.^000000
+^8B4513ÇÇ¶ó´Ï¾Æ ³¬½Ã^000000¿¡ ¼º°øÇß´Ù. ^0000FF°­ÅÂ°ø ¼ö¼® Á¶¼ö^000000¿¡°Ô µ¹¾Æ°¡ÀÚ.
+^FF0000»ç¶û¹¶Ä¡^000000? ±×°Ç ³ªµµ Á¤¸» ¾îÂ¼´Ù°¡ ³ª¿À´Â °Å¾ß ³ª ¸»°í ´Ù¸¥ Ä£±¸µé¿¡°Ô ¾ò¾î º¸´Â °Ô ¾î¶§?
+^FF0000»ç¶û¹¶Ä¡^000000´Â º»»ç¿¡¼­ ÁÖ´Â °Å¶ó Àúµµ ¾ø±º¿ä. ³»ÀÏ Âë ÀÌ¸é º»»ç¿¡¼­ ´Ù½Ã ³ª¿Ã °Íµµ °°Àºµ¥
+^FF0000»ç¶û¹¶Ä¡^000000´Â Èñ±ÍÇÑ °Å¿¹¿ä. ´Ù¸¥ ºÐµé²² ¾ò¾îº¸½Ã´Â °Ç ¾î¶³±î¿ä?
+^FF0000»ç¶û¹¶Ä¡^000000¸»¾¸ ÀÌ½Å°¡¿ä? ¾ÈÅ¸±î¿î ÀÏÀÌ±ä ÇÏÁö¸¸ ´çÀåÀº µå¸± ¼ö ¾ø½À´Ï´Ù.
+^FF6060Yelp! Yelp! Yelp! Human! To expel me from this body like this! Curse you! Darn you!! I will curse the Ishida family, and You better watch out, human!^000000
+^ff0000°í¿ìÆ®^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000°í¿ìÆ®^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000±¸½Ä Á¶ÃÑº´^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000±¸½Ä Á¶ÃÑº´^000000ÀÌ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000±¸¿ï^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000µµ±úºñ^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000µà¶óÇÑ^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¶óÇÃ·¹½Ã¾Æ ¾Ë³îµð^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000·¹ÀÌµå¸¯^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000·¹ÀÌ¾²^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000·¹ÀÌ¾²^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¸®¹«¹ö^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¸Çºí¸´^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¸Çºí¸´^000000ÀÌ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000º£¸´Æ®^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000º£¸´Æ®^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ºÎÅä ÀÌÁ¶^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000»¡°£ °õÀÎÇü, ³ë¶õ °õÀÎÇü, ÃÊ·Ï °õÀÎÇüÀ» {0}¸¶¸® Á¤µµ Ã³Ä¡^000000ÇØ¼­ ±íÀº ¶¥ ¼ÓÀ¸·Î... ¾È½ÄÀ¸·Î µÇµ¹·ÁÁà¡¦
+^ff0000¼ÒÈñ^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¼ÒÈñ^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000½º³ëÀÌ¾î^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000½ºÅæ½´ÅÍ^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¾Æ³î¸®¾È^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¾Æ¸£¸¶ÀÌ¾î µòÁ¦^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¿¡±â¶ó^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¿Àº»´À^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000¿Ü»Ô ½ºÄ«¶ó¹Ù^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ÀÌ¸Å¸Á·®^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ÀÌºí µå·çÀÌµå^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ÀÌºí µå·çÀÌµå^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Á¦·Ò^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Ä«¹ÙÅ© ÀÌÄ«·ç½º^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Ä®¸®Ã÷¹ö±×^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Ä®¸®Ã÷¹ö±×^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ÆÄ¶õ °õÀÎÇü, ÇÏ¾á °õÀÎÇüÀ» {0}¸¶¸® Á¤µµ Ã³Ä¡^000000ÇØ¼­ ±íÀº ¶¥ ¼ÓÀ¸·Î... ¾È½ÄÀ¸·Î µÇµ¹·ÁÁà¡¦
+^ff0000ÇÉ±ÍÅ§¶ó^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000ÇÏÇÇ^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Ç÷È£Á¢^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000Çý±º^000000¿¡°Ô ÈÉÃÄ°£ ¿î¿µÆÀÀÇ Àú±ÝÁÖ¸Ó´Ï {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+^ff0000È­¿° ÄÜµµ¸£^000000°¡ ¿î¿µÆÀÀÇ ´ÙÅ©¼­Å¬ ÇÏ¿ì½º¿¡¼­ ÈÉÃÄ°£ ±¸°ÜÁø ¿¬ÇÏÀå {0}°³¸¦ µÇÃ£¾Æ¿ÀÀÚ.
+a Break for Commercial Development
+collect {0} Stolen Candies, {1} Stolen cookies and {2} Bag Of Selling Goods by defeating Sock Stealing Raccoon and Gift Stealing Raccoon.
+defeating Geffen Gangsters
+enemies
+go hunt ^4d4dff'button man of devil'^000000 walking around village.
+go inside
+head up to the Great Hall and speak to the professor to check in for class.
+heard from Vicente about stats.
+i have enouth fertilizer for today. Please come back later.
+let's get back to Bob.
+let's go back to Al de baran to inform that Hans' preparation was okay.
+let's go back to Hans with the seed.
+matchmaking - Geffen
+matchmaking - Morocc
+maybe It'll be tomorrow?
+poring {0}
+return to the Dark Priest in Glastheim
+rocker {0}
+soft stone
+sometines meet Bercascell
+supplementary to the theory lesson
+talk with Benkaistein.
+talk with Diary Frog No. {0} near Bifrost Tower
+the High-level collection request from energy crystal research can be only available once in a day.
+the Mid-level collection request from energy crystal research can be only available once in a day.
+the low level collection request from energy crystal research can be only available once in a day.
+wood Supply Mission
+wormtail {0}
+would the proporsal be successful with a blossom flower? Should visit once again there to check up.
+you can't game with Yohean in a one hour
+you must find a man named "Feylin". It's very important to let him know that Billik introduced him to you. Bring a rose for him
+you've decided to help Christmas special activity of Raccoon Hooray Team instead of Racoon hooray clerk. you should visit prontera to meet Raccoon Hooray Team Captain.
+{0} Ahat's Soul, {1} Shnaim's Soul
+{0} Ancient Mimic research
+{0} Arclouse
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Ascending Dragon Soup
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Assorted Seafood
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Assorted Shish Kebob
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Autumn Red Tea
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Awfully Bitter Bracer
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Bearfoot Special
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Blood Flavored Soda
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Bomber Steak
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Chile Shrimp Gratin
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Chocolate Mousse Cake
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Clam Soup
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Cream Sandwich
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Dragon Breath Cocktail
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Fried Grasshopper Legs
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Fried Monkey Tails
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Fried Scorpion Tails
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Fried Sweet Potato
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Frog Egg Squid Ink Soup
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Fruit Mix
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Giant Burito
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Grape Juice Herbal Tea
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Green Salad
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Heavenly Fruit Juice
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Herb Marinade Beef
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Honey Grape Juice
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Honey Herbal Tea
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Hwergelmir's Tonic
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Incredibly Spicy Curry
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Lucky Soup
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Lutie Cold Noodle
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Lutie Lady's Pancake
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Mastela Fruit Wine
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Mixed Juice
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Morocc Fruit Wine
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Peach Cake
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Red Mushroom Wine
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Royal Family Tea
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Seasoned Jellyfish
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Seasoned Sticky Webfoot
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Shiny Marinade Beef
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Smooth Noodle
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Soul Haunted Bread
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Special Meat Stew
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Special Royal Jelly Herbal Tea
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Special Toast
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Spicy Fried Bao
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Alligator with Vegetable
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Ancient Lips
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Bat Wing in Pumpkin
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Crab Nippers
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Scorpion
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Steamed Tongue
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Stew Of Immortality
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Strawberry Flavored Rice Ball
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Sumptuous Feast
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Tendon Satay
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Tentacle Cheese Gratin
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Tristram {3}
+{0} Bags of Grain, {1} Bottle of Savory Sauce, {2} Whole Roast
+{0} Bananas
+{0} Basilac Clams
+{0} Brick is made up of {1} Sand Grain and {2} Fine Sand. Feed them to Mimic to create a Brick.
+{0} Brown Mufflers and {1} Bandit Scarves
+{0} Bunch of acorns
+{0} Carrots
+{0} Cooked Nine Tail's Tails
+{0} Coral Reefs
+{0} Cramps
+{0} Cruisers
+{0} Deadly Poisonous Powders and {1} Explosive Powder
+{0} Death Word research
+{0} Drops
+{0} Drosera Herb Stew
+{0} Dust Balls, {1} Leaf Bookmarks
+{0} Dustballs, {1} Leaf Bookmarks
+{0} Errende Ebecees
+{0} Evil Spirit Bones, {1} Holy Water
+{0} Fine Sands, {1} Brigans, {2} Soft Leaf, {3} Empty Bottles
+{0} Fluff
+{0} Fresh Fish
+{0} Fresh bunches of grapes
+{0} Glacial Hearts
+{0} Great Leaf & {1} Brown Root
+{0} Halloween: Amatsu Bound
+{0} Halloween: Defending Geffen
+{0} Halloween: Defense Reuse Timer
+{0} Halloween: Escaping the forest
+{0} Halloween: Evil Druid Stomp
+{0} Halloween: Geffen Defense A
+{0} Halloween: Geffen Defense B
+{0} Halloween: Geffen Defense C
+{0} Halloween: Ghoulish Hunter
+{0} Halloween: Glast Heim's Shadow
+{0} Halloween: Hunting the dead
+{0} Halloween: Orc Hunting
+{0} Halloween: Orc Shadow Casting
+{0} Halloween: Payon It Forward
+{0} Halloween: Piratey Demise
+{0} Halloween: Returning Home
+{0} Halloween: Setting up camp
+{0} Halloween: Shadow Under Geffen
+{0} Halloween: Sunken Shadow
+{0} Horn of Hillslion
+{0} Horns of Hillslion, {1} Mystic Horns, {2} Horse Hooves
+{0} Horns of Hillslion, {1} Mystic Horns, {2} Horse's Hooves
+{0} Hydras
+{0} Ice Cubic and {1} Ice Cream
+{0} Jejelings
+{0} Khalitzburg research
+{0} Laboratories Memory Records
+{0} Little Even Horn
+{0} Live Coals
+{0} Log, {1} Tough Vines, {2} Antelope Horn, {3} Sea-otter Fur
+{0} Mana Crystallines"
+{0} Mastera's Fruit and {1} Cat shape Hard Biscuit
+{0} Meats
+{0} Meats and {1} Pet Foods
+{0} Meats, {1} Mora Mandarin, and {2} Banana
+{0} Megaphone and {1} Violin
+{0} Memory Records of the laboratories
+{0} Milk
+{0} Milk, {1} Green Herbs, {2} Jellopies, {3} Empty Bottles

@@ -1,0 +1,250 @@
+(up to +{0} Refine Level)
+An egg in which a
+C.RATE +{0}.
+CRT +{0}
+Class:^6666CC Pet Food^000000
+Decreases Damage taken from ^FF0000Demon^000000 race monsters by {0}%.
+Increases Damage of ^009900Comet^000000 by {0}%.
+Increases Damage of ^009900Fire Dance^000000 by {0}%.
+Increases Damage of ^009900Hammer of God^000000 by {0}%.
+Increases Damage of ^009900Mayhemic Thorns^000000 by additional {0}%.
+Increases Damage of ^009900Wind Cutter^000000 by {0}%.
+Increases Physical Damage against monsters of every size by {0}%.
+It was terribly transformed by the magic interference device installed by the Illusionians.
+Jobs:^6666CC Bard^000000
+Maximum Base Level {0}
+Normal attacks inflicts splash damage.
+Physical attacks have a certain chance to absorb {0}% of the inflicted damage as SP.
+This item will no longer be available for purchase after the regular maintenance on March {0}, {1}.^000000
+When equipped with ^990099Noblesse Attack Manteau, Noblesse Attack Boots^000000 and ^990099Noblesse Attack Ring^000000:
+[Grade A]: Fixed Casting Time -{0} seconds.
+[Grade A]: POW +{0}, P.ATK +{1} per ^0000FF{2} Refine Levels^000000.
+[Grade D]: Melee Physical Damage +{0}%.
+^0000CCQuantity:^000000 {0}
+^CC3D3D[Bonus by Headgear's Grade]^000000
+^ff0000(The item will be deleted after the event ends.)^000000
+{0}x Contamination Crystal
+{0}x Priest's Holy Water
+{0}x Priest's Relic
+{0}x [NotForSale] Infinity Drink
+{0}x [NotForSale] Small Mana Potion
+(If a higher level is learned, auto-casts the learned level instead).
+<NAVI>[Special Souvenir Exchanger]<INFO>prt_elib,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Wigner Top Exchanger]<INFO>mbase_in,{0},{1},{2}</INFO></NAVI>
+A helmet that resonates with the power of heroes and calamities.
+Class:^6666CC Arrow^000000
+Decreases Variable Casting Time by {0}%
+Existing Costume Enchant Stones are also included.
+INT +{0}, DEX +{1}
+Increases Damage of ^009900Dragon Breath^000000 and ^009900Dragon Breath - Water^000000 by additional {0}%.
+Increases Damage of ^009900Eswhoo^000000 by {0}%.
+Increases Damage of ^009900Exploding Dragon^000000, ^009900Snow Flake Draft^000000 and ^009900First Wind^000000 by additional {0}%.
+Increases Damage of ^009900Fatal Menace^000000 by additional {0}%.
+Increases Damage of ^009900Flaming Petals^000000, ^009900Freezing Spear^000000 and ^009900Wind Blade^000000 by {0}%.
+Increases Damage of ^009900Ignition Break^000000 by {0}%.
+Increases Damage of ^009900Magnus Exorcismus^000000 by {0}%.
+Increases Damage of ^009900Round Trip^000000 by {0}%.
+Increases Damage of ^009900Spiral Shooting^000000 by {0}%.
+Increases Magical Damage against ^FF0000Players^000000 by additional {0}%.
+Increases Magical Damage against monsters of every race, except ^FF0000Players^000000, by {0}%.
+It has the effect of amplifying the Good and Evil Weapons.
+It is unknown what kind of material is refined, and even similar weapons have different performance.
+It's an ordinary weapon with nothing special, but it is influenced by the magical power of Himelmez.
+Jobs:^6666CC All Transcendent classes except Novice^000000
+LUK -{0}
+MARS_{0} Maybe you will learn something when you take it to him.
+Novice, Magician, Acolyte and Soul Linker
+Opening this will give you one of the following enchantment stones:
+When compounded with ^990099Labyrinth Doppelganger Card^000000:
+When equipped with ^990099Grace Attack Manteau, Grace Attack Boots^000000 and ^990099Grace Attack Ring^000000:
+When equipped with ^990099Heavenly Order^000000:
+[Grade A]: RES +{0}, MRES +{1}, ^0000FFRefine Level +{2}^000000: Fixed Casting Time -{3} seconds.
+[Grade B]: S.MATK +{0}, S.MATK +{1}, POW +{2}, SPL +{3}
+^0000CCEffect:^000000 AGI +{0}
+^0000CCEffect:^000000 DEX +{0}
+^0000CCEffect:^000000 LUK +{0}
+^0000CCEffect:^000000 STR +{0}
+^0000CCEffect:^000000 VIT +{0}
+^0000CCQuantity:^000000 {0}^000000
+^33CC33Cordial/Loyal Bonus^000000
+^ff0000Includes {0} Flame Spirit King's Scroll!
+{0} Royal Jellys
+{0} Sweet Sauce
+{0}x Battle Manual X{1}
+A costume wig that makes you feel like you have changed into a different hairstyle when worn.
+All Basic Stats +{0}.
+All Trait Stats +{0}
+Decreases Damage taken from monsters of ^FF0000Brute^000000 race by {0}%.
+During transformation:
+Element:^777777 Shadow^000000
+Increases Damage of ^009900Banishing Point^000000 by {0}%.
+Increases Damage of ^009900Curse Explosion^000000 by {0}%.
+Increases Damage of ^009900Espa^000000 by additional {0}%.
+Increases Damage of ^009900Judex^000000 by additional {0}%.
+Increases Damage of ^009900Rhythm Shooting^000000 by additional {0}%.
+Increases Damage of ^009900Round Trip^000000 by additional {0}%.
+Increases Damage of ^009900Sharp Shooting^000000 by additional {0}%.
+Increases Damage of ^009900The Vigilante at Night^000000 by {0}%.
+Increases Damage of ^009900Vulcan Arm^000000 by {0}%.
+Increases Physical Damage against monsters of ^FF0000Demon^000000 race by {0}%.
+Mdef +{0}.
+Rune Knight and Royal Guard
+STA +{0}
+When ^990099Weapon Level^000000 of compounded equipment is ^0000FF{0}^000000:
+[Grade B]: P.ATK +{0}.
+^000088Event Prize^000000
+^0000CCCooldown:^000000 {0} seconds
+^0000CCEffect:^000000 INT +{0}
+{0}x Time Dimension Magic Rune
+A box from the {0}th Anniversary Attendance Event.
+A star essence that strengthens the wearer.
+All Basic Stats +{0}, ATK +{1}, MATK +{2} for {3} minutes.
+All {0} Shadow Equipments are included.
+Class:^6666CC Cute Pet Armor^000000
+Decreases Damage taken from ^FF0000Demi-Human^000000 by {0}%.
+Decreases Damage taken from all elemental attacks except ^777777Neutral^000000 by {0}%.
+Decreases Damage taken from ranged physical attacks by {0}%.
+Increases After Attack Delay by {0}%.
+Increases Damage of ^009900Axe Boomerang^000000 by {0}%.
+Increases Damage of ^009900Crescive Bolt^000000 by additional {0}%.
+Increases Damage of ^009900Crescive Bolt^000000 by {0}%.
+Increases Damage of ^009900Espa^000000 by {0}%.
+Increases Damage of ^009900Explosion Blaster^000000 by additional {0}%.
+Increases Damage of ^009900Explosion Blaster^000000 by {0}%.
+Increases Damage of ^009900Explosive Powder^000000 by additional {0}%.
+Increases Damage of ^009900Genesis Ray^000000 by additional {0}%.
+Increases Damage of ^009900Psychic Wave^000000 by additional {0}%.
+Increases Damage of ^009900Rolling Cutter^000000 by additional {0}%.
+Increases Damage of ^009900Rose Blossom^000000 by {0}%.
+Increases Damage of ^009900Spore Explosion^000000 by {0}%.
+Increases Damage of ^009900Wild Fire^000000 by additional {0}%.
+Increases Magical Damage against enemies of every race, except ^FF0000Players^000000, by {0}%.
+Increases resistance against ^663399Blind^000000 status by {0}%.
+Jobs:^6666CC Novice, Swordman, Mage, Archer, Merchant, Thief Classes, Soul Linker and Ninja^000000
+Jobs:^6666CC Swordman, Mage, Archer, Merchant, Thief Classes, Soul Linker and Ninja^000000
+Level {0} Recipes
+Reduces after attack delay by {0}%.
+Rental item
+The power to temporarily release the barrier [^ff0000{0}^000000] that binds dimensional criminals.
+This biscuit stick was created to remember the day with most fireworks.
+Transcendent Swordman classes
+When equipped with ^990099Token of Life^000000:
+When summoned,
+[Grade C]: ATK +{0}%, P.ATK +{1}.
+[Grade C]: MaxHP +{0}%, MaxSP +{1}%.
+[Grade C]: P.ATK +{0}
+[Grade D]: MATK +{0}%
+^000088Rental Items for {0} days^000000
+^0000FFFor each {0} Refine Levels^000000 of equipped ^990099Shoes^000000:
+^006400Since it is an equipped effect, it still will be displayed even when the effect (/effect) is turned off.^000000
+^FF0000Warning - ^000088Silit Pong^000000 does not work on removing this card!^000000
+^ff0000(This item will be deleted during the first scheduled maintenance of September {0}.)^000000
+{0} Spicy Sauce
+{0} Yellow Spice
+{0}x {1}th Anniversary Coin
+A special energy was given to the circlet, which was
+A very valuable commemorative hat made by the Monster Race Association for customers who use Monster Race.
+Attack Range: {0} cells
+Contains the following items:
+Decreases Damage taken from ^FF0000Fish^000000 race monsters by {0}%.
+Decreases Damage taken from ^FF0000Undead^000000 elemental and ^FF0000Demon^000000 race monsters by {0}%.
+Enables unlimited effect of ^009900Endure^000000.
+First aid box containing simple medications.
+Ignore {0}% of Physical Defense of ^6666CCDemihuman^000000 monsters.
+Increases Damage of ^009900Cluster Bomb^000000 by additional {0}%.
+Increases Damage of ^009900Cross Slash^000000 by additional {0}%.
+Increases Damage of ^009900Dragon Tail^000000 by {0}%.
+Increases Damage of ^009900Exorcism of Malicious Soul^000000 by additional {0}%.
+Increases Damage of ^009900Hammer of God^000000 by additional {0}%.
+Increases Damage of ^009900Hundred Spear^000000 by additional {0}%.
+Increases Damage of ^009900Impact Crater^000000 by {0}%.
+Increases Damage of ^009900Magazine for One^000000 by {0}%.
+Increases Damage of ^009900Overslash^000000 by additional {0}%.
+Increases Damage of ^009900Prominence Kick^000000 and ^009900Solar Burst^000000 by additional {0}%.
+Increases Damage of ^009900Rhythm Shooting^000000 by {0}%.
+Increases Damage of ^009900Savage Impact^000000 by additional {0}%.
+Increases Damage of ^009900Savage Impact^000000 by {0}%.
+Increases Damage of ^009900Sonic Wave^000000 by {0}%.
+Increases Damage of ^009900Soul Expansion^000000 by {0}%.
+Increases Physical Damage against enemies of ^FF0000Dragon^000000 race by {0}%.
+Increases physical damage inflicted on ^6666CCDemihuman^000000 monsters by {0}%.
+It contains the following items.
+Position:^6666CC Middle, Lower^000000
+Rebellion classes
+Reduces after attack delay by {0}%
+Safe to {0} Weapon Certificate
+Stones from existing costume enchant stone boxes can also be obtained with a relatively low chance.
+Swordsman, Acolyte, Merchant and Druid classes
+The stronger the power, the greater the consumption of mana.
+Troubadour, Trouvere
+When equipped with ^990099Booster Shadow Armor^000000, ^990099Booster Shadow Shield^000000, ^990099Booster Shadow Shoes^000000, ^990099Booster Shadow Earring^000000 and ^990099Booster Shadow Pendant^000000:
+[Grade B]: Magical Damage with every element +{0}%.
+[Grade B]: POW +{0}, P.ATK +{1}.
+^0000FFFor each {0} Refine Levels^000000 of equipped ^990099Headgear^000000:
+^ff0000This item not refundable once it is open.
+^ff0000{0} Kachua's Secret Key are included.^000000
+made of ores and gemstones from the gaps of time by Hugin.
+(Only the highest effect of increase/decreases percentage effect is applied to Fixed Casting Time.)
+<TIPBOX>[MD Lake of Fire]<INFO>{0}</INFO></TIPBOX>
+A crown imbued with rune magic from the twists of time and dimension.
+A crown imbued with the chaotic runic magic flowing from the edge of the dimensional boundary.
+A helmet that resonates with a furious weapon to draw out its latent power.
+A pair of boots which contain the power of good and evil.
+A reward box containing {0} Imperfect Runes and {1} Pure Diamonds.
+A reward box containing {0} Perfect Rune and {1} Imperfect Runes.
+A stellar essence that strengthens the wearer.
+AGI +{0} ~ {1}
+ATK +{0}, POW +{1}, CON +{2}.
+An essence of Satan Morocc. Contains part of demon's power.
+Critical -{0}
+DEX +{0} ~ {1}
+For each {0} ^CC6600Base Level^000000:
+INT +{0} ~ {1}
+If enchanted ^990099Armor^000000's Grade is ^CC3D3DA^000000:
+If enchanted ^990099Armor^000000's Grade is ^CC3D3DB^000000:
+If enchanted ^990099Armor^000000's Grade is ^CC3D3DC^000000:
+If enchanted ^990099Armor^000000's Grade is ^CC3D3DD^000000:
+If enchanted ^990099Equipment^000000's Grade is ^CC3D3DB^000000 or higher:
+If the ^990099Yorscalp Crown of Execution^000000's Grade is ^CC3D3DA^000000:
+Ignores physical defense of every race by {0}%.
+Increases Damage of ^009900Arbitrium^000000 by {0}%.
+Increases Damage of ^009900Catnip Meteor^000000 by additional {0}%.
+Increases Damage of ^009900Eternal Slash^000000 by {0}%.
+Increases Damage of ^009900Fire Bolt^000000, ^009900Cold Bolt^000000 and ^009900Lightning Bolt^000000 by {0}%.
+Increases Damage of ^009900Gale Storm^000000 by additional {0}%.
+Increases Damage of ^009900Hack and Slasher^000000 by {0}%.
+Increases Damage of ^009900Kunai Splash^000000 by {0}%.
+Increases Damage of ^009900New Moon Kick^000000 and ^009900Full Moon Kick^000000 by additional {0}%.
+Increases Damage of ^009900Petitio^000000 by additional {0}%.
+Increases Damage of ^009900Petitio^000000 by {0}%.
+Increases Damage of ^009900Tiger Cannon^000000 by additional {0}%.
+Increases Damage of ^009900Wild Fire^000000 by {0}%.
+Increases Damage of ^009900Wind Cutter^000000 by additional {0}%.
+Increases Magical Damage against monsters of every size by {0}%.
+Increases Magical Damage with ^777777Neutral^000000 and ^777777Holy^000000 element by {0}%.
+Increases Physical Damage against enemies of ^CC5500Earth^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^FF0000Large^000000 size by {0}%.
+It is unable to display any abilities.
+Jobs:^6666CC Novice, Swordman, Merchant and Thief Classes^000000
+LUK +{0} ~ {1}
+MATK +{0}%, MATK +{1}.
+MRES +{0}
+Random chance to inflict ^663399Stun^000000 status on the target when dealing physical damage.
+STR +{0} ~ {1}
+Safe to {0} Weapon Certificate,
+Swordsman and Merchant
+Swordsman, Magician, Archer, Merchant, Thief, Soul Linker, Ninja and Druid classes
+VIT +{0} ~ {1}
+WIS +{0}
+When equipped with Enhanced Time Keeper Armor, will makes wearer's body more agile.
+When equipped with ^990099Advanced Paradise Shadow Armor^000000, ^990099Advanced Paradise Shadow Shield^000000, ^990099Advanced Paradise Shadow Shoes^000000, ^990099Advanced Paradise Shadow Earring^000000, ^990099Advanced Paradise Shadow Pendant^000000:
+When equipped with ^990099Yorscalp Crown of Execution^000000:
+[Enchanted ^990099Equipment^000000's Grade]
+[Grade C]: MaxHP, MaxSP +{0}%
+^000088[Target Item]^000000
+^0000CCDuration:^000000 {0} seconds
+^8041D9[Additional Effects]^000000
+^FF0000Note: This is a special enchant items and therefore not within the card's slot.
+{0} Meats
+{0}x First Aid Box({1})
+<NAVI>[Bright]<INFO>prt_cas,{0},{1},{2}</INFO></NAVI>

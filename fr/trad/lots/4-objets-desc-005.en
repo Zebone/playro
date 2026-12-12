@@ -1,0 +1,250 @@
+A box specially prepared to support growth.
+ASPD +{0},
+An essential magic book for the Warlock Skill [Reading Spell Book]
+Archer and Rogue
+Class:^6666CC Cute Pet Equipment^000000
+Class:^6666CC Headgear^000000 Defense : ^777777{0}^000000
+DEF +{0}, MDEF +{1}.
+Decreases Ranged Physical Damage by {0}%.
+Decreases ^009900Arrow Storm^000000 skill cooldown by {0} seconds.
+Decreases ^009900Metallic Sound^000000 skill cooldown by {0} seconds.
+If you bring it to MARS_{0} in the Verus excavation site, it will enchant the Excelion equipment.
+Increases After Skill Delay by {0}%.
+Increases Damage of ^009900Bowling Bash^000000 by {0}%.
+Increases Damage of ^009900Cross Rain^000000 by additional {0}%.
+Increases Damage of ^009900Cross Rain^000000 by {0}%.
+Increases Damage of ^009900Cross Ripper Slasher^000000 by {0}%.
+Increases Damage of ^009900Fire Dance^000000 by additional {0}%.
+Increases Damage of ^009900Framen^000000 by additional {0}%.
+Increases Damage of ^009900Framen^000000 by {0}%.
+Increases Damage of ^009900Magazine for One^000000 by additional {0}%.
+Increases Damage of ^009900Pressure^000000 and ^009900Genesis Ray^000000 by additional {0}%.
+Increases Magical Damage with ^777777Shadow^000000 element by additional {0}%.
+Increases Magical Damage with ^CC5500Earth^000000 element by {0}%.
+Increases Physical Damage against ^FF0000Players^000000 by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Plant^000000 race by {0}%.
+Increases Physical Damage by additional {0}%.
+Increases experience gained from defeating monsters by additional {0}%.
+Note that the existing Random Options disappear.
+Novice, Swordsman, Acolyte, Merchant and Druid classes
+P.ATK +{0}, S.MATK +{1}.
+Recovers {0} HP and {1} SP every {2} seconds.
+Reduces damage taken from ^6666CCDemihuman^000000 monsters by {0}%.
+Rental period for {0} days.
+Safe to {0} Armor Certificate,
+When enchanted on ^990099Riot Chip^000000:
+When equipped by ^0033CCRogue^000000 classes:
+When opened it gives one of the following at random:
+When sticking to the hair, you can always feel different styles of decorative hair.
+Without changing the refine level, one or two Random Options are granted.
+^000088If you are incapacitated, the item effect will disappear.^000000
+^CC3D3D[Bonus by Grade]^000000
+^FF0000 once opened the item becomes account bound
+^FF0000The Item and Set Effect of this item are disabled in WOE {0} and {1} Maps.^000000
+{0}x Potion of Blessing I
+{0}x Potion of Blessing II
+(up to Base AGI {0})
+(up to Base DEX {0})
+(up to Base LUK {0})
+(up to Base VIT {0})
+<NAVI>[Rune Energy Fusion Manager]<INFO>ba_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Weapons Expert BK]<INFO>moc_para{0},{1},{2},{3}</INFO></NAVI>
+A delivery voucher with the serial number: {0}
+A hair extension that soft and looks wavy.
+A magic box created to celebrate the growth of adventurers.
+A wig that always bouncing whenever you move.
+An extended ponytail that came with different colors.
+Archer
+Citizen Oda's Miracle Elixir x{0} {1}%
+Class:^6666CC One-Handed Axe^000000
+Decreases Damage taken from every size by {0}%.
+Decreases Damage taken from monsters of ^FF0000Demi-Human^000000 and ^FF0000Doram^000000 players by {0}%.
+Decreases ^009900Hundred Spear^000000 skill cooldown by {0} seconds.
+Enables the use of Level {0} ^0000FFGreed^000000.
+Enables use of
+Episode {0} Clear Ticket.
+For each ^CC6600{0}^000000 Base ^CC6600AGI^000000:
+For each ^CC6600{0}^000000 Base ^CC6600DEX^000000:
+For each ^CC6600{0}^000000 Base ^CC6600LUK^000000:
+For each ^CC6600{0}^000000 Base ^CC6600VIT^000000:
+If you are incapacitated or hit by the Dispell skill, the item effect will disappear.^000000
+Ignores physical and magical defense of ^FF0000Normal^000000 class by {0}%.
+Increases Critical Damage by {0}%
+Increases Damage against enemies of every element by {0}%.
+Increases Damage of ^009900Axe Stomp^000000 by {0}%.
+Increases Damage of ^009900Axe Tornado^000000 by additional {0}%.
+Increases Damage of ^009900Cluster Bomb^000000 by {0}%.
+Increases Damage of ^009900Diamond Dust^000000 by {0}%.
+Increases Damage of ^009900Exorcism of Malicious Soul^000000 by {0}%.
+Increases Damage of ^009900Flash Kick^000000 and ^009900Falling Star^000000 by additional {0}%.
+Increases Damage of ^009900Lunatic Carrot Beat^000000 by {0}%.
+Increases Damage of ^009900Madness Crusher^000000 by {0}%.
+Increases Damage of ^009900Silvervine Stem Spear^000000 and ^009900Catnip Meteor^000000 by additional {0}%.
+Increases Damage of ^009900Storm Slash^000000 by {0}%.
+Increases Damage of ^009900Triple Laser^000000 by additional {0}%.
+Increases Damage of ^009900Varetyr Spear^000000 by {0}%.
+Increases Magical Damage against monsters in ^0033CCDevoured Geffenia^000000 by {0}%.
+Increases Physical Damage against monsters of every element by {0}%.
+Jobs:^6666CC Swordman, Merchant and Thief^000000
+Knight and Crusader classes
+Level Requirement:^009900 {0}^000000 Jobs: ^777777All Except Novice^000000
+Prevents ^663399Sleep^000000 status.
+The coupon where the person who conveys the sorry be mind is coming to be put in full.
+This is an exchange-only product.
+Troubadour
+Trouvere
+When equipped by ^0033CCAcolyte^000000 classes:
+When equipped by ^0033CCThief^000000 classes:
+When equipped with ^009900Enhanced Time Keeper Hat^000000, ^009900Enhanced Time Keeper Robe^000000, ^00900Enhanced Time Keeper Manteau^000000, ^009900Enhanced Time Keeper Boots^000000:
+^0000CCHeal:^000000 Some HP and SP^000000
+^ff0000Cannot be traded or moved.^000000
+^ff0000It is possible to open when Base Level is {0} or higher.^000000
+deep underground.
+that has been buried
+{0}x Growth Support Box({1})
+{0}x [NotForSale] Blue Potion Box({1})
+(If you learned a higher Level, it will auto cast that Level instead.).
+- Increases Experience by {0}%
+- Increases Item drop rate by {0}%
+- Increases Storage limit by {0}
+- Level Up Box(Lv{0})
+- When refining an equipment with a Refine Level of +{0} or higher, even if it fails, the equipment is not destroyed! However, +{1} or higher is not Refined. -
+<NAVI>[Gregio Grumani]<INFO>mal_in{0},{1},{2},{3}</INFO></NAVI>
+ATK +{0}%, CON +{1}
+ATK +{0}, Critical +{1}.
+ATK/MATK +{0}
+An envelope contain {0} Safe to {1} Armor Certificate.
+An envelope contain {0} Safe to {1} Weapon Certificate.
+By opening this box you can receive the following items:
+Caution-- This item won't work while your character is casting a spell or skill.
+Class:^0000FF Magic scroll^000000
+DEX -{0}
+Decreases Critical Damage by {0}%.
+Decreases Damage taken from ^FF0000Angel^000000 race by {0}%.
+Decreases ^009900Ignition Break^000000 skill cooldown by {0} seconds.
+Drain {0} SP as the weapon is unequipped.
+Enchant the {0}th slot of the Costume Garment Equipment to give it an effect.
+Ignores Physical Defense from ^6666CCDemihuman^000000 monsters by {0}%.
+Ignores magical defense of enemies by {0}%.
+Ignores physical defense of all monsters by {0}%.
+Increases Damage of ^009900Arrow Vulcan^000000 by additional {0}%.
+Increases Damage of ^009900Axe Tornado^000000 and ^009900Power Swing^000000 by additional {0}%.
+Increases Damage of ^009900Chulho Sonic Claw^000000 by {0}%.
+Increases Damage of ^009900Deft Stab^000000 by {0}%.
+Increases Damage of ^009900Diamond Dust^000000 and ^009900Earth Grave^000000 by additional {0}%.
+Increases Damage of ^009900Dragonic Breath^000000 by additional {0}%.
+Increases Damage of ^009900Hell Inferno^000000 by {0}%.
+Increases Damage of ^009900Jack Frost^000000 by {0}%.
+Increases Damage of ^009900Mammonite^000000 by {0}%.
+Increases Damage of ^009900Mayhemic Thorns^000000 by {0}%.
+Increases Damage of ^009900Metallic Sound^000000 by additional {0}%.
+Increases Damage of ^009900Meteor Storm^000000 by {0}%.
+Increases Damage of ^009900Only One Bullet^000000 by additional {0}%.
+Increases Damage of ^009900Overslash^000000 by {0}%.
+Increases Damage of ^009900Soul Vulcan Strike^000000 by {0}%.
+Increases Damage of ^009900Vulcan Arm^000000 by additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fish^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Undead^000000 and ^FF0000Angel^000000 race by {0}%.
+Increases critical attack damage by {0}%.
+Jobs:^6666CC Mage, Acolyte and Soul Linker^000000
+Level Requirement: {0}
+MaxHP +{0}%, RES +{1}
+MaxSP -{0}
+Novice classes
+Novice, Swordsman, Magician, Archer, Merchant, Thief, Soul Linker, Ninja and Druid classes
+OCP Exchange Token {0}%
+Swordsman classes
+[Grade B]: P.ATK +{0}
+[Grade D]: P.ATK +{0}.
+^0000CCHeal:^000000 {0}% SP
+^0000CCRental Duration:^000000 {0} Week
+^0000CCWeight:^000000 {0} 
+^CC6600Base Level^000000 less than ^FF0000{0}^000000:
+^FF0000[Slaughter]^000000 Lv {0} (Damage bonus of Slaughter increases up to the Refine Level {1}.)
+^ff0000(The item is deleted after the event ends.)^000000
+and more.
+for {0} minutes.
+{0} ~ {1} HP
+{0} ~ {1} SP
+{0}rd Swordsman classes
+{0}x [NotForSale] Brilliant Protection Scroll Box({1})
+{0}x [NotForSale] Kafra Buff({1} Days)
+{0}x [NotForSale] Red Booster
+- When Refine fails, equipment will not disappear or destroyed! -
+A cat doll that you can carry on your head. If you think you hear it meow or feel it move, it's just an illusion.
+A weapon of unknown origin that contains the magic of the labyrinth.
+Assassin Cross
+Automatic Leg Type A
+Automatic Leg Type B
+Automatic doll series product of the Fantasy Series Editorial Department.
+Contains various adventuring supplies for booster characters.
+DEF +{0}, RES +{1}
+DEF +{0}, RES +{1}.
+Decreases After Skill Delay by {0}%
+Decreases Damage taken from ^FF0000Medium^000000 size by {0}%.
+Decreases ^009900Axe Tornado^000000 skill cooldown by {0} second.
+Duration : {0} Day.
+During tranformation:
+Enables the use of Level {0} ^0000FFSight^000000.
+In addition, you can get {0} Costume Enchant Stone Box {1} and {2} [NotForSale] Bubble Gum.
+Increases ATK by (Refinelv*Refinelv).
+Increases Damage of ^009900Chulho Sonic Claw^000000 by additional {0}%.
+Increases Damage of ^009900Comet^000000 by additional {0}%.
+Increases Damage of ^009900Crimson Rock^000000 and ^009900Earth Strain^000000 by additional {0}%.
+Increases Damage of ^009900Crimson Rock^000000 by additional {0}%.
+Increases Damage of ^009900Deft Stab^000000 by additional {0}%.
+Increases Damage of ^009900Diamond Dust^000000 by additional {0}%.
+Increases Damage of ^009900Dragon Tail^000000 by additional {0}%.
+Increases Damage of ^009900Eswhoo^000000 by additional {0}%.
+Increases Damage of ^009900Eternal Slash^000000 by additional {0}%.
+Increases Damage of ^009900Exploding Dragon^000000, ^009900Snow Flake Draft^000000 and ^009900First Wind^000000 by {0}%.
+Increases Damage of ^009900Explosive Powder^000000 by {0}%.
+Increases Damage of ^009900Frenzy Shot^000000 by {0}%.
+Increases Damage of ^009900Hyunrok Cannon^000000 by additional {0}%.
+Increases Damage of ^009900Hyunrok Cannon^000000 by {0}%.
+Increases Damage of ^009900Impact Crater^000000 by additional {0}%.
+Increases Damage of ^009900Madness Crusher^000000 by additional {0}%.
+Increases Damage of ^009900Magnus Exorcismus^000000 and ^009900Adoramus^000000 by additional {0}%.
+Increases Damage of ^009900Noon Blast^000000 by {0}%.
+Increases Damage of ^009900Picky Peck^000000 and ^009900Lunatic Carrot Beat^000000 by additional {0}%.
+Increases Damage of ^009900Ride in Lightning^000000 by additional {0}%.
+Increases Damage of ^009900Soul Vulcan Strike^000000 by additional {0}%.
+Increases Damage of ^009900Swirling Petal^000000 by additional {0}%.
+Increases Damage of ^009900Venom Swamp^000000 by {0}%.
+Increases Magical Damage against enemies of every class by {0}%.
+Increases Magical Damage by {0}%.
+Increases Physical Damage against enemies in ^0033CCBio Lab^000000 and ^0033CCTomb of the Fallen^000000 by additional {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 and ^777777Undead^000000 elemental by {0}%.
+Increases Physical Damage against enemies of all size enemies by additional {0}%.
+Increases experience gained from defeating ^FF0000Dragon^000000 race monsters by {0}%.
+Increases experience gained from defeating ^FF0000Plant^000000 race monsters by {0}%.
+Increases resistance against ^663399Silence^000000 status by {0}%.
+It offers incredible power and magic at a great cost.
+Jobs:^6666CC Priest and Monk Jobs^000000
+MaxHP +{0}% and doubles the effect received from base stats bonus.
+MaxSP +{0}.
+Nullifies weapon damage penalty resulting from monster's size.
+Refine Level ^0000FF+{0}^000000:
+Thief and Ninja
+When all types are prepared...?
+When equipped with ^990099Manteau of the Fallen^000000:
+When equipped with ^990099Neev Barrette^000000:
+When equipped with ^990099Old Convoy Ring^000000:
+When equipped with ^990099Ranged Booster Suit^000000, ^990099Ranged Booster Manteau^000000, ^990099Ranged Booster Boots^000000 and ^990099Ranged Booster Brooch^000000:
+When opened gives one of the following costumes:
+[Grade A]: P.ATK +{0}.
+[Grade B]: Physical Damage against enemies of ^FF0000Large^000000 size +{0}%.
+[Grade C]: Physical Damage +{0}%.
+[Grade C]: Physical Damage against enemies of ^FF0000Medium^000000 size +{0}%.
+[Grade D]: ATK +{0}%.
+[Grade D]: Physical Damage against enemies of ^FF0000Small^000000 size +{0}%.
+^000088Able to search open vendors only in the same map you're located.^000000
+^0000CCEffect:^000000 Increases Attack Speed
+^0000FFUp to max +{0} Refine Level^000000:
+^009900{0} - {1}^000000 SP
+^FF0000(This item will lose it's effect once the event is over.)^000000
+^FF0000Can only be sold to NPC's and moved to the storage.^000000
+{0} Aloe Leaflets
+{0} Yellow Herbs
+{0}x Nyangvine

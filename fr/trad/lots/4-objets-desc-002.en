@@ -1,0 +1,250 @@
+Decreases Damage taken from ^FF0000Players^000000 by additional {0}%.
+Gives the following effects when compounded on a slot of an Costume Middle Headgear.
+Increases HP Recovery Rate by {0}%.
+Decreases Damage taken from ^FF0000Fire^000000 elemental attacks by {0}%.
+Increases Physical Damage against enemies of every size by additional {0}%.
+Item description:
+Position:^6666CC Lower^000000
+Class:^6666CC One-Handed Sword^000000
+For each ^0000FF{0}^000000 base ^CC6600STR^000000:
+MATK +{0}.
+Night Watch
+^0000CCType:^000000 Supportive
+^0000FFFor each {0} Refine Levels^000000 of equipped ^990099Weapon^000000:
+Royal Guard
+[Grade D]: P.ATK +{0}
+^0000CCElement:^777777 Neutral
+^0000CCPosition:^000000 Left
+Assassin classes
+Increases Physical Damage against enemies of ^FF0000Boss^000000 class by {0}%.
+Ranger
+Swordsman, Merchant and Thief classes
+^000088Cannot be refined normally.^000000
+^0000FFFor each Refine Level^000000 equal or above ^0000FF+{0}^000000:
+Increases Hit Physical Damage by {0}%.
+Automatic Armor Type A
+Automatic Armor Type B
+For each ^0000FF{0}^000000 base ^CC6600LUK^000000:
+Shadow Chaser
+When opened gives one of the following:
+^0000CCType:^000000 Stat booster
+Gives the following effects when compounded on a slot of an Costume Upper Headgear.
+Genetic
+If you are incapacitated, the item effect will disappear.
+MaxHP -{0}%
+Sura
+ATK +{0}, MATK +{1}.
+Decreases Damage taken from ^0000BBWater^000000 elemental attacks by {0}%.
+Increases ^009900Healing^000000 skills effectiveness by additional {0}%.
+Sorcerer
+Swordsman, Merchant and Druid classes
+^0000CCType:^000000 Rifle
+Base ^CC6600STR^000000 at least ^0000FF{0}^000000:
+MATK +{0}%, S.MATK +{1}.
+^0000CCElement:^777777 Holy
+For each ^0000FF{0}^000000 base ^CC6600DEX^000000:
+It contains the following items:
+^0000CCType:^000000 Skill necessity
+^ff0000(The item will be deleted when the event ends.)^000000
+Novice
+^ff0000This item can not be traded with other accounts.^000000
+Element:^777777 Neutral^000000
+Position:^6666CC Upper, Middle^000000
+^0000CCRequirement:^000000 None^000000
+<NAVI>Apprentice Craftsman<INFO>prontera,{0},{1},{2}</INFO></NAVI>
+Atk +{0}
+Critical +{0}, C.RATE +{1}.
+MaxHP +{0}, MaxSP +{1}
+When equipped with ^990099Evil Spell^000000:
+When intimacy is ^9900FFCordial^000000:
+When intimacy is ^9900FFLoyal^000000:
+Works only for chats said above your head and for vend names.
+Ignores physical resistance of every race, except ^FF0000Players^000000, by {0}%.
+Jobs:^6666CC Swordman and Merchant^000000
+When equipped with ^990099Good Spell^000000:
+^0000CCElement:^33CC00 Wind
+Ignores physical defense of all race, except ^FF0000Players^000000, by {0}%.
+Ignores physical defense of every race, except ^FF0000Players^000000, by {0}%.
+MaxHP +{0}%.
+Snow Flower Armor({0}nd Slot)
+Snow Flower Robe({0}nd Slot)
+^0000CCInsert into:^000000 All slots
+Base Level {0}^000000
+Class:^6666CC Mace^000000
+Decreases Fixed Casting Time by additional {0} seconds.
+P.ATK +{0}, S.MATK +{1}
+When intimacy is ^0033CCNeutral^000000:
+^0000CCType:^000000 One-Handed Axe
+^ff0000(This item will be removed at the end of the event.)^000000
+Duration: {0} Days after opening
+Flee +{0}
+Increases Damage of ^009900Adoramus^000000 by {0}%.
+Increases Damage of ^009900Cart Cannon^000000 by {0}%.
+Increases Variable Casting Time by {0}%.
+Priest, Sage and Star Gladiator
+You will feel and look brand new once you attach this to your hair.
+^0000CCElement:^FF0000 Fire
+^CC3D3D[Bonus by Weapon Grade]^000000
+ATK +{0}%, MATK +{1}%.
+All stats +{0}
+Base ^CC6600INT^000000 at least ^0000FF{0}^000000:
+For each ^CC6600Base Level^000000:
+In addition, {0} Event Stone Coin and {1} Costume Enchant Stone Box {2} are included.
+When double clicked, your font changes and when used again, your font goes back to normal.
+A box containing
+A box that contains stones that can be enchanted on an Costume equipment.
+Base ^CC6600AGI^000000 at least ^FF0000{0}^000000:
+Class:^6666CC Footgear^000000
+Class:^6666CC Garment^000000
+Compound on:^6600FF Headgear^000000
+Increases Damage of ^009900Psychic Wave^000000 by {0}%.
+Increases Damage of ^009900Severe Rainstorm^000000 by additional {0}%.
+Prevents ^663399Frozen^000000 status.
+When intimacy is ^0033CCAwkward^000000:
+For each ^0000FF{0} ^CC6600Base Level^000000 above ^0000FF{1}^000000:
+^0000CCDiet:^000000 Pet Food
+Class:^6666CC Bow^000000
+Priest and Monk classes
+[Grade A]: P.ATK +{0} per ^0000FF{1} Refine Levels^000000.
+(Up to Base Level {0})
+Class:^6666CC One-Handed Staff^000000
+Enables the use of Level {0} ^0000FFHeal^000000.
+Increases Physical Damage against enemies of every race, except ^FF0000Players^000000, by {0}%.
+^0000CCType:^000000 Gatling Gun
+Acolyte
+DEF +{0}, MDEF +{1}
+Decreases Damage taken from ^33CC00Wind^000000 elemental attacks by {0}%.
+For each ^0000FF{0}^000000 base ^CC6600AGI^000000:
+If you are incapacitated,
+the item effect will disappear.
+Compound on:^6666CC Shield^000000
+Critical +{0}, ATK +{1}.
+Increases Magical Damage with ^FF0000Fire^000000 element by {0}%.
+Increases Physical Damage against ^FF0000Players^000000 by {0}%.
+SPL +{0}, S.MATK +{1}.
+The number ''^FF0000{0}^000000'' is written on this Lotto Ball.
+The number \"^FF0000{0}^000000\" is written on this Lotto Ball.
+^0000CCType:^000000 Shotgun
+^0000FFFor each {0} Refine Levels^000000 of ^0000FFentire set^000000:
+Dancer classes
+Jobs:^6666CC Gunslinger^000000
+SPL +{0}
+^0000CCType:^000000 Cute Pet Accessory
+^ff0000(This item will be removed when the event ends.)^000000
+{0}x Mana Ring
+(If you learned a higher Level, it will auto cast that Level instead.)
+For each ^0000FF{0}^000000 base ^CC6600VIT^000000:
+HIT -{0}
+Job: All Jobs
+MaxSP +{0}%.
+^0000CCType:^000000 Magic scroll
+{0} minute duration.
+Gunslinger classes
+Ignores physical defense of all race, except ^FF0000Players^000000, by additional {0}%.
+Kagerou and Oboro
+Magician and Soul Linker classes
+Type: Headgear Defense: {0}
+^ff0000Can only be sold to NPCs.^000000
+^ff0000\"Warning - If you have more than {0} items in your inventory, the items may be lost.\"^000000 
+Increases Damage of ^009900Cart Tornado^000000 by {0}%.
+Increases Physical Damage against enemies of every race by {0}%.
+Shadow Cross
+Swordsman, Magician, Archer, Merchant, Thief, Soul Linker and Ninja classes
+*Effects in WoE TE area
+ATK +{0}, DEF +{1}.
+Decreases Damage taken from ^CC5500Earth^000000 elemental attacks by {0}%.
+Enriched Elunium - Can refine Level {0} Armor and Shadow Armor and increases the refine chance.
+Hair for costumes that makes you feel like you have a different hairstyle when you wear it.
+Ignores physical defense of ^FF0000Demi-Human^000000 race by {0}%.
+Imperial Guard
+Increases Damage of ^009900Rolling Cutter^000000 by {0}%.
+Minstrel
+Shinkiro, Shiranui
+Wanderer
+When enchanted on ^990099Dark Hand^000000:
+^0000CCType:^000000 Grenade Launcher
+^0000FFFor each {0} Refine Levels^000000 of enchanted ^990099Headgear^000000:
+^32CD32[Additional Materials Required]^000000
+^32CD32[Required Weapon]^000000
+^FF0000This item cannot be traded with other accounts.^000000
+{0}x Blue Frontier Stone
+{0}x Sunset Frontier Stone
+{0}x Turquoise Frontier Stone
+A reward box containing {0}x Perfect Rune and {1}x Imperfect Rune.
+Bard classes
+Base ^CC6600DEX^000000 at least ^0000FF{0}^000000:
+Class:^6666CC Shield^000000
+Class:^6666CC Two-Handed Axe^000000
+Compound on:^008C99 Garment^000000
+Enriched Oridecon - Can refine level {0}~{1} Weapons and Shadow weapons and increases the refine chance.
+If the ^990099Weapon^000000's Grade is ^CC3D3DC^000000 or higher:
+Increases Damage of ^009900Fatal Menace^000000 by {0}%.
+Increases Damage of ^009900Judex^000000 by {0}%.
+Prevents knock-back effect.
+Arch Mage
+Base ^CC6600INT^000000 at least ^FF0000{0}^000000:
+Biolo
+Class:^6666CC Two-Handed Spear^000000
+Compound on:^999900 Footgear^000000
+Decreases Fixed Casting Time by {0} second.
+Dragon Knight
+For each ^0000FF{0}^000000 base ^CC6600CON^000000:
+Increases Damage against enemies of every size by {0}%.
+Increases Damage of ^009900Triangle Shot^000000 by {0}%.
+Increases Magical Damage with ^0000BBWater^000000 element by {0}%.
+Increases Magical Damage with ^777777Holy^000000 element by additional {0}%.
+When equipped with ^990099Furious Boots^000000:
+^0000CCElement:^777777 Shadow
+^0000CCType:^000000 Sword
+^ff0000Warning! - When remodeling, the inserted cards and Random Options are removed.^000000
+{0}x Shadowdecon
+ATK +{0}%, ATK +{1}.
+Base ^CC6600STR^000000 at least ^FF0000{0}^000000:
+Cardinal
+Class:^6666CC Katar^000000
+Increases Damage of ^009900Arrow Storm^000000 by {0}%.
+Increases Damage of ^009900Axe Tornado^000000 by {0}%.
+Increases Magical Damage against monsters of ^FF0000Boss^000000 class by {0}%.
+Inquisitor
+MATK +{0}, DEF +{1}.
+RES +{0}
+Resonates with Hero's Boots-LT.
+Sky Emperor
+Windhawk
+[Grade D]: ATK +{0}%
+[Grade D]: RES +{0}, MRES +{1}.
+^0000CCElement:^0000BB Water
+{0}x World Tour Ticket
+ATK +{0}, ATK +{1}%.
+Abyss Chaser
+Base ^CC6600AGI^000000 at least ^0000FF{0}^000000:
+Base ^CC6600LUK^000000 at least ^0000FF{0}^000000:
+Contains the following:
+Deals Splash Damage.
+Hyper Novice
+Increases Magical Damage against enemies of every race by {0}%.
+Increases Magical Damage with ^777777Shadow^000000 element by {0}%.
+Increases Physical Damage against enemies of ^FF0000Medium^000000 size by {0}%.
+Increases resistance against ^663399Stun^000000 status by {0}%.
+Magician, Acolyte and Soul Linker
+Meister
+Modification module for Illusion Armor.
+Spirit Handler
+When equipped with ^990099Ancient Hero's Boots^000000:
+When equipped with ^990099Arcana^000000:
+When equipped with ^990099Great Hero's Boots^000000:
+When equipped with ^990099Hero's Boots-LT^000000:
+When equipped with ^990099Master Shadow Shield^000000:
+When equipped with ^990099Master Shadow Weapon^000000:
+\"^ff0000Caution - Items may be lost if you've exceeded the weight or carrying amount when you open the box!^000000\"
+^0000FFFor each {0} Refine Levels^000000 of the ^990099Temporal Circlet^000000:
+***Additional Weapon Refining Level Option***
+<TIPBOX>[Chapter {0}]<INFO>{1}</INFO></TIPBOX>
+<TIPBOX>[Episode {0}]<INFO>{1}</INFO></TIPBOX>
+A box containing {0} Nyangvine.
+Archer, Thief and Rogue
+Elemental Master
+Enables the use of Level {0} ^0000FFTeleport^000000.
+For each ^0000FF{0}^000000 base ^CC6600POW^000000:
+Soul Ascetic
+[Grade B]: Ranged Physical Damage +{0}%.

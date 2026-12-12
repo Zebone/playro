@@ -1,0 +1,250 @@
+<NAVI>[Assassin]<INFO>in_moc_{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Bard(Male)]<INFO>comodo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Belgund's Lab]<INFO>icas_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Blacksmith Cleaver]<INFO>yuno_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Blacksmith]<INFO>ein_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Card Exchange Manager Jude]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Centro]<INFO>prontera,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Cold Snowflake Exchange Vivi]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Commemorative Costume Exchange Lumina]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Constellation Tower Entrance]<INFO>e_tower,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Crusader]<INFO>prt_cas,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Dancer(Female)]<INFO>job_duncer,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Dimensional Protection Memorial]<INFO>prt_fild{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Doram Tribe Chara Folk]<INFO>lasagna,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Equipment Exchange Petuchia]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Eve Patterson]<INFO>mal_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Exchange Booth]<INFO>yuno,{0},{1},{2}</INFO></NAVI> allows you to exchange the coin for the reward of your choice.
+<NAVI>[Flame Coin Exchanger]<INFO>kin_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Gail Marowitz]<INFO>que_job{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Genetic]<INFO>alde_alche,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Guillotine Cross]<INFO>que_job{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Gunslinger]<INFO>que_ng,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Harvan Master Craftsman]<INFO>kin_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Hunter Serin]<INFO>payon_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Hunter]<INFO>hu_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Hunting Tournament Chef]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Jeeky]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Kagerou & Oboro]<INFO>que_ng,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Kingdom Vending Machine]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Knight]<INFO>prt_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Lasagna Independent Helper]<INFO>lasagna,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Lasagna]<INFO>lasagna,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Lighthalzen]<INFO>lhz_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[MD Hall of Life]<INFO>t_garden,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Macarom], [Tungkarom]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Mage]<INFO>geffen_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Mandel]<INFO>jor_mbase,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Marquis of Remorse]<INFO>dali{0},{1},{2},{3}</INFO></NAVI> can exchange it for something.
+<NAVI>[Mechanic]<INFO>yuno,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Merchant]<INFO>alberta_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Minstrel]<INFO>alberta,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Monk]<INFO>prt_monk,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Mysterious Candy Shop]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Mystic Clown]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Ninja<INFO]>alberta.gat,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Nya Time]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Nya Time]<INFO>moc_para{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Piercing Artisan]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Priest]<INFO>prt_church,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Prize Exchange]<INFO>lasagna,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Professor Buffhak]<INFO>yuno,{0},{1},{2}</INFO></NAVI> can exchange it for the buff item of your choice.
+<NAVI>[Prontera Family Relations Guide]<INFO>prt_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Prontera]<INFO>prt_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[RS{0}-{1}]<INFO>sp_cor,{2},{3},{4}</INFO></NAVI>
+<NAVI>[Rachel]<INFO>ra_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Ragfest Supporter]<INFO>rag_fes,{0},{1},{2},</INFO></NAVI>
+<NAVI>[Ragfest Supporter]<INFO>rag_fes,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Ranger]<INFO>tur_dun{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Rania]<INFO>payon,{0},{1},{2}</INFO></NAVI> seems to have various gifts prepared.
+<NAVI>[Rebellion]<INFO>moc_fild{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Richard]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Rogue]<INFO>in_rogue,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Royal Advisor]<INFO>memohall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Royal Guard]<INFO>prt_cas,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Rune Knight]<INFO>prt_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Sage]<INFO>yuno_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Senior Gift Exchanger]<INFO>prontera,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Shadow Chaser]<INFO>in_rogue,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Shadow Exclusive Magic Book]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Sister Margaretha]<INFO>prt_monk,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Sorcerer]<INFO>gef_tower,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Soul Linker]<INFO>morocc_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Stamp HQ]<INFO>rag_fes,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Star Gladiator]<INFO>payon,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Super Novice] Level expansion<INFO>aldeba_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Super Novice]<INFO>aldeba_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Sura]<INFO>ve_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Swordman]<INFO>izlude_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Taekwondo]<INFO>payon_in{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Tales]<INFO>prt_elib,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Thanks Ticket Vending Machine]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Thief]<INFO>moc_prydb{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[To: D]<INFO>prt_cas,{0},{1},{2}</INFO></NAVI>
+<NAVI>[To: Priest Bamp]<INFO>prt_church,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Transcendent {0}nd classes]<INFO>yuno_in{1},{2},{3},{4}</INFO></NAVI>
+<NAVI>[Wanderer]<INFO>xmas,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Warlock]<INFO>morocc,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Wigner's Top Member Popo]<INFO>mbase_in,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Winter Outfit Exchange Ille]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Winter Snack Sales Valerie]<INFO>aldebaran,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Wizard Dre]<INFO>memohall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Wizard]<INFO>gef_tower,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Yves]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Zen]<INFO>prontera,{0},{1},{2}</INFO></NAVI>
+<NAVI>[{0}th Anniversary Rewards Staff]<INFO>comodo,{1},{2},{3}</INFO></NAVI>
+<NAVI>{Transcendent]<INFO>yuno_in{0},{1},{2},{3}</INFO></NAVI>
+<URL>Kachua's Secret Box<INFO>http://ro.gnjoy.com/news/probability/list.asp?category={0},{1}</INFO></URL>
+<URL>[Costume Enchant Stone Box {0}]<INFO>https://ro.gnjoy.com/news/probability/View.asp?category={1}&seq={2}&curpage={3},{4}</INFO></URL>
+<URL>[Drop Probability]<INFO>https://ro.gnjoy.com/news/probability/View.asp?category={0}&seq={1}&curpage={2},{3}</INFO></URL>
+<URL>[Official Site]<INFO>https://ragnarokonline.gungho.jp/gameguide/system/pet/cute-pet-evolution.html</INFO></URL>
+A ''U'' shaped piece of iron fitted on a horse's hoof for its protection.
+A 'Divinity of Clock tower' card package. Contains 'Alarm', 'Clock', 'Punk', 'Tower Keeper' Card.
+A 'Majority of Geffenia' card package. Contains 'Incubus' and 'Succubus' card.
+A 'Marine' jinn who makes wishes come true hovers around.
+A 'Poring' jinn who makes wishes come true hovers around.
+A Badge wore by Vigilante to prevent criminal in the past.
+A Bag with {0} Star fishes
+A Bark of Marsh Worm.
+A Bible about the eradication of demons that is said to have been used by ancient high priests.
+A Bible sealed with evil energy.
+A Bible that only skilled clergy are allowed to have.
+A Blocking Spear enhanced with Mjolnir's energy.
+A Blue Ore of ^0000BBWater^000000 element which can be refined into the elemental stone '^0000BBCrystal Blue^000000'.
+A Bolt Crusher enhanced with Mjolnir's energy.
+A Bolt Revolver enhanced with Mjolnir's energy.
+A Bolt Shooter enhanced with Mjolnir's energy.
+A Box that contains {0} Evolved Pipe
+A Box with a Dolor Hat inside.
+A Broadsword sculpted from Gray Shard to counter Magic Sword Tartanos.
+A Cat Hand Ticket issue from the Cat Hand Headquarters.
+A Certificate that will ensure that Mighty Hammer, in Eden Group, will not degrade your Equipment when it is +{0} attempting +{1}.
+A Chance to gain Extra ATK,MATK And also Various Other Effects.
+A Chonchon Cute Pet rests inside this egg.
+A Christmas cake that is only available during the Christmas season.
+A Classic hat.
+A Claw Sword enhanced with Mjolnir's energy.
+A Clean bandage for wounds.
+A Club designed to help adventurers grow.
+A Combination Scroll that explains how to craft Beast's Leather Shoes.
+A Combination Scroll that explains how to craft Blacksmith's Blessing.
+A Combination Scroll that explains how to craft Blitz Shadow Equipment.
+A Combination Scroll that explains how to craft Ears of Ifrit.
+A Combination Scroll that explains how to craft Fallen Angel Wings.
+A Combination Scroll that explains how to craft Force&Spirit Shadow Equipment.
+A Combination Scroll that explains how to craft Infinity Shadow Equipment.
+A Combination Scroll that explains how to craft New Wave Sunglasses.
+A Combination Scroll that explains how to craft Penetration Shadow Equipment.
+A Combination Scroll that explains how to craft Reload Shadow Equipment.
+A Combination Scroll that explains how to craft Shadow Armor Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Shadow Earring Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Shadow Pendant Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Shadow Shield Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Shadow Shoes Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Shadow Weapon Equipment that can increase the stats of a particular skill.
+A Combination Scroll that explains how to craft Sigrun's Wings.
+A Combination Scroll that explains how to craft Tempest Shadow Equipment.
+A Combination Scroll that explains how to craft Wickebine's Black Cat Ears.
+A Combination Scroll that explains how to craft a Adventurer's Backpack.
+A Combination Scroll that explains how to craft a Amistr Beret.
+A Combination Scroll that explains how to craft a Amistr Cap.
+A Combination Scroll that explains how to craft a Anubis Helm.
+A Combination Scroll that explains how to craft a Archangel's Wings.
+A Combination Scroll that explains how to craft a Bacsojin Doll Hat.
+A Combination Scroll that explains how to craft a Beelzebub's Crown.
+A Combination Scroll that explains how to craft a Blue Rear Ribbon.
+A Combination Scroll that explains how to craft a Boitata Hat.
+A Combination Scroll that explains how to craft a Candy Pouch Equipment.
+A Combination Scroll that explains how to craft a Cat Headdress.
+A Combination Scroll that explains how to craft a Chick Hat.
+A Combination Scroll that explains how to craft a Class Shadow Equipment.
+A Combination Scroll that explains how to craft a Classical Feather Hat.
+A Combination Scroll that explains how to craft a Crimson Rose.
+A Combination Scroll that explains how to craft a Cursed Knight's Shield.
+A Combination Scroll that explains how to craft a Dog Officer.
+A Combination Scroll that explains how to craft a Drooping Incarnation of Morocc.
+A Combination Scroll that explains how to craft a Drooping Neko Crew.
+A Combination Scroll that explains how to craft a EXP Shadow Equipment.
+A Combination Scroll that explains how to craft a Elegant Shadow Equipment.
+A Combination Scroll that explains how to craft a Elemental Crown.
+A Combination Scroll that explains how to craft a Evil Marching Hat.
+A Combination Scroll that explains how to craft a Fallen Angel Blessing.
+A Combination Scroll that explains how to craft a General's Helm.
+A Combination Scroll that explains how to craft a Gigant Snake's Breath.
+A Combination Scroll that explains how to craft a Gold Fish Head Hat.
+A Combination Scroll that explains how to craft a Grand Peco Headdress.
+A Combination Scroll that explains how to craft a Healing Shadow Equipment.
+A Combination Scroll that explains how to craft a Heart Wings Hairband.
+A Combination Scroll that explains how to craft a Imp Hat.
+A Combination Scroll that explains how to craft a Judge Hat.
+A Combination Scroll that explains how to craft a Large Orc Hero's Helm.
+A Combination Scroll that explains how to craft a Mad Bunny.
+A Combination Scroll that explains how to craft a Magical Booster.
+A Combination Scroll that explains how to craft a Magical Shadow Equipment.
+A Combination Scroll that explains how to craft a Mask of Ifrit.
+A Combination Scroll that explains how to craft a Moan of Corruption.
+A Combination Scroll that explains how to craft a Moonlight Flower Hat.
+A Combination Scroll that explains how to craft a Noble Mask.
+A Combination Scroll that explains how to craft a Palace Guard Cap.
+A Combination Scroll that explains how to craft a Phreeoni Wing Suit.
+A Combination Scroll that explains how to craft a Physical Shadow Equipment.
+A Combination Scroll that explains how to craft a Pirate Captain's Coat.
+A Combination Scroll that explains how to craft a Rabbit Magic Hat.
+A Combination Scroll that explains how to craft a Race Shadow Equipment.
+A Combination Scroll that explains how to craft a Red Marching Hat.
+A Combination Scroll that explains how to craft a Restore Shadow Equipment.
+A Combination Scroll that explains how to craft a Rosario Necklace.
+A Combination Scroll that explains how to craft a Samambaia.
+A Combination Scroll that explains how to craft a Size Shadow Equipment.
+A Combination Scroll that explains how to craft a Smokey's Transformation Leaf.
+A Combination Scroll that explains how to craft a Special Shadow Equipment.
+A Combination Scroll that explains how to craft a Spell Circuit.
+A Combination Scroll that explains how to craft a Spell Shadow Equipment.
+A Combination Scroll that explains how to craft a Stability Shadow Equipment.
+A Combination Scroll that explains how to craft a Status Shadow Equipment.
+A Combination Scroll that explains how to craft a Survival Equipment.
+A Combination Scroll that explains how to craft a Tension Shadow Equipment.
+A Combination Scroll that explains how to craft a Thief Bandana.
+A Combination Scroll that explains how to craft a Tiger King Doll Hat.
+A Combination Scroll that explains how to craft a Toy Syringe.
+A Combination Scroll that explains how to craft a Vesper Headgear.
+A Combination Scroll that explains how to craft a Wandering Wolf King Helmet.
+A Combination Scroll that explains how to craft a World Cup Hat of Honor.
+A Combination Scroll that explains how to craft a {0}Way Wings of Purgatory.
+A Combination Scroll that explains how to craft {0}x Enchantment Ticket.
+A Combination Scroll that explains how to craft {0}x Hollgrehenn's Shadow Refine Hammer.
+A Combination Scroll that explains how to summon {0}x Powerful Dimension Essence.
+A Combination Scroll that explains how to summon {0}x Powerful Soul Essence.
+A Copper Chest
+A Costume Chick Doll made so well that you might mistake it for a real chick.
+A Crystal monster which is searched for by collectors.
+A Curupira-shaped hat, who protects the woods and animals. Their whistle scare all hunters who don't respect the woods and it finally makes them confused and lose his way.
+A Cute Ribbon, Lotus, Zeny Scroll and others.
+A Dangerous Pet Egg Scroll. It is said that when used, various mysterious items appear.
+A Detecting Staff enhanced with Mjolnir's energy.
+A Devilring balloon that floating over your head. Somehow you feel really lucky just by wearing this.
+A Diamond Chest
+A Diva Axe that has mutated under the influence of the power of the labyrinth.
+A Diva Blade Whip that has mutated under the influence of the power of the labyrinth.
+A Diva Blade that has mutated under the influence of the power of the labyrinth.
+A Diva Claw that has mutated under the influence of the power of the labyrinth.
+A Diva Claymore that has mutated under the influence of the power of the labyrinth.
+A Diva Dagger that has mutated under the influence of the power of the labyrinth.
+A Diva Gatling Gun that has mutated under the influence of the power of the labyrinth.
+A Diva Grenade Gun that has mutated under the influence of the power of the labyrinth.
+A Diva Handgun that has mutated under the influence of the power of the labyrinth.
+A Diva Huuma Shuriken that has mutated under the influence of the power of the labyrinth.
+A Diva Katar that has mutated under the influence of the power of the labyrinth.
+A Diva Lance that has mutated under the influence of the power of the labyrinth.
+A Diva Mace that has mutated under the influence of the power of the labyrinth.
+A Diva Rifle that has mutated under the influence of the power of the labyrinth.
+A Diva Shotgun that has mutated under the influence of the power of the labyrinth.
+A Diva Spear that has mutated under the influence of the power of the labyrinth.
+A Diva Staff that has mutated under the influence of the power of the labyrinth.
+A Diva Two-Handed Axe that has mutated under the influence of the power of the labyrinth.
+A Diva Violin that has mutated under the influence of the power of the labyrinth.
+A Diva Wand that has mutated under the influence of the power of the labyrinth.
+A Diva Wing that has mutated under the influence of the power of the labyrinth.
+A Doram costume sword made by imitating the sword of the East.
+A Dried candied Yggdrasilberry that recovers {0}% SP when consumed
+A Dried candied Yggdrasilberry that recovers {0}% SP when consumed.

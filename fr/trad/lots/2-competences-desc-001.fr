@@ -1,0 +1,250 @@
+Niveau max : {0}
+Forme : ^3F0099Active^000000
+AoE : {0}x{1} cases^000000
+Cible : ^6666CC{0} personnage^000000
+Type : ^339900Soutien^000000
+[Lv {0}] : ^777777ATK {1}%^000000
+[Lv {0}] : ^777777Durée : {1} secondes^000000
+Cible : ^6666CCLanceur^000000
+Forme : ^339900Active ^000000
+Durée : {0} secondes^000000
+Les dégâts augmentent en outre selon
+[Lv {0}] : ^777777ATK {1}%/AoE : {2}x{3} cases^000000
+Forme : ^6666CCPassive^000000
+[Lv {0}] :^777777 {1}% de dégâts ^000000
+[Lv {0}] :^777777 Dégâts +{1} ^000000
+Type : ^FF0000Magique^000000
+Récupération d'AP : ^0054FF{0}^000000
+Cible : ^6666CCSol^000000
+Type : ^FF0000Physique au corps à corps^000000
+[Lv {0}] : ^777777MATK {1}%^000000
+[Lv {0}] : ^777777MATK {1}%/AoE : {2}x{3} cases^000000
+Type : ^FF0000Physique à distance^000000
+[Lv {0}] : ^777777Dégâts +{1}^000000
+[Lv {0}] : ^777777{1} SP, durée : {2} secondes^000000
+Forme : ^6666CCPassive ^000000
+Forme : ^FF0000Attaque physique ^000000
+Type : ^FF0000Affaiblissement^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEnragé^777777) par coup/
+Cible : ^6666CCLanceur et membres du groupe^000000
+Cible : ^6666CCEnnemis autour du lanceur^000000
+[Lv {0}] : ^777777ATK {1}% par coup/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Chance de réussite : {1}%^000000
+[Lv {0}] : ^777777ATK {1}% par coup^000000
+[Lv {0}] :^777777 durée de {1} s ^000000
+[Lv {0}] : ^777777Durée : {1} secondes,
+[Lv {0}] : ^777777{1} SP, {2}% de dégâts^000000
+[Lv {0}] : ^777777ATK {1}%, portée : {2} cases^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise^777777 Lv x{2})%
+Forme : ^3F0099Active (AP)^000000
+[Lv {0}] : ^777777MATK {1}+(^0000FFCanon des ténèbres^777777 Lv x{2})%
+Coût en AP : ^FF0000{0}^000000
+[Lv {0}] : ^777777{1} coups^000000
+Type : ^339900Récupération^000000
+Forme : ^FF0000Attaque magique ^000000
+[Lv {0}] : ^777777MATK {1}% par coup/AoE : {2}x{3} cases^000000
+^CC3399Prérequis : terminer la quête^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise du ciel^777777 Lv x{2})%
+[Lv {0}] : ^777777S.MATK +{1}^000000
+[Lv {0}] :^777777 {1} SP, {2}% de dégâts ^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, durée : {3} secondes^000000
+[Lv {0}] : ^777777ATK {1}%/
+Cible : ^6666CCEnnemi^000000
+peut infliger la moitié des ^CC6600dégâts critiques^777777 totaux
+[Lv {0}] : ^777777ATK {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEnragé^777777)
+[Lv {0}] : ^777777Dégâts {1}%^000000
+[Lv {0}] : ^777777HIT +{1}^000000
+[Lv {0}] : ^777777MATK +{1}^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFEsprit supérieur^777777) par coup^000000
+[Lv {0}] : ^777777Petit : {1}%, moyen : {2}%, grand : {3}%^000000
+[Lv {0}] : ^777777{1}% de dégâts^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise^777777 Lv x{2})% par coup
+[Lv {0}] : ^777777ATK {1}+(^0000FFÉtude autonome des tactiques^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777{1} coups, consommation de SP : {2}^000000
+[Lv {0}] : ^777777MATK {1}%/
+selon la chance de ^CC6600critique^777777 du lanceur.^000000
+Portée : ^777777AoE de {0}x{1}^000000
+[Lv {0}] : ^777777ATK {1}% par coup,
+[Lv {0}] : ^777777MATK {1}% par coup^000000
+[Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise des talismans^777777 Lv x{2})%
+^0000FFBénédiction des quatre directions^777777 :
+Nécessite un ^990099instrument de musique^777777 ou un ^990099fouet^777777.^000000
+Portée : ^777777{0} cases^000000
+au ^CC6600Base Level^777777 et au ^CC6600SPL^777777 du lanceur.^000000
+selon la chance de ^CC6600critique^777777 du lanceur.
+^0000FFCommunion avec Chulho^777777 :
+les dégâts augmentent en outre selon
+au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur.
+{0}^CC3399Prérequis : terminer la quête ^000000
+AoE : losange ({0} cases)^000000
+MATK {0}+(^0000FFMaîtrise des talismans^777777 Lv x{1})%
+Durée du piège : {0} secondes/AoE : {1}x{2} cases^000000
+[Lv {0}] : ^777777ATK +{1}/MATK +{2}^000000
+[Lv {0}] : ^777777ATK +{1}^000000
+[Lv {0}] : ^777777ATK {1}% x{2}^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'étourdissement : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEnragé^777777) par coup^000000
+[Lv {0}] : ^777777ATK {1}+
+[Lv {0}] : ^777777Temps de recharge : {1} secondes^000000
+[Lv {0}] : ^777777Dégâts +{1}%^000000
+[Lv {0}] : ^777777EXP +{1}%^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFRenforcé^777777)/
+[Lv {0}] : ^777777MATK {1}+
+[Lv {0}] : ^777777Poids maximum +{1}^000000
+[Lv {0}] : ^777777P.ATK +{1}^000000
+[Lv {0}] : ^777777P.ATK/S.MATK +{1}^000000
+[Lv {0}] : ^777777Petit +{1}%, moyen +{2}%, grand +{3}%^000000
+[Lv {0}] : ^777777Chance de retrait : {1}%^000000
+[Lv {0}] :^777777 Capacité de poids +{1} ^000000
+par coup/AoE : {0}x{1} cases^000000
+AoE : {0}x{1} cases
+Les dégâts augmentent en outre selon
+Type : ^339900Fabrication^000000
+[Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise^777777 Lv x{2})%
+[Lv {0}] :^777777 {1} coups ^000000
+[Lv {0}] :^777777 {1}% de MATK ^000000
+au ^CC6600Base Level^777777 et au ^CC6600SPL^777777 du lanceur.
+[Lv {0}] : ^777777MATK {1}+(^0000FFSorcellerie^777777 Lv x{2})%/
+[Lv {0}] :^777777 {1} s ^000000
+Description : ^777777Utilisable uniquement sous forme de ^0000FFloup-garou^777777.
+Type : ^000099Compétence d'ensemble^000000
+Type : ^339900Invocation^000000
+au ^CC6600Base Level^777777 et à l'^CC6600INT^777777 du lanceur.^000000
+au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur,
+au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur.^000000
+Description : ^777777Utilisable uniquement sous forme d'^0000FFhomme-rapace^777777.
+[Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise^777777 Lv x{2})% par coup
+[Lv {0}] : ^777777Chance de réussite {1}%^000000
+^CC3399Prérequis : Compétence de base^000000
+AoE : {0}x{1} cases/AoE : {2}x{3} cases (^0000FFFolie^777777 niveau {4})^000000
+Vitesse d'attaque : {0}%^000000
+Consommation de SP : {0}^000000
+[Lv {0}] : ^777777ATK {1}%, consommation de SP : {2}^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFPiétinement à la hache^777777) par coup
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFRapport de recherche^777777)
+[Lv {0}] : ^777777ATK {1}+(^0000FFPiège avancé^777777 Lv x{2})%
+[Lv {0}] : ^777777Temps d'incantation : {1} secondes, {2} SP^000000
+[Lv {0}] : ^777777Dégâts +{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts +{1}, HIT +{2}^000000
+[Lv {0}] : ^777777Dégâts subis -{1}%/
+[Lv {0}] : ^777777Coups : {1}^000000
+[Lv {0}] : ^777777Ignore la RES : {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777MATK {1}% par coup/
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFRenforcé^777777) par coup/
+[Lv {0}] : ^777777{1} de dégâts de base^000000
+[Lv {0}] : ^777777{1}% de remise^000000
+[Lv {0}] :^777777 +{1}% d'EXP ^000000
+[Lv {0}] :^777777 Dégâts +{1}% ^000000
+[Lv {0}] :^777777 Dure {1} secondes ^000000
+{0}+(^0000FFMaîtrise^777777 Lv x{1})%(^0000FFGrand jugement^777777)
+Description : ^777777Invoque l'esprit de
+Forme : ^339900Active, piège ^000000
+[Lv {0}] : ^777777ATK {1}%/AoE : {2}x{3} cases
+^0000FFCommunion avec Hyunrok^777777 :
+le ^CC6600Base Level^777777 et le ^CC6600SPL^777777 du lanceur.
+[Lv {0}] : ^777777ATK {1}% par coup
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFOmbre suprême^777777)
+[Lv {0}] : ^777777Délai après attaque -{1}%^000000
+et les ennemis alentour.
+le ^CC6600Base Level^777777 et le ^CC6600POW^777777 du lanceur.
+Consomme {0} SP toutes les {1} secondes.^000000
+Consomme {0} ^990099talisman d'âme^777777.^000000
+Description : ^777777Utilisable uniquement quand
+Nécessite un ^990099bouclier^777777.^000000
+Forme : ^FF0000Offensive^000000
+Type : ^FF0000Physique spécial^000000
+[Lv {0}] : ^777777{1} SP, temps d'incantation : {2} secondes,
+[Lv {0}] : ^777777{1} secondes^000000
+Consomme {0} ^990099bonbon protège-cou^777777.
+Nécessite une ^990099lance^777777.^000000
+Type : ^000099Piège (visible)^000000
+[Lv {0}] : ^777777Durée : {1} secondes, {2} esquives^000000
+[Lv {0}] : ^777777MATK {1}+(^0000FFSorcellerie^777777 Lv x{2})%
+(^0000FFFidus Animus^777777 Lv x{0})% par coup
+(^0000FFMaîtrise de la masse et du livre^777777 Lv {0})%/AoE : {1}x{2} cases^000000
+(^0000FFÉtude autonome des tactiques^777777 Lv x{0}) x facteur de dégâts)%^000000
+(^0000FFMaîtrise de la lance et de l'épée^777777 Lv x{0})% par coup^000000
+ATK {0}+(^0000FFMaîtrise^777777 Lv x{1})% par explosion^000000
+Délai après compétence -{0}%^000000
+AoE : {0}x{1} cases/durée : {2} secondes^000000
+AoE : {0}x{1} cases/portée : {2} cases^000000
+AoE : {0}x{1} cases/recul : {2} cases^000000
+AoE : {0}x{1} cases/AoE de ^0000FFBrume glacée^777777 : {2}x{3} cases^000000
+Peut infliger la moitié des ^CC6600dégâts critiques^777777 totaux
+Consomme {0} ^990099énergie d'âme^777777.^000000
+Consomme {0} ^990099sphère spirituelle^777777.^000000
+Critique +{0} (^990099dague^777777)^000000
+DEF : {0}, MDEF : {1}, FLEE : {2}^000000
+Draine {0} SP toutes les {1} secondes^000000
+Durée : {0} secondes, coût en HP : {1}^000000
+Durée : {0} secondes/AoE : {1}x{2} cases
+Explosion : ATK {0}+(^0000FFPrise^777777 Lv x{1})%^000000
+FLEE -{0}, durée : {1} secondes^000000
+Chance de libération : {0}%^000000
+HP absorbés {0}%^000000
+Quantité de soin +{0}%^000000
+Dégâts magiques de tous les éléments +{0}%/AP +{1}^000000
+MaxSP +{0}, DEF +{1}, MDEF +{2}, FLEE +{3}^000000
+MaxSP : {0}, DEF : {1}, MDEF : {2}, FLEE : {3}^000000
+Vitesse de déplacement -{0}%^000000
+Durée de la neurotoxine de Mandara : {0} secondes/ RES -{1}^000000
+P.ATK +{0}^000000
+Portée +{0}^000000
+Portée : {0} cases/AoE : {1}x{2} cases/recul : {3} cases^000000
+Armes à deux mains : ATK {0}%^000000
+[Niveau {0}] :^777777 +{1} personnes ^000000
+[Lv {0}] : ^777777({1} + {2}% des MaxSP) SP toutes les {3} secondes^000000
+[Lv {0}] : ^777777+{1} au niveau d'affinage maximum^000000
+[Lv {0}] : ^777777+{1} personnes^000000
+[Lv {0}] : ^777777+{1}% de dégâts, -{2}% de DEF^000000
+[Lv {0}] : ^777777AGI +{1}, ASPD +{2}%,
+[Lv {0}] : ^777777AGI -{1}, {2}% de chance,
+[Lv {0}] : ^777777ATK ({1}+
+[Lv {0}] : ^777777ATK +{1}%,
+[Lv {0}] : ^777777ATK +{1}%, MATK +{2}%,
+[Lv {0}] : ^777777ATK +{1}, MaxHP +{2},
+[Lv {0}] : ^777777ATK {1}% par coup, chance de déclenchement : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, temps d'incantation : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}%, contres : {2}^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'affaiblissement : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'étourdissement {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, minuterie : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}%, {2} vignes^000000
+[Lv {0}] : ^777777ATK {1}%, {2} zenys^000000
+[Lv {0}] : ^777777ATK {1}%, {2}% de chance de paralysie^000000
+[Lv {0}] : ^777777ATK {1}%/ATK {2}%(^990099arc^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEnragé^777777) par coup
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFBrise de la peur^777777),
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFBrise de la peur^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFFolie^777777 niveau {3})
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFFolie^777777 niveau {3})^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFCible marquée^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^00A100Démon/Brute^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^00A100Démon/Mort-vivant^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^00A100Informe/Insecte^000000),
+[Lv {0}] : ^777777ATK {1}%/{2}%(^00A100Plante/Insecte^000000)^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFCoup puissant^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFConstruction^777777 Lv x{2})% par coup,
+[Lv {0}] : ^777777ATK {1}+(^0000FFPrise^777777 Lv x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise^777777 Lv x{2})% par coup^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFRéfraction^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFRotation^777777 Lv x{2})% par coup^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFDanse de l'ombre^777777 Lv x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFÉclair d'ombre^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFChasse dans l'ombre^777777 Lv x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise du ciel^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFTactiques^777777 Lv x{2})% par coup^000000
+[Lv {0}] : ^777777ATK/MATK {1}%^000000
+[Lv {0}] : ^777777ATK : {1}, MATK : {2}, MaxHP : {3},
+[Lv {0}] : ^777777ATK : {1}, MaxHP : {2},
+[Lv {0}] : ^777777AoE : {1}x{2} cases, ATK {3}%^000000
+[Lv {0}] : ^777777AoE : {1}x{2} cases, MaxHP +{3}%,
+[Lv {0}] : ^777777AoE : {1}x{2} cases, {3}% des MaxHP/{4}% des MaxSP^000000
+[Lv {0}] : ^777777Vitesse d'attaque +{1}%^000000
+[Lv {0}] : ^777777Vitesse d'attaque -{1}%,
+[Lv {0}] : ^777777Chance de garde automatique : {1}%^000000
+[Lv {0}] : ^777777Barrière : {1}% des MaxHP, bloque {2} coups^000000
+[Lv {0}] : ^777777Barrière : {1}, bloque {2} coups^000000
+[Lv {0}] : ^777777Blocage +{1}%^000000

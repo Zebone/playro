@@ -1,0 +1,250 @@
+Description: ^777777Restores additional HP and SP every {0} sec while sitting. If user's carried weight is over {1}% of the maximum capacity, this extra HP and SP is recovered every {2} sec. ^000000
+Description: ^777777Restores additional ^CC6600HP^777777 and
+Description: ^777777Restores target's ^CC6600HP^777777.
+Description: ^777777Resurrect a killed Homunculus. ^000000
+Description: ^777777Return to El Dicastes, the
+Description: ^777777Returns a KO'ed character to life with the indicated percentage of HP restored. When used on Undead element monsters, it has a chance to instantly kill or at least damage in the same way as Turn Undead at the same level. ^000000
+Description: ^777777Returns some damage dealt to you back to the enemy. Melee attacks only. Reflected Damage is ({0}+{1}*SkillLV)% of received damage. Requires an equipped shield and ignores size modifications. ^000000
+Description: ^777777Reveals detailed information
+Description: ^777777Reveals detailed information about a targeted monster to the caster and members in caster's party. ^000000
+Description: ^777777Reveals hidden enemies in a {0}x{1} area around the caster and deals {2}% Matk to them. ^000000
+Description: ^777777Revives All Players around
+Description: ^777777Revives KO'ed character.
+Description: ^777777Revives a ^990099Homunculus^777777
+Description: ^777777Revives family member with
+Description: ^777777Rush towards the target and
+Description: ^777777Sacrifice intimacy between the
+Description: ^777777Sacrifices the caster's
+Description: ^777777Sacrifices the caster's remaining HP to inflict devastating damage to the targeted enemy.
+Description: ^777777Sacrifices yourself to
+Description: ^777777Same ability as the ^990099Dead Branch^777777 item.
+Description: ^777777Scans {0}x{1} cells around
+Description: ^777777Scatteres Catnip powder
+Description: ^777777Scatters ^990099Kunai^777777s around the user,
+Description: ^777777Scatters very small fine powder at the target,
+Description: ^777777Scatters volatile explosive
+Description: ^777777Scream at an enemy to inflict
+Description: ^777777Screams with battle vigor
+Description: ^777777Screams with battle vigor to add +{0} STR for {1} minutes. ^000000
+Description: ^777777Scribbles graffiti around a
+Description: ^777777Scribbles graffiti around a targeted cell with a message of up to {0} characters. Graffiti cannot be overlapped or painted over before it disappears.
+Description: ^777777Sends a powerful shockwave
+Description: ^777777Sends a shockwave through
+Description: ^777777Sends an earth wave to the
+Description: ^777777Set a trap that will cause the
+Description: ^777777Set a trap which will explode once
+Description: ^777777Set a trap which will freeze an
+Description: ^777777Set a trap which will make an enemy
+Description: ^777777Sets Thorn Trap on the
+Description: ^777777Sets a trap that will automatically explode after a specific time period determined by the level of the skill.
+Description: ^777777Sets a trap that will bind an enemy to the ground for the skill's duration, which is affected by the AGI of the target.
+Description: ^777777Sets a trap that will cause the enemy that steps on it, as well as enemies within the trap's range, to fall asleep.
+Description: ^777777Sets a trap which will
+Description: ^777777Sets a trap which will drain SP away from enemies.
+Description: ^777777Sets a trap which will emit intense light, which may inflict the target with the Blind status.
+Description: ^777777Sets a trap which will explode once an enemy steps on it.
+Description: ^777777Sets a trap which will freeze an enemy once it has been triggered.
+Description: ^777777Sets a trap which will inflict splashed damage.
+Description: ^777777Sets a trap which will last for {0} seconds and will display a prepared message for the person who triggers it.
+Description: ^777777Sets a trap which will make an enemy slide in the direction that the caster was facing at the moment the trap was set.
+Description: ^777777Sets flames on the ground
+Description: ^777777Shadow Leap can only be performed when the caster is in Hiding status, which can be enabled by the Haze Slasher skill.
+Description: ^777777Shadow Slash can only be performed during Hiding status, which can be enabled by the Haze Slasher skill.
+Description: ^777777Shakes the ground to inflict
+Description: ^777777Sharply slashes with a shadow
+Description: ^777777Shed the user's human form,
+Description: ^777777Shed your human form,
+Description: ^777777Shoot a volley of arrows at an
+Description: ^777777Shoot an arrow with incredible
+Description: ^777777Shoots a blade of sharp
+Description: ^777777Shoots a blade of sharp wind that will slash all enemies between the caster and the skill's target.
+Description: ^777777Shoots a fire arrow in a
+Description: ^777777Shoots a large-caliber gun
+Description: ^777777Shoots a rocket punch at
+Description: ^777777Shoots a shearing blade of
+Description: ^777777Shoots a shearing blade of air that will inflict Wind elemental damage to a targeted enemy. ^000000
+Description: ^777777Shoots a spider web that
+Description: ^777777Shoots a spider web that will bind and immobilize a target, and decrease its Flee Rate by half for {0} seconds.
+Description: ^777777Shoots a vortex of wind in a
+Description: ^777777Shoots an arrow intensively
+Description: ^777777Shoots an arrow with
+Description: ^777777Shoots an arrow with incredible might directly towards a targeted spot, greatly damaging any enemies in its path.
+Description: ^777777Shoots an enemy {0} times in
+Description: ^777777Shoots an enemy {0} times in one attack.
+Description: ^777777Shoots arrows in rhythm,
+Description: ^777777Shoots target's appendages
+Description: ^777777Shoots target's appendages to render it incapable of attacking.
+Description: ^777777Sign a contract with the Kafra Headquarter in Aldebaran. Through the contract the guild can hire a Kafra Employee for their castle who will provide warps and storage for the guild members. ^000000
+Description: ^777777Silence an enemy, temporarily
+Description: ^777777Silences an enemy, temporarily disabling its use of skills, for a set duration.
+Description: ^777777Sing along with the Singing Crystal's tune:
+Description: ^777777Sings a hymn that will
+Description: ^777777Sings a hymn that will cause one out of {0} different negative status effects to enemies and will endow one out of {1} positive statuses upon Party Members within this skill's range.
+Description: ^777777Skill that consumes Weapon Aura.
+Description: ^777777Skill to cope with
+Description: ^777777Slams the ground with your axe
+Description: ^777777Slow the effect of ^663399Poison^777777 on a character that is affected by Poison status. ^000000
+Description: ^777777Slows the effect of ^663399Poison^777777
+Description: ^777777Smashes a Shield into an enemy, pushing it a few cells backward with a chance of causing Stun status.
+Description: ^777777Smashes a ^990099Shield^777777 into an
+Description: ^777777Smashes your weapon to the
+Description: ^777777Soullinks to Alchemists and Creators, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Assassins and Assassins Cross, boosting their Sonic Blow by doubling its damage and halving the Cool Down for the skill's duration.
+Description: ^777777Soullinks to Bards, Clowns, Dancers and Gypsies, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Blacksmiths and Whitesmiths, allowing them to use Full Adrenaline Rush if they have Adrenaline Rush LV{0} for the skill's duration. ^000000
+Description: ^777777Soullinks to Crusaders and Paladins, making their Shield Boomerang never miss, do double the damage, and halving its after cast delay. ^000000
+Description: ^777777Soullinks to Hunters and Snipers, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Knights and Lord Knights, allowing those who have Two-Hand Quicken LV {0} to use One-Hand Quicken for the skill's duration. ^000000
+Description: ^777777Soullinks to Monks and Champions, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Priests and High Priests, boosting the power of Holy Light by +{0}% but also increasing its SP Cost by +{1}% for the skill's duration. ^000000
+Description: ^777777Soullinks to Rogues and Stalkers, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Sages and Professors, allowing their Auto Spell Skill to always produce LV {0} Bolts if the Sage has learned that much in the Bolt Skill. ^000000
+Description: ^777777Soullinks to Star Gladiators, allowing the usage of the \"Union of the Sun, Moon and Stars\" skill. ^000000
+Description: ^777777Soullinks to Super Novices, giving them special buffs for the skill's duration.
+Description: ^777777Soullinks to Wizards and High Wizards, allowing them to cast all Gemstone requiring Skills without using them up (however, it still requires the Wizard to have at least one of the respective Gemstone) for the skill's duration.
+Description: ^777777Soullinks to other Soul Linkers (you can not link to yourself), allowing them to use \"Ka- Type\" skills on any other class, for the skill's duration. ^000000
+Description: ^777777Spear exclusive skill.
+Description: ^777777Spends ^990099Coins^777777 to fling them
+Description: ^777777Spends coins to fling them at an enemy to inflict damage and reduce its DEF.
+Description: ^777777Splashes paint around the
+Description: ^777777Sprays a water cannon
+Description: ^777777Sprays down the lava on to
+Description: ^777777Sprays volcanic ashes to
+Description: ^777777Spread poison mist to certain
+Description: ^777777Spreads a powerful gravitational
+Description: ^777777Spreads out ^990099caltrops^777777 for
+Description: ^777777Stabs a target and
+Description: ^777777Steals ^990099Zeny^777777 from monsters.
+Description: ^777777Steals an item from
+Description: ^777777Steals an item from monster. ^000000
+Description: ^777777Steals zeny from monsters. Its success rate rises as the skill evel is increased. Zeny can only be stolen once from each monster, and using this skill will draw the target monster's aggression. ^000000
+Description: ^777777Stops targets from using
+Description: ^777777Stops the air around the
+Description: ^777777Strengthens your faith of
+Description: ^777777Strike an enemy with massive force,
+Description: ^777777Strike the target and nearby
+Description: ^777777Strike yourself with lightning,
+Description: ^777777Strikes a single target and
+Description: ^777777Strikes a target and
+Description: ^777777Strikes a target and forcibly teleport it with the caster to a random location on the same map.
+Description: ^777777Strikes an enemy and
+Description: ^777777Strikes an enemy and then
+Description: ^777777Strikes an enemy using the
+Description: ^777777Strikes an enemy using the palms, pushing back the enemy and causing damage, which is determined by the skill's level, after {0} second delay.
+Description: ^777777Strikes an enemy with Katar while in ^008800Hiding^777777 status.
+Description: ^777777Strikes an enemy with massive
+Description: ^777777Strikes an enemy with massive force, causing it to tumble away and damage other enemies that happen to be in its path. ^000000
+Description: ^777777Strikes an enemy with the
+Description: ^777777Strikes an enemy {0} times with
+Description: ^777777Strikes an enemy's vital point
+Description: ^777777Strikes an enemy's vital point to cause various abnormal statuses.
+Description: ^777777Strikes an enemy, and then immediately enter the Hiding status, can be followed by the Shadow Leap or Shadow Slash skill. ^000000
+Description: ^777777Strikes down an target
+Description: ^777777Strikes target with all your might
+Description: ^777777Strikes the target with countless
+Description: ^777777Strikes the target with ranged
+Description: ^777777Strips all accessories from
+Description: ^777777Strips all of the target's
+Description: ^777777Strong Magic attack that changes its element depending on Warm Wind. This skill can also be used (within {0} seconds) after casting any kind of \"Spirit\"-type buffs.
+Description: ^777777Strucks weapon to the
+Description: ^777777Study the Guardian technology. Allows the guild to hire Guardians for their territory. ^000000
+Description: ^777777Study the special energy emitted
+Description: ^777777Summon a group of bugs and
+Description: ^777777Summon a hammer of god to
+Description: ^777777Summon a huge lightning spear
+Description: ^777777Summon spirit of Fire, Agni.
+Description: ^777777Summon spirit of earth, Tera.
+Description: ^777777Summon spirit of water, Aqua.
+Description: ^777777Summon spirit of wind, Ventus.
+Description: ^777777Summon the spirit of
+Description: ^777777Summon your spouse to your current
+Description: ^777777Summons Lightning under
+Description: ^777777Summons Savage spirit to
+Description: ^777777Summons ^00A100Plant^777777 monster to
+Description: ^777777Summons a Monolith at the target
+Description: ^777777Summons a Spirit Sphere, which can be used to amplify different skill abilities. Each spirit sphere adds {0} ATK. ^000000
+Description: ^777777Summons a Wooden Fairy.
+Description: ^777777Summons a Wooden Warrior.
+Description: ^777777Summons a ^000099Marine Sphere^777777 to a targeted cell. Marine Spheres will cast ^000099Self-Destruct^777777 upon receiving damage.
+Description: ^777777Summons a ^000099Plant monster^777777 to a targeted cell. Monster will disappear after the skill's duration.
+Description: ^777777Summons a ^0000FFEarth Spirit^777777 using
+Description: ^777777Summons a ^0000FFFire Spirit^777777 using
+Description: ^777777Summons a ^0000FFIce Spirit^777777 using
+Description: ^777777Summons a ^0000FFMarine Sphere^777777 to
+Description: ^777777Summons a ^0000FFMirage Clone^777777 of the
+Description: ^777777Summons a ^0000FFWarg^777777 with a ^990099Wolf
+Description: ^777777Summons a ^0000FFWind Spirit^777777 using
+Description: ^777777Summons a ^990099Spirit Sphere^777777,
+Description: ^777777Summons a blazing storm in
+Description: ^777777Summons a blazing storm in a {0}*{1} cell area around the caster that will deliver multiple strikes to enemies within its range.
+Description: ^777777Summons a blizzard on a targeted spot to damage enemies within Storm Gust's range.
+Description: ^777777Summons a blizzard on the ground
+Description: ^777777Summons a cross of holy
+Description: ^777777Summons a cross of holy light on the ground around the caster that will damage enemies that come into contact with it. Grand Cross will cause the Blind effect on Undead and Demon monster aside from Boss monster.
+Description: ^777777Summons a fire ball to
+Description: ^777777Summons a fireball that circles around you and hits enemies attempting to attack you at close range.
+Description: ^777777Summons a flaming dragon
+Description: ^777777Summons a flaming dragon that will inflict {0} strikes on all enemies in a {1}*{2} cell area around the cell targeted by this skill.
+Description: ^777777Summons a giant
+Description: ^777777Summons a giant thorn plant
+Description: ^777777Summons a holy light to
+Description: ^777777Summons a holy light to counter evil. ^000000
+Description: ^777777Summons a lightning storm to
+Description: ^777777Summons a machine for an allied
+Description: ^777777Summons a massive crucifix
+Description: ^777777Summons a massive crucifix to crush enemies. This skill inflicts a fixed amount of damage, depending on the skill's level, which ignores DEF and ATK.
+Description: ^777777Summons a meteor of ice
+Description: ^777777Summons a meteor of ice that will damage enemies in a {0}*{1} cell area around the caster.
+Description: ^777777Summons a pillar of flame
+Description: ^777777Summons a protective fire
+Description: ^777777Summons a purifying cross on
+Description: ^777777Summons a purifying cross on the ground to exterminate Demon and Undead monsters.
+Description: ^777777Summons a random monster, as per Dead Branch. This skill is exclusively cast through ^008800Abracadabra^777777. ^000000
+Description: ^777777Summons a sacred area on a cell
+Description: ^777777Summons a thunderstorm to inflict splash damage in {0}x{1} area around the targeted spot. ^000000
+Description: ^777777Summons a tough vine monster.
+Description: ^777777Summons a wind that will
+Description: ^777777Summons a wind that will enchant the caster's attacks for {0} minutes with an elemental property based on the level of the casted skill. ^000000
+Description: ^777777Summons an existing
+Description: ^777777Summons an existing Homunculus that was stored by using the Rest skill.
+Description: ^777777Summons ancient spirits to attack an enemy. Very effective against Undead monsters. ^000000
+Description: ^777777Summons bolts of frigid ice
+Description: ^777777Summons destructive comet
+Description: ^777777Summons explosive lightning to strike a targeted area. Increasing skill level will increase damage and skill cast time. ^000000
+Description: ^777777Summons holy spirit to
+Description: ^777777Summons huge meteorites to
+Description: ^777777Summons lightning bolts
+Description: ^777777Summons lightning bolts around the caster to damage enemies within the skill's range.
+Description: ^777777Summons lightning to attack
+Description: ^777777Summons meteors towards a
+Description: ^777777Summons meteors towards a targeted area to inflict area effect damage upon enemies ^000000
+Description: ^777777Summons parents to a spot
+Description: ^777777Summons spears of ice that
+Description: ^777777Summons spears of ice that will strike a targeted enemy multiple times.
+Description: ^777777Summons spheres containing
+Description: ^777777Summons the ABR, ^0000FFBattle Warrior^777777.
+Description: ^777777Summons the ABR, ^0000FFDual Cannon^777777.
+Description: ^777777Summons the ABR, ^0000FFInfinity^777777.
+Description: ^777777Summons the ABR, ^0000FFMother Net^777777.
+Description: ^777777Summons the Hell Tree.
+Description: ^777777Summons the ^0000FFTotem of Tutelary^777777
+Description: ^777777Summons the ^0000FFTree of Life^777777
+Description: ^777777Summons the shadow dragon
+Description: ^777777Summons two sacred lights,
+Description: ^777777Summons up to {0} ^990099Fire Balls^777777,
+Description: ^777777Summons up to {0} ^990099Lightning Balls^777777,
+Description: ^777777Summons up to {0} ^990099Stone Balls^777777,
+Description: ^777777Summons up to {0} ^990099Water Balls^777777,
+Description: ^777777Summons {0} Spirit Spheres at one time.
+Description: ^777777Summons {0} ^0000FFMirage Clone^777777s
+Description: ^777777Summons {0} ^990099Spirit Spheres^777777 at
+Description: ^777777Summons {0} elements of
+Description: ^777777Swings a ^990099Haze of Pitch Darkness^777777
+Description: ^777777Swings a shadow sword at
+Description: ^777777Swings the weapon at
+Description: ^777777Swings your weapon and
+Description: ^777777Swipe a shadow to inflict
+Description: ^777777Swirls small blades around you,
+Description: ^777777Switches to ^990099Intensive Aim^777777 state.
+Description: ^777777Takes an elixir that
+Description: ^777777Tame a tamable monster without the

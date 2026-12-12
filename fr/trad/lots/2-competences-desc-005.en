@@ -1,0 +1,250 @@
+[Lv {0}]:^777777 {1} Atk ^000000
+[Lv {0}]:^777777 {1} Damage ^000000
+[Lv {0}]:^777777 {1} Dmg/Sec, -{2}% ASPD, {3} sec ^000000
+[Lv {0}]:^777777 {1} SP, {2} sec duration ^000000
+[Lv {0}]:^777777 {1} Sec Cast Time, {2} SP ^000000
+[Lv {0}]:^777777 {1} Sec duration ^000000
+[Lv {0}]:^777777 {1} cell sliding range, {2} sec ^000000
+[Lv {0}]:^777777 {1} cells range ^000000
+[Lv {0}]:^777777 {1} sec, {2} cells ^000000
+[Lv {0}]:^777777 {1}% - {2} Sec ^000000
+[Lv {0}]:^777777 {1}% / {2}% / {3}% ^000000
+[Lv {0}]:^777777 {1}% Chance of Reflection ^000000
+[Lv {0}]:^777777 {1}% Chance to Freeze ^000000
+[Lv {0}]:^777777 {1}% Chance to Stun ^000000
+[Lv {0}]:^777777 {1}% Matk, Damage Range {2} cells ^000000
+[Lv {0}]:^777777 {1}% Matk, Freeze Chance {2}% ^000000
+[Lv {0}]:^777777 {1}% Matk, {2}x{3} cells ^000000
+[Lv {0}]:^777777 {1}% MaxSP drain, {2} sec duration ^000000
+[Lv {0}]:^777777 {1}% Movement Speed,
+[Lv {0}]:^777777 {1}% Success Chance ^000000
+[Lv {0}]:^777777 {1}% damage per attack ^000000
+[Lv {0}]:^777777 {1}% damage, +{2}% Critical Rate ^000000
+[Lv {0}]:^777777 {1}% damage, Bleeding Chance {2}% ^000000
+[Lv {0}]:^777777 {1}% damage, immobilized chance {2}% ^000000
+[Lv {0}]:^777777 {1}% damage, {2} sec duration ^000000
+[Lv {0}]:^777777 {1}% damage, {2} zeny ^000000
+[Lv {0}]:^777777 {1}% damage, {2}% Stun ^000000
+[Lv {0}]:^777777 {1}% efficiency, Red Slim Potion ^000000
+[Lv {0}]:^777777 {1}% normal speed ^000000
+[Lv {0}]:^777777 {1}% of the converted HP ^000000
+[Lv {0}]:^777777 {1}% per person in party ^000000
+[SP {0}~{1}%]: ^777777-{2}% Damage,
+^0000FFCompetentia^777777:
+^0000FFCurse of Evil Spirit^777777:
+^0000FFElemental Spirit Mastery^777777 skill level.
+^0000FFHidden Card^777777: ^990099Gatling Gun^777777: {0}% per Hit
+^0000FFHidden Card^777777: ^990099Grenade Launcher^777777: {0}% per Hit
+^0000FFHidden Card^777777: ^990099Revolver^777777: {0}% per Hit
+^0000FFHidden Card^777777: ^990099Rifle^777777: {0}% per Hit
+^0000FFHidden Card^777777: ^990099Shotgun^777777: {0}% per Hit
+^0000FFMidnight^777777: ATK {0}+(^0000FFSky Mastery^777777 Lv x{1})%
+^0000FFMoonset^777777: ATK {0}+(^0000FFSky Mastery^777777 Lv x{1})%
+^0000FFSound Brand^777777: ATK {0}%/{1}% (AoE)
+^0000FFThird Exorcism Flame^777777: HP Absorbed {0}%^000000
+^47C83EMadness(Level {0})^777777
+^8041D9Madness(Level {0})^777777
+^990099Grenade Launcher^777777: ATK {0}+
+^990099Pistol^777777:
+^990099Rifle^777777: ATK {0}+(^0000FFAiming Count^777777 x{1})%
+^990099Shotgun^777777: ATK {0}+
+^CC3399Requirement: Ugly Dance {0}^000000
+^CC723DMadness(Level {0})^777777
+and skill damage is increased according
+and {0}% SP every {1} seconds^000000
+based on the caster's stats and
+for the skill's duration.
+is enhanced according to it's level:
+magic damage by {0}% and increases damage
+melee physical damage to the target
+on the caster's ^CC6600Base Level^777777 and ^CC6600CON^777777.
+reduce fixed amount of MaxHP^000000
+riding on an ^990099Mado Gear^777777.
+status for the target.^000000
+the skill consumes all the ^990099Aiming Count^777777
+to the ^0000FFMystical Creature Mastery^777777 skill level,
+to the amount of ^990099Aiming Count^777777 consumed.
+to the caster's ^CC6600Base Level^777777 and ^CC6600CON^777777,
+to the caster's ^CC6600Base Level^777777 and ^CC6600STR^777777.^000000
+under the effect of ^0000FFBlessing of Four Directions^777777.
+within a {0}x{1} cell range.
+{0} SP/{1} sec, +{2} STR after {3} seconds. ^000000
+{0} SP/{1} sec, +{2} STR after {3} seconds.^000000
+{0} times to the target and enemies
+{0}% Absorb Chance^000000
+{0}% Activation Chance^000000
+{0}% Infection Chance^000000
+{0}% Stun and Burning chance^000000
+{0}% bleeding chance^000000
+{0}% chance for Holy element activation,
+{0}%(^0000FFMadness^777777 Level {1}) per Hit
+{0}%(^0000FFMadness^777777 Level {1}) per Hit^000000
+{0}%(^0000FFResearch Report^777777) per Hit/AoE: {1}x{2} cells^000000
+{0}%(^990099Spears^777777)^000000
+{0}^CC3399Requirement: Heal {1} ^000000
+ Healing Hands +{0}%^000000
+((^0000FFTalisman^777777+^0000FFSoul Mastery^777777 Lv) x{0})% per Hit
+(^990099Special Alloy Trap^777777s consumed by this skill
+ATK {0}+ (^0000FFAiming Count^777777 x{1})% per Hit/
+Abyss Sphere Interval: {0} seconds^000000
+AoE: {0}x{1} cells, Hits: {2}^000000
+Attack Range and Trap Duration increases
+Auto Berserk
+Auto Guard
+Bash
+Bowling Bash
+Brandish Spear
+Charge Arrow
+Consumes {0} ^008800Traps^777777. ^000000
+Consumes {0} ^990099ABR Capsule^777777.^000000
+Consumes {0} ^990099Greater Plant Bottle^777777.^000000
+Critical Damage +{0}%^000000
+Description: ^777777Attacks an enemy with a
+Description: ^777777Can only be used in ^0000FFAttack Stance^777777.
+Description: ^777777Can only be used while
+Description: ^777777Change your Soul to the
+Description: ^777777Consume {0} ^990099Elemental Converter
+Description: ^777777Endows a party member's
+Description: ^777777Increases ^CC6600Attack Power^777777
+Description: ^777777Increases ^CC6600Movement Speed^777777
+Description: ^777777Monsters that step on this
+Description: ^777777Places a trap which inflicts
+Description: ^777777Prepares your stance to
+Description: ^777777Protects a targeted ally's
+Description: ^777777Temporarily increases
+Duration: {0} seconds + (^0000FFTooth of Warg^777777 Lv)^000000
+Effect is enhanced when in ^8041D9Apex Phase^777777 state:
+Element: ^bb00bbGhost ^000000
+Freezing Trap
+If ^0000FFCommune With Kisul^777777 has been learned,
+If the skill is used while ^0000FFGrowth^777777 effect
+If you ^0000FFClimax^777777 status active,
+If you have an ^990099Aiming Count^777777 active,
+Increase Movement Speed for {0} sec^000000
+Land Mine
+Lex Divina
+Magnum Break
+Note: Exclusive skill that can be cast through
+Parry
+Pierce
+Provoke
+Range: ^777777{0} cells around the caster^000000
+Recover {0}% of MaxHP^000000
+Recovery Amount of HP/SP per {0} seconds
+Reflect Shield
+Remove Trap
+Sandman
+Sight
+Skid Trap
+Skill Form: ^339900Active ^000000^777777, Ka- Type ^000000
+Skill Form: ^339900Active, Area Enchantment ^000000
+Skill Form: ^339900Recovery ^000000
+Skill Form: ^339966Active(AP)^000000
+Skill Form: ^6666CCSupport, Guild Master only ^000000
+Skill Form: ^FF0000Animal(Offensive)^000000
+Target: ^6666CCCaster's View Range^000000
+Target: ^6666CCElemental^000000
+Target: ^6666CCGuild^000000
+Target: ^6666CCHomunculus^000000
+Target: ^6666CCParty member^000000
+Target: ^6666CCPlayer^000000
+Type: ^FF0000Physical^000000
+When ^0000FFAdvanced Trap^777777 is learned,
+When a player is hit by this skill,
+[Lv {0}]: ^777777ASPD +{1}, ATK +{2}%
+[Lv {0}]: ^777777ATK +{1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}% +(^0000FFRolling Cutter Rotations^777777),
+[Lv {0}]: ^777777ATK {1}% per Hit, {2} Hits^000000
+[Lv {0}]: ^777777ATK {1}%/Slide: {2} cells^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFABR Mastery^777777 Lv x{2})% per Hit^000000
+[Lv {0}]: ^777777ATK/MATK +{1}^000000
+[Lv {0}]: ^777777CRIT +{1}, Attack Speed +{2}%,
+[Lv {0}]: ^777777Cast Time: {1} seconds, Range: {2} cells^000000
+[Lv {0}]: ^777777Consumes {1} SP per {2} seconds^000000
+[Lv {0}]: ^777777DEF +{1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Defense +{1}, Overheat Limit {2}^000000
+[Lv {0}]: ^777777Duration: {1} seconds, {2} Dodge^000000
+[Lv {0}]: ^777777HIT +{1}, ATK +{2}%, DEF -{3}%^000000
+[Lv {0}]: ^777777MATK {1}%, {2} chains^000000
+[Lv {0}]: ^777777MATK {1}%, {2}% Damage absorbed,
+[Lv {0}]: ^777777Max SP +{1}% SP Recovery +{2}%
+[Lv {0}]: ^777777Revives with {1}% of Max HP^000000
+[Lv {0}]: ^777777Success Chance {1}%, MaxHP +{2}%^000000
+[Lv {0}]: ^777777Timing: {1} seconds, SP Absorption: {2}%^000000
+[Lv {0}]: ^777777[Lv {1}]~{2} Heal
+[Lv {0}]: ^777777{1} Min {2} seconds^000000
+[Lv {0}]: ^777777{1} Min^000000
+[Lv {0}]: ^777777{1} Pecks, Damage +{2}%^000000
+[Lv {0}]: ^777777{1} Reflection, Casting Time: {2} seconds,
+[Lv {0}]: ^777777{1} cells, ATK {2}%^000000
+[Lv {0}]: ^777777{1}% Damage/AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777{1}% Efficiency, Yellow Slim Potion^000000
+[Lv {0}]:^777777 - {1}% chance
+[Lv {0}]:^777777 -{1}% damage, -{2}% ASPD ^000000
+[Lv {0}]:^777777 Heal ({1} ~ {2}) - ^ff0000{3}%^777777 / ^cc0099{4}%^777777 / {5}% ^000000
+[Lv {0}]:^777777 Revive at {1}% HP ^000000
+[Lv {0}]:^777777 {1} sec, {2} Players ^000000
+[Lv {0}]:^777777 {1}% Success Rate ^000000
+[Lv {0}]:^777777 {1}% efficiency, Yellow Slim Potion ^000000
+^000099Abracadabra^777777.^000000
+^0000FFRelease^777777 according to the caster's
+^0000FFSpirits^777777 summoned.
+^0000FFSpirits^777777. Endows your weapon with
+^008800Consumes {0} coin. ^000000
+^47C83ELevel {0} Climax^777777: Increases damage
+^990099Elemental Converter^777777 items of the correct
+^990099Pistol^777777: ATK {0}+(^0000FFAiming Count^777777 x{1})%^000000
+^990099Strip^777777 effect for the skill's duration.
+^CC3399Requirement: Dissonance {0}^000000
+^CC3399Requirement: Geneticist Basic^000000
+^CC3399Requirement: Lesson {0}^000000
+^CC3399Requirement: Mado Gear License {0}^000000
+^CC3399Requirement: Mystical Creature Mastery {0}^000000
+^CC3399Requirement: Primed Trap {0}^000000
+^CC3399Requirement: Single Action {0}^000000
+^CC3399Requirement: Sixth Sense {0}^000000
+^CC3399Requirement: Sky Mastery {0}^000000
+^CC3399Requirement: Spear Mastery {0}^000000
+^CC3399Requirement: Sprite Marble {0}^000000
+^CC3399Requirement: Talisman Mastery {0}^000000
+^CC3399Requirement: Warlock Basic Skill^000000
+^CC6600AP^777777 gain is increased by {0}.
+^CC6600Base Level^777777 and ^CC6600Job Level^777777.^000000
+according to the skill level.
+activated instead.
+an ^0000FFEnhanced^777777 version of the skill is used,
+and ^0000FFAdvanced Trap^777777 skill level.^000000
+and caster's ^CC6600DEX^777777 as well as
+and surrounding enemies within {0}x{1} cells
+can also inflict half of the total ^CC6600Critical Damage^777777
+cannot be recovered by ^0000FFRemove Trap^777777, etc.)
+continuously consuming ^CC6600SP^777777 for
+different ^990099Soul Buff^777777 active.
+during ^0000FFCelestial Unity^777777 effect.
+element and has a chance of failing.^000000
+element monster. But all the targets that are
+element monster. Conversely, decrease {0}% of
+elemental skills. Can summon up to {0}
+elemental. Does not affect ^00A100Boss^777777 type
+enemies by {0}% once you have {1}
+for the skill duration.^000000
+ground within {0}x{1} cells. Recover {2}% of
+inside of skill range receive {0}x more damage
+instead. Increases the damage when using
+is complete, ^0000FFGround Bloom^777777 skill will be
+is doubled.^000000
+is released after the duration expires and
+monsters or players.
+monsters, this skill will temporarily
+off a target. In PVP, targeted character
+over time during the trap duration.
+physical damage {0} times on the target
+skills by {0}%.^000000
+success chance and the target's ^CC6600DEX^777777 reduces
+the ^0000FFClimax^777777 skill level:
+the ^0000FFStrip^777777 effect's duration.^000000
+the caster's ^CC6600Base Level^777777 and ^CC6600SPL^777777.^000000
+the effect will change according to
+the skill level of ^0000FFABR Mastery^777777 and
+the target's ^CC6600DEX^777777 affects the
+there is a low chance that an Acid Zone

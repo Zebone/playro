@@ -1,0 +1,250 @@
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 on the enemy when attacking.
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 on the target when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 or Level {1} ^009900Fire Bolt^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 when dealing magical attack (Or activate learned skill Level).
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Fire Ball^000000 when dealing physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Fire Bolt^000000 dealing physical attack.
+Random chance to auto-cast Level {0} ^009900Fire Bolt^000000 or ^0000FFFire Ball^000000 when dealing Physical Damages(or activate based on learned skill Level).
+Random chance to auto-cast Level {0} ^009900Fire Walk^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900First Aid^000000 on wearer when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Flame Launcher^000000 on wearer when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Diver^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Diver^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Joke^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Joker^000000 when dealing physical or magical damage.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 around you and Level {1} ^009900Psychic Wave^000000 on the enemy when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 on attacker when wielder receive physical attacks.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 when dealing physical damage
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 when receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 when wearer attacked by physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Frost Nova^000000 when wearer receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Frost Weapon^000000 on wearer when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Full Strip^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Full Strip^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Grand Cross^000000 instead when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Grand Cross^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Gravitation Field^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Greed^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Hammer Fall^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Hammer Fall^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Heal^000000 and/or Level {1} ^009900Increase AGI^000000 to the wearereach time the wearer receives melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on its wearer when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on the user when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on the user when receives physical attack.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on wearer when dealing magical attacks.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on wearer when dealing or receiving physical attack.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on wearer when wearer receive physical melee attack.
+Random chance to auto-cast Level {0} ^009900Heal^000000 on yourself when wearer receive physical attack. (Or activate based on learned skill Level)
+Random chance to auto-cast Level {0} ^009900Heal^000000 or Level {1} ^009900Stormgust^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Heal^000000 or learned Level of Heal on wielder when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Heaven's Drive^000000 on attacker when wielder receive physical attacks.
+Random chance to auto-cast Level {0} ^009900Hell Inferno^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Hell Inferno^000000.
+Random chance to auto-cast Level {0} ^009900Hell's Judgement^000000 when dealing physical attacks.
+Random chance to auto-cast Level {0} ^009900High Jump^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Holy Light^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Holy Light^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Howling of Lion^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Ignition Break^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Illusion - Shadow^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Impositio Manus^000000 on the user when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Improve Concentration^000000 on the user when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Improve Concentration^000000 or Level {1} ^009900 Double Strafe^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Improve Concentration^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Increase AGI^000000 on wearer when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Increase AGI^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Increase Agility^000000 on yourself when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Increase Agility^000000 when dealing physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Increase Agility^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Intimidate^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Investigate^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Investigate^000000 when using Palm Strike.
+Random chance to auto-cast Level {0} ^009900Jupitel Thunder^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Jupitel Thunder^000000 or ^0000FFArrow Vulcan^000000 when dealing Physical Damages;
+Random chance to auto-cast Level {0} ^009900Jupitel Thunder^000000 when wearer attacked by physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Killing Cloud^000000 when dealing magical damage.
+Random chance to auto-cast Level {0} ^009900Killing Cloud^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Kyrie Eleison^000000 on wearer when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Kyrie Eleison^000000 on wearer when wearer attacked by physical attack.
+Random chance to auto-cast Level {0} ^009900Kyrie Eleison^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Land Protector^000000 around the user when receiving magical damage.
+Random chance to auto-cast Level {0} ^009900Land Protector^000000 around yourself when receiving magical damage.
+Random chance to auto-cast Level {0} ^009900Land Protector^000000 when dealing magical damage.
+Random chance to auto-cast Level {0} ^009900Land Protector^000000 when receiving magical attack.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on attacker when receiving physical attacks.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on attacker when wearer attacked by magical attack.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on attacker when wearer attacked by physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on the target when dealing Ranged Physical Damages.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Lex Aeterna^000000 on the target when using Heal skill on the target.
+Random chance to auto-cast Level {0} ^009900Lex Divina^000000 on attacker when receiving magical attack.
+Random chance to auto-cast Level {0} ^009900Lightning Bolt^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Lightning Bolt^000000 or Level {1} ^009900Thunder Storm^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Lightning Bolt^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Lightning Jolt^000000 on the target when dealing melee physical attack.
+Random chance to auto-cast Level {0} ^009900Lightning Loader^000000 on wearer when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Lord of Vermilion^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Maelstrom^000000 when receiving magical attack.
+Random chance to auto-cast Level {0} ^009900Maelstrom^000000 when wearer receiving magical attack.
+Random chance to auto-cast Level {0} ^009900Magnificat^000000 on wearer when receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Magnum Break^000000 on the enemy when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Magnum Break^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Maximum Power Thrust^000000 When using ^009900Berserk^000000 skill.
+Random chance to auto-cast Level {0} ^009900Meteor Assault^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Meteor Storm^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Meteor Storm^000000 when dealing physical attacks.
+Random chance to auto-cast Level {0} ^009900Mighty Smash^000000 when using ^009900Power Swing^000000.
+Random chance to auto-cast Level {0} ^009900Mild Wind^000000 on wearer when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Mild Wind^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Millenium Shield^000000 on yourself when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Mystical Amplification^000000 when receiving magical damage.
+Random chance to auto-cast Level {0} ^009900Mystical Amplification^000000.
+Random chance to auto-cast Level {0} ^009900Oratio^000000 when wearer receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Phantasmic Arrow^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Pierce^000000 on attacker when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Pierce^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Pneuma^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Pneuma^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Provoke^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Provoke^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Provoke^000000 on the target when wearer dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Psychic Wave^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Pulse Strike^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Quagmire^000000 when receiving Physical and Magical Damage.
+Random chance to auto-cast Level {0} ^009900Quagmire^000000 when receiving damage.
+Random chance to auto-cast Level {0} ^009900Quagmire^000000 when wearer attacked by physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Quaqmire^000000 on attacker when attacked by physical or magical attacks.
+Random chance to auto-cast Level {0} ^009900Recognized Spell^000000 on wearer when dealing magical attacks.
+Random chance to auto-cast Level {0} ^009900Recognized Spell^000000 when receiving magical damage.
+Random chance to auto-cast Level {0} ^009900Renovatio^000000 on wearer when wearer receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Rich's Coin^000000 when using ^009900Coin Flip^000000.
+Random chance to auto-cast Level {0} ^009900Sanctuary^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Scream^000000 when receiving Physical and Magical Damage.
+Random chance to auto-cast Level {0} ^009900Scream^000000 when wearer receiving physical attack..
+Random chance to auto-cast Level {0} ^009900Seismic Weapon^000000 on wearer when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Seismic Weapon^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Shield Chain Rush^000000.
+Random chance to auto-cast Level {0} ^009900Sight^000000 around the user when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Sight^000000 or ^990099Sight Trasher^000000 when wearer receiving physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Sight^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Sightrasher^000000 when dealing magical damage.
+Random chance to auto-cast Level {0} ^009900Sightrasher^000000 when wearer attacked by physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Signum Crucis^000000 on the target when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Signum Crusis^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Silentium^000000 when dealing magical damage.
+Random chance to auto-cast Level {0} ^009900Siren's Voice^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Slow Cast^000000 on enemies when dealing physical attacks.
+Random chance to auto-cast Level {0} ^009900Snow Flake Draft^000000 on the target when dealing melee physical attack.
+Random chance to auto-cast Level {0} ^009900Sonic Blow^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Sonic Blow^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Sonic Wave^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Soul Destroyer^000000 on the enemy when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Soul Destroyer^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Soul Strike^000000 when dealing Melee Physical Damage.
+Random chance to auto-cast Level {0} ^009900Soul Strike^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Spear Stab^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Spell Breaker^000000 each time the wearer dealing physical attack.
+Random chance to auto-cast Level {0} ^009900Status Recovery^000000 on wearer when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Steal Coin^000000 when dealing physical attacks.
+Random chance to auto-cast Level {0} ^009900Steal^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Steal^000000 when dealing melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Steal^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Stone Curse^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Storm Blast^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Strip Armor^000000 each time the wearer dealing physical attack.
+Random chance to auto-cast Level {0} ^009900Strip Armor^000000 on the target when dealing Physical Damages, if Level {1} ^009900Strip Armor^000000 is learned.
+Random chance to auto-cast Level {0} ^009900Strip Weapon^000000 each time the wearer dealing physical attack.
+Random chance to auto-cast Level {0} ^009900Strip Weapon^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Tarot Card of Fate^000000 when dealing melee physical attack.
+Random chance to auto-cast Level {0} ^009900Tarot Card of Fate^000000 when dealing physical or magical attack.
+Random chance to auto-cast Level {0} ^009900Tarot Card of Fate^000000 when wearer receiving melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Teleport^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Thunder Storm^000000 on the enemy when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Thunderstorm^000000 when dealing melee physical attack (Or activate learned skill Level).
+Random chance to auto-cast Level {0} ^009900True Sight^000000 or Level {1} ^009900True Sight^000000 if you master the skill when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Tuna Party^000000 (or learned Level) when wearer receiving melee physical attacks.
+Random chance to auto-cast Level {0} ^009900Turn Undead^000000 on attacker when wielder receive physical attacks.
+Random chance to auto-cast Level {0} ^009900Turn Undead^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Varetyr Spear^000000 on the enemy and Level {1} ^009900Earth Grave^000000 around the enemy when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Varetyr Spear^000000 on the target when dealing physical attacks.
+Random chance to auto-cast Level {0} ^009900Water Ball^000000 on attacker when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Water Ball^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Waterball^000000 on the target when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Waterball^000000 when receiving physical damage.
+Random chance to auto-cast Level {0} ^009900Weapon Perfection^000000 when dealing physical damage
+Random chance to auto-cast Level {0} ^009900Whirlwind^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Wind Blade^000000 when dealing Physical Damage,
+Random chance to auto-cast Level {0} ^009900Wind Blade^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^009900Wind Walk^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^663399Critical Wound^000000 when dealing physical damage.
+Random chance to auto-cast Level {0} ^663399Stone Curse^000000 on the target when attacking.
+Random chance to auto-cast Level {0} ^990099Electric Walk^000000 when receiving magical damage.
+Random chance to auto-cast Level {0} ^990099{1}Hell Judgement^000000 on the enemy when receiving physical damage.
+Random chance to auto-cast ^0000FFBlizz Beat^000000 when dealing physical damage.
+Random chance to auto-cast ^0000FFCharming Wink^000000 when dealing physical damage.
+Random chance to auto-cast ^0000FFCoin Flip^000000 when dealing physical damage.
+Random chance to auto-cast ^0000FFDangerous Soul Collect^000000 when using ^009900Explosion Spirits^000000 skill.
+Random chance to auto-cast ^0000FFEarthquake^000000 when receiving physical damage.
+Random chance to auto-cast ^0000FFLightning Bolt^000000, ^009900Fire Bolt^000000 or ^0033CCCold Bolt^000000 between Level {0} to {1} when dealing physical damage.
+Random chance to auto-cast ^009900Soul Destroyer^000000, skill level is based on your learned level, on your enemy when receiving physical damage.
+Random chance to auto-cast ^009900Thunderstorm^000000 on the enemy when receiving physical damage.
+Random chance to auto-cast ^009900Tuna Party^000000 on yourself, skill level is based on your learned level, when you receive melee physical or magical damage.
+Random chance to auto-cast ^009900Wide Curse^000000 (full screen) when receiving physical damage.
+Random chance to auto-cast highest Level learned ^0000FFEswoo^000000 on wearer when receiving physical damage.
+Random chance to auto-cast learned Level of ^009900Blitz Beat^000000 when dealing physical damage.
+Random chance to auto-cast learned Level of ^009900Heal^000000 on wearer when receive physical or magical attack.
+Random chance to auto-cast learned Level of ^009900Spiral Pierce^000000 when dealing physical attacks.
+Random chance to auto-cast learned Level of ^009900{0}Holy Cross^000000 when dealing physical attacks.
+Random chance to auto-cast learned Level of ^FF0000Double Strafe^000000 when dealing physical damage.
+Random chance to auto-cast random magic spells when dealing physical damage.
+Random chance to auto-cast random spells when dealing or receiving physical attack.
+Random chance to auto-cast various Level {0} Magician skills on the target when dealing physical damage.
+Random chance to auto-cast various skills when dealing melee physical attacks.
+Random chance to auto-cast various skills when dealing physical damage.
+Random chance to auto-cast various skills when receiving physical damage.
+Random chance to auto-cast various skills while receiving physical attack.
+Random chance to auto-cast {0} ^00990Decrease AGI^000000 on the enemy when attacking.
+Random chance to break target's armor when dealing physical damage.
+Random chance to break target's equipped Armor or Weapon when dealing physical attacks.
+Random chance to critical damage by {0}% for {1} sec when dealing physical attack.
+Random chance to critical damage by {0}% for {1} sec when dealing physical damage.
+Random chance to decrease After Attack Delay by {0}% for {1} seconds during physical attacks instead.
+Random chance to decrease After Attack Delay by {0}% for {1} seconds during physical attacks.
+Random chance to decrease After Attack Delay by {0}% for {1} seconds when receiving magical damage.
+Random chance to decrease After Attack Delay by {0}% for {1} seconds when receiving physical damage.
+Random chance to decrease Fixed Casting Time by {0}% for {1} seconds when dealing magical damage.
+Random chance to decrease Variable Casting Time and skill delay by {0}% for {1} seconds when dealing physical attacks.
+Random chance to decrease Variable Casting Time by {0}% and increases FLEE by {1} for {2} seconds when dealing magical damage.
+Random chance to decrease Variable Casting Time by {0}% for {1} sec when dealing magical damage.
+Random chance to decrease enemy's SP by {0} when wearer receiving physical or magical attack.
+Random chance to decreases enemy's SP by {0} when wearer receiving physical or magical attack.
+Random chance to destroy target's armor for {0} seconds when dealing physical damage.
+Random chance to destroy target's equipped Armor when dealing physical damage.
+Random chance to destroy targets's armor when dealing physical damage.
+Random chance to destroy the enemy's armor when receiving physical damage.
+Random chance to drain {0}% of physical attack inflicted on the target as HP.
+Random chance to drain {0}% of target's SP when dealing physical damage.
+Random chance to drop ^990099Antitoxic Serum^000000 when defeating ^FF0000Dragon^000000 and ^FF0000Formless^000000 race.
+Random chance to drop ^990099Catnip Fruit^000000, ^990099Shrimp^000000 or ^990099Carrot^000000 when defeating monsters.
+Random chance to drop ^990099Combat Drug^000000 when defeating ^FF0000Plant^000000 and ^FF0000Insect^000000 race.
+Random chance to drop ^990099Fresh Fish^000000 when defeating a monster.
+Random chance to drop ^990099Poison Bottle^000000 when defeating ^FF0000Undead^000000 and ^FF0000Angel^000000 race.
+Random chance to drop ^990099RB Muscle {0}mg^000000 when defeating ^FF0000Brute^000000 and ^FF0000Fish^000000 race.
+Random chance to drop ^990099Speed Potion^000000 when defeating ^FF0000Demon^000000 and ^FF0000Demi-Human^000000 race.
+Random chance to drop any ^990099Gift Box^000000 when defeating monsters.
+Random chance to enchant equipped weapon with Fire elemental for {0} sec when dealing physical damage.
+Random chance to enchant equipped weapon with ^33CC00Wind^000000 element for {0} minutes when dealing physical damage.
+Random chance to enchant equipped weapon with ^33CC00Wind^000000 elemental for {0} minutes when dealing physical damage.
+Random chance to enchant equipped weapon with ^FF0000Fire^000000 elemental for {0} sec when dealing physical damage.
+Random chance to enchant equipped weapon with ^FF0000Fire^000000 elemental for {0} seconds when dealing physical damage.
+Random chance to enchant weapon with ^777777Shadow^000000 element when receiving physical damage.
+Random chance to enchant weapon with ^FF0000Fire^000000 element for {0} minutes when dealing physical damage.
+Random chance to endow equipped weapon with ^777777Ghost^000000 elemental for {0} sec when dealing physical damage.
+Random chance to gain VIT +{0} and increase long Ranged Physical Damage by {1}% for {2} seconds when dealing physical damage.
+Random chance to gain the following effect for {0} seconds when receiving physical damage.
+Random chance to gain zeny when defeating monster.
+Random chance to get ^0033CCBanana^000000 when defeating a monster.

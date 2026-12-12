@@ -1,0 +1,250 @@
+Take this certificate, do upgradable ^0000FFWeapon^000000 in ^8B4513Prontera Hall^000000,
+The diary of a great sage that was published without him ever knowing.
+The following effects apply for {0} minutes.
+The leaves of Yggdrasil, the source of this world. Resonates with the equipment of time to elicit hidden power.
+The power of the constellations shining in the sky spills and materializes.
+This item can be enchanted with NPC Sindel located on Glast Heim ({0}, {1})
+This item's density ensures that Refine attempts will not break the weapon and if the attempt fails it will only downgrade by {0}.
+Ultio-OS
+Usable:^6666CC Cooked Food^000000
+Usable:^6666CC Supportive^000000
+Used as a material to strengthen armor currently from Refine Levels {0} through {1}.
+VIT +{0}, INT +{1}
+VIT +{0}, MaxHP +{1}%
+Virtual Bow-OS
+WIS +{0}, STA +{1}.
+Wanderer classes
+Warning - After using it, unless you choose the destination in {0} minute it will be useless
+Warning - After using it, unless you choose the destination in {0} minute,
+When compounded on ^990099Two-Handed Sword, Two-Handed Spear, Two-Handed Staff, Two-Handed Axe, Katar, Bow, Huuma Shuriken^000000 or any ^990099Firearm^000000 class weapon:
+When compounded with ^990099Angel Poring Boots^000000:
+When equipped by ^0033CCAlchemist^000000 classes:
+When equipped by ^0033CCBard^000000 or ^0033CCDancer^000000 classes:
+When equipped by ^0033CCSuper Novice^000000 classes:
+When equipped with ^990099Assassin Cross Stone II(Garment)^000000:
+When equipped with ^990099Assassin Cross Stone(Garment)^000000:
+When equipped with ^990099Clergy's Boots^000000 and ^990099Clergy's Manteau^000000:
+When equipped with ^990099Crystal Arrow^000000:
+When equipped with ^990099Dragon Scale Boots^000000 and ^990099Dragon Scale Hood^000000:
+When equipped with ^990099Fire Arrow^000000:
+When equipped with ^990099Frontier Boots^000000:
+When equipped with ^990099Grand Master^000000:
+When equipped with ^990099Guillotine Cross Stone II(Garment)^000000:
+When equipped with ^990099Guillotine Cross Stone(Garment)^000000:
+When equipped with ^990099Kagerou Stone(Garment)^000000:
+When equipped with ^990099Mechanic Stone II(Garment)^000000:
+When equipped with ^990099Mechanic Stone(Garment)^000000:
+When equipped with ^990099Oboro Stone(Garment)^000000:
+When equipped with ^990099Phreeoni Card^000000:
+When equipped with ^990099Ranger Stone II(Garment)^000000:
+When equipped with ^990099Ranger Stone(Garment)^000000:
+When equipped with ^990099Rebellion Stone(Garment)^000000:
+When equipped with ^990099Royal Guard Stone II(Garment)^000000:
+When equipped with ^990099Royal Guard Stone(Garment)^000000:
+When equipped with ^990099Sorcerer Stone II(Garment)^000000:
+When equipped with ^990099Sorcerer Stone(Garment)^000000:
+When equipped with ^990099Stone Arrow^000000:
+When equipped with ^990099Time Dimensions Rune Crown (Troubadour & Trouvere)^000000:
+When equipped with ^990099Zodiac^000000:
+When opened gives:
+When you fail while upgrading defense weapon whose Refine Level is over +{0}, it won't be destroyed. (When the upgrade fails, Refine Level gets -{1})
+White wings of a holy Archangel.
+With a spiked metal ball that freely swings from a chain, a flail is a very intimidating weapon.
+Wrath Rack
+Wrath Wheel
+You seem to recall seeing such a gal at:
+[Event] Blue Potion x {0}
+[Grade A]: ATK +{0}%, P.ATK +{1}.
+[Grade A]: CON +{0}, P.ATK +{1} per ^0000FF{2} Refine Levels^000000.
+[Grade A]: Damage against enemies of all size enemies +{0}%.
+[Grade A]: S.MATK +{0}.
+[Grade A]: SPL +{0} per ^0000FF{1} Refine Levels^000000.
+[Grade B]: After Skill Delay -{0}%.
+[Grade B]: Normal Physical Damage +{0}%.
+[Grade B]: S.MATK +{0}.
+[Grade B]: Variable Casting Time -{0}%.
+[Grade B]: ^0000FFRefine Level +{0}^000000: Fixed Casting Time -{1} seconds.
+[Grade C]: Damage of ^009900Rose Blossom^000000 +{0}%.
+[Grade C]: Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element +{0}%.
+[Grade C]: Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000, ^777777Holy^000000, ^33CC00Wind^000000, ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade C]: Magical Damage with every element +{0}%.
+[Grade C]: POW +{0}, SPL +{1}.
+[Grade C]: Ranged Physical Damage +{0}%.
+[Grade D]: ATK +{0}, ATK +{1}%.
+[Grade D]: ATK +{0}.
+[Grade D]: Critical +{0}, P.ATK +{1}.
+[Grade D]: Damage against monsters of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade D]: Damage against monsters of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade D]: Damage against monsters of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade D]: Damage against monsters of ^777777Neutral^000000 and ^663399Poison^000000 element +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Angel^000000 and ^FF0000Demon^000000 race +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Dragon^000000 and ^FF0000Undead^000000 race +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Fish^000000 and ^FF0000Demi-Human^000000 race +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Formless^000000 and ^FF0000Insect^000000 race +{0}%.
+[Grade D]: Damage against monsters of ^FF0000Plant^000000 and ^FF0000Brute^000000 race +{0}%.
+[Grade D]: P.ATK +{0}, C.RATE +{1}, CON +{2}.
+[Grade D]: P.ATK +{0}, C.RATE +{1}, POW +{2}.
+[Grade D]: P.ATK +{0}, CON +{1}.
+[Grade D]: P.ATK +{0}, POW +{1}.
+[Grade D]: P.ATK +{0}, S.MATK +{1}
+[Grade D]: POW +{0}, SPL +{1}, CON +{2}, P.ATK +{3}, S.MATK +{4}.
+^000088(Nepenthes, Centipede, Centipede Larva, Hillslion, Tatacho, Hardrock Mammoth)^000000
+^000088EXP rate increases to {0}% for {1} minutes.^000000
+^000088Once this item is purchased, termination of contract is impossible. Also, this item is not refundable.^000000
+^000088Rental item^000000
+^000088Restores approximately {0} SP^000000.
+^000088[Enchantable Items]^000000
+^0000CCCooldown:^000000 {0} second
+^0000CCEffect:^000000 Increases movement speed
+^0000CCEffect:^000000 Teleport to random cell
+^0000CCElement:^777777 Neutral^000000
+^0000CCElement:^777777 Undead
+^0000CCLevel Requirement:^000000 {0}
+^0000CCType:^000000 Tool
+^0000FFFor each Refine Levels^000000 of ^0000FFentire set^000000:
+^0000FFRefine Level^000000 of ^990099Frontier Boots^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of ^990099Gigant Boots^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of ^990099Veteran Axe^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of ^990099Y.S.F.{0} Plate^000000, ^990099Y.S.F.{1} Manteau^000000 and ^990099Y.S.F.{2} Greaves^000000 is ^0000FF+{3} or higher^000000:
+^808080A special boots that can be crafted from Glast Heim.^000000
+^FF0000WARNING: It will completly vanish, if compounded shoes is destroyed.
+^FF6633Collect following items to exchange for Everglow Ore^000000
+^FF6633[Item Function] ^000000
+^ff0000(Effect removed due event termination.)^000000
+^ff0000(The effect has been removed due to event termination.)^000000
+^ff0000Box Account Bound^000000
+^ff0000Can't be used on event or slave monsters.^000000
+^ff0000Caution! Does not stack with existing movement speed increase effects such as Increase Agility, Authoritative Badge, Moonlight Flower Card and Fantasy Series {0}!^000000
+^ff0000Includes {0} Flame Spirit King's Scroll.^000000
+^ff0000Once this box is open, it won't be refunded.
+^ff0000Refining is only possible with the NPC \"Doraku Sewing Master\".
+^ff0000The following special effects will disappear at the end of regular maintenance on December {0}, {1}:^000000
+^ff0000This item can not be refundable after open.
+^ff0000{0} Rings are also included.^000000
+a character with the
+a low chance of
+a single use of
+an amount of HP equal
+and has low chance of
+be upgraded.
+can't smoke, but as
+casting Sleep on
+cheering you on from
+damage from Brute
+every {0} seconds for
+handle with care.
+incredible turn-on.
+it seems like Alice is
+its wearer.
+recipe for making
+resistance to Physical
+scales. Adds {0}%
+that gives ears that
+the HP recovery effect
+the top of your head.
+to {0}% of your MaxHP
+using pixie mustache.
+using tough dragon
+vaunted, elvish look.
+wearing this armor that has been accumulated for a long time.
+you're underage.
+{0} Bag of Grain
+{0} Bags of Grain
+{0} Breads
+{0} Clam Fleshes
+{0} Grapes
+{0} Honey
+{0} Maneater Roots
+{0} Prickly Fruits
+{0} Tokens of Siegfried.
+{0}. Leafolite
+{0}. Oranite
+{0}. Purpulite
+{0}. Redilite
+{0}. Silvolite
+{0}nd Slot (Left slot)
+{0}rd Acolyte classes
+{0}rd Slot (Middle slot)
+{0}th Slot (Right slot)
+{0}x Adventurer Support Box({1})
+{0}x Almighty
+{0}x Novice Blue Potion
+{0}x Prize Medal
+{0}x Safe to {1} Certificate
+{0}x Small Mana Potion
+{0}x Will of Red Darkness
+ASPD +{0}%.
+(Applies up to Base Level {0})
+(This item will be removed at the time of regular inspection on September {0}, {1}.)
+(When character's KO'ed, the effect will disappear)
+(Will be deleted after the event ends)
+({0} minutes cooldown)
++{0} Refining
++{0} SP per attack.
++{0}% Arrow Vulcan Damage
++{0}% Musical Strike Damage
++{0}% Ranged Attack Damage
++{0}% Throw Arrow Damage
++{0}% chance of reflecting Magic
+- {0}x Battle Manual X{1}
+- {0}x Prize Medal
+-{0}% SP Consumption
+<TIPBOX>[Black Flame Dragon's Throne]<INFO>{0}</INFO></TIPBOX>
+<TIPBOX>[Forgotten Time]<INFO>{0}</INFO></TIPBOX>
+A Coati-shaped Hat with a cute thick tail. This hat comes with a fresh forest scent.
+A Encroached Book refined +{0} or higher.
+A Gym Pass that can be
+A Jewelry Ring that contains a {0} Seal Magic Spell.
+A Two-Handed, double bladed axe.
+A axe that is shabby and nonfunctional.
+A baby dragon who has been trained to help its master.
+A birthday cake replica that won't fit a Dancer inside, but it's almost just as much fun to wear it on top of your head. Almost.
+A black cap that is usually worn by boys attending schools that require uniforms.
+A black leather mask, shaped like butterfly wings.
+A book imbued with rune magic.
+A book that is shabby and nonfunctional.
+A bow that is shabby and nonfunctional.
+A box awarded to those who achieve Level {0}.
+A box containing {0} Almighty.
+A box containing {0} Level {1} Adrenaline Rush Scrolls.
+A box containing {0} Level {1} Blessing Scrolls.
+A box containing {0} Level {1} Increase Agility Scrolls.
+A box containing {0} Mystical Amplification scroll.
+A box containing {0} enchanted butterfly wings that sends its user to the towns of Arunafeltz.
+A box supported by the Rune-Midgards Kingdom for beginner adventurers who will begin another adventure.
+A box that contains {0} Medium Life Potions.
+A box that contains {0} Small Life Potions.
+A brimless hat that offers very little in the way of fashion, but does provide decent defense.
+A cap worn by nurses both great and small.
+A card full of \"feelings\" of various things.
+A cat doll that you
+A coin from a treasure chest. Can be exchanged with strong equipment.
+A crude looking
+A crude looking hat that lends a look of cheerfulness and agility, and is coveted by most skilled magic users.
+A cute hat shaped
+A dagger that is shabby and nonfunctional.
+A dark marching hat worn by members of an undead band from Niffleheim.
+A double-pommed Blue Christmas Cap
+A fancy cape said to have once been worn by marquises long ago.
+A fashion accessory used in clown or town drunk disguises.
+A flower said to
+A gatling gun that is shabby and nonfunctional.
+A golden mask rumored to be worn by some ancient Goddess.
+A grenade launcher that is shabby and nonfunctional.
+A hairpin that looks
+A harmonious ring imbued with tranquil, sacred magic.
+A hat inspired by the adorable Moonlight Flower. Be sure to hand-wash to prolong the soft Nine Tail Fur lining.
+A hat that looks like
+A hat that looks like the eyes of a dark mage, which are rumored to blink sometimes.
+A hat that's perfect
+A hat woven out of
+A headgear made in the honor of the legendary archer who shot an apple, on top of a friend's head, from a long distance.
+A helmet made from
+A high density Bradium used in upgrading weapons. Take this to Mighty Hammer in Eden Group or Payon next to the Kafra Shop Ladies to help you upgrade weapons at +{0} and higher.
+A huuma shuriken that is shabby and nonfunctional.
+A instrument that is shabby and nonfunctional.
+A katar said to be purely forged out of the resentment of the dead.
+A katar that is shabby and nonfunctional.
+A lethal Katar that has been perfectly designed to carry out quick assassinations.
+A life insurance

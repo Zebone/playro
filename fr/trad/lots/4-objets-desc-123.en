@@ -1,0 +1,250 @@
+Decreases ^009900Silvervine Stem Spear^000000 skill cooldown by {0} second.
+Decreases ^009900Sky Net Blow^000000 skill cooldown by {0} seconds.
+Decreases ^009900Slug Shot^000000 skill cooldown by {0} seconds.
+Decreases ^009900Soul Gathering^000000 and ^009900Exorcism of Malicious Soul^000000 skill cooldown by {0} seconds.
+Decreases ^009900Soul Harvest^000000 skill cooldown by additional {0} second.
+Decreases ^009900Spark Blaster^000000 skill cooldown by {0} seconds.
+Decreases ^009900Spiral Shooting^000000 and ^009900Only One Bullet^000000 skill cooldown by {0} seconds.
+Decreases ^009900Spiral Shooting^000000 skill cooldown by {0} seconds.
+Decreases ^009900Spirit of Savage^000000 skill cooldown by {0} seconds.
+Decreases ^009900Spore Explosion^000000 skill cooldown by additional {0} second.
+Decreases ^009900Spore Explosion^000000 skill cooldown by {0} second.
+Decreases ^009900Storm Slash^000000 skill cooldown by {0} seconds.
+Decreases ^009900Striking^000000 skill cooldown by {0} seconds.
+Decreases ^009900Summon Aqua^000000 skill cooldown by {0} seconds.
+Decreases ^009900Summon Ventus^000000 skill cooldown by {0} seconds.
+Decreases ^009900Sun Moon Star Record^000000 skill cooldown by additional {0} seconds.
+Decreases ^009900Swirling Petal^000000 After Skill Delay by {0} second.
+Decreases ^009900Talisman Of Four Bearing God^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tasty Shrimp Party^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tetra Vortex^000000 skill cooldown by {0} seconds.
+Decreases ^009900The Vigilante at Night^000000 and ^009900Wild Fire^000000 skill cooldown by {0} seconds.
+Decreases ^009900The Vigilante at Night^000000 skill cooldown by {0} seconds.
+Decreases ^009900Triple Laser^000000 skill cooldown by {0} seconds.
+Decreases ^009900Tuna Party^000000 and ^009900Tasty Shrimp Party^000000 skill cooldown by {0} second.
+Decreases ^009900Unlimited^000000 skill cooldown by {0} seconds.
+Decreases ^009900Varetyr Spear^000000 and ^009900Cart Tornado^000000 skill cooldown by {0} second.
+Decreases ^009900Varetyr Spear^000000, ^009900Earth Grave^000000 and ^009900Diamond Dust^000000 skill cooldown by {0} second.
+Decreases ^009900Venom Swamp^000000 skill cooldown by {0} seconds.
+Decreases ^009900Vulcan Arrow^000000 skill cooldown by {0} seconds.
+Decreases ^009900Wild Fire^000000 skill cooldown by {0} seconds.
+Decreases ^009900Wild Shot^000000 skill cooldown by {0} seconds.
+Decreases ^009900{0}th Night^000000 skill cooldown by {1} seconds.
+Decreases ^777777Neutral^000000 elemental damage taken by {0}%.
+Decreases ^990099Axe Tornado^000000 skill cooldown by {0} second.
+Decreases all Defenses applied to owner by {0}/{1}.
+Decreases all Defenses applied to wielder by {0}/{1}.
+Decreases attacks from specific monsters.
+Decreases base AGI by {0} and give status points.
+Decreases base DEX by {0} and give status points.
+Decreases base INT by {0} and give status points.
+Decreases base LUK by {0} and give status points.
+Decreases base STR by {0} and give status points.
+Decreases base VIT by {0} and give status points.
+Decreases base ^CC6600CON^000000 by {0} and return trait stat point to the user.
+Decreases base ^CC6600CRT^000000 by {0} and return trait stat point to the user.
+Decreases base ^CC6600POW^000000 by {0} and return trait stat point to the user.
+Decreases base ^CC6600SPL^000000 by {0} and return trait stat point to the user.
+Decreases base ^CC6600STA^000000 by {0} and return trait stat point to the user.
+Decreases base ^CC6600WIS^000000 by {0} and return trait stat point to the user.
+Decreases casting time by {0}%.
+Decreases cooldown of ^009900Rampage Blast^000000 and ^009900Earth Shaker^000000 by {0} sec.
+Decreases cooldown of ^009900Unlimit^000000 by {0} seconds.
+Decreases critical damage by {0}%
+Decreases damage from Insect type monsters by {0}%.
+Decreases damage from fish-type monsters by {0}%.
+Decreases damage taken from Holy elemental monsters by {0}%.
+Decreases damage taken from Poison elemental monsters by {0}%.
+Decreases damage taken from Shadow elemental monsters by {0}%.
+Decreases damage taken from ^0000BBWater^000000 elemental monsters by {0}%.
+Decreases damage taken from ^33CC00Wind^000000 elemental monsters by {0}%.
+Decreases damage taken from ^6666CCBrute^000000 monsters by {0}%.
+Decreases damage taken from ^CC5500Earth^000000 elemental monsters by {0}%.
+Decreases death penalty by {0}%.
+Decreases defense by {0}%.
+Decreases each
+Decreases fishing cast time by {0} seconds.
+Decreases healing effects by {0}% instead.
+Decreases magical Damage taken from ^FF0000Insect^000000 race by {0}%.
+Decreases necessary time to shoot arrows and helps to achieve improved accuracy.
+Decreases physical Damage taken from all enemies by {0}% and increases magical Damage taken from all enemies by {1}% for {2} seconds.^000000
+Decreases physical Damage taken from enemies of every element by {0}%.
+Decreases physical Damage taken from enemies of every size by {0}%.
+Decreases physical and magic damage from enemies of every size by {0}%.
+Decreases physical and magical defense by {0}%.
+Decreases physical attack damage by {0}%.
+Decreases physical damage from Demihuman by {0}%.
+Decreases physical damages taken from ^FF0000Dragon^000000 race by {0}%.
+Decreases received ^009900Healing^000000 amount by {0}%.
+Decreases resistance to all elemental attacks by {0}%.
+Decreases skill cooldown of ^009900Blazing Flame Blast^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Double Bowling Bash^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Earth Grave^000000 and ^009900Diamond Dust^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Explosion Blaster^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Explosive Powder^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Gale Storm^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Hack and Slasher^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Hundred Spear^000000 by {0} second.
+Decreases skill cooldown of ^009900Hyunrok Spirit Power^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Jupitel Thunderstorm^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Massive Flame Blaster^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Mayhemic Thorns^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Metallic Sound^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Rusk Strike^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Severe Rainstorm^000000 by {0} second.
+Decreases skill cooldown of ^009900Severe Rainstorm^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Soul Strike^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Swirling Petal^000000 by {0} seconds.
+Decreases skill cooldown of ^009900Varetyr Spear^000000 by {0} second.
+Decreases skill damage of ^009900Blizz Beat^000000 by {0}%.
+Decreases target's SP by {0}% on each physical attack. (This effect does not work with skills)
+Decreases the After Skill Delay by {0}%.
+Decreases the After Skill Delay of ^009900Pile Punker^000000 by {0} second.
+Decreases the MaxHP bonus.
+Decreases the SP Consumption of ^009900Fire Dance^000000 by {0}.
+Decreases the Variable Casting Time of ^009900Adoramus^000000 and ^009900Judex^000000 by {0}%.
+Decreases the Variable Casting Time of skills by {0}%.
+Decreases the delay of ^009900Earth Grave^000000 and ^009900Diamond Dust^000000 by {0} seconds.
+Decreases the delay of ^009900Varetyr Spear^000000 by {0} seconds
+Decreases the target's DEF and MDEF to {0} on each physical attack. (This effect does not work with skills)
+Decreases {0} HP and SP each second.
+Decreases {0}% damage from Demihuman. Recovers {1} HP when a monster is killed magical attack.
+Decreases {0}% damage from ^777777Neutral^000000 and ^0000BBWater^000000 element.
+Decreases {0}% damage from ^FF0000Demi-Human^000000 race.
+Decreases {0}% of all physical damage for {1} seconds with low chance when receiving physical attack.
+Decreases {0}% of all physical damage for {1} seconds with low chance when receiving physical damage.
+Decreases {0}% of attack damage from all monsters.
+Decreases {0}Crimson Rock^000000 skill cooldown by {1} second.
+Decreases {0}Crimson Rock^000000 skill cooldown by {1} seconds.
+Decreases {0}Varetyr Spear^000000 skill cooldown by {1} second.
+Decreases {0}Varetyr Spear^000000 skill cooldown by {1} seconds.
+Deep Corruption Ecological Energy that exists in an unstable deep environment.
+Deep Corruption Rune
+Deep Earth Rune
+Deep Flame Rune
+Deep Poison Rune
+Deep Purifying Rune
+Deep Sleep, Burning, Freezing,
+Deep Soul Rune
+Deep Storm Rune
+Deep autumn, delicious sweet potatoes and corn baked on a campfire after harvest. When cooked, it becomes more delicious.
+Deep cold energy is purely condensed into an essence.
+Deep flame energy is purely condensed into an essence.
+Deep purification energy is condensed into pure essence.
+Deep sea that has been decaying for a long time.
+Deep soul energy condensed into pure essence form.
+DeepDeep Ice Rune
+Def +{0} and Mdef +{1} if the shield is upgraded no higher than +{2}.
+Def +{0} and Mdef +{1} if the shield is upgraded up to +{2} or higher.
+Def +{0} and VIT +{1} if the user is equipped with an item compounded to the ^008800Peco Peco card^000000.
+Def +{0} if not upgraded.
+Def +{0}, Attack +{1},
+Def +{0}, Flee +{1}, ATK +{2}, and Increase resistance to Wind Element by {3}%
+Def +{0}, Vit +{1}.
+Def -{0}%
+Default Booster Box
+Default Booster Earring[{0}]
+Defeating ^FF0000Scaraba^000000 monsters has a chance to drop a ^990099Scaraba Summon Scroll^000000.
+Defeating monsters has a certain chance to drop ^0033CCHarvest Festival Memorial Cookies^000000.
+Defeating monsters has a certain chance to drop ^990099Flame Heart^000000, ^990099Mystic Frozen^000000, ^990099Rough Wind^000000 and ^990099Great Nature^000000.
+Defeating monsters has a chance to drop a ^0033CCYellow Potion^000000.
+Defeating monsters have a random chance to drop ^990099Candy^000000, ^990099Candy Cane^000000 and ^990099Almond Chocolate^000000.
+Defeating monsters restores additional {0} HP and {1} SP.
+Defeating monstery restores {0} HP and {1} SP.
+Defense:^0000FF -{0}^000000
+Defiant Booster Set
+Delay reduces by {0}% after using skills.
+Deleted After the End of Competition.
+Deleted After the End of competition.
+Deleted once event ended.
+Delicious Shaved Ice,
+Delicious candy in the head, people always wanted to get down to eat.
+Delicious canned cat food, a solemn mark.
+Delicious canned food from Malangdo.
+Delicious eggs coated with chocolate and painted with colored patterns.
+Delicious eggs coated with chocolate and painted with colorful patterns. 
+Delicious gum ball biting on the mouth.
+Delicious looking colored candy. It seems that they have already given out to a group of children and have leftovers.
+Deliver to <NAVI>[General Manager of Depth Research]<INFO>ba_in{0},{1},{2},{3}</INFO></NAVI>
+Demihuman enemies
+Demihuman monsters,
+Demon God's Ring
+Demon God's Ring {0}%
+Demon Slayer Shot Remodeling Cube
+Demon race monsters.
+Demon's Familiar [{0}] {1}%
+Demon's Familiar [{0}] {1}%,
+Demonic power increase the wearer's strength and offers protection from sacred powers.
+Demonic power increases the wearer's strength and offers protection from sacred powers.
+Demonized and possessed, the parasite unleashes terrifying power.
+Demons Wing {0}%
+Dense Oridecon that has been buried deep underground.
+Desert Wolf captured Box. Handle with care
+Desert, this scorpion
+Designed by Baphomet Server adventurer Kim Dan-yi.
+Designed by Baphomet Server adventurer Sleeping Boy.
+Designed by Bapomet Server's adventurer Park Dong-Dong.
+Designed for brave warriors who face enemies at the forefront.
+Designed for brave warriors who face enemies at the forefront. It gives off multiple effects when compounded as a set.
+Designed for winter with the image of snow.
+Designed to be worn over the frames of Mado Gears for enhanced Defense, this part is easy to assemble and disassemble.
+Designed to decorate the horns that yoma who want to go out are proud of.
+Designed to look good on both short and long hair.
+Designed to maximize the outputs of Mado Gears, this part is easy to assemble and disassemble.
+Designed to move faster than anyone.
+Designed to significantly improve Movement Speed, this Mado Gear part is easy to assemble and disassemble.
+Designed to strengthen the gun barrels of Mado Gears for enhanced firepower, this part is easy to assemble and disassemble.
+Designed with the appearance of a four-leaf clover, the green color represents the beautiful spring and the scenery in full bloom. It seems that there are other uses...
+Designed with the appearance of a four-leaf clover, yellow means the autumn harvest is good, and the scenery is about to enter winter. It seems that there are other uses...
+Despite being old, the power of the dragon feels strong.
+Despite its heavy appearance, it is lighter than the previous model.
+Despite its small size, the faithful reproduction is impressive.
+Despite of gentle and mild behavior comparing to its largeness, you will get overwhelmed by its size when you see it.
+Despite the old age, the power of the dragon is felt.
+Dessert made from biscuits.
+Destroy the target armor with a large number of fired bullets.
+Destroyed Geffen
+Destroyed magic fade.
+Deus Ex Machina [{0}] {1}%
+Developed by scientist after years of research.
+Developed by scientist after years of research. It contain the magic power from Guardian Wing of Valkyrie.
+Developed by the Alchemy Union of the Three Countries, Endows superhuman strength, though it's only temporary.
+Developed by the Alchemy Union of the Three Countries, this new medicine endows superhuman strength, though it's only temporary.
+Developed to hold the chemicals when fixing carts. The cylinders are made out of reinforced material but you still have to handle it with care.
+Devil Ring [{0}] {1}%
+Devil of the ring-shaped gift package.
+Devil's Hand
+Devile Capsule
+Deviling Balloon
+Devilring Balloon
+Devilring incarnation scroll.
+Devils Garment {0}% 
+Dex +{0}, Accuracy -{1}
+Dex +{0}, Adds {1}% to Long Distance Atk
+Dex +{0}, HIT +{1}.
+Dex +{0}, Hit +{1}, Critical +{2}
+Dex +{0}, Increases resistance to ^FF0000Fire^000000 element by {1}%.
+Dex +{0}, Inflicts splash attack.
+Dex +{0}, Int +{1},
+Dex +{0}, Luk +{1}, Mdef +{2}
+Dex +{0}, Luk +{1}.
+Dex +{0}, Luk -{1}, Mdef +{2}
+Dex +{0}, Mdef +{1},
+Dex +{0}, Reduces after attack delay by {1}%.
+Dex +{0}, STR +{1}
+Dex +{0}, Vit +{1},
+Dex +{0}, Vit +{1}, Luk +{2}
+Dex +{0}, extra effect of ATK +{1} when equipped on Archer class
+Dex -{0}
+Dex+ {0}, Agi+{1}, Mdef +{2}, MaxSP +{3}
+Dexterity Stone(Mid)
+Dexterity Stone(Upper)
+Dexterous
+Dexterous (Armor, Weapon),
+Diable natural SP regeneration.
+Diabolic Cute Pet rests.
+Diabolus Wing [{0}]
+Diamond ore found in the Herosria region.
+Did I get eaten by a Poporing?!
+Did a Drops eat you?!
+Dien's Precious Envelope.

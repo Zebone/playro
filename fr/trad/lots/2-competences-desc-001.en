@@ -1,0 +1,250 @@
+Max Level: {0}
+Skill Form: ^3F0099Active^000000
+AoE: {0}x{1} cells^000000
+Target: ^6666CC{0} Character^000000
+Type: ^339900Supportive^000000
+[Lv {0}]: ^777777ATK {1}%^000000
+[Lv {0}]: ^777777Duration: {1} seconds^000000
+Target: ^6666CCCaster^000000
+Skill Form: ^339900Active ^000000
+Duration: {0} seconds^000000
+Damage additionally increases according
+[Lv {0}]: ^777777ATK {1}%/AoE: {2}x{3} cells^000000
+Skill Form: ^6666CCPassive^000000
+[Lv {0}]:^777777 {1}% damage ^000000
+[Lv {0}]:^777777 Damage +{1} ^000000
+Type: ^FF0000Magical^000000
+AP Recovery: ^0054FF{0}^000000
+Target: ^6666CCGround^000000
+Type: ^FF0000Physical Melee^000000
+[Lv {0}]: ^777777MATK {1}%^000000
+[Lv {0}]: ^777777MATK {1}%/AoE: {2}x{3} cells^000000
+Type: ^FF0000Physical Ranged^000000
+[Lv {0}]: ^777777Damage +{1}^000000
+[Lv {0}]: ^777777{1} SP, Duration: {2} seconds^000000
+Skill Form: ^6666CCPassive ^000000
+Skill Form: ^FF0000Physical attack ^000000
+Type: ^FF0000Debuff^000000
+[Lv {0}]: ^777777AoE: {1}x{2} cells^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnraged^777777) per Hit/
+Target: ^6666CCCaster and Party Members^000000
+Target: ^6666CCEnemies around the caster^000000
+[Lv {0}]: ^777777ATK {1}% per Hit/AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777Success Chance: {1}%^000000
+[Lv {0}]: ^777777ATK {1}% per Hit^000000
+[Lv {0}]:^777777 {1} sec duration ^000000
+[Lv {0}]: ^777777Duration: {1} seconds,
+[Lv {0}]: ^777777{1} SP, {2}% Damage^000000
+[Lv {0}]: ^777777ATK {1}%, Range: {2} cells^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFMastery^777777 Lv x{2})%
+Skill Form: ^3F0099Active(AP)^000000
+[Lv {0}]: ^777777MATK {1}+(^0000FFDarkening C.^777777 Lv x{2})%
+AP Cost: ^FF0000{0}^000000
+[Lv {0}]: ^777777{1} Hits^000000
+Type: ^339900Recovery^000000
+Skill Form: ^FF0000Magical attack ^000000
+[Lv {0}]: ^777777MATK {1}% per Hit/AoE: {2}x{3} cells^000000
+^CC3399Requirement: Finish Quest^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFSky Mastery^777777 Lv x{2})%
+[Lv {0}]: ^777777S.MATK +{1}^000000
+[Lv {0}]:^777777 {1} SP, {2}% damage ^000000
+[Lv {0}]: ^777777AoE: {1}x{2} cells, Duration: {3} seconds^000000
+[Lv {0}]: ^777777ATK {1}%/
+Target: ^6666CCEnemy^000000
+can inflict half of the total ^CC6600Critical Damage^777777
+[Lv {0}]: ^777777ATK {1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnraged^777777)
+[Lv {0}]: ^777777Damage {1}%^000000
+[Lv {0}]: ^777777HIT +{1}^000000
+[Lv {0}]: ^777777MATK +{1}^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFSuperior Spirit^777777) per Hit^000000
+[Lv {0}]: ^777777Small: {1}%, Medium: {2}%, Large: {3}%^000000
+[Lv {0}]: ^777777{1}% Damage^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFMastery^777777 Lv x{2})% per Hit
+[Lv {0}]: ^777777ATK {1}+(^0000FFSelf Study Tactics^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777{1} Hits, SP Consumption: {2}^000000
+[Lv {0}]: ^777777MATK {1}%/
+based on the caster's ^CC6600Critical^777777 chance.^000000
+Range: ^777777{0}x{1} AoE^000000
+[Lv {0}]: ^777777ATK {1}% per Hit,
+[Lv {0}]: ^777777MATK {1}% per Hit^000000
+[Lv {0}]: ^777777MATK {1}+(^0000FFTalisman Mastery^777777 Lv x{2})%
+^0000FFBlessing of Four Directions^777777:
+Requires ^990099Musical Instrument^777777 or ^990099Whip^777777.^000000
+Range: ^777777{0} cells^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600SPL^777777.^000000
+based on the caster's ^CC6600Critical^777777 chance.
+^0000FFCommune With Chulho^777777:
+damage additionally increases according
+to the caster's ^CC6600Base Level^777777 and ^CC6600POW^777777.
+{0}^CC3399Requirement: Finish quest ^000000
+AoE: Diamond({0} cells)^000000
+MATK {0}+(^0000FFTalisman Mastery^777777 Lv x{1})%
+Trap Duration: {0} seconds/AoE: {1}x{2} cells^000000
+[Lv {0}]: ^777777ATK +{1}/MATK +{2}^000000
+[Lv {0}]: ^777777ATK +{1}^000000
+[Lv {0}]: ^777777ATK {1}% x{2}^000000
+[Lv {0}]: ^777777ATK {1}%, Stun Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnraged^777777) per Hit^000000
+[Lv {0}]: ^777777ATK {1}+
+[Lv {0}]: ^777777Cooldown: {1} seconds^000000
+[Lv {0}]: ^777777Damage +{1}%^000000
+[Lv {0}]: ^777777EXP +{1}%^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFEnhanced^777777)/
+[Lv {0}]: ^777777MATK {1}+
+[Lv {0}]: ^777777Maximum Weight +{1}^000000
+[Lv {0}]: ^777777P.ATK +{1}^000000
+[Lv {0}]: ^777777P.ATK/S.MATK +{1}^000000
+[Lv {0}]: ^777777Small +{1}%, Medium +{2}%, Large +{3}%^000000
+[Lv {0}]: ^777777Strip Chance: {1}%^000000
+[Lv {0}]:^777777 Weight capacity +{1} ^000000
+per Hit/AoE: {0}x{1} cells^000000
+AoE: {0}x{1} cells
+Damage is additionaly increased according
+Type: ^339900Crafting^000000
+[Lv {0}]: ^777777MATK {1}+(^0000FFMastery^777777 Lv x{2})%
+[Lv {0}]:^777777 {1} Hits ^000000
+[Lv {0}]:^777777 {1}% Matk ^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600SPL^777777.
+[Lv {0}]: ^777777MATK {1}+(^0000FFSorcery^777777 Lv x{2})%/
+[Lv {0}]:^777777 {1} sec ^000000
+Description: ^777777Available only in ^0000FFWerewolf^777777 state.
+Type: ^000099Ensemble Skill^000000
+Type: ^339900Summon^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600INT^777777.^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600POW^777777,
+to the caster's ^CC6600Base Level^777777 and ^CC6600POW^777777.^000000
+Description: ^777777Available only in ^0000FFWereraptor^777777 state.
+[Lv {0}]: ^777777MATK {1}+(^0000FFMastery^777777 Lv x{2})% per Hit
+[Lv {0}]: ^777777Success Chance {1}%^000000
+^CC3399Requirement: Basic Skill^000000
+AoE: {0}x{1} cells/AoE: {2}x{3} cells(^0000FFMadness^777777 Level {4})^000000
+Attack Speed: {0}%^000000
+SP Consumption: {0}^000000
+[Lv {0}]: ^777777ATK {1}%, SP Consumption: {2}^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFAxe Stomp^777777) per Hit
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFResearch Report^777777)
+[Lv {0}]: ^777777ATK {1}+(^0000FFAdvanced Trap^777777 Lv x{2})%
+[Lv {0}]: ^777777Cast Time: {1} seconds, {2} SP^000000
+[Lv {0}]: ^777777Damage +{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Damage +{1}, HIT +{2}^000000
+[Lv {0}]: ^777777Damage taken -{1}%/
+[Lv {0}]: ^777777Hits: {1}^000000
+[Lv {0}]: ^777777Ignore Res: {1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777MATK {1}% per Hit/
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFEnhanced^777777) per Hit/
+[Lv {0}]: ^777777{1} Base Damage^000000
+[Lv {0}]: ^777777{1}% Discount^000000
+[Lv {0}]:^777777 +{1}% EXP ^000000
+[Lv {0}]:^777777 Damage +{1}% ^000000
+[Lv {0}]:^777777 Lasts {1} Seconds ^000000
+{0}+(^0000FFMastery^777777 Lv x{1})%(^0000FFGrand Judgement^777777)
+Description: ^777777Summons the spirit of
+Skill Form: ^339900Active, Trap ^000000
+[Lv {0}]: ^777777ATK {1}%/AoE: {2}x{3} cells
+^0000FFCommune With Hyunrok^777777:
+the caster's ^CC6600Base Level^777777 and ^CC6600SPL^777777.
+[Lv {0}]: ^777777ATK {1}% per Hit
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFShadow Exceed^777777)
+[Lv {0}]: ^777777After Attack Delay -{1}%^000000
+and surrounding enemies.
+the caster's ^CC6600Base Level^777777 and ^CC6600POW^777777.
+Consume {0} SP per {1} seconds.^000000
+Consumes {0} ^990099Soul Talisman^777777.^000000
+Description: ^777777Can only be used when
+Requires ^990099Shield^777777.^000000
+Skill Form: ^FF0000Offensive^000000
+Type: ^FF0000Special Physical^000000
+[Lv {0}]: ^777777{1} SP, Casting Time: {2} seconds,
+[Lv {0}]: ^777777{1} seconds^000000
+Consumes {0} ^990099Neck Protection Candy^777777.
+Requires ^990099Spear^777777.^000000
+Type: ^000099Trap (Visible)^000000
+[Lv {0}]: ^777777Duration: {1} seconds, {2} Dodges^000000
+[Lv {0}]: ^777777MATK {1}+(^0000FFSorcery^777777 Lv x{2})%
+(^0000FFFidus Animus^777777 Lv x{0})% per Hit
+(^0000FFMace & Book Mastery^777777 Lv {0})%/AoE: {1}x{2} cells^000000
+(^0000FFSelf Study Tactics^777777 Lv x{0}) xDamage Factor)%^000000
+(^0000FFSpear & Sword Mastery^777777 Lv x{0})% per Hit^000000
+ATK {0}+(^0000FFMastery^777777 Lv x{1})% per Explosion^000000
+After Skill Delay -{0}%^000000
+AoE: {0}x{1} cells/Duration: {2} seconds^000000
+AoE: {0}x{1} cells/Range: {2} cells^000000
+AoE: {0}x{1} cells/Retreat: {2} cells^000000
+AoE: {0}x{1} cells/^0000FFIce Mist^777777 AoE: {2}x{3} cells^000000
+Can inflict half of the total ^CC6600Critical Damage^777777
+Consumes {0} ^990099Soul Energy^777777.^000000
+Consumes {0} ^990099Spirit Sphere^777777.^000000
+Critical +{0} (^990099Dagger^777777)^000000
+DEF: {0}, MDEF: {1}, FLEE: {2}^000000
+Drains {0} SP per {1} seconds^000000
+Duration: {0} seconds, HP Cost: {1}^000000
+Duration: {0} seconds/AoE: {1}x{2} cells
+Explosion: ATK {0}+(^0000FFGrasp^777777 Lv x{1})%^000000
+FLEE -{0}, Duration: {1} seconds^000000
+Freeing Chance: {0}%^000000
+HP Absorbed {0}%^000000
+Healing Amount +{0}%^000000
+Magic Damage of every Element +{0}%/AP +{1}^000000
+MaxSP +{0}, DEF +{1}, MDEF +{2}, FLEE +{3}^000000
+MaxSP: {0}, DEF: {1}, MDEF: {2}, FLEE: {3}^000000
+Movement Speed -{0}%^000000
+Neurotoxin Mandara Duration: {0} seconds/ RES -{1}^000000
+P.ATK +{0}^000000
+Range +{0}^000000
+Range: {0} cells/AoE: {1}x{2} cells/Knockback: {3} cells^000000
+Two-Handed Weapons: ATK {0}%^000000
+[Level {0}]:^777777 +{1} people ^000000
+[Lv {0}]: ^777777({1} + {2}% of MaxSP) SP per {3} seconds^000000
+[Lv {0}]: ^777777+{1} Maximum Refine Level^000000
+[Lv {0}]: ^777777+{1} people^000000
+[Lv {0}]: ^777777+{1}% damage, -{2}% DEF^000000
+[Lv {0}]: ^777777AGI +{1}, ASPD +{2}%,
+[Lv {0}]: ^777777AGI -{1}, {2}% chance,
+[Lv {0}]: ^777777ATK ({1}+
+[Lv {0}]: ^777777ATK +{1}%,
+[Lv {0}]: ^777777ATK +{1}%, MATK +{2}%,
+[Lv {0}]: ^777777ATK +{1}, MaxHP +{2},
+[Lv {0}]: ^777777ATK {1}% per Hit, Trigger Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Cast Time: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}%, Counters: {2}^000000
+[Lv {0}]: ^777777ATK {1}%, Debuff Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Stun Chance {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Timer: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}%, {2} Vines^000000
+[Lv {0}]: ^777777ATK {1}%, {2} Zeny^000000
+[Lv {0}]: ^777777ATK {1}%, {2}% Paralyze Chance^000000
+[Lv {0}]: ^777777ATK {1}%/ATK {2}%(^990099Bow^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnraged^777777) per Hit
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFFear Breeze^777777),
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFFear Breeze^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFMadness^777777 Level {3})
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFMadness^777777 Level {3})^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFMarked Target^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^00A100Demon/Brute^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^00A100Demon/Undead^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^00A100Formless/Insect^000000),
+[Lv {0}]: ^777777ATK {1}%/{2}%(^00A100Plant/Insect^000000)^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFBash^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFConstruct^777777 Lv x{2})% per Hit,
+[Lv {0}]: ^777777ATK {1}+(^0000FFGrasp^777777 Lv x{2})%
+[Lv {0}]: ^777777ATK {1}+(^0000FFMastery^777777 Lv x{2})% per Hit^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFRefraction^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFRotation^777777 Lv x{2})% per Hit^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFShadow Dance^777777 Lv x{2})%
+[Lv {0}]: ^777777ATK {1}+(^0000FFShadow Flash^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFShadow Hunting^777777 Lv x{2})%
+[Lv {0}]: ^777777ATK {1}+(^0000FFSky Mastery^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFTactics^777777 Lv x{2})% per Hit^000000
+[Lv {0}]: ^777777ATK/MATK {1}%^000000
+[Lv {0}]: ^777777ATK: {1}, MATK: {2}, MaxHP: {3},
+[Lv {0}]: ^777777ATK: {1}, MaxHP: {2},
+[Lv {0}]: ^777777AoE: {1}x{2} cells, ATK {3}%^000000
+[Lv {0}]: ^777777AoE: {1}x{2} cells, MaxHP +{3}%,
+[Lv {0}]: ^777777AoE: {1}x{2} cells, {3}% MaxHP/{4}% MaxSP^000000
+[Lv {0}]: ^777777Attack Speed +{1}%^000000
+[Lv {0}]: ^777777Attack Speed -{1}%,
+[Lv {0}]: ^777777Auto Guard Chance: {1}%^000000
+[Lv {0}]: ^777777Barrier: {1}% MaxHP, Blocks {2} Hits^000000
+[Lv {0}]: ^777777Barrier: {1}, Blocks {2} Hits^000000
+[Lv {0}]: ^777777Block +{1}%^000000

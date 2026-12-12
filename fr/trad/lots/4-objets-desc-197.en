@@ -1,0 +1,250 @@
+[Grade C]: S.MATK +{0}, Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000, ^777777Holy^000000, ^33CC00Wind^000000, ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Undead^000000 element +{1}%.
+[Grade C]: S.MATK +{0}, Magical Damage with every element +{1}%.
+[Grade C]: S.MATK +{0}, SPL +{1}, CON +{2}.
+[Grade C]: SP Recovery Rate +{0}%, ^009900Healing^000000 skills effectiveness +{1}% per ^0000FF{2} Refine Levels^000000, MRES +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade C]: SPL +{0}, CON +{1}.
+[Grade C]: SPL +{0}, Damage of ^009900Soul Vulcan Strike^000000 +{1}%.
+[Grade C]: SPL +{0}, S.MATK +{1}.
+[Grade C]: SPL/WIS +{0} per ^0000FF{1} Refine Levels^000000
+[Grade C]: STA +{0}, Fixed Casting Time -{1} seconds
+[Grade C]: Variable Casting Time -{0}%
+[Grade C]: Variable Casting Time -{0}%.
+[Grade C]: WIS +{0}, Fixed Casting Time -{1} seconds
+[Grade C]: ^0000FFRefine Level +{0}^000000: After Skill Delay -{1}%.
+[Grade C]: ^0000FFRefine Level +{0}^000000: Fixed Casting Time -{1} seconds.
+[Grade C]: ^0000FFRefine Level +{0}^000000: Physical Damage against enemies of every element +{1}%.
+[Grade C]: ^009900Intense Telekinesis^000000 skill cooldown -{0} seconds and ^009900Diamond Dust^000000 skill cooldown -{1} seconds per ^0000FF{2} Refine Levels^000000.
+[Grade C]: {0}% chance to inflict ^663399Coma^000000 status when dealing melee physical damage.
+[Grade D] All Trait Stats +{0}.
+[Grade D]: ATK +{0} and ATK +{1}% per ^0000FF{2} Refine Levels^000000, Melee Physical Damage +{3}% per ^0000FF{4} Refine Levels^000000.
+[Grade D]: ATK +{0} per ^0000FF{1} Refine Levels^000000,
+[Grade D]: ATK +{0} per ^0000FF{1} Refine Levels^000000, Critical Damage +{2}% and Critical +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade D]: ATK +{0}%, ATK +{1}.
+[Grade D]: ATK +{0}%, Damage of ^009900Acidified Zone (Fire/Water/Wind/Ground)^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Axe Stomp^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Crescive Bolt^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Impact Crater^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Overslash^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Petitio^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Servant Weapon^000000 +{1}%.
+[Grade D]: ATK +{0}%, Damage of ^009900Third Flame Bomb^000000 +{1}%.
+[Grade D]: ATK +{0}%, MATK +{1}%
+[Grade D]: ATK +{0}, ASPD +{1}% and ATK +{2}% per ^0000FF{3} Refine Levels^000000.
+[Grade D]: ATK/MATK +{0} per ^0000FF{1} Refine Levels^000000,
+[Grade D]: ATK/MATK +{0} per ^0000FF{1} Refine Levels^000000, Damage against enemies of every size +{2}% per ^0000FF{3} Refine Levels^000000.
+[Grade D]: ATK/MATK +{0}% per ^0000FF{1} Refine Levels^000000.
+[Grade D]: ATK/MATK +{0}, ATK +{1}%, MATK +{2}%.
+[Grade D]: After Skill Delay -{0}%, DEF +{1}, MDEF +{2}.
+[Grade D]: All elemental magical damage +{0}%.
+[Grade D]: C.RATE +{0}%.
+[Grade D]: CON +{0}, ATK +{1}%.
+[Grade D]: CON/CRT +{0}
+[Grade D]: Critical Physical Damage +{0}%
+[Grade D]: DEF +{0} and ^009900Healing^000000 skills effectiveness +{1}% per ^0000FF{2} Refine Levels^000000, RES +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade D]: DEF +{0}, ATK/MATK +{1} per ^0000FF{2} Refine Levels^000000,
+[Grade D]: Damage against enemies of ^777777Neutral^000000 and ^663399Poison^000000 element +{0}%.
+[Grade D]: Damage against enemies of ^FF0000Small^000000 size +{0}%.
+[Grade D]: Damage of ^009900Abyss Square^000000 +{0}%.
+[Grade D]: Damage of ^009900Arbitrium^000000 +{0}%. ^009900Healing^000000 effectiveness +{1}%.
+[Grade D]: Damage of ^009900Arrow Storm^000000 +{0}%.
+[Grade D]: Damage of ^009900Axe Tornado^000000 +{0}%.
+[Grade D]: Damage of ^009900Cart Tornado^000000 +{0}%.
+[Grade D]: Damage of ^009900Crescive Bolt^000000 +{0}%.
+[Grade D]: Damage of ^009900Crimson Arrow^000000 and ^009900Frozen Slash^000000 +{0}%.
+[Grade D]: Damage of ^009900Crystal Impact^000000 +{0}%.
+[Grade D]: Damage of ^009900Darkening Cannon^000000 +{0}%.
+[Grade D]: Damage of ^009900Deft Stab^000000 +{0}%.
+[Grade D]: Damage of ^009900Diamond Storm^000000 and ^009900Terra Drive^000000 +{0}%.
+[Grade D]: Damage of ^009900Double Bowling Bash^000000 +{0}%.
+[Grade D]: Damage of ^009900Explosion Blaster^000000 +{0}%.
+[Grade D]: Damage of ^009900Flamen^000000 +{0}%. ^009900Healing^000000 effectiveness +{1}%.
+[Grade D]: Damage of ^009900Framen^000000 +{0}%.
+[Grade D]: Damage of ^009900Frenzy Shot^000000 +{0}%.
+[Grade D]: Damage of ^009900From the Abyss^000000 +{0}%.
+[Grade D]: Damage of ^009900Frozen Slash^000000 and ^009900Crimson Arrow^000000 +{0}%.
+[Grade D]: Damage of ^009900Hack and Slasher^000000 +{0}%.
+[Grade D]: Damage of ^009900Howling of Chulho^000000 and ^009900Hogogong Strike^000000 +{0}%.
+[Grade D]: Damage of ^009900Huuma Shuriken - Grasp^000000 +{0}%.
+[Grade D]: Damage of ^009900Hyunrok Breeze^000000 and ^009900Hyunrok Cannon^000000 +{0}%.
+[Grade D]: Damage of ^009900Hyunrok Cannon^000000 and ^009900Hyunrok Breeze^000000 +{0}%.
+[Grade D]: Damage of ^009900Kunai - Distortion^000000, ^009900Kunai - Rotation^000000, ^009900Kunai - Refraction^000000 and ^009900Kunai - Nightmare^000000 +{0}% per ^0000FF{1} Refine Levels^000000.
+[Grade D]: Damage of ^009900Kunai - Rotation^000000 and ^009900Kunai - Refraction^000000 +{0}%.
+[Grade D]: Damage of ^009900Madness Crusher^000000 +{0}%.
+[Grade D]: Damage of ^009900Magazine for One^000000 +{0}%.
+[Grade D]: Damage of ^009900Meteor Storm Buster^000000 and ^009900Jack Frost Nova^000000 +{0}%.
+[Grade D]: Damage of ^009900Meteor Storm Buster^000000 and ^009900Jupitel Thunderstorm^000000 +{0}%.
+[Grade D]: Damage of ^009900Noon Blast^000000 +{0}%.
+[Grade D]: Damage of ^009900Only One Bullet^000000 +{0}%.
+[Grade D]: Damage of ^009900Only One Bullet^000000 and ^009900Magazine for One^000000 +{0}%.
+[Grade D]: Damage of ^009900Only One Bullet^000000 and ^009900Spiral Shooting^000000 +{0}%.
+[Grade D]: Damage of ^009900Overslash^000000 +{0}%.
+[Grade D]: Damage of ^009900Petitio^000000 +{0}%.
+[Grade D]: Damage of ^009900Pinion Shot^000000^000000 +{0}%.
+[Grade D]: Damage of ^009900Psychic Wave^000000 +{0}%.
+[Grade D]: Damage of ^009900Quill Spear^000000^000000 +{0}%.
+[Grade D]: Damage of ^009900Rhythm Shooting^000000 +{0}%.
+[Grade D]: Damage of ^009900Rising Sun^000000 +{0}%.
+[Grade D]: Damage of ^009900Rose Blossom^000000 and ^009900Rhythm Shooting^000000 +{0}%.
+[Grade D]: Damage of ^009900Savage Impact^000000 +{0}%.
+[Grade D]: Damage of ^009900Second Faith^000000 +{0}%.
+[Grade D]: Damage of ^009900Second Judge^000000 and ^009900Second Faith^000000 +{0}%.
+[Grade D]: Damage of ^009900Severe Rainstorm^000000 +{0}%.
+[Grade D]: Damage of ^009900Shadow Dance^000000 +{0}%.
+[Grade D]: Damage of ^009900Shadow Stab^000000 +{0}%.
+[Grade D]: Damage of ^009900Shield Chain Rush^000000 and ^009900Double Bowling Bash^000000 +{0}%
+[Grade D]: Damage of ^009900Shield Chain^000000 +{0}%.
+[Grade D]: Damage of ^009900Shield Shooting^000000 +{0}%.
+[Grade D]: Damage of ^009900Spiral Shooting^000000 +{0}%.
+[Grade D]: Damage of ^009900Spiral Shooting^000000 and ^009900Wild Fire^000000 +{0}%.
+[Grade D]: Damage of ^009900Storm Cannon^000000 and ^009900Rock Down^000000 +{0}%.
+[Grade D]: Damage of ^009900Sunset Blast^000000 and ^009900Dawn Break^000000 +{0}%.
+[Grade D]: Damage of ^009900Talisman of Four Bearing God^000000 +{0}%.
+[Grade D]: Damage of ^009900Talisman of Soul Stealing^000000 +{0}%.
+[Grade D]: Damage of ^009900Talisman of Soul Stealing^000000 and ^009900Exorcism of Malicious Soul^000000 +{0}%.
+[Grade D]: Damage of ^009900The Vigilante at Night^000000 +{0}%.
+[Grade D]: Damage of ^009900The Vigilante at Night^000000 and ^009900Magazine for One^000000 +{0}%.
+[Grade D]: Damage of ^009900Third Consecration^000000 and ^009900Third Punish^000000 +{0}%.
+[Grade D]: Damage of ^009900Thundering Cannon^000000 and ^009900Golden Dragon Cannon^000000 +{0}%.
+[Grade D]: Damage of ^009900Wild Fire^000000 +{0}%.
+[Grade D]: Damage taken from enemies of every element -{0}%.
+[Grade D]: Experience gained from ^FF0000Angel^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Brute^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Demi-Human^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Demon^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Dragon^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Fish^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Formless^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Insect^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Plant^000000 race monsters +{0}%.
+[Grade D]: Experience gained from ^FF0000Undead^000000 race monsters +{0}%.
+[Grade D]: Experience gained from monsters +{0}%.
+[Grade D]: Increases Damage of ^009900Cross Rain^000000 by {0}%.
+[Grade D]: Increases Damage of ^009900Shield Shooting^000000 by {0}%.
+[Grade D]: MATK +{0}%, Damage of ^009900Floral Flare Road^000000 and ^009900Stratum Tremor^000000 +{1}%.
+[Grade D]: MATK +{0}%, Damage of ^009900From the Abyss^000000 +{1}%.
+[Grade D]: MATK +{0}%, Damage of ^009900Lightning Land^000000 +{1}%.
+[Grade D]: MATK +{0}, MATK +{1}% per ^0000FF{2} Refine Levels^000000, Magical Damage with every element +{3}% per ^0000FF{4} Refine Levels^000000.
+[Grade D]: Magical Damage against enemies of every race +{0}%.
+[Grade D]: Magical Damage with ^0000BBWater^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade D]: Magical Damage with ^0000BBWater^000000 element +{0}%.
+[Grade D]: Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element +{0}%, MaxSP +{1}%.
+[Grade D]: Magical Damage with ^777777Ghost^000000 and ^777777Neutral^000000 element +{0}%.
+[Grade D]: Magical Damage with ^777777Ghost^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade D]: Magical Damage with ^777777Neutral^000000 and ^FF0000Fire^000000 element +{0}%.
+[Grade D]: Magical Damage with ^777777Shadow^000000 and ^777777Ghost^000000 element +{0}%.
+[Grade D]: Magical Damage with ^777777Shadow^000000 and ^FF0000Fire^000000 element +{0}%.
+[Grade D]: Magical Damage with ^CC5500Earth^000000 and ^33CC00Wind^000000 element +{0}%.
+[Grade D]: Magical Damage with ^FF0000Fire^000000 and ^663399Poison^000000 element +{0}%.
+[Grade D]: Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade D]: Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000 and ^663399Poison^000000 element +{0}%.
+[Grade D]: Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000, ^777777Holy^000000, ^33CC00Wind^000000, ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%, MaxSP +{1}%.
+[Grade D]: Magical Damage with every element +{0}%, MaxSP +{1}%.
+[Grade D]: Magical Damage with {0}Neutral^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^777777Shadow^000000 and ^777777Holy^000000 element +{1}%.
+[Grade D]: Magical attacks have a random chance to increase INT by {0} for {1} seconds.
+[Grade D]: MaxHP +{0}%.
+[Grade D]: MaxHP/MaxSP +{0}%
+[Grade D]: Melee physical damage +{0}%.
+[Grade D]: Melee physical damage +{0}%. Magical Damage with ^777777Holy^000000 element +{1}%.
+[Grade D]: Melee physical damage +{0}%. Magical Damage with ^CC5500Fire^000000 element +{1}%.
+[Grade D]: Normal Physical Damage +{0}%, Perfect HIT +{1}%.
+[Grade D]: POW +{0}, ATK +{1}%.
+[Grade D]: POW +{0}, CON +{1}, Critical +{2}.
+[Grade D]: POW/STA +{0}
+[Grade D]: Physical Damage +{0}%, Magical Damage with every element +{1}%.
+[Grade D]: Physical Damage +{0}%.
+[Grade D]: Physical Damage against enemies of every element +{0}%.
+[Grade D]: Physical Damage and Magical Damage with every element +{0}%
+[Grade D]: Physical and Magical Damage against enemies of ^0000BBWater^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^33CC00Wind^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^663399Poison^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^777777Ghost^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^777777Holy^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^777777Neutral^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^777777Shadow^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^777777Undead^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^CC5500Earth^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Angel^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Brute^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Demi-Human^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Demon^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Dragon^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Fire^000000 element +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Fish^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Formless^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Insect^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Normal^000000 and ^FF0000Boss^000000 class +{0}%
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Plant^000000 race +{0}%.
+[Grade D]: Physical and Magical Damage against enemies of ^FF0000Undead^000000 race +{0}%.
+[Grade D]: Physical and magical attacks have a random chance to increase DEX by {0} for {1} seconds.
+[Grade D]: Physical and magical attacks have a random chance to increase VIT by {0} for {1} seconds.
+[Grade D]: Physical attacks have a random chance to increase AGI by {0} for {1} seconds.
+[Grade D]: Physical attacks have a random chance to increase LUK by {0} for {1} seconds.
+[Grade D]: Physical attacks have a random chance to increase STR by {0} for {1} seconds.
+[Grade D]: Ranged Physical Damage +{0}%
+[Grade D]: S.MATK +{0}, Magical Damage with ^0000BBWater^000000 and ^33CC00Wind^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^777777Neutral^000000 and ^777777Holy^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^777777Neutral^000000 and ^FF0000Fire^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^777777Shadow^000000 and ^777777Ghost^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^CC5500Earth^000000 and ^0000BBWater^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^CC5500Earth^000000 and ^FF0000Fire^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000 and ^777777Ghost^000000 element +{1}%.
+[Grade D]: S.MATK +{0}, SPL + {1}.
+[Grade D]: SP Recovery Rate +{0}%, ^009900Healing^000000 skills effectiveness +{1}% per ^0000FF{2} Refine Levels^000000, MRES +{3} per ^0000FF{4} Refine Levels^000000.
+[Grade D]: SPL +{0}, MATK +{1}%.
+[Grade D]: SPL/WIS +{0}
+[Grade D]: Skill casting cannot be interrupted,
+[Grade D]: VIT +{0} per ^0000FF{1} Refine Levels^000000,
+[Grade D]: Variable Casting Time -{0}%
+[Grade D]: Variable Casting Time -{0}%, Critical +{1}.
+[Grade D]: Variable Casting Time -{0}%, Damage of ^009900Chasing Shot^000000 +{1}%.
+[Grade D]: Variable Casting Time -{0}%, Ranged Physical Damage +{1}%.
+[Grade D]: WIS +{0} per ^0000FFRefine Level^000000
+[Grade D]: WIS +{0}, SPL +{1}.
+[Grade D]: ^0000FFRefine Level +{0}^000000: Magical attacks have {1}% chance to auto-cast Level {2} ^009900Fire Ball^000000 additionally.
+[Grade D]: ^009900Clearance^000000 and ^009900Silentium^000000 skill cooldown -{0} seconds,
+[Grade D]: ^009900Dark Claw^000000 skill cooldown -{0} seconds, ^009900Masquerade - Gloomy^000000 skill cooldown -{1} seconds,
+[Grade D]: ^009900Lunatic Carrot Beat^000000 skill cooldown -{0} seconds, ^009900Silvervine Stem Spear^000000 skill cooldown -{1} seconds,
+[Grade D]: {0}% chance to inflict ^663399Stone Curse^000000 status on attacker when receiving melee physical damage.
+[HEAL] Lv {0} is available.
+[Kachua] Mileage Coupon not included.
+[Limited] A box containing {0} HD Bradium and {1} Blacksmiths Blessing.
+[Limited] A box containing {0} HD Carnium and {1} Blacksmiths Blessing.
+[Limited] A box containing {0} HD Elunium and {1} Blacksmiths Blessing.
+[Limited] A box containing {0} HD Elunium and {1} Hollgrehenn's Shadow Refine Hammer.
+[Limited] A box containing {0} HD Oridecon and {1} Blacksmiths Blessing.
+[Limited] A box containing {0} HD Oridecon and {1} Hollgrehenn's Shadow Refine Hammer.
+[Madogear License] is required to this item.
+[Magician,Acolyte,Soul Linker,Ninja] ^0000FFFor each {0} Refine Levels^000000: MATK +{1}%
+[Not for Sale] It's been made as a special production in Sessrumnir temple. It has been modeled after current pope.
+[NotForSale] Almighty
+[NotForSale] Battle_Manual Box({0}).
+[NotForSale] Blue Butterfly Wing
+[NotForSale] Brilliant Protection Scroll
+[NotForSale] Green Butterfly Wing
+[NotForSale] Infinity Drink
+[NotForSale] Medium Life Potion
+[NotForSale] Mysterious Life Potion
+[NotForSale] Neuralizer,
+[NotForSale] Power Booster
+[NotForSale] Red Butterfly Wing
+[NotForSale] Small Life Potion
+[NotForSale] Small Mana Potion
+[NotForSale] White Slim Potion: When using White Slim Potion, {0}% Increases in recovery.
+[NotForSale] Yellow Butterfly Wing
+[Spread Attack] skill's attack strength increases with each refine level.
+[Swordman,Merchant,Thief,Monk,Taekwon] ^0000FFFor each {0} Refine Levels^000000: ATK +{1}%
+[This item will be removed
+[This item will be removed from the game {0} week after the event is ended.]
+[^000088Divine Cross & Spiritual Ring Equip Set^000000]
+[^000088Ring of Flame Lord & Ring of Resonance Equip Set^000000]
+\".... ....\" - Rebellion Gony
+\"...adventure... it's fun.......\"
+\"A memorable warm meal...\"
+\"Ahem. You'll be a great adult!\"
+\"All the stories about his accomplishments are so incredible they seem unreal, right?
+\"Anyone can make tasty, homestyle cooking with these recipes.\"
+\"Are you busy? It's hard to see your face these days?\" - Rebellion Ridsh
+\"Are you eating well? I'm worried because you looked a bit thin when I saw you last time.\" - Rebellion Cotness
+\"Ayothaya\", \"Amatsu\", \"Louyang\", \"Kunlun\", \"Moscovia\", \"Dewata\", \"Brasilis\"
+\"Because of this Holgren's special know-how, don't worry about quality!\"
+\"Being a chairman means staying still at times like this.\" - Chairman Rekenber

@@ -1,0 +1,250 @@
+to the ^0000FFTalisman Mastery^777777 skill level,
+to the caster's ^CC6600Base Level^777777 and ^CC6600DEX^777777.^000000
+to the caster's ^CC6600Base Level^777777, ^CC6600POW^777777
+to the caster's ^CC6600Base Level^777777, ^CC6600SPL^777777
+(^0000FFMastery^777777 Lv x{0})%/AoE: {1}x{2} cells^000000
+ATK {0}+(^0000FFMastery^777777 Lv x{1})% per Hit
+ATK {0}+(^0000FFMastery^777777 Lv x{1})%^000000
+Consumes {0} ^990099Blue Gemstone^777777.^000000
+Consumes {0} ^990099Neck Protection Candy^777777.^000000
+Damage increases when
+Description: ^777777This skill is only enabled during
+If under ^0000FFTruth of Earth^777777 state,
+If under ^0000FFTruth of Ice^777777 state,
+If under ^0000FFTruth of Wind^777777 state,
+MATK {0}+(^0000FFMastery^777777 Lv x{1})%/AoE: {2}x{3} cells^000000
+MATK {0}+(^0000FFMastery^777777 Lv x{1})%^000000
+Recovers {0}% MaxHP^000000
+Recovers {0}+(^0000FFMastery^777777 Lv x{1}) HP,
+Target: ^6666CCAround the caster^000000
+Target: ^6666CCGuildsmen^000000
+Target: ^6666CCPlayer, Mercenary^000000
+Type: ^FF0000Magical, AoE^000000
+You must possess the required materials and
+[Lv {0}]: ^777777ATK {1}%, Star Marks lasts {2} sec.^000000
+[Lv {0}]: ^777777FLEE +{1}/Critical +{2} (^990099Katar^777777),
+[Lv {0}]: ^777777HP Recovery: {1}/AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777Happy Break Bonus +{1}%, MaxSP +{2}^000000
+[Lv {0}]:^777777 +{1}% Enj.Rest +{2} Maximum SP ^000000
+[Lv {0}]:^777777 {1} SP taken, {2} HP healed ^000000
+[Lv {0}]:^777777 {1} reflect ^000000
+[Lv {0}]:^777777 {1}% HP at res ^000000
+^0000FFCommune With Chulho^777777: ATK {0}+
+^0000FFEnrage: Raptor^777777 is active.
+^990099Anvil^777777 for the crafting. The success chance
+consumes {0} ^990099Mado Gear Fuel^777777.^000000
+increases with the skill level. ^CC6600DEX^777777 and ^CC6600LUK^777777
+it inflicts more damage.
+to the caster's ^CC6600Base Level^777777, ^CC6600CON^777777
+to the caster's ^CC6600Base Level^777777.
+{0} ^990099Steel, Golden or Oridecon Hammer^777777.
+{0}^CC3399Requirement: Divine Protection {1} ^000000
+ATK {0}+(^0000FFAiming Count^777777 x{1})% per Hit
+Consumes {0} ^008800Trap^777777. ^000000
+Consumes {0} ^990099Arrow^777777s.^000000
+Consumes {0} ^990099Face Paint^777777.^000000
+Consumes {0} ^990099Surface Paint^777777.^000000
+Description: ^777777Can only be used
+Description: ^777777Enables a {0}% chance of
+Description: ^777777Enables forging of
+Description: ^777777Inflicts melee physical damage
+Duration: {0} minutes^000000
+Element: ^0000BBWater ^000000
+Inflicts more damage when under
+Requires ^008800Shield^777777. ^000000
+Requires ^990099Makeover Brush^777777.
+Requires ^990099Paint Brush^777777.
+Skill Form: ^FF0000Offensive ^000000^777777, Es- Type ^000000
+Type: ^000099Trap^000000
+[Es-] Skills: ^777777Can only be used on monsters.^000000
+[Lv {0}]: ^777777ATK {1}%,
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFShadow Exceed^777777) per Hit
+[Lv {0}]: ^777777Chance: {1}%^000000
+[Lv {0}]: ^777777MATK {1}%,
+[Lv {0}]: ^777777Recovers {1}+(^0000FFMastery^777777 Lv x{2}) HP,
+[Lv {0}]: ^777777{1}% damage^000000
+[Lv {0}]:^777777 Lasts {1} sec ^000000
+\"Es\" type magic can only be used on monsters. If it is used on a player character, nothing happens and the caster will be stunned for {0} sec (not reduced by Vit). ^000000
+^CC3399Requirement: Deep Sleep Lullaby {0}^000000
+^CC3399Requirement: Feeling of Sun Moon Star {0}^000000
+^CC3399Requirement: Magic Book Mastery {0}^000000
+^CC3399Requirement: Mirage {0}^000000
+^CC3399Requirement: Ninja Mastery {0}^000000
+^CC3399Requirement: P.F.I {0}, Intensive Aim {1}^000000
+^CC3399Requirement: Pharmacy {0}^000000
+^CC3399Requirement: Self Study Sorcery {0}^000000
+^CC3399Requirement: Special Pharmacy {0}^000000
+^CC3399Requirement: Trap Research {0}^000000
+^CC6600HP^777777 per {0} seconds, if the target is equipped
+on the used ^0000FFMild Wind^777777.
+to the ^0000FFSelf Study Tactics^777777 skill level,
+{0} ^990099Empty Bottle^777777, {1} ^990099Holy Water^777777,
+{0}^CC3399Requirement: Pharmacy {1} ^000000
+ {0}% Chance of Healing Enemy^000000
+ {0}% Chance of Healing Master
+ {0}% Chance of Healing Self
+((^0000FFTalisman^777777+^0000FFSoul Mastery^777777 Lv)x{0})%^000000
+(^0000FFAiming Count^777777 x{0})% per Hit/AoE: {1}x{2} cells
+(^0000FFAiming Count^777777 x{0})% per Hit/AoE: {1}x{2} cells^000000
+(^0000FFAiming Count^777777 x{0})%/AoE: {1}x{2} cells
+(^0000FFAiming Count^777777 x{0})%/AoE: {1}x{2} cells^000000
+(^0000FFMagic Sword Mastery^777777 Lv x{0})%^000000
+({0} +{1}% MaxSP) SP^000000
+({0}% Normal + {1}% Explosive)^000000
++{0}% Attack Speed, +{1}% Ranged Damage^000000
++{0}% Magical Damage, INT +{1}^000000
++{0}% SP Recovery^000000
++{0}% Tolerance^000000
+-{0}% Ghost Magic SP Cost^000000
+-{0}% Variable Casting Time,
+AP Cost: Max {0} every {1} seconds^000000
+AP Cost: ^FF0000AP {0}^000000
+AP Recovery: ^0054FF{0} (Lv {1}~{2}), {3} (Lv {4}~{5})^000000
+ATK +{0}, MATK +{1}, Duration: {2} seconds,
+ATK {0}+(^0000FFAiming Count^777777 x{1})% per Hit^000000
+AoE - Revolver: {0}x{1} cells/Rifle: {2}x{3} cells^000000
+AoE - Shotgun: {0}x{1} cells/Gatling Gun: {2}x{3} cells/
+AoE: Diamond({0} cells)
+AoE: {0}x{1} cells/ Shooting Stars per Drop: {2}^000000
+AoE: {0}x{1} cells/Hits up to {2} targets^000000
+AoE: {0}x{1} cells/S.MATK +{2} for {3} seconds^000000
+Blaze Chance: {0}%^000000
+Burning Chance: {0}%^000000
+Can be used in WoE and PVP mode only.
+Cast Delay: {0} seconds^000000
+Caster: MATK {0}+(^0000FFMastery^777777 Lv x{1})% per Hit
+Chance for AP Recovery: {0}%^000000
+Chance {0}%, Duration: {1} seconds^000000
+Concretion Chance: {0}%^000000
+Consume {0}% SP from revival target^000000
+Consumes {0} SP per second^000000
+Consumes {0} ^990099Glistening Coat^777777.^000000
+Consumes {0} ^990099Trap^777777.^000000
+Consumes {0} ^990099Traps^777777.^000000
+Consumes {0}% HP/{1}% SP every {2} seconds^000000
+Cost: ^FF0000{0}^000000
+Critical +{0}/Duration: {1} seconds^000000
+Damage +(^0000FFLesson^777777 Lv)^000000
+Damage +{0}, SP cost -{1}%^000000
+Damage taken +{0}%/Duration: {1} seconds^000000
+Description: ^000099Space^777777-only skill:
+Description: ^777777Concentrates elemental magic
+Description: ^777777When sung by the caster and
+Dragon Breath - Water Damage +{0}%^000000
+Drains {0}% SP/second^000000
+Duration {0} seconds^000000
+Duration: {0} seconds, Cast Delay: {1} seconds^000000
+Each cast requires {0} ^008800Glistening Coat^777777. ^000000
+Effect Duration: {0} seconds^000000
+Element: ^777777Holy ^000000
+Fall Area: {0}x{1} cells/Explosion Area: {2}x{3} cells^000000
+Grenade Launcher: {0}x{1} cells^000000
+HIT -{0}%/cell^000000
+HP Recovery Rate +{0}%^000000
+Holy Elemental Magic Damage +{0}%^000000
+Holy Resistance +{0}%^000000
+If in ^0000FFMadness^777777 state, the effect
+If the skill is used while in an ^0000FFOvercharged^777777 state,
+Increases Movement Speed^000000
+Inflicts more damage when the caster is
+Knockback: {0} cells^000000
+MATK {0}+((^0000FFMastery^777777 Lv x{1}) x^990099Soul Energy^777777)%
+MATK {0}+(^0000FFFidus Animus^777777 Lv x{1})% per Hit^000000
+MATK {0}+(^0000FFTalisman Mastery^777777 Lv x{1})%^000000
+Max Level:{0}
+Melee and Ranged Physical Damage +{0}%/
+Movement Speed +{0}%, Duration: {1} seconds^000000
+Movement Speed +{0}%/Duration: {1} seconds^000000
+Movement Speed +{0}%^000000
+P.ATK and S.MATK +{0},
+P.ATK/S.MATK/H.PLUS +{0}^000000
+Physical Damage +{0}%^000000
+Physical Damage taken -{0}%/
+Range: {0} cells^000000
+Rapid Cooling Chance: {0}%^000000
+Recovers {0}% MaxHP and {1}% MaxSP/
+Recovers {0}% MaxHP/AoE: {1}x{2} cells^000000
+Recovers {0}% of MaxHP/AoE: {1}x{2} cells^000000
+Reduction lasts for {0} seconds^000000
+Resistance -{0}%^000000
+Restore {0} HP per second^000000
+SP Consumption +{0}%^000000
+SP Consumption: {0}%^000000
+SP: {0}+(^0000FFTalisman Mastery^777777 Lv x{1})
+Severe Poison Chance: {0}%^000000
+Skill Form: ^339900Plant(Supportive)^000000
+Skill Form: ^339900Seafood(Supportive)^000000
+Sonic Brand Duration: {0} seconds^000000
+Sound Wave Duration: {0} seconds^000000
+The attack element depends on the
+Torrent Chance: {0}%^000000
+Trigger Chance {0}%, Duration: {1} seconds^000000
+Triggered by ^0000FFElemental Integration^777777.^000000
+Type: ^000099Dance Skill^000000
+Type: ^000099Song Skill^000000
+Type: ^FF0000Magical, Debuff^000000
+Warg Bite Chance {0}%^000000
+[Level {0}]:^777777 Discount Rate {1}% ^000000
+[Lv {0}] - {1} - {2} sec / {3} sec ^000000
+[Lv {0}]: ^777777+{1} INT, +{2} STR^000000
+[Lv {0}]: ^777777+{1}% Attack Speed +(^0000FFLesson^777777 Lv), -{2}% Fixed Casting Time^000000
+[Lv {0}]: ^777777+{1}% Damage, {2} Zeny^000000
+[Lv {0}]: ^777777+{1}% Elemental Resistance,
+[Lv {0}]: ^777777+{1}% Resistance, +%{2} Physical/
+[Lv {0}]: ^777777-{1}% Movement Speed^000000
+[Lv {0}]: ^777777-{1}% SP Consumption^000000
+[Lv {0}]: ^777777AGI +{1}/DEX +{2}/FLEE +{3}^000000
+[Lv {0}]: ^777777AGI/DEX -{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777AP Drain: {1}, Chance: {2}%^000000
+[Lv {0}]: ^777777ASPD +{1}, HIT -{2}^000000
+[Lv {0}]: ^777777ASPD +{1}, Perfect Hit +{2}%,
+[Lv {0}]: ^777777ATK +{1} +(^0000FFLesson^777777 Lv)^000000
+[Lv {0}]: ^777777ATK +{1}, DEF +{2}^000000
+[Lv {0}]: ^777777ATK +{1}, HIT +{2}, Duration: {3} seconds^000000
+[Lv {0}]: ^777777ATK +{1}, MaxHP +{2}, MaxSP +{3},
+[Lv {0}]: ^777777ATK +{1}, P.ATK +{2},
+[Lv {0}]: ^777777ATK +{1}, Perfect HIT +{2},
+[Lv {0}]: ^777777ATK {1} +(^0000FFCart Remodeling^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777ATK {1}% + Axe Weight, Range: {2} cells^000000
+[Lv {0}]: ^777777ATK {1}% per Hit, Duration: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}% per Hit, FLEE +{2},
+[Lv {0}]: ^777777ATK {1}% per Hit/ {2}% chance for {3} Hits^000000
+[Lv {0}]: ^777777ATK {1}%(^00A100Player^777777)/{2}%(^00A100Monster^777777),
+[Lv {0}]: ^777777ATK {1}%, Bite Wound: For {2} sec
+[Lv {0}]: ^777777ATK {1}%, Bleeding Chance {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Blind & Stun Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Brand Duration: {2} seconds,
+[Lv {0}]: ^777777ATK {1}%, Break: {2}%, Bleeding: {3}%^000000
+[Lv {0}]: ^777777ATK {1}%, Cooldown: {2} seconds^000000
+[Lv {0}]: ^777777ATK {1}%, Critical +{2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Deep Blind Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, HIT +{2}, Range: {3} cells^000000
+[Lv {0}]: ^777777ATK {1}%, HIT +{2}/AoE: {3}x{4} cells^000000
+[Lv {0}]: ^777777ATK {1}%, HIT -{2}/AoE: {3}x{4} cells^000000
+[Lv {0}]: ^777777ATK {1}%, Immobilize Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Physical Damage +{2}%^000000
+[Lv {0}]: ^777777ATK {1}%, Stun Chance: {2}%,
+[Lv {0}]: ^777777ATK {1}%, Unlucky Chance: {2}%^000000
+[Lv {0}]: ^777777ATK {1}%, {2}% Chance^000000
+[Lv {0}]: ^777777ATK {1}%/{2}% (AoE),
+[Lv {0}]: ^777777ATK {1}%/{2}%(Secondary)
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFChasing^777777)
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFChasing^777777) per Hit
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFDragonic Aura^777777) per Hit^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEarth Shaker^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnhanced^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFEnraged^777777)/
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFInspiration^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFMoon Slasher^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFMystic Symphony^777777) per Hit
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFOleum Sanctum^777777),
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFSound Brand^777777) per Hit^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^0000FFVigor^777777) per Hit^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^990099Instrument/Whip^777777)^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^990099Knuckle^777777),
+[Lv {0}]: ^777777ATK {1}%/{2}%(^990099Rifle^777777), Bleeding: {3}%^000000
+[Lv {0}]: ^777777ATK {1}%/{2}%(^990099Two-Handed Sword^777777)/
+[Lv {0}]: ^777777ATK {1}%:
+[Lv {0}]: ^777777ATK {1}+(STR x{2})%/AoE: {3}x{4} cells^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFAdvanced Trap^777777 x{2})%
+[Lv {0}]: ^777777ATK {1}+(^0000FFBionic Mastery^777777 Lv x{2})% per Hit^000000

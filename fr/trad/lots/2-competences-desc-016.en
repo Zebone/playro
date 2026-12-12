@@ -1,0 +1,250 @@
+Description: ^777777Harvests souls when attacking.
+Description: ^777777Has a chance to cancel
+Description: ^777777Has a chance to counter an attack,
+Description: ^777777Has a chance to drain the
+Description: ^777777Has a chance to switch
+Description: ^777777Heals a ^990099Homunculus^777777 with an
+Description: ^777777Heals wound by licking
+Description: ^777777Helps avoiding dangerous situations by temporarily increasing player's and Homunculus's movement speed.
+Description: ^777777Hide yourself with this
+Description: ^777777Hides under the ground to
+Description: ^777777Hides under the ground to avoid enemy attack. Detection skills will cancel hiding status. ^000000
+Description: ^777777Hides yourself behind
+Description: ^777777Hides yourself behind walls
+Description: ^777777Hit an enemy with crushing force.
+Description: ^777777Hit an enemy with spiraling strikes
+Description: ^777777Hits an enemy with crushing
+Description: ^777777Hits an enemy with crushing force. If the Fatal Blow skill is learned, Bash will have an added Stun effect at levels {0} and higher. ^000000
+Description: ^777777Hits an enemy with spiraling strikes that immobilize it for a second and inflict an amount of damage determined by the skill's level and the weight of the equipped weapon.
+Description: ^777777Hits enemies in area with a slow sonic attack, piercing their defense. Deals {0}+{1}*SkillLV damage every {2} seconds for {3} seconds ({4} attacks). Also occurs where two Bard songs overlap. ^000000
+Description: ^777777Hits for an Atk of ({0}+{1}*SkillLV)%. Number of hits depends on the size of the target. Small = {2}, Medium = {3}, Large = {4}. Players are considered to be medium. ^000000
+Description: ^777777Hits one enemy with an Atk of ({0}+{1}*SkillLV)%. The enemy is knocked back up to {2} cells. If that enemy hits any other enemies, then the hit becomes a {3}x{4} cell melee splash attack at that point with additional damage to these secondary targets. During the Cast Time character's Def is reduced to {5}/{6}. ^000000
+Description: ^777777Homunculus self destructs and inflicts defense ignoring damage on everything within a {0}x{1} cells around it. The damage is based on the Homunculus Maximum HP, and after the attack, its intimacy is reduced to {2}. ^000000
+Description: ^777777Hurls spheres of water at
+Description: ^777777Hurls spheres of water at high velocity at a targeted enemy.
+Description: ^777777I can feel the angel's desire to save
+Description: ^777777Identifies an unknown item,
+Description: ^777777If enemy is using a Sword Class Weapon, activating this skill can deflect attacks, reducing damage from Swords by half.
+Description: ^777777If enemy is using a ^990099Sword^777777
+Description: ^777777If the caster uses this
+Description: ^777777Imbues ^0000FFDouble Attack^777777 skill
+Description: ^777777Immediately activates traps
+Description: ^777777Immediately casts ^0000FFSafety Wall^777777
+Description: ^777777Immediately cool down ^0000FFMado
+Description: ^777777Immobilizes an enemy for {0}
+Description: ^777777Immobilizes both the caster and an enemy until either one of them dies. Increasing this skill allows the use of other skills during the Blade Stop status. Ineffective against Boss monsters.
+Description: ^777777Improve Maximum Weight Limit. ^000000
+Description: ^777777Improves ABR (^0000FFAutomatic
+Description: ^777777Improves ^0000FFPlant Creature^777777s
+Description: ^777777Improves one's fighting
+Description: ^777777Improves the ^0000FFSuperior
+Description: ^777777Improves the ^CC6600HIT^777777 rate and
+Description: ^777777Improves weapon knowledge in order to create arms of higher quality. ^000000
+Description: ^777777Incoming damage is reduced
+Description: ^777777Increase
+Description: ^777777Increase Atk by {0}+{1}*SkillLV and Def by {2}+{3}*SkillLV of all party members within area of effect. Cannot be canceled by Dispell. ^000000
+Description: ^777777Increase Hit of players in the area of effect by +{0} per SkillLV.
+Description: ^777777Increase Homunculus's INT and STR.^000000
+Description: ^777777Increase Maximum SP of all players in the area of effect by ({0}+SkillLV)%. Reduces consumption of all skills within area of effect by ({1}+{2}*SkillLV)%.
+Description: ^777777Increase attack damage, and add the
+Description: ^777777Increase targeted player's Dex, Int and Str for
+Description: ^777777Increase the Homunculus's Attack
+Description: ^777777Increase the maximum capacity of guildsmen by +{0} per SkillLV. ^000000
+Description: ^777777Increase weapon's ^CC6600ATK^777777 and
+Description: ^777777Increase your Homunculus's Int and Str.
+Description: ^777777Increases Agi and movement speed of target. This skill consume {0} HP and will fail if the caster has less than {1} HP. ^000000
+Description: ^777777Increases Agi of target by {0}+SkillLV and increases movement speed by {1}%. Casting is accompanied by the \"Agi UP\" message over the target. Dispels Decrease Agility when cast. Dispelled by Decrease Agility and Quagmire.
+Description: ^777777Increases Attack Power against Brute and Insect monsters. ^000000
+Description: ^777777Increases Attack Power based on the number of Party Members on the same map.
+Description: ^777777Increases Attack Speed and damage with Book class weapons. ^000000
+Description: ^777777Increases Critical Rate of all players in the area of effect by {0}% per SkillLV.
+Description: ^777777Increases Defense against Demons and Undead monsters. Base level affects Defense rating. ^000000
+Description: ^777777Increases Dex and Agi of the character. Only affected by base stats. Detects hidden and cloaked characters within a {0} cells range. ^000000
+Description: ^777777Increases EXP given by Target of the Moon (monsters only) in the Day of the Moon by ({0}*SkillLV)%. ^000000
+Description: ^777777Increases EXP given by Target of the Stars (monsters only) in the Day of the Stars by ({0}*SkillLV)%. ^000000
+Description: ^777777Increases EXP given by Target of the Sun (monsters only) in the Day of the Sun by ({0}*SkillLV)%. ^000000
+Description: ^777777Increases Hit and attack range of bow class weapon. ^000000
+Description: ^777777Increases MaxHP and resistance against Holy elemental attacks. ^000000
+Description: ^777777Increases Maximum HP of all players in the area by ({0}+{1}*SkillLV)%. Also creates a healing zone, restoring {2}+{3}*SkillLV HP every {4} seconds in the area of effect for up to {5} minutes ({6} times total). ^000000
+Description: ^777777Increases Movement Speed when a Pushcart is equipped.
+Description: ^777777Increases SP regen by training in the Ninja Arts.
+Description: ^777777Increases Throw Shuriken damage. ^000000
+Description: ^777777Increases ^0000BBWater^777777, ^33CC00Wind^777777,
+Description: ^777777Increases ^0000FFHomunculus Dieter's^777777 ^CC6600ATK^777777.^000000
+Description: ^777777Increases ^0000FFHomunculus^777777' ^CC6600FLEE^777777 and
+Description: ^777777Increases ^0000FFHomunculus^777777' damage for
+Description: ^777777Increases ^0000FFSonic Blow^777777
+Description: ^777777Increases ^0000FFThrow Shuriken^777777
+Description: ^777777Increases ^009999Holy^777777 elemental magic
+Description: ^777777Increases ^990099Axe^777777 class weapon
+Description: ^777777Increases ^990099Mace^777777 class
+Description: ^777777Increases ^990099Musical
+Description: ^777777Increases ^990099One-Handed Sword^777777
+Description: ^777777Increases ^990099Spear^777777 class
+Description: ^777777Increases ^990099Two-Handed Sword^777777
+Description: ^777777Increases ^990099Weapon Damage^777777 by
+Description: ^777777Increases ^990099Whip^777777 class
+Description: ^777777Increases ^CC6600AP^777777 recovery when using
+Description: ^777777Increases ^CC6600ATK^777777 and ^CC6600DEF^777777
+Description: ^777777Increases ^CC6600ATK^777777 and ^CC6600MATK^777777 of ^0000FFSera^777777.^000000
+Description: ^777777Increases ^CC6600Attack Range^777777
+Description: ^777777Increases ^CC6600Attack Range^777777 and
+Description: ^777777Increases ^CC6600Critical^777777
+Description: ^777777Increases ^CC6600DEX^777777.^000000
+Description: ^777777Increases ^CC6600FLEE^777777 and when
+Description: ^777777Increases ^CC6600FLEE^777777 rate
+Description: ^777777Increases ^CC6600FLEE^777777. ^CC6600FLEE^777777
+Description: ^777777Increases ^CC6600HIT^777777 and
+Description: ^777777Increases ^CC6600HIT^777777 of ^0000FFCart
+Description: ^777777Increases ^CC6600HP^777777 regen while
+Description: ^777777Increases ^CC6600MATK^777777 of caster
+Description: ^777777Increases ^CC6600MDEF^777777 and
+Description: ^777777Increases ^CC6600MaxHP^777777 of nearby
+Description: ^777777Increases ^CC6600MaxSP^777777 and
+Description: ^777777Increases ^CC6600MaxSP^777777 and ^CC6600SP^777777
+Description: ^777777Increases ^CC6600MaxSP^777777 of
+Description: ^777777Increases ^CC6600MaxSP^777777. Whenever
+Description: ^777777Increases ^CC6600P.ATK^777777 and
+Description: ^777777Increases ^CC6600P.ATK^777777 and ^CC6600S.MATK^777777
+Description: ^777777Increases ^CC6600P.ATK^777777,
+Description: ^777777Increases ^CC6600RES^777777
+Description: ^777777Increases ^CC6600S.MATK^777777 and
+Description: ^777777Increases ^CC6600SP^777777 and
+Description: ^777777Increases ^CC6600SP^777777 regen by
+Description: ^777777Increases a ^00A100Monk^777777 class
+Description: ^777777Increases a targeted
+Description: ^777777Increases amount of ^990099Zeny^777777
+Description: ^777777Increases attack range and HIT when equipped with Gun class weapons. ^000000
+Description: ^777777Increases attack rate of all players in the area of effect by ({0}+SkillLV)%. Stacks with Speed Potions but not with Adrenaline Rush or Weapon Quicken. ^000000
+Description: ^777777Increases attack speed when using a One-Handed Sword class weapon.
+Description: ^777777Increases attack speed when using spear weapon for skill duration. ^000000
+Description: ^777777Increases attack speed while mounted on a Pecopeco.
+Description: ^777777Increases attack strength against Demon and Undead monsters. Base level affects attack rating. ^000000
+Description: ^777777Increases caster's speed
+Description: ^777777Increases character's Dex. ^000000
+Description: ^777777Increases damage
+Description: ^777777Increases damage against
+Description: ^777777Increases damage and ^CC6600HIT^777777
+Description: ^777777Increases damage inflicted
+Description: ^777777Increases damage inflicted with Axe class weapons. ^000000
+Description: ^777777Increases damage of all Level {0} Weapons within area of effect by Def-ignoring +{1}+{2}*SkillLV. Cannot be canceled by Dispell. ^000000
+Description: ^777777Increases damage with Mace class weapons. ^000000
+Description: ^777777Increases damage with One-Handed Sword and Dagger class weapon. ^000000
+Description: ^777777Increases damage with Spear class weapons. When riding a pecopeco, the bonus damage increased by {0} per level. ^000000
+Description: ^777777Increases damage with Two-Handed Sword class weapon. ^000000
+Description: ^777777Increases damage with ^990099Bare
+Description: ^777777Increases damage with bare hands and Knuckle class weapons. ^000000
+Description: ^777777Increases damaged inflicted
+Description: ^777777Increases damaged inflicted with Katar class weapons. ^000000
+Description: ^777777Increases effectiveness of
+Description: ^777777Increases effectiveness of created potions, as well as increases potion creation success rate. ^000000
+Description: ^777777Increases flee rate. Flee rate increases upon reaching {0}nd class. ^000000
+Description: ^777777Increases flee rate. ^000000
+Description: ^777777Increases gained exp from mobs killed within the area of effect by ({0}+{1}*SkillLV)%. Cannot be canceled by Dispell. ^000000
+Description: ^777777Increases magic skill range
+Description: ^777777Increases magical damage against
+Description: ^777777Increases maximum ^CC6600Weight Limit^777777.^000000
+Description: ^777777Increases maximum carrying capacity. ^000000
+Description: ^777777Increases melee physical
+Description: ^777777Increases monster's Atk by +{0}%, but halves their Def. You can cast Esma within {1} seconds after using Eske.
+Description: ^777777Increases movement speed and Flee Rate of the caster and Party Members.
+Description: ^777777Increases parent's
+Description: ^777777Increases physical and magical
+Description: ^777777Increases physical attack
+Description: ^777777Increases physical damage against
+Description: ^777777Increases physical damage to all
+Description: ^777777Increases physical defense and
+Description: ^777777Increases resistance against elemental attacks and status ailments for all players in area of effect. Cannot be canceled by Dispell. ^000000
+Description: ^777777Increases resistance and damage against Dragon monsters. Mastering this skill will add +{0} INT. ^000000
+Description: ^777777Increases resistance to
+Description: ^777777Increases resistance to Fire and Neutral elemental attacks. ^000000
+Description: ^777777Increases resistance,
+Description: ^777777Increases summoned ^0000FFElemental's^777777
+Description: ^777777Increases target's ^CC6600Defense^777777
+Description: ^777777Increases targeted
+Description: ^777777Increases the Critical Damage Rate
+Description: ^777777Increases the Sonic Blow Hit by +{0} and Damage by +{1}% ^000000
+Description: ^777777Increases the ^CC6600ATK^777777 and
+Description: ^777777Increases the ^CC6600ATK^777777 and ^CC6600MATK^777777 of ^0000FFHomunculus Bayeri^777777.^000000
+Description: ^777777Increases the ^CC6600ATK^777777 of ^0000FFHomunculus Eleanor^777777.^000000
+Description: ^777777Increases the ^CC6600Attack
+Description: ^777777Increases the ^CC6600EXP^777777
+Description: ^777777Increases the ^CC6600FLEE^777777 and
+Description: ^777777Increases the ^CC6600HIT^777777 rate
+Description: ^777777Increases the ^CC6600MATK^777777 of ^0000FFHomunculus Eira^777777.^000000
+Description: ^777777Increases the ^CC6600MaxHP^777777
+Description: ^777777Increases the chance of
+Description: ^777777Increases the chance of dealing double attacks when using ^008800Dagger^777777 class weapons. This skill also affects Left-Hand damage with ^008800Katar^777777 class weapons. ^000000
+Description: ^777777Increases the chance of success when using the Cultivation skill, as well as resistance to the Fire elemental attacks. ^000000
+Description: ^777777Increases the chance to hit Critical.^000000
+Description: ^777777Increases the damage
+Description: ^777777Increases the damage done
+Description: ^777777Increases the damage inflicted by Falcon. ^000000
+Description: ^777777Increases the damage of the weapon in the left hand when equipped with dual weapons.
+Description: ^777777Increases the damage of the weapon in the right hand when equipped with dual weapons.
+Description: ^777777Increases the defense of the
+Description: ^777777Increases the duration of
+Description: ^777777Increases the duration of the Adrenaline Rush, Power Thrust and Weapon Perfection skills by {0}%.
+Description: ^777777Increases the effects of ^00A100Wind Hawk^777777
+Description: ^777777Increases the efficiency of
+Description: ^777777Increases the gravity in a
+Description: ^777777Increases the gravity in a {0}*{1} AoE which will decrease the Attack Speed of enemies and cause continuous damage that ignore Defense.
+Description: ^777777Increases the insight of talismans,
+Description: ^777777Increases the owner's ^CC6600P.ATK^777777 for a certain period of time.^000000
+Description: ^777777Increases the owner's ^CC6600RES^777777 and ^CC6600MRES^777777 for a certain duration.^000000
+Description: ^777777Increases the power of Enjoyable Rest by ({0}+{1}*SkillLV)% and Maximum SP by {2}*SkillLV. Also, if your BaseLV is above {3}, Kaina reduce Estin, Estun, Esma's SP Cost by ({4}*SkillLV)%.
+Description: ^777777Increases the success rate of finding ores dropped from monsters. ^000000
+Description: ^777777Increases the success rate of forging items with ^008800Oridecon^777777. ^000000
+Description: ^777777Increases the temperature in
+Description: ^777777Increases trap damage and
+Description: ^777777Increases weapon damage by spending a certain amount of zeny.
+Description: ^777777Increases whip type weapon damage and effectiveness of dancing skills by {0} per SkillLV. This skill also partially counters the walking speed reduction while performing. ^000000
+Description: ^777777Increases your ^0000FFRage Counter^777777
+Description: ^777777Increases your ^CC6600Attack Power^777777.^000000
+Description: ^777777Increases your ^CC6600DEF^777777
+Description: ^777777Increases your ^CC6600MaxHP^777777
+Description: ^777777Indiscriminately fires around
+Description: ^777777Induces mental turmoil in
+Description: ^777777Induces mental turmoil in an enemy that will reduce its Magic Defense, but will also increases its Magic Attack Power.
+Description: ^777777Inflict double damage on a target
+Description: ^777777Inflicts Defense piercing damage that has a chance of causing Bleeding status on its target.
+Description: ^777777Inflicts Fire elemental damage at a target by shooting flaming petals.
+Description: ^777777Inflicts ^0000BBWater^777777 magic
+Description: ^777777Inflicts ^009900Holy^777777 elemental magic damage that ignores magic defense to enemies within range.
+Description: ^777777Inflicts ^009999Holy^777777 elemental magic
+Description: ^777777Inflicts ^009999Holy^777777 elemental melee physical damage to one target that ignores the target's physical defense.
+Description: ^777777Inflicts ^009999Neutral^777777 elemental
+Description: ^777777Inflicts ^009999Neutral^777777 elemental magic
+Description: ^777777Inflicts ^009999Neutral^777777 elemental magic damage that ignores magic defense to one target and enemies within the surrounding range.
+Description: ^777777Inflicts ^009999Neutral^777777 elemental melee physical
+Description: ^777777Inflicts ^009999Neutral^777777 elemental melee physical damage that ignores physical defense to enemies within range.
+Description: ^777777Inflicts ^009999Neutral^777777 magical
+Description: ^777777Inflicts ^33CC00Wind^777777 elemental magic damge to one target that ignores the target's magic defense.^000000
+Description: ^777777Inflicts ^663399Poison^777777 elemental
+Description: ^777777Inflicts ^663399Poison^777777 elemental ranged physical damage to one target that ignores the target's physical defense.
+Description: ^777777Inflicts ^663399Stone Curse^777777 to a
+Description: ^777777Inflicts ^663399Stun^777777 status on
+Description: ^777777Inflicts ^CC5500Earth^777777 elemental
+Description: ^777777Inflicts ^CC6600Defense^777777 piercing
+Description: ^777777Inflicts ^FF0000Fire^777777 elemental
+Description: ^777777Inflicts a powerful ranged physical
+Description: ^777777Inflicts a ranged attack to a target, calculated as half of the target's DEF added to half of its MDEF, that is affected by the caster's INT and ATK. ^000000
+Description: ^777777Inflicts a scratch wound on
+Description: ^777777Inflicts a strong melee
+Description: ^777777Inflicts damage and ^663399Stun^777777
+Description: ^777777Inflicts damage on a target
+Description: ^777777Inflicts damage to enemies
+Description: ^777777Inflicts devastating damage
+Description: ^777777Inflicts devastating damage to an enemy by firing multiple bullets at once.
+Description: ^777777Inflicts everything (including players) with stun within area of effect. In PvP or Guild siege area, this skill works on caster as well. Stun chance is ({0}+{1}*SkillLV)% and the duration is {2} seconds. ^000000
+Description: ^777777Inflicts large ranged physical
+Description: ^777777Inflicts long range physical
+Description: ^777777Inflicts long-range physical
+Description: ^777777Inflicts magical damage and
+Description: ^777777Inflicts melee physical damage to
+Description: ^777777Inflicts physical
+Description: ^777777Inflicts powerful melee physical
+Description: ^777777Inflicts ranged physical damage by
+Description: ^777777Inflicts special melee physical
+Description: ^777777Inflicts strong physical
+Description: ^777777Inflicts the ^663399Stun^777777 status to

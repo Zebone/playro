@@ -1,0 +1,250 @@
+[Event]Power Booster x {0}
+[Grade A]: Damage against enemies of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade A]: Damage against enemies of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade A]: Damage against enemies of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade A]: Damage against enemies of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade A]: MATK +{0}%, S.MATK +{1}.
+[Grade A]: Magical Damage against enemies of every element +{0}%
+[Grade A]: Physical Damage against enemies of every element +{0}%
+[Grade B]: Damage against enemies of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade B]: Damage against enemies of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade B]: Damage against enemies of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade B]: Damage against enemies of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade C]: Damage against enemies of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade C]: Damage against enemies of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade C]: Damage against enemies of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade C]: Damage against enemies of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^777777Neutral^000000 and ^663399Poison^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Angel^000000 and ^FF0000Demon^000000 race +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Dragon^000000 and ^FF0000Undead^000000 race +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Fish^000000 and ^FF0000Demi-Human^000000 race +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Formless^000000 and ^FF0000Insect^000000 race +{0}%.
+[Grade C]: Damage against monsters of ^FF0000Plant^000000 and ^FF0000Brute^000000 race +{0}%.
+[Grade C]: Melee Physical Damage +{0}%. P.ATK +{1}
+[Grade D]: ATK +{0}%, ATK +{1}
+[Grade D]: ATK +{0}%, POW +{1}
+[Grade D]: ATK +{0}, MATK +{1}.
+[Grade D]: Damage against enemies of ^0000BBWater^000000 and ^777777Holy^000000 element +{0}%.
+[Grade D]: Damage against enemies of ^33CC00Wind^000000 and ^CC5500Earth^000000 element +{0}%.
+[Grade D]: Damage against enemies of ^777777Ghost^000000 and ^777777Undead^000000 element +{0}%.
+[Grade D]: Damage against enemies of ^FF0000Fire^000000 and ^777777Shadow^000000 element +{0}%.
+[Grade D]: MATK +{0}%, MATK +{1}
+[Grade D]: POW +{0}, CON +{1}, ATK +{2}.
+^000088(Pinguicula, Luciola Vespa, Cornus, Naga, Tendrillion)^000000
+^000088Exp rate is increased to {0}% for {1} minutes^000000.
+^000088If you show this to the NPC \"Silt\", you will be able to receive special magic.^000000
+^0000CCCooldown:^339900 {0}^000000 minutes
+^0000CCEffect:^000000 Disable EXP loss penalty when character dies
+^0000CCEffect:^000000 HIT +{0}
+^0000CCEffect:^000000 Item drop rate +{0}%
+^0000CCHeal:^000000 Some HP and SP
+^0000CCType:^000000 Cooking Tool
+^0000FFRefine Level +{0}^000000: Magical Damage against enemies of every size +{1}%.
+^0000FFRefine Level +{0}^000000: Physical Damage against enemies of every size +{1}%.
+^0000FFRefine Level^000000 of ^990099Bloody Muffler^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of ^990099Scaraba High Heels^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of ^990099Shoes^000000 is ^0000FF+{0} or higher^000000:
+^0000FFRefine Level^000000 of equipped ^990099Armor^000000 is ^0000FF+{0} or higher^000000:
+^0000FFSlaughter^000000 Lv {0}
+^0000FFUp to {0} valid searches can be conducted per use.^000000
+^008800Assaulter Card^000000
+^008800Enchanted Peach Tree Card^000000
+^008800Geographer Card^000000
+^008800Green Ferus Card^000000
+^008800Heirozoist Card^000000
+^008800Holden Card^000000
+^008800Merman Card^000000
+^008800Muka Card^000000
+^008800Myst Case Card^000000
+^008800Solider Card^000000
+^008800Stainer Card^000000
+^008800The Paper Card^000000
+^008800Wickebine Tres Card^000000
+^008800Zhu Po Long Card^000000
+^6666CCDemihuman^000000 monsters
+^CC3D3D[Event Effect]^000000
+^FF0000Cannot be refunded once opened.^000000
+^FF0000Non refundable once opened
+^FF0000This box can be stored and traded, the items inside are account bound.^000000
+^FF0000This item can only be moved to storage.^000000
+^FF0000This item can only be put into storage.^000000
+^FF0000This item can only be sold to NPCs.
+^FF0000This item cannot be traded or moved to storage.^000000
+^FF0000This item cannot be traded with others.^000000
+^FF0000This item is account bound.^000000
+^FF0000WARNING: This box has no contents if opened on the Valkyrie server.
+^ff0000(This item will be removed during the first regular maintenance in December {0}.)^000000
+^ff0000(This item will be removed during the first scheduled maintenance in April {0}.)^000000
+^ff0000(This item will be removed during the first scheduled maintenance in January {0}.)^000000
+^ff0000Attention! If there are more than {0} items in inventory, items may be lost.^000000
+^ff0000Attention! If there are more than {0} items in inventory, the items may be lost.^000000
+^ff0000Cannot be used in Herosria Siege.^000000
+^ff0000Includes {0} Kachua's Secret Key.^000000
+^ff0000This item is not tradable.^000000
+^ff0000Warning: Different types of battle manuals and effects do not stack.^000000
+a dragon's skull that
+a fairy in a far east
+a sheep's head that is
+about attacking. Reflects {0}% physical damage.
+adds {0}% resistance
+adorned with an engraving of the sun, symbolizing battle spirit and vigor.
+after using this item,
+against Curse status.
+against dragons.
+and Soul Linker Job^000000
+be as beautiful as
+brings happiness
+but can be placed
+by Kafra Headquarters.
+by sea adventurers.
+can carry on your
+certificate issued
+contains a Lotto Ball
+coveted by most
+each attack.
+effect once the player
+face from UV rays.
+feel might lighter
+for vacationing, and
+from Dragon Class
+from numbers {0}-{1}.
+generals in a far
+given to a special
+hat that lends a
+hat worn by military
+head warm, but is
+head. If you think
+headgear's
+healing wounds.
+in Kafra Storage.
+is floating on air.
+just an illusion.
+just like a scrumptious fish. It even has the
+lends a sense of
+like a Deviruchi that
+like a spinning windmill, but it doesn't generate
+like flapping angel
+look of cheerfulness
+look. LUK +{0}.
+makes girls look
+melee attack. Magic
+might change his mind
+monster damage by {0}%.
+mostly worn because
+of its fashionable
+of steel. Has a low
+once to Nogg Road,
+or ^663399Frozen^000000 statuses with
+or feel it move, it's
+owner every {0} seconds.
+physical attack has
+popularized by its use
+priests who worshiped agility in Odin's power.
+provides protection
+quiet and stability
+really cute when they
+receives its benefit.
+red hairbands that
+resistance to Magical
+same smell! AGI +{0},
+shields the wearer's
+skilled magic users.
+so adorable, an enemy
+strengthen weapons.
+that is effective in
+the head that overflows with water if shaken.
+the percentage of
+there will be no
+though it also makes
+to its wearer and
+to strengthen armor.
+used as a medicinal
+used in town, and the
+wearer feel as if he
+when you wear it,
+wings. It makes you
+within {0} minutes
+yarn that keeps the
+you feel pretty dizzy.
+you hear it meow
+{0} Big Defense
+{0} Big Magic Defense
+{0} Mad Bunny Scrolls
+{0} Small Defense
+{0} Small Magic
+{0} ^990099Detonator^000000
+{0} ^990099Gun Powder^000000
+{0} minute duration that is canceled when the player leaves the map or logs out.
+{0} weight, and cannot be equipped with a Pushcart,
+{0}'s tough guy style sunglasses that give its wearer a manly swagger.
+{0}. Blacksmith Blessing
+{0}. Blood Twig
+{0}. Bloody Mary
+{0}. Dried Banana
+{0}. Dried Starfruit
+{0}. Enrich Elunium
+{0}. Enrich Oridecon
+{0}. Greed Scroll
+{0}. HE Bubble Gum
+{0}. Idol's Perfume
+{0}. Rich ATK Potion
+{0}. Rich MATK Potion
+{0}. Rich Resist Potion
+{0}. Rich SP Candy
+{0}. Tomyum
+{0}. X{1} Battle Manual
+{0}nd classes
+{0}rd classes
+{0}x Blacksmith's Blessing
+{0}x Citizen Oda's Miracle Elixir
+{0}x Female Support GM(Mercenary)
+{0}x Heroic Backpack
+{0}x Loki's Whispers
+{0}x Male Support GM(Mercenary)
+{0}x Mental Potion
+{0}x Mother's Nightmare
+{0}x Nyangvine Mileage Coupon
+{0}x Safe to {1} Chance Box
+{0}x Transformation Scroll(Deviruchi)
+{0}x Transformation Scroll(Poring)
+{0}x [NotForSale] Awakening Potion
+{0}x [NotForSale] Brilliant Protection Box({1})
+{0}x [NotForSale] Red Potion Box({1})
+''Be strong, master!''
+(December {0}, {1} ~ February {2}, {3})
+(When the upgrade fails, Refine Level gets -{0})
+(^990099Smith Dagger, Smith Sword, Smith Two-Handed Sword, Smith Axe, Smith Mace, Smith Brass Knuckle and Smith Spear^000000)
+(^ff0000The item will be deleted when the event ends.^000000)
++{0} Food Box
++{0} Upgrade : Ignore physical defense of ^6666CCDemihuman^000000 monsters +{1}%, ^FF0000[Slaughter]^000000 Lv {2} (Damage bonus of Slaughter increases up to the upgrade level {3}.)
+- Advanced Package ({0} hours, Price: {1})
+- Costume Chick Hat
+- DEATH DOWN ({0} hours, Price: {1})
+- EXP UP ({0} hours, Price: {1})
+- ITEM UP ({0} hours, Price: {1})
+- {0}x +{1} Basic Food Pack
+- {0}x Heroic Desocketing Book
+- {0}x Party Buff Scroll Pack
+- {0}x Party Hard Pack
+-A Single Use.-
+<NAVI>Blacksmith Thorn<INFO>moc_para{0},{1},{2},{3}</INFO></NAVI>
+<NAVI>[Basta]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<NAVI>[Tunkarom]<INFO>itemmall,{0},{1},{2}</INFO></NAVI>
+<TIPBOX>[How to use guide]<INFO>{0}</INFO></TIPBOX>
+A Bow designed to help adventurers grow.
+A Box that contains {0} Turtle Hat.
+A Circlet that will be used in Carnival festival
+A Commemorative blindfold named after the most famous of Sages; Takius from the Ragnarok Anime.
+A Crown woven from Yggdrasil's Branches which represents new life after a sacrifice.
+A Four-leafed clover that brings its wearer luck.
+A Gym Pass that can be given to a special NPC to learn a skill that will increase your Maximum Weight Capacity by {0} For each skill Level.
+A Helm used in ancient western country that was famous for close formation and tight defense.
+A Jewelry Ring
+A Kafra name card issued by the Kafra Headquarters.
+A Magical Shield that has a strong resistance against every attack that an opponent tries to deal you.
+A Marionette doll that gives you strange chills when you wear it on your head.
+A Parchment written in ancient language. Maybe it was part of a map?

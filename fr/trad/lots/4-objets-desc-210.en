@@ -1,0 +1,250 @@
+{0}% chance to auto-cast Frost Nova lv.{1} when dealing Melee Physical Damage
+{0}% chance to auto-cast Hell Inferno lv.{1} when dealing Melee Physical Damage
+{0}% chance to auto-cast Level (Refine Level/{1}) ^0000FFCold Bolt^000000 when dealing melee physical attacks.
+{0}% chance to auto-cast Level (Refine Level/{1}) ^0000FFEarth Spike^000000 when dealing melee physical attacks.
+{0}% chance to auto-cast Level (Refine Level/{1}) ^0000FFFire Bolt^000000 when dealing melee physical attacks.
+{0}% chance to auto-cast Level (Refine Level/{1}) ^0000FFLightning Bolt^000000 when dealing melee physical attacks.
+{0}% chance to auto-cast Level {1} ^009900Blessing^000000 when receiving physical damage.
+{0}% chance to auto-cast Thunderstorm lv.{1} when dealing Melee Physical Damage
+{0}% chance to auto-cast ^009900Chain Lightning^000000 lv.{1} when dealing Melee Physical Damage.
+{0}% chance to auto-cast ^009900Frost Nova^000000 lv.{1} when dealing Melee Physical Damage.
+{0}% chance to auto-cast ^009900Hell Inferno^000000 lv.{1} when dealing Melee Physical Damage.
+{0}% chance to auto-cast ^009900Thunderstorm^000000 lv.{1} when dealing Melee Physical Damage.
+{0}% chance to increase ATK by {1}*Refine Level for {2} sec when dealing physical attacks.
+{0}% chance to increase DEX by {1} and Ranged Physical Damage by {2}% for {3} sec when dealing physical damage.
+{0}% chance to increase INT +{1} and MATK +{2}% for {3} sec when dealing magical damage.
+{0}% chance to increase STR by {1} and ATK by {2}% for {3} seconds when dealing physical damage.
+{0}% chance to inflict ^663399Coma^000000 on Normal monster when dealing physical damage.
+{0}% chance to inflict ^663399Critical Wound^000000 status on the target when dealing physical damage.
+{0}% chance to inflict ^663399Curse^000000 status on the target when dealing physical damage.
+{0}% chance to inflict ^663399Frozen^000000 status on the enemy when receiving physical damage.
+{0}% chance to inflict ^663399Silence^000000 status on the target when dealing physical damage.
+{0}% chance to inflict ^663399Stun^000000 status on the target when dealing magical attacks.
+{0}% chance to inflict ^663399Stun^000000 status on the target when dealing physical attacks.
+{0}% chance to restore {1} SP for {2} seconds when dealing magical attacks.
+{0}% chance to restore {1} SP for {2} seconds when dealing physical attacks.
+{0}% chance to restore {1}% of the damage deal into SP
+{0}% chance to restore {1}% of the inflicted damage as HP when performing a physical attack.
+{0}% chance to restore {1}% of the inflicted damage as SP when performing a physical attack.
+{0}% chance to transform into Alphoccio Basil when dealing physical damage.
+{0}% chance to transform into Cecil Damon when dealing physical damage.
+{0}% chance to transform into Celia Aldea when dealing magical damage for {1} seconds.
+{0}% chance to transform into Chen Liu when dealing physical damage for {1} seconds.
+{0}% chance to transform into Eremes Guile when dealing physical damage.
+{0}% chance to transform into Flamel Emure when dealing physical damage.
+{0}% chance to transform into Gertie Wi when dealing physical damage.
+{0}% chance to transform into Howard Alt-Eisen when dealing physical damage.
+{0}% chance to transform into Kathryne Keyron when dealing magical damage.
+{0}% chance to transform into Margaretha Sorin when dealing magical damage.
+{0}% chance to transform into Randel Lawrence when dealing physical damage.
+{0}% chance to transform into Seyren Windsor when dealing physical damage.
+{0}% chance to transform into Trentini when dealing physical damage.
+{0}% increase in Damage of [Triple Action]
+{0}% increase in resilience of savory butter popcorn when worn with Costume Disposable {1}D Glasses and Costume Soda in Mouth.
+{0}% increase of physical and magic damage to demon monsters for {1} min.
+{0}% increase to Recovery skills.
+{0}% more EXP rewarded when defeating Undead monsters.
+{0}% of additional tolerance to stun and freezing.
+{0}% reduced damage from human type monsters.
+{0}% slower Cast time
+{0}%, heavily reducing
+{0}%ÀÇ È®·ü·Î Å¸°Ý´ë»óÀÇ MaxSP {1}%¸¦ ¼Ò¸ê½ÃÄÑ¹ö¸².
+{0}-{1} HP
+{0}-{1} SP
+{0}. Athletic Shadow Shield
+{0}. Athletic Shadow Shoes
+{0}. Battle Manual (Cash)
+{0}. Bubble Gum (Cash)
+{0}. C Camelia Onihime
+{0}. C Geisha's Fan
+{0}. C Moonlight
+{0}. C Nezuko's Scroll
+{0}. C Tengu's Mask
+{0}. Dexterous Shadow Armor
+{0}. Dexterous Shadow Weapon
+{0}. HD Bradium
+{0}. HD Carnium
+{0}. HE Battle Manual
+{0}. Intelligent Shadow Earring
+{0}. Intelligent Shadow Pendant
+{0}. Kafra Card
+{0}. Lucky Shadow Armor
+{0}. Lucky Shadow Weapon
+{0}. Lv {1} Blessing Scroll
+{0}. Lv {1} Increases AGI Scroll
+{0}. Power Shadow Earring
+{0}. Power Shadow Pendant
+{0}. Rika's Jewel
+{0}. Rogue Shadow Armor
+{0}. Rogue Shadow Shoes
+{0}. Royal Card Album
+{0}. SR - C Hime Cut
+{0}. SR - C Kurama Fox
+{0}. SR - C Sengoku Warrior
+{0}. SR - C Shikigami Charm
+{0}. Soul Spirit Spell
+{0}. Thief Shadow Earring
+{0}. Thief Shadow Pendant
+{0}. Token Of Siegfried
+{0}. Vital Shadow Shield
+{0}. Vital Shadow Shoes
+{0}. ^FF6699Kenshi's Amubando (OSM)^000000
+{0}. ^FF6699Mileena's Mask (OSM)^000000
+{0}. ^FF6699Mileena's Veil (OSM)^000000
+{0}. ^FF6699Nightwolf's Tasuki (OSM)^000000
+{0}. ^FF6699Nitara's Wing (OSM)^000000
+{0}. ^FF6699Rambo's Bandana (OSM)^000000
+{0}. ^FF6699SP Restoration Stone (Lower)^000000
+{0}. ^FF6699SR - C Flowery Vision^000000
+{0}. ^FF6699SR - C Giant Ribbon (OR)^000000
+{0}. ^FF6699SR - C Love Rain^000000
+{0}. ^FF6699SR - C Roda Frog Hood^000000
+{0}. {1}x ASPD Enhanced Potion
+{0}. {1}x Battle Manual
+{0}. {1}x Costume Black Cat
+{0}. {1}x HE Battle Manual
+{0}. {1}x Job Manual
+{0}. {1}x Regeneration Box({2})
+{0}. {1}x Siege White Potion Box({2})
+{0}. {1}x Silvervine Fruit
+{0}. {1}x Token Of Siegfried
+{0}. {1}x Toktok Candy
+{0}Way Wings of Purgatory
+{0}X Battle Manual x {1}
+{0}X Battlemanual x {1}
+{0}d Glasses 
+{0}nd Classes, Kagerou, Oboro and Rebel
+{0}nd trans classes
+{0}rd Job Classes
+{0}rd Mage and {1}rd Acolyte classes
+{0}rd Magician classes
+{0}rd Magician classes and {1}rd Acolyte classes
+{0}rd Magician, {1}rd Acolyte and Soul Reaper classes
+{0}rd Swordman, {1}rd Magician, {2}rd Archer, {3}rd Thief, {4}rd Merchant classes, Soul Reaper, Kagerou, Oboro
+{0}rd Swordsman and Merchant Classes
+{0}rd Swordsman classes and {1}rd Merchant classes
+{0}rd class Shadow Equipment.
+{0}rd class of Swordsman, Merchant and Acolyte
+{0}rd classes of Swordsman and {1}rd classes of Merchant
+{0}rd classes of Swordsman, Archer, Merchant and Thief Classes
+{0}rd classes of Swordsman, Magician, Archer, Merchant, Thief and Oboro/Kagerou
+{0}rd classes of Swordsman, Merchant, Thief, Archer and Magician
+{0}th Anniversary Box. I don't know what it contains.
+{0}th Anniversary Effect
+{0}th Jobs and {1}th Expanded Jobs
+{0}th Jobs, {1}th Expanded Jobs
+{0}th and {1}th Expanded classes^000000
+{0}th anniversary coin carved in the center with an angel. Collect many of them to obtain valuable items.
+{0}x (Event) Episode {1} Clear Ticket
+{0}x - Black Frame Glasses[{1}]
+{0}x - Bloody Branch
+{0}x - CD in Mouth
+{0}x - Costume Archangel Wing (enchantable)
+{0}x - Costume Castle Bat (enchantable)
+{0}x - Costume Devoted Eyes (enchantable)
+{0}x - Crown of Deceit
+{0}x - Deviling Hat
+{0}x - HE Battle Manual
+{0}x - HE Bubble Gum
+{0}x - Rudolf Hairband
+{0}x - Safe to {1} Chance Box
+{0}x - Sunglasses[{1}]
+{0}x Abyss Magic Jewel
+{0}x Abyss Magic Rune
+{0}x Abyssmal Knight Helm [{1}]
+{0}x All in One Ring Rentals
+{0}x Amethyst Fragment
+{0}x Archangel Wing
+{0}x Ba Gua
+{0}x Baklava (Large HP/SP Restore)
+{0}x Banshee Transformation Scroll
+{0}x Battle Manual x{1}
+{0}x Battle Manual,
+{0}x Battle ManualX{1}
+{0}x Battle Manuals
+{0}x Battle Manualx{1}
+{0}x Beginner's Armor Box
+{0}x Beginner's Boots
+{0}x Beginner's Equipment Exchange Voucher
+{0}x Beginner's Hat
+{0}x Beginner's Manteau
+{0}x Beginner's Ring
+{0}x Beginner's Safe to {1} Weapon Certificate
+{0}x Beginner's Shadow Armor
+{0}x Beginner's Shadow Box
+{0}x Beginner's Shadow Earring
+{0}x Beginner's Shadow Pendant
+{0}x Beginner's Shadow Shield
+{0}x Beginner's Shadow Shoes
+{0}x Beginner's Shadow Weapon
+{0}x Beginner's Suit
+{0}x Bishop's Holy Water
+{0}x Bishop's Relic
+{0}x Biting Rideword
+{0}x Blind Glasses
+{0}x Boarding Halter Box
+{0}x Booster Armor Upgrade Package
+{0}x Booster Armor Voucher
+{0}x Booster Costume Premium Enchantment Ticket
+{0}x Booster Mission Ticket
+{0}x Booster Weapon Upgrade Package
+{0}x Booster Weapon Voucher
+{0}x Bowman Level {1}
+{0}x Bowman Sccroll {1}
+{0}x Bowman Scroll {1}
+{0}x Bravery Badges *Go to the Battle Grounds *Untradable
+{0}x Brilliant Crimson Magic Stone
+{0}x Brilliant Livid Magic Stone
+{0}x Brilliant Sunset Magic Stone
+{0}x Brilliant Turquoise Magic Stone
+{0}x Broken Pharaoh Emblem
+{0}x Bubble Gum,
+{0}x Chaotic Magical Rune and Disparate Magical Rune.
+{0}x Chewing Gum (lower headgear)
+{0}x Christmas Costume Selection Package
+{0}x Circulation of Life
+{0}x Class Set Card Album (random card from class sets)
+{0}x Class Stone Boxes (for each type), {1} Ranged and {2} Melee Enchant Stones have been added.
+{0}x Clock Gear
+{0}x Cloud Costume Selection Box
+{0}x Condensed Magic
+{0}x Cor Cores & {1}x Mysterious Component
+{0}x Costume Archangeling Bread Hat
+{0}x Costume Autumn Evening
+{0}x Costume Beginner Black Backpack
+{0}x Costume Beginner Rabbit Hood
+{0}x Costume Bell Cat Hair
+{0}x Costume Birthday Cake Hat ({1} Days)
+{0}x Costume Blinking White Serpent Eyes
+{0}x Costume Blue Christmas Cheer (upper)
+{0}x Costume Blue Moon Loli Ruri's Crescent Moon
+{0}x Costume Butterfly Hairpin
+{0}x Costume Clock Rod
+{0}x Costume Covered Drops
+{0}x Costume Crunch Toast (lower)
+{0}x Costume Drooping Navi Blue Cat
+{0}x Costume Fluttering Wings of Nature
+{0}x Costume Forest Friends
+{0}x Costume Gift Box I
+{0}x Costume Gift Box II
+{0}x Costume Granpa Stache (lower)
+{0}x Costume Night Sky of Lutie
+{0}x Costume Poporing Mascot Head
+{0}x Costume ROS Korea Participant Hat
+{0}x Costume ROS Korea {1}nd Place Hat
+{0}x Costume ROS Korea {1}rd Place Hat
+{0}x Costume ROS Korea {1}st Place Hat
+{0}x Costume Rudolph's Nose (lower)
+{0}x Costume Shine Stanta Poring ({1} Hours)
+{0}x Costume Sky Hat
+{0}x Costume Sparkly Rainbow Hair
+{0}x Costume Star Eyepatch
+{0}x Costume White Fox Hood Twin Selection Box
+{0}x Costume White Fox Tail
+{0}x Costume Winged Hair Selection Box
+{0}x Costume Wonderful Long Selection Box
+{0}x Costume: Dark Age Hat
+{0}x Costume: Gray Drooping Kitty
+{0}x Costume: Mochiring Hat
+{0}x Costume: Pavianne Doll Hat
+{0}x Costume: Sakkat

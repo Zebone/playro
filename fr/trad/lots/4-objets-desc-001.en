@@ -1,0 +1,250 @@
+^0000CCWeight:^000000 {0}
+Can be identified by using a ^990099Magnifier^000000.
+^0000FFRefine Level +{0}^000000:
+^0000CCRequirement:^000000
+Unknown Item, can be identified by using a ^6666CCMagnifier^000000.
+Base Level {0}
+Weight:^009900 {0}^000000
+^0000CCDefense:^000000 {0}
+^0000CCArmor Level:^000000 {0}
+^0000CCRequirement:^000000 None
+^0000FFFor each {0} Refine Levels^000000:
+^0000CCPosition:^000000 Upper
+^0000CCAttack:^000000 {0}
+^0000CCWeapon Level:^000000 {0}
+Level Requirement:^009900 {0}^000000
+^0000CCType:^000000 Costume
+^0000CCType:^000000 Headgear
+Jobs:^6666CC All^000000
+^FFFFFF_^000000
+MATK +{0}
+ATK +{0}
+^0000CCType:^000000 Card
+Defense:^0000FF {0}^000000
+^FF0000This item is not refundable.^000000
+Class:^6666CC Costume^000000
+ATK +{0}%
+Decreases Variable Casting Time by {0}%.
+Increases Ranged Physical Damage by {0}%.
+^0000CCRefineable:^000000 No
+MaxHP +{0}%
+ASPD +{0}%
+MDEF +{0}
+Class:^6666CC Headgear^000000
+MATK +{0}%
+Decreases After Skill Delay by {0}%.
+^0000CCType:^000000 Accessory
+^0000FFFor each Refine Level^000000:
+Location:^6666CC Upper^000000
+^0000CCPosition:^000000 Lower
+Attack:^CC0000 {0}^000000
+^663399Indestructible in battle^000000
+Position:^6666CC Upper^000000
+Weapon Level:^009900 {0}^000000
+INT +{0}
+MaxHP +{0}
+^0000CCPosition:^000000 Middle
+Increases Critical Damage by {0}%.
+MaxSP +{0}%
+^CC3D3D[Grade Bonus]^000000
+^CC6600Base Level^000000 at least ^FF0000{0}^000000:
+^000088Rental Item^000000
+^0000CCType:^000000 Armor
+Critical +{0}
+MaxSP +{0}
+DEX +{0}
+All Basic Stats +{0}
+Increases Melee Physical Damage by {0}%.
+DEF +{0}
+STR +{0}
+<NAVI>[Designer Heidam]<INFO>mal_in{0},{1},{2},{3}</INFO></NAVI> can exchange it with Costume Enchant Stone Box {4}.
+Class:^6666CC Card^000000
+Increases Magical Damage with every element by {0}%.
+All Jobs except Novice
+^0000CCInsert into:^000000 Weapon
+^0000CCType:^000000 Garment
+^0000CCType:^000000 Shoes
+Weight:^006600 {0}^000000
+^0000CCType:^000000 Collectible
+AGI +{0}
+Increases Physical Damage against enemies of every size by {0}%.
+HIT +{0}
+^0000FFTotal Refine Level of entire set^000000 at least ^0000FF+{0}^000000:
+FLEE +{0}
+ASPD +{0}
+Level Requirement:^006600 {0}^000000
+^0000FFTotal Refine Level of entire set^000000 is at least ^0000FF+{0}^000000:
+VIT +{0}
+LUK +{0}
+Decreases Fixed Casting Time by {0} seconds.
+^0000CCCan be enchanted by:^000000
+^0000CCType:^000000 Dagger
+Increases Ranged Physical Damage by additional {0}%.
+P.ATK +{0}.
+Jobs:^6666CC All except Novice^000000
+For each ^0000FF{0} ^CC6600Base Level^000000:
+Increases ^009900Healing^000000 skills effectiveness by {0}%.
+^0000CCType:^000000 One-Handed Staff
+Decreases Damage taken from ^FF0000Demi-Human^000000 race by {0}%.
+^0000CCType:^000000 Restorative
+Description:
+<NAVI>[Aver De Dosh]<INFO>mal_in{0},{1},{2},{3}</INFO></NAVI>
+^000088[Enchantable Equipment]^000000
+Mdef +{0}
+^000088[Enchantment Effect]^000000
+^0000CCDuration:^000000 {0} minutes
+^0000CCPosition:^000000 Garment
+Perfect Dodge +{0}
+^0000CCInsert into:^000000 Armor
+^0000CCType:^000000 Shadow Armor
+A suit of armor worn on top of normal armor for additional defense. Needs a complete set to have bonus effect.
+^0000CCType:^000000 Bow
+^0000CCInsert into:^000000 Shoes
+A pair of shoes worn on top of normal shoes for additional defense. Needs a complete set to have bonus effect.
+^0000CCType:^000000 Shadow Shoes
+Decreases Variable Casting Time by additional {0}%.
+^0000CCType:^000000 Shadow Weapon
+A pair of gloves that can draw the wearer's potential ability.
+Location:^6666CC Lower^000000
+Class:^6666CC Accessory^000000
+Int +{0}
+^0000CCType:^000000 Mace
+^0000CCType:^000000 Quest
+^0000CCInsert into:^000000 Garment
+When ^990099VIP^000000 status active:
+^0000CCInsert into:^000000 Headgear
+^0000CCType:^000000 Shield
+<NAVI>[Mayomayo]<INFO>malangdo,{0},{1},{2}</INFO></NAVI>
+Swordman classes
+Decreases After Skill Delay by additional {0}%.
+Increases Magical Damage against enemies of every size by {0}%.
+^0000CCEnchantable:^000000 Yes
+^CC3D3D[Bonus by Equipment's Grade]^000000
+An engraved item with its power sealed inside.
+While no longer usable, the item's power remains intact.
+<NAVI>[Shadow Exclusive Magic Book]<INFO>itemmall,{0},{1},{2}</INFO></NAVI> can grant Random Options with {3} Shadow Essences to it.
+ATK +{0}%.
+^0000CCInsert into:^000000 Accessory
+^0000CCType:^000000 One-Handed Sword
+^ff0000This item cannot be traded with other accounts.^000000
+Location:^6666CC Middle^000000
+A sacred earring which is believed to protect its wearer. It also draws the wearer's potential abilities.
+^0000CCType:^000000 Book
+^0000CCType:^000000 Shadow Pendant
+^0000CCType:^000000 Shadow Earring
+Decreases Damage taken from ^777777Neutral^000000 elemental attacks by {0}%.
+Decreases Damage taken from ^FF0000Players^000000 by {0}%.
+A sacred necklace which is believed to protect its wearer. It also draws the wearer's potential abilities.
+Str +{0}
+S.MATK +{0}.
+Decreases SP Consumption by {0}%.
+^0000CCType:^000000 Monster Egg
+Obtained from:
+Increases Critical Damage by additional {0}%.
+Summoner (Doram)
+Increases experience gained from defeating monsters by {0}%.
+MaxHP +{0}%, MaxSP +{1}%
+Increases Physical Damage by {0}%.
+^FF0000Unrefineable^000000
+Increases Physical Damage against enemies of every element by {0}%.
+P.ATK +{0}
+^0000CCType:^000000 Shadow Shield
+A small shield worn on the arm for additional defense. Needs a complete set to have bonus effect.
+^0000CCType:^000000 Two-Handed Sword
+^0000FFFor each Refine Level^000000 of ^0000FFentire set^000000:
+^0000CCPosition:^000000 Upper, Middle
+Agi +{0}
+^0000CCType:^000000 Katar
+S.MATK +{0}
+<NAVI>[Lace La Zard]<INFO>mal_in{0},{1},{2},{3}</INFO></NAVI>
+Can be hatched by using a ^0033CCPet Incubator^000000.
+Compound on:^FF0000 Weapon^000000
+^0000CCType:^000000 Cooked Food
+ATK +{0}.
+Dex +{0}
+Increases Magical Damage with every element by additional {0}%.
+Used by:
+^0000CCPosition:^000000 Right
+ASPD +{0}%
+Any of the following costume equipment will appear at random.^0000FF
+MaxHP +{0}%, MaxSP +{1}%.
+^0000CCType:^000000 Two-Handed Axe
+Rebellion
+A magical egg that pops out outfits when opened.
+Class:^6666CC Armor^000000
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 race by {0}%.
+Jobs:^6666CC Swordman^000000
+Increases SP Consumption by {0}%.
+Increases Melee Physical Damage by additional {0}%.
+^0000CCType:^000000 Two-Handed Staff
+Perfect HIT +{0}%
+Mechanic
+^0000CCType:^000000 One-Handed Spear
+^0000CCType:^000000 Whip
+Class:^0000FF Restorative^000000
+Skill casting cannot be interrupted.
+^0000CCType:^000000 Knuckle
+Class:^6666CC Dagger^000000
+A manastone imbued with mysterious magic.
+It can be enchanted on Snow Flake Armor.
+^0000CCInsert into:^000000 Shield
+Increases Magical Damage against enemies of every element by {0}%.
+^0000CCPosition:^000000 Upper, Middle, Lower
+Gunslinger
+Modified module for use with automatic armor.
+POW +{0}, P.ATK +{1}.
+^CC6600Base Level^000000 at least ^0000FF{0}^000000:
+ATK +{0}, MATK +{1}
+Guillotine Cross
+^0000CCType:^000000 Musical Instrument
+Critical +{0}.
+Luk +{0}
+Matk +{0}%
+ATK +{0}%, MATK +{1}%
+^0000CCType:^000000 Two-Handed Spear
+Increases SP Recovery Rate by {0}%.
+^0000CCPosition:^000000 Middle, Lower
+ATK +{0}%, P.ATK +{1}.
+Vit +{0}
+^FF0000This item can only be sold to NPCs and moved to storage.^000000
+Increases Magical Damage with ^777777Holy^000000 element by {0}%.
+^0000CCHeal:^000000 {0} ~ {1} HP
+Position:^6666CC Middle^000000
+Decreases Fixed Casting Time by {0}%.
+Decreases Damage taken from ^FF0000Demi-Human^000000 race by additional {0}%.
+Compound on:^00CC33 Armor^000000
+Ninja
+Warlock
+Increases Magical Damage with ^777777Neutral^000000 element by {0}%.
+A box that contains:
+^0000CCType:^000000 Valuable
+Ignores physical and magical defense of every race, except ^FF0000Players^000000, by {0}%.
+^0000CCBox Weight:^000000 {0}
+^0000CCType:^000000 Huuma Shuriken
+^0000CCType:^000000 Revolver
+A box that contains
+When intimacy is ^0033CCLoyal^000000:
+A box containing {0} Nyangvines.
+Heal:^009900 {0} - {1}^000000 HP
+Increases Melee and Ranged Physical Damage by {0}%.
+Rune Knight
+For each ^0000FF{0}^000000 base ^CC6600INT^000000:
+Increases movement speed.
+When intimacy is ^0033CCCordial^000000:
+ATK +{0}, HIT +{1}
+Compound on:^B40088 Accessory^000000
+MATK +{0}%.
+^663399Indestructible^000000
+All Traits +{0}
+Archbishop
+^0000CCWeight:^000000 {0}^000000
+{0}x Zelunium
+If the ^990099Weapon^000000's and ^990099Headgear^000000's Grades are ^CC3D3DA^000000 or higher:
+^0000CCType:^000000 Taming Item
+Def +{0}
+Gives the following effects when compounded on a slot of an Costume Garment.
+Gives the following effects when compounded on a slot of an Costume Lower Headgear.
+Increases Damage of ^009900Severe Rainstorm^000000 by {0}%.
+[Grade C]: Physical Damage against enemies of every size +{0}%.
+^0000CCHeal:^000000 {0}% HP, {1}% SP
+<NAVI>[Subspace Vending Machine]<INFO>t_garden,{0},{1},{2}</INFO></NAVI>

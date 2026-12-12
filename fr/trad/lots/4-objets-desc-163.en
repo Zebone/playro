@@ -1,0 +1,250 @@
+Randomly absorbs {0}% physical damage inflicted into HP.
+Randomly absorbs {0}% physical damage inflicted into SP.
+Randomly auto-casts 'Recovery Lv.{0}' when attacked physically.
+Randomly autocasts Level {0} Bolt magics when dealing physical attack.
+Randomly autocasts Level {0} Deluge or Level {1} Waterball with each attack.
+Randomly autocasts Level {0} Provoke on target when dealing physical attack.
+Randomly autocasts Level {0} Scream when receiving physical attack.
+Randomly autocasts Level {0} Weapon Perfection when dealing physical attack.
+Randomly autocasts Level {0} ^0000FFAngelus^000000 or Level {1} ^0000FFAssumptio^000000 on wearer when receiving physical attack.
+Randomly autocasts Level {0} ^0000FFAssumptio^000000 on wearer when receiving physical attack.
+Randomly autocasts Level {0} ^0000FFBash^000000 when using ^0000FFBack Stab^000000 skill.
+Randomly autocasts Level {0} ^0000FFCloaking^000000 (or learned level) when receiving magical attack.
+Randomly autocasts Level {0} ^0000FFFirst Aid^000000 on wearer when receiving physical attack.
+Randomly autocasts Level {0} ^0000FFGloria^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^0000FFGloria^000000 when receiving physical attack.
+Randomly autocasts Level {0} ^0000FFGreed^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^0000FFHeal^000000 on wearer when receiving melee physical attack.
+Randomly autocasts Level {0} ^0000FFHeal^000000 on wearer when receiving physical attack.
+Randomly autocasts Level {0} ^0000FFIncrease Agility^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^0000FFLex Aeterna^000000 on target when using Heal skill on target.
+Randomly autocasts Level {0} ^0000FFStone Curse^000000 on target when dealing physical attack.
+Randomly autocasts Level {0} ^0000FFWater Ball^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^008800Cold Bolt^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^008800Decreases Agi^000000 on target when dealing physical attack.
+Randomly autocasts Level {0} ^008800Fire Bolt^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^008800Lightning Bolt^000000 when dealing physical attack.
+Randomly autocasts Level {0} ^008800Meteor Storm^000000 or Level {1} ^008800Frost Nova^000000 on target when dealing physical attack.
+Randomly autocasts Level {0} ^663399Critical Wound^000000 when dealing physical attack.
+Randomly autocasts ^008800Level {0} Lightning Bolt^000000 when dealing physical attack.
+Randomly autocasts various skills when dealing physical attack.
+Randomly autocasts various skills while receiving physical attack.
+Randomly destroys target's armor when dealing physical attack.
+Randomly drains {0}% SP of target when dealing physical attack.
+Randomly gains a certain amount of Zeny each time a monster is killed.
+Randomly gains a certain amount of Zenyeach time a monster is killed.
+Randomly gives on eof the following when opened:
+Randomly gives one of the following items when opened:
+Randomly grants {0} Enchantment among After Skill Delay, Attack Speed, Variable Casting (Physical), Variable Casting (Magical), Defense, Physical, Ranged, Magical, Stamina and Mental Power. One Mad Bunny-LT Enchantment Ticket is consumed.
+Randomly grants {0} Enchantment among Fighting Spirit Lv{1}, Spell Lv{2}, DelayAfterAttack Lv{3}, Sharp Lv{4}, Expert Archer Lv{5}, AfterSkillDelay Lv{6}. One Helm of Faith Enchantment Ticket is consumed.
+Randomly grants {0} Enchantment among Unyielding Lv{1}, Master Archer Lv{2}, Adamantine Lv{3}, Magic Essence Lv{4}, Affection Lv{5}, Mettle Lv{6}, Acute Lv{7}. Two Helm of Faith Enchantment Ticket is consumed.
+Randomly ignores physical defense of ^6666CCNormal^000000 monster for {0} seconds when dealing physical attack.
+Randomly increases ATK by {0} for {1} seconds when dealing melee physical attack.
+Randomly increases Atk by {0} for {1} seconds when dealing physical attack.
+Randomly increases Atk by {0}% for {1} seconds when dealing melee physical attack.
+Randomly increases Critical by {0} and Atk by {1} for {2} seconds when dealing physical attack.
+Randomly increases MATK by {0} for {1} seconds when dealing magical attack.
+Randomly inflicts ^663399Bleeding^000000 status or Level {0} Critical Wound while attacking.
+Randomly inflicts ^663399Bleeding^000000 status when using ^0000FFBack Stab^000000.
+Randomly inflicts ^663399Coma^000000 status on target when dealing physical attack.
+Randomly inflicts ^663399Curse^000000 status on target when dealing melee physical attack.
+Randomly inflicts ^663399Curse^000000 status on wearer when dealing physical attack.
+Randomly inflicts ^663399Frozen^000000 status on target or wielder when dealing physical attack.
+Randomly inflicts ^663399Hell Power^000000 on wielder or target when dealing physical attack.
+Randomly inflicts ^663399Poison^000000 on target when dealing physical attack.
+Randomly inflicts ^663399Poison^000000 status on target when using Raid skill.
+Randomly inflicts ^663399Stone Curse^000000 status on target when dealing physical attack.
+Randomly inflicts ^663399Stun^000000 status on enemy with each Physical Melee Attack.
+Randomly inflicts ^663399Stun^000000 status on target when dealing physical attack.
+Randomly inflicts {0}% damage to all targets within the area of {1}x{2} cells around wielder and recovers {3}% of HP.
+Randomly transforms wearer into Sock Smokie.
+Range Stone(Dual),
+Ranged Booster Box
+Ranged Booster Brooch[{0}]
+Ranged Booster Set
+Ranged Physical Damage +{0}%.
+Ranged Physical Damages +{0}%
+Ranged Physical attacks have a certain chance ({0}%) to auto cast Level {1} ^009900Sharp Shooting^000000. (If you learned a higher Level, it will auto cast that Level instead.)
+Ranged physical attacks have a random chance to inflict ^663399Curse^000000 status.
+Ranged physical attacks have a {0}% chance to auto-cast Level {1} ^009900Napalm Vulcan^000000 or Level {2} ^009900Soul Expansion^000000.
+Ranged physical attacks have a {0}% chance to auto-cast Level {1} ^009900Soul Strike^000000, Level {2} ^009900Napalm Vulcan^000000 or Level {3} ^009900Soul Expansion^000000.
+Ranged physical attacks have a {0}% chance to auto-cast Level {1} ^009900Soul Strike^000000.
+Ranger Shadow Shield
+Ranger Shadow Weapon
+Ranger Stone II(Garment)
+Ranger Stone(Garment)
+Ranger classes, Shadow Chaser classes
+Ranger, Wanderer and Minstrel
+Ranger: <NAVI>[Windhawk]<INFO>payon,{0},{1},{2}</INFO></NAVI>,
+Rapid Fire, Sharp Star Bow,
+Rare equipment offered in Collector Kachua's collection list.
+Rare items may appear!
+Rasen Fuma's Orb
+Rate of Ice Cream
+Rather than being used as a real pepper shaker, it appears to be decorative.
+Raw ore that can be Refined into Shadowdecon. You can use Shadowdecon to create special equipment.
+Raw ore that can be Refined into Zelunium. Zelunium can be purified to make various armors.
+Ray Knuckle Remodeling Cube
+Reactionary forces causes the thirst for blood.
+Reading the contents recorded in the Verdant Coda puts you in the same state as having actually experienced the event.
+Reading the flow of the wind for lifetime, a soul of man who was powerful supporter on the battlefield.
+Real hair is not used, but its presence is outstanding!
+Real masters don't blame the tool.
+Really tasty sausages!
+Rear ribbon for costumes based on blue.
+Rebel Pocket Watch {0}%
+Rebellion Shadow Armor
+Rebellion Shadow Shoes
+Rebellion Stone(Garment)
+Rebellion to <NAVI>[Night Watch]<INFO>einbroch,{0},{1},{2}</INFO></NAVI>
+Rebellion's Scarf
+Rebellion's Scarf {0}%
+Receive {0}% less damage from Formless monsters.
+Receive {0}% less damage from Long Ranged Physical Attack.
+Receive {0}% less damage from ^6666CCBoss^000000 monsters.
+Receive {0}% less damage from ^6666CCGuardians^000000 during War of Emperium hours.
+Receive {0}% less damage from large size monsters.
+Receive {0}% less damage from medium size monsters.
+Receive {0}% less damage from small size monsters.
+Receive {0}% more Experience Points from Formless monsters.
+Receive {0}% more Experience Points from Undead monsters.
+Receive {0}% more Experience Points from ^6666CCAngel^000000 monsters.
+Receive {0}% more Experience Points from ^6666CCBrute^000000 monsters.
+Receive {0}% more Experience Points from ^6666CCDemihuman^000000 monsters.
+Receive {0}% more Experience Points from ^6666CCDemon^000000 monsters.
+Receive {0}% more Experience Points from ^6666CCInsect^000000 monsters.
+Receive {0}% more Experience Points from ^6666CCPlant^000000 monsters.
+Receive {0}% more damage from Undead monsters.
+Receive {0}% more damage from ^6666CCAngel^000000 monsters.
+Receive {0}% more damage from ^6666CCBrute^000000 monsters.
+Receive {0}% more damage from ^6666CCDemihuman^000000 monsters.
+Receive {0}% more damage from ^6666CCDemon^000000 monsters.
+Receive {0}% more damage from ^6666CCDragon^000000 monsters.
+Receive {0}% more damage from ^6666CCFish^000000 monsters.
+Receive {0}% more damage from ^6666CCInsect^000000 monsters.
+Receive {0}% more damage from ^6666CCMunak^000000.
+Receive {0}% more damage from ^6666CCNormal^000000 monsters.
+Receive {0}% more damage from ^6666CCPlant^000000 monsters.
+Receive {0}% more damge from Formless monsters.
+Receive {0}% more exp when defeating monsters while receiving {1}% more damage from normal attacks.
+Receive {0}% more experience points each time a ^6666CCFish^000000 monster is killed.
+Received Heal and the recovery amount of ^990099Potions^000000 items would be increased by {0}% for {1} minutes.
+Received Physical and Magical Damage from all elemental enemies -{0}%.
+Receiving magical damage has a certain chance to increase FLEE by {0} and Decreases Variable Casting Time by {1}% for {2} seconds.
+Receiving magical damage has a chance to auto-cast Level {0} ^009900Land Protector^000000 instead.
+Receiving magical damage has a chance to auto-cast Level {0} ^009900Land Protector^000000.
+Receiving physical damage has a certain chance to auto-cast ^009900Warg Bite^000000 at learned skill level.
+Receiving physical damage has a certain chance to auto-cast ^009900Warg Strike^000000 at learned skill level.
+Receiving physical damage has a certain chance to decrease Variable Casting Time by {0}% for {1} seconds.
+Receiving physical damage has a certain chance to increase damage of ^009900Severe Rainstorm^000000 by {0}% for {1} seconds.
+Receiving physical damage has a certain chance to reflect {0}% damage of melee physical attacks for {1} seconds.
+Receiving physical damage has a chance to auto-cast Level {0} ^009900Lord of Vermilion^000000.
+Receiving physical damage has a {0}% chance to auto-cast ^009900Kyrie Eleison^000000.
+Receiving physical damage has a {0}% chance to auto-cast ^009900Warg Bite^000000 on the enemy and increases Damage of ^{1}Warg Bite^000000 by {2}%.
+Receiving physical or magical damage has a certain chance to recover {0} HP every second for {1} seconds.
+Receiving physical or magical damage has a chance to ^663399curse^000000 all enemies in {0}x{1} cells around the caster
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Force^000000:
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Fortune^000000:
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Health^000000:
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Shot^000000:
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Speed^000000:
+Receiving physical or magical damage has a chance to activate ^009900Dragon's Wisdom^000000:
+Receiving physical or magical damage has a chance to recover {0} HP per second for {1} seconds.
+Receiving physical or magical damage has a chance to recover {0} SP per second for {1} seconds.
+Recently harvested fresh grapes.
+Recieve {0}% more Experience Points from ^6666CCDragon^000000 monsters.
+Recommended for those who love alpaca.
+Record medium found in the ruins and underground facilities of Verus City laboratories.
+Recover HP +{0} every {1} seconds.
+Recover HP and SP for a certain amount.
+Recover HP and SP.
+Recover HP {0}%.
+Recover HP {0}, SP {1}.
+Recover HP, SP {0}%.
+Recover HP/SP by {0}%.
+Recover SP by {0} per {1} seconds.
+Recover a certain amount of HP and SP with a certain chance when dealing physical or magical attack.
+Recover interval shortened to {0} seconds.
+Recover small amount of SP.
+Recover {0} HP and {1} SP and defeating monsters with Melee Physical Damage.
+Recover {0} HP and {1} SP every {2} seconds.
+Recover {0} HP for each defeated monster with physical attacks.
+Recover {0} HP when defeating an enemy.
+Recover {0} HP when defeating monster with melee physical attacks.
+Recover {0} HP when killing enemy with magical attack.
+Recover {0} SP for each defeated monster with physical attacks.
+Recover {0} SP for each physical attack.
+Recover {0} SP when defeating monsters with physical attacks.
+Recover {0} SP when kill the enemies by using melee physical attack or magical attack.
+Recover {0} SP when receiving damage.
+Recover {0}% HP & SP and grant Level {1} Assumptio after used.
+Recover {0}% HP. Enables the use of Level {1} ^0000FFGloria^000000.
+Recover {0}% SP every {1} seconds.
+Recover {0}% SP. Enables the use of Level {1} ^0000FFMagnificat^000000.
+Recover {0}% of HP and SP.
+Recover {0}HP when defeating monsters.
+Recovering HP, it's better than others.
+Recovers HP and SP fully, Grants Level {0} ^009900Kyrie Eleison^000000.
+Recovers HP {0} when a monster is killed by magical attack.
+Recovers SP and increases SP Recovery Rate by {0}%.
+Recovers SP by {0} every {1} second for {2} seconds.
+Recovers SP, and increase SP recovery speed by {0}%, increase MaxSP by {1}%. Duration: {2} sec.
+Recovers a large amount of HP, Increases HP Recovery Rate by {0}%. Duration: {1} seconds.
+Recovers a large amount of HP, increases natural HP recovery speed by {0}%. Duration : {1} sec.
+Recovers a large amount of HP, increases natural HP recovery speed by {0}%. Duration: {1} sec.
+Recovers a small amount of HP and SP.
+Recovers about {0} HP.
+Recovers about {0} SP.
+Recovers additional {0} SP when dealing physical attacks.
+Recovers both the user's HP and SP.
+Recovers small amount of HP and SP.
+Recovers {0} HP and {1} SP.
+Recovers {0} HP each time an enemy is killed with a magic attack.
+Recovers {0} HP when a monster is killed by magical attack.
+Recovers {0} HP when a monster is killed magical attack.
+Recovers {0} HP.
+Recovers {0} SP each time you hit an ^FF0000Undead^000000 race.
+Recovers {0} SP each time you kill an ^FF0000Undead^000000 monster with a physical attack.
+Recovers {0} SP every time defeating ^FF0000Fish^000000 monster with physical melee attacks.
+Recovers {0} SP for each defeated enemy.
+Recovers {0} SP for each enemy defeated.
+Recovers {0} SP when consumed.
+Recovers {0} SP when defeating monsters with magical attacks.
+Recovers {0} SP when physical attacking.
+Recovers {0} SP with each physical attack.
+Recovers {0}% HP and SP, HIT +{1} for {2} minutes.
+Recovers {0}% HP and {1}% SP upon consumption, and retains the original purchase price.
+Recovers {0}% HP and {1}% SP.
+Recovers {0}% HP, ATK +{1}% for {2} minutes.
+Recovers {0}% HP.
+Recovers {0}% MaxSP, MATK +{1}% for {2} minutes.
+Recovers {0}% SP every {1} seconds for {2} minutes.
+Recovers {0}% ^CC6600HP^000000 and can be used while ^663399Stunned, Frozen^000000 or ^663399Deep Sleep^000000 status.
+Recovers {0}% ^CC6600HP^777777 and {1}% ^CC6600SP^777777 every {2} seconds.
+Recovers {0}% of MaxHP every {1} seconds, {2}% of MaxHP every {3} seconds, and {4}% of MaxHP every {5} seconds for {6} minutes.
+Recovers {0}% of MaxHP.
+Recovers {0}% of MaxHP/MaxSP when used. Grants Level {1} Blessing. FLEE +{2} for {3} seconds.
+Recovers {0}% of MaxSP every {1} seconds for {2} minutes.
+Recovers {0}% of SP every {1} seconds for {2} minutes.
+Recovers {0}HP when defeating monsters.
+Recovery HP +{0}% every {1} seconds for {2} minute.
+Recovery HP and counteracts poison.
+Recovery HP for a certain amount and counteracts the effects of poison.
+Recovery HP/SP by {0}%.
+Recovery Ring
+Recovery SP by {0}%.
+Recovery SP for a certain amount.
+Recovery Skill Stone(Upper)
+Recovery Stone(Low)
+Recovery Stone(Mid)
+Recovery a small amount of Hp and Sp.
+Recovery by {0}%.
+Recovery class skill increased {0}%.
+Recovery when its wearer receiving physical attack.
+Recycling doesn't seem possible.
+Red Baby Dragon Hat [{0}] {1}%
+Red Baby Dragon Hat {0}%
+Red Bat Wings wrapped
+Red Cherry Blossom {0}%
+Red Clock Casquette-LT
+Red Dragon Orb

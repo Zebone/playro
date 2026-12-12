@@ -1,0 +1,250 @@
+Increases Magical Damage against monsters of ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race, except ^FF0000Players^000000, by additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race, except ^FF0000Players^000000, by {0}%.
+Increases Magical Damage against monsters of ^FF0000Normal^000000 class by {0}% per ^0000FF{1} Refine Levels^000000.
+Increases Magical Damage against monsters of ^FF0000Normal^000000 class by {0}%.
+Increases Magical Damage against monsters of ^FF0000Plant^000000 race by an additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Small^000000 size and ^FF0000Brute^000000 race by {0}%.
+Increases Magical Damage against monsters of ^FF0000Small^000000 size by an additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Small^000000 size enemies and ^FF0000Brute^000000 race by by additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Small^000000, ^FF0000Medium^000000, ^FF0000Large^000000 by {0}%.
+Increases Magical Damage against monsters of ^FF0000Undead^000000 and ^FF0000Demon^000000 race by additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Undead^000000 and ^FF0000Dragon^000000 race by {0}%.
+Increases Magical Damage against monsters of ^FF0000Undead^000000 race by additional {0}%.
+Increases Magical Damage against monsters of ^FF0000Undead^000000 race by an additional {0}%.
+Increases Magical Damage against monsters of enemies of every size by {0}%.
+Increases Magical Damage against monsters of every element by {0}%
+Increases Magical Damage against monsters of every monster race except ^FF0000Demon^000000 by additional {0}%.
+Increases Magical Damage against monsters of every monster race except ^FF0000Demon^000000 by {0}%.
+Increases Magical Damage against on all elemental monsters by additional {0}%.
+Increases Magical Damage against on all elemental monsters by {0}%.
+Increases Magical Damage against player by {0}%.
+Increases Magical Damage against:
+Increases Magical Damage by additional (the sum of refine level)%.
+Increases Magical Damage of ^33CC00Wind^000000 element by {0}%.
+Increases Magical Damage of ^777777Ghost^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage of ^777777Shadow^000000, ^777777Holy^000000, ^0000BBWater^000000, ^CC5500Earth^000000 and ^FF0000Fire^000000 element by {0}%.
+Increases Magical Damage of every element by additional {0}%.
+Increases Magical Damage of every element by {0}%.
+Increases Magical Damage on ^FF0000Boss^000000 class by {0}%.
+Increases Magical Damage on ^FF0000Players^000000 by {0}%.
+Increases Magical Damage to the monsters by {0}% for {1} seconds when the user Received magical attack.
+Increases Magical Damage with ^0000BBWater^000000 and ^777777Holy^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000 element by aditional {0}%.
+Increases Magical Damage with ^0000BBWater^000000 element by {0}.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000 and ^CC5500Earth^000000 element by additional {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000 and ^CC5500Earth^000000 elemental by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^777777Neutral^000000 element by additional {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^FF0000Fire^000000 element by additional {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^777777Neutral^000000 and ^663399Poison^000000 element by additional {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^777777Neutral^000000 and ^663399Poison^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^CC5500Earth^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^0000BBWater^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^33CC00Wind^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^0000FFNeutral^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000 and ^777777Ghost^000000 element by {0}% instead.
+Increases Magical Damage with ^33CC00Wind^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000 element by an additional {0}%.
+Increases Magical Damage with ^33CC00Wind^000000, ^0000BBWater^000000 and ^777777Ghost^000000 element by additional {0}%.
+Increases Magical Damage with ^33CC00Wind^000000, ^0000BBWater^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000, ^33CC00Wind^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000, ^777777Holy^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^33CC00Wind^000000, ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Undead^000000 element by additional {0}%.
+Increases Magical Damage with ^663399Poison^000000 and ^663399Undead^000000 element by {0}%.
+Increases Magical Damage with ^663399Poison^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage with ^663399Poison^000000 and ^777777Undead^000000 element by {0}%.
+Increases Magical Damage with ^663399Poison^000000 element by additional {0}%.
+Increases Magical Damage with ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^663399Poison^000000, ^777777Shadow^000000, ^777777Undead^000000 and ^FF0000Ghost^000000 element by {0}%.
+Increases Magical Damage with ^777777Ghost^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage with ^777777Ghost^000000, ^33CC00Wind^000000 and ^777777Holy^000000 element by {0}%.
+Increases Magical Damage with ^777777Ghost^000000, ^33CC00Wind^000000, ^0000BBWater^000000 element by {0}%.
+Increases Magical Damage with ^777777Holy^000000 and ^0000BBWater^000000 element by additional {0}%.
+Increases Magical Damage with ^777777Holy^000000 and ^0000BBWater^000000 element by {0}%.
+Increases Magical Damage with ^777777Holy^000000 and ^777777Neutral^000000 element by additional {0}%.
+Increases Magical Damage with ^777777Holy^000000 and ^FF0000Fire^000000 element by {0}%.
+Increases Magical Damage with ^777777Holy^000000 element by additional {0}%
+Increases Magical Damage with ^777777Holy^000000, ^777777Shadow^000000,^663399Poison^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000 and ^CC5500Earth^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000 by {0}%.
+Increases Magical Damage with ^777777Neutral^000000 element by additional {0}%
+Increases Magical Damage with ^777777Neutral^000000, ^0000BBWater^000000 and ^FF0000Fire^000000 element by additional {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^0000BBWater^000000 and ^FF0000Fire^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^777777Ghost^000000, ^777777Shadow^000000 and ^777777Holy^000000 by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^777777Shadow^000000 and ^777777Holy^000000 element by additional {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^FF0000Fire^000000, ^777777Shadow^000000 and ^777777Holy^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^777777Shadow^000000 and ^777777Undead^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^CC5500Earth^000000 and ^0000BBWater^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^CC5500Earth^000000 and ^663399Poison^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^CC5500Earth^000000 and ^FF0000Fire^000000 element by {0}%.
+Increases Magical Damage with ^777777Neutral^000000, ^FF0000Fire^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^777777Poison^000000, ^0000BBWater^000000 and ^CC5500Earth^000000 element by {0}%.
+Increases Magical Damage with ^777777Shadow^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^777777Shadow^000000 and ^777777Undead^000000 element by {0}%.
+Increases Magical Damage with ^777777Shadow^000000 and ^FF0000Fire^000000 element by {0}%.
+Increases Magical Damage with ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^CC5500Earth^000000 and ^663399Poison^000000 element by {0}%.
+Increases Magical Damage with ^CC5500Earth^000000, ^FF0000Fire^000000, ^0000BBWater^000000 and ^33CC00Wind^000000 element by additional {0}%.
+Increases Magical Damage with ^CC5500Earth^000000, ^FF0000Fire^000000, ^0000BBWater^000000 and ^33CC00Wind^000000 element by {0}%.
+Increases Magical Damage with ^CC5500Earth^000000, ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000 and ^0000BBWater^000000 element by additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000 and ^777777Holy^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000 and ^777777Shadow^000000 elemental by additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000 and ^777777Shadow^000000 elemental by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000 and ^33CC00Wind^000000 elemental by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000 and ^CC5500Earth^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000, ^777777Neutral^000000 and ^663399Poison^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^CC5500Earth^000000, ^33CC00Wind^000000, ^663399Poison^000000, ^777777Neutral^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^CC5500Earth^000000, ^33CC00Wind^000000, ^663399Poison^000000, ^777777Shadow^000000, and ^777777Neutral^000000, element by an additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^0000BBWater^000000, ^CC5500Earth^000000, ^33CC00Wind^000000, ^663399Poison^000000, ^777777Shadow^000000, and ^777777Neutral^000000, element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000 and ^0000BBWater^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000 and ^663399Poison^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000, ^0000BBWater^000000 and ^CC5500Earth^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000, ^777777Holy^000000, ^777777Shadow^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000, ^777777Neutral^000000, ^777777Holy^000000, ^777777Ghost^000000 and ^777777Shadow^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000, ^777777Neutral^000000, ^777777Holy^000000, ^777777Shadow^000000, ^777777Ghost^000000, and ^777777Undead^000000, element by an additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^33CC00Wind^000000, ^777777Neutral^000000, ^777777Holy^000000, ^777777Shadow^000000, ^777777Ghost^000000, and ^777777Undead^000000, element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^663399Poison^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element by additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^663399Poison^000000, ^777777Shadow^000000 and ^777777Neutral^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000 and ^777777Holy^000000 element by additional {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000, ^777777Holy^000000, ^33CC00Wind^000000, ^777777Shadow^000000 and ^777777Ghost^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Fire^000000, ^777777Neutral^000000, ^777777Holy^000000, ^33CC00Wind^000000, ^777777Shadow^000000, ^777777Ghost^000000 and ^777777Undead^000000 element by {0}%.
+Increases Magical Damage with ^FF0000Water^000000 and ^FF0000Holy^000000 element by additional {0}%.
+Increases Magical Damage with ^FF0000Water^000000 and ^FF0000Holy^000000 element by {0}%.
+Increases Magical Damage with every element by additional by {0}%.
+Increases Magical Damage with every element by an additional {0}%.
+Increases Magical Damage with every element by {0}%
+Increases Magical Damage with every element by {0}% for {1} minutes.
+Increases Magical Damage with every element by {0}%%.
+Increases Magical Damage with every element by {0}%,
+Increases Magical Damage with every race, except ^FF0000Players^000000, by {0}%.
+Increases Magical Resistance against every element by {0}%.
+Increases Mammonite Damage by {0}%.
+Increases Matk bonus according to the wearer's job level.
+Increases Matk by {0}% for every refine level.
+Increases Matk to ^6666CCDemihuman^000000 monsters by {0}%.
+Increases MaxHP and MaxSP
+Increases MaxHP and MaxSP by {0}%.
+Increases MaxHP by (Base Level*{0})
+Increases MaxHP by additional {0}% for {1} seconds.
+Increases MaxHP by {0} for every Refine Level.
+Increases MaxHP by {0}% and has a chance of auto-casting Level {1} Heal when being attacked physically.
+Increases MaxHP by {0}xBaseLevel
+Increases MaxSP according to the wearer's job Level.
+Increases MaxSP according to the wearer's job level.
+Increases MaxSP based on Refine Level and wearer's Base Level.
+Increases MaxSP by (Base Level/{0})
+Increases MaxSP by {0}%. Duration: {1} seconds.
+Increases MaxSP by {0}*Job Level.
+Increases MaxSP drain from enemy by {0}%.
+Increases Melee Physical Damage against all enemies of every size by {0}%.
+Increases Melee Physical Damage by {0}%
+Increases Melee Physical Damage by {0}% .
+Increases Melee Physical Damage with by additional {0}%.
+Increases Melee Physical and Magical Damage with ^777777Holy^000000 element by {0}%.
+Increases Melee Physical and Magical Damage with every element by {0}%.
+Increases Melee and Ranged Physical Damage by {0}% for {1} minutes.
+Increases Melee and Ranged Physical Damage by {0}%,
+Increases Natural HP Recovery Rate by additional {0}%.
+Increases Perfect Dodge by (Refine Level*{0}).
+Increases Perfect Dodge by {0} for every Refine Level above Level {1}.
+Increases Physical Attack Strength to ^6666CCDemihuman^000000 monsters by {0}%..
+Increases Physical Damage against ^0000BBGoblin^000000 monsters by {0}%.
+Increases Physical Damage against ^0033CCGolem^000000 monsters by {0}%.
+Increases Physical Damage against ^0033CCKobold^000000 monsters by {0}%.
+Increases Physical Damage against ^009900Bongun^000000 monsters by {0}%.
+Increases Physical Damage against ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against ^FF0000Medium^000000 and Large^000000 size monsters by an additional {0}%.
+Increases Physical Damage against ^FF0000Medium^000000 and ^FF0000Large^000000 size monsters by {0}%.
+Increases Physical Damage against ^FF0000Players^000000 by {0}% bypasses {1}% physical defense.
+Increases Physical Damage against ^FF0000Players^000000 by {0}% while bypassing {1}% physical defense.
+Increases Physical Damage against all size monsters by an additional {0}%.
+Increases Physical Damage against all size monsters by {0}%.
+Increases Physical Damage against enemies ^FF0000Angel^000000 and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of Angel monsters by {0}%.
+Increases Physical Damage against enemies of Brute monsters by {0}%.
+Increases Physical Damage against enemies of Demihuman and Brute monsters by {0}%.
+Increases Physical Damage against enemies of Earth elemental monsters by {0}%., Increases Fire elemental magic damage by {1}%.
+Increases Physical Damage against enemies of Ghost element Demihuman by {0}%.
+Increases Physical Damage against enemies of Holy elemental monsters by {0}%.
+Increases Physical Damage against enemies of Neutral elemental monsters by {0}%.
+Increases Physical Damage against enemies of Poison, Holy, Ghost, Shadow and Undead elemental monsters by {0}%.
+Increases Physical Damage against enemies of Poison, Holy, Ghost, Shadow, Undead elemental monsters by {0}%.
+Increases Physical Damage against enemies of Satan Morocc by {0}%.
+Increases Physical Damage against enemies of Scaraba by {0}%.
+Increases Physical Damage against enemies of Solider, Permeter, Freezer, Assaulter, Heater and Turtle General by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 and ^33CC00Wind^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 element by additional {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 element by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 elemental and ^FF0000Fish^000000 race by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000 elemental by {0}%,
+Increases Physical Damage against enemies of ^0000BBWater^000000 elemental enemies and ^FF0000Fish^000000 race by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^777777Neutral^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^FF0000Fire^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^0000BBWater^000000, ^33CC00Wind^000000, ^CC5500Earth^000000 and ^FF0000Fire^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^0033CCAster^000000 by {0}%.
+Increases Physical Damage against enemies of ^0033CCBio Lab^000000 and ^0033CCTomb of the Fallen^000000 by {0}%.
+Increases Physical Damage against enemies of ^0033CCDemon^000000 race and ^0033CCUndead^000000 element by {0}%.
+Increases Physical Damage against enemies of ^0033CCGuardians^000000 class by {0}%.
+Increases Physical Damage against enemies of ^0033CCSatan Morocc^000000 by {0}%.
+Increases Physical Damage against enemies of ^33CC00Wind^000000 elemental by {0}%,
+Increases Physical Damage against enemies of ^663399Poison^000000 element by {0}%.
+Increases Physical Damage against enemies of ^663399Poison^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^777777Ghost^000000 and ^777777Undead^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^777777Ghost^000000 element and ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 and ^777777Shadow^000000 elemental and ^FF0000Angel^000000 and ^FF0000Demon^000000 race monsters by additional {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 and ^777777Shadow^000000 elemental and ^FF0000Angel^000000 and ^FF0000Demon^000000 race monsters by {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 and ^777777Shadow^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 and ^777777Shadow^000000 elemental, ^FF0000Angel^000000 and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^777777Holy^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^777777Shadow^000000 element and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^777777Shadow^000000 element, ^FF0000Demon^000000 and ^FF0000Undead^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^777777Shadow^000000 element, ^FF0000Demon^000000 and ^FF0000Undead^000000 race by {0}%.
+Increases Physical Damage against enemies of ^777777Shadow^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^777777Shadow^000000, ^777777Undead^000000, ^663399Poison^000000 and ^777777Ghost^000000 elemental by additional {0}% (up to Refine Level {1}).
+Increases Physical Damage against enemies of ^777777Shadow^000000, ^777777Undead^000000, ^663399Poison^000000 and ^777777Ghost^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^777777Undead^000000 element by additional {0}%.
+Increases Physical Damage against enemies of ^777777Undead^000000 elemental and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^777777Undead^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^777777Undead^000000 elemental monsters and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^CC5500Earth^000000 element by {0}%.
+Increases Physical Damage against enemies of ^CC5500Earth^000000 elemental by additional {0}%.
+Increases Physical Damage against enemies of ^CC5500Earth^000000 elemental by {0}%,
+Increases Physical Damage against enemies of ^CC5500Earth^000000, ^0000BBWater^000000, ^FF0000Fire^000000 and ^33CC00Wind^000000 elemental by {0}% and ^777777Holy^000000 elemental by {1}%.
+Increases Physical Damage against enemies of ^FF0000Angel^000000 and ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Animal^000000 and ^FF0000Angel^000000 by {0}%.
+Increases Physical Damage against enemies of ^FF0000Animal^000000 and ^FF0000Plant^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Animal^000000 and ^FF0000Plant^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Boss^000000 class  by {0}%.
+Increases Physical Damage against enemies of ^FF0000Brute^000000 and ^FF0000Insect^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Brute^000000 and ^FF0000Undead^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 and ^FF0000Doram^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 and ^FF0000Doram^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 and ^FF0000Dragon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 by {0}%
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 race and ^FF0000Demi-Human Human Players^000000 by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000 race and ^FF0000Players^000000 by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000, ^FF0000Brute^000000, ^FF0000Plant^000000 and ^FF0000Insect^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demi-Human^000000, ^FF0000Player^000000 and ^FF0000Brute^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Demon^000000, ^FF0000Fish^000000, ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Demon^000000, ^FF0000Fish^000000, ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Dragon^000000 and ^FF0000Undead^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fire^000000 and ^777777Shadow^000000 elemental by {0}%
+Increases Physical Damage against enemies of ^FF0000Fire^000000 element and ^FF0000Formless^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fire^000000 element, ^FF0000Formless^000000 race, ^FF0000Medium^000000 and ^FF0000Large^000000 size by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Fire^000000, ^33CC00Wind^000000 and ^CC5500Earth^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fish^000000 and ^0000BBWater^000000 elemental by {0}%
+Increases Physical Damage against enemies of ^FF0000Fish^000000 and ^0000BBWater^000000 elemental by {0}%.
+Increases Physical Damage against enemies of ^FF0000Fish^000000 and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Formless^000000 and ^FF0000Demon^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Formless^000000 and ^FF0000Plant^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Insect^000000 and ^FF0000Demi-Human^000000 race by {0}%.
+Increases Physical Damage against enemies of ^FF0000Insect^000000 and ^FF0000Fish^000000 race by additional {0}%.
+Increases Physical Damage against enemies of ^FF0000Large^000000 by additional {0}%.

@@ -1,0 +1,250 @@
+(This effect is applied when Furious Shadow is equipped on the left hand).
+(This item did not make it into ROZ.)
+(This item will be deleted during the scheduled maintenance on July {0}, {1}.)
+(This item will be deleted with Christmas event closing.)
+(This item will be removed after the end of event.)
+(This item will be removed at the end of the August crack event.)
+(This item will be removed at the first regular inspection in April {0}.)
+(This item will be removed at the regular inspection in the first week of September {0}.)
+(This item will be removed at the regular inspection on January {0}, {1}.)
+(This item will be removed at the time of regular inspection in the first week of April {0}
+(This item will be removed at the time of regular inspection in the first week of January {0}.)
+(This item will be removed at the time of regular inspection on June {0}, {1}.)
+(This item will be removed during regular inspection on February {0}, {1}.)
+(This item will be removed during the regular inspection on February {0}, {1}.)
+(This item will be removed during the regular maintenance in the third week of February {0}.)^000000
+(This item will be removed on December {0}, {1}.)
+(This item will be removed on June {0}, {1}.)
+(This item will be removed on November {0}, {1}.)
+(This item will be removed on October {0}, {1}.)
+(This item will be removed on the first regular inspection in September {0}.)
+(This item will be removed when Christmas event ends.)
+(This item will be removed when the event ends)
+(This item's density ensures that Refine attempts will not break the armor and if the attempt fails it will only downgrade by {0}.)
+(This item's density ensures that Refine attempts will not break the weapon and if the attempt fails it will only downgrade by {0}.)
+(Town, village inside, In Quest-only map isn't available.)
+(Troubadour&Trouvere)
+(Up to Refine Level +{0})
+(Up to Refine Level {0})
+(Upto Base Level {0})
+(Upto {0} AGI)
+(Upto {0} DEX)
+(Upto {0} LUK)
+(Upto {0} VIT)
+(Valid Time: {0} days)
+(When christmas events end, this item will be delete.)
+(When the event ends, the item bonus will be removed.)
+(When the event ends, the item will be removed.)
+(^009900Comet^000000 activates centered on the caster.)
+(^009900Explosive Powder^000000 is centered around the caster.)
+(^009900Rain of Crystal^000000 is centered around the caster.)
+(^009900Talisman of White Tiger^000000 is centered around the caster.)
+(^009900Unlimit^000000 effect will be canceled when unequipped.)
+(^663399Silence, Bleeding, Poison, Curse, Reverse Orcish, Change Undead^000000)
+(^ff0000These items will be collectively deleted during regular inspection on September {0}, {1}.^000000)
+(^ff0000These items will be deleted during the first scheduled maintenance in December {0}.^000000)
+(^ff0000This item will be deleted at the regular inspection in the first week of January {0}.^000000)
+(^ff0000This item will be deleted at the regular inspection on July {0}, {1}.^000000)
+(^ff0000This item will be deleted at the time of regular inspection in the last week of May {0}^000000).
+(^ff0000This item will be deleted during regular maintenance in the first week of the following month after payment.^000000)
+(but, tolernace increase applies up to refeine level +{0})
+(even without a ^009900Servant Weapon^000000).
+(even without an Abyss Sphere)
+(not visible to actual users)
+(up to Base Level {0})
+({0} Red Gemstone are consumed)
+({0}) BattlemanualX{1}
+({0}) Bloody Branch 
+({0}) Bloody Dead Branch^000000
+({0}) Enriched Elunium
+({0}) Enriched Oridecon
+({0}) HE Bubble Gum
+({0}) HE Bubble Gum^000000
+({0}) JOB Battle Manual
+({0}) Oda's Miracle Elixir
+({0}) Prize Medal
+({0}) Safe to {1} Chance Box
+* Caution: Battle Manual, Bubble Gum and other items with the same effect as the effect does not stack.
+* Content
+* This equipment cannot be made from an old helmet. *
+**Stats during WoE & PVP
+*If a higher Level of either spell has been learned, the corresponding Level is activated.
+*If a higher level of either spell has been learned, the corresponding level is activated.
+*Only applies up to +{0} Refinement Level.
++^000088Valkyrja's Shield^000000
++^008800Arrow of Wind^000000:
++^008800Crystal Arrow^000000:
++^008800Diabolus Boots^000000
++^008800Dragon Slayer^000000, ^008800Dragon Killer^000000 or ^008800Gae Bolg^000000:
++^008800Fire Arrow^000000:
++^008800Long Horn^000000, ^008800Battle Hook^000000 or ^008800Hunting Spear^000000:
++^008800Orlean's Gloves^000000
++^008800Steel Arrow^000000:
++^008800Stone Arrow^000000:
++^008800Tidal Shoes^000000:
++^008800Valkyrja Shield^000000:
++^008800Wing Staff^000000:
++{0} Atk for {1} minutes
++{0} Basic Food Pack
++{0} Corrupted Shadow Weapon
++{0} Dragon Killer Shadow Weapon
++{0} Executioner Shadow Weapon
++{0} Exorcist Shadow Weapon
++{0} Fishing Shadow Weapon
++{0} Holy Water Shadow Weapon
++{0} Hunting Shadow Weapon
++{0} Insect Net Shadow Weapon
++{0} MDEF, Increases healing effectiveness by {1}%.
++{0} Magic Corrupted Shadow Weapon
++{0} Magic Dragon Killer Shadow Weapon
++{0} Magic Executioner Shadow Weapon
++{0} Magic Exorcist Shadow Weapon
++{0} Magic Fishing Shadow Weapon
++{0} Magic Holy Water Shadow Weapon
++{0} Magic Hunting Shadow Weapon
++{0} Magic Insect Net Shadow Weapon
++{0} Magic Scissor Shadow Weapon
++{0} Magic Vibration Shadow Weapon
++{0} Metal Book[{1}]
++{0} Metal Bow[{1}]
++{0} Metal Dagger[{1}]
++{0} Metal Foxtail[{1}]
++{0} Metal Katar[{1}]
++{0} Metal Lance[{1}]
++{0} Metal Mace[{1}]
++{0} Metal Revolver[{1}]
++{0} Metal Staff[{1}]
++{0} Metal Two-Handed Axe[{1}]
++{0} Metal Two-Handed Sword[{1}]
++{0} Penetration Shadow Earring
++{0} Penetration Shadow Pendant
++{0} Refine: Random chance to auto-cast Level {1} Howling of Lion when dealing physical damage.
++{0} Refine: Random chance to inflict Bleeding status to enemies on {1}x{2} cells when dealing physical damage.
++{0} Regia Hunting Boots[{1}]
++{0} Regia Hunting Mail[{1}]
++{0} Regia Hunting Manteau[{1}]
++{0} Scissor Shadow Weapon
++{0} Tempest Shadow Earring
++{0} Tempest Shadow Pendant
++{0} True Hunting Boots[{1}]
++{0} True Hunting Mail[{1}]
++{0} True Hunting Manteau[{1}]
++{0} Upgrade :
++{0} Upgrade : Activate [Fatal Wound] {1}%. Reduces after attack delay by {2}%
++{0} Upgrade : Adds a chance of autocasting Level {1} [Concentration] or Level {2} [Aura Blade] when dealing physical attack.
++{0} Upgrade : Attack strength increases based on refine level.
++{0} Upgrade : Critical Attack to ^6666CCDemihuman^000000 monsters +{1}%, ^FF0000[Slaughter]^000000 Lv {2} (Damage bonus of Slaughter increases up to the upgrade level {3}.)
++{0} Upgrade : Decrease SP consumption by {1} %
++{0} Upgrade : Decrease SP consumption by {1}%.
++{0} Upgrade : HP Recovery +{1}%.
++{0} Upgrade : If Crusader/Paladin Class attack, has a chance of casting Lv. {1} [Gloria Domini],
++{0} Upgrade : Ignore Demihuman physical defense +{1}%.
++{0} Upgrade : Ignore Magic Defense of Demihumans +{1}%, ^ff8027[Destruction]^000000 Lv {2} (Damage bonus of Destruction increases up to the upgrade level {3}.)
++{0} Upgrade : Ignore Mdef of ^6666CCDemihuman^000000 monsters +{1}%, HP Recovery +{2}%, ^0000ff[Bless]^000000 Lv {3}
++{0} Upgrade : Ignore Mdef of ^6666CCDemihuman^000000 monsters +{1}%.
++{0} Upgrade : Ignore physical defense of Demihumans +{1}%, ^FF0000[Slaughter]^000000 Lv {2} (Damage bonus of Slaughter increases up to the upgrade level {3}.)
++{0} Upgrade : Increases Double Strafe damage by {1}%.
++{0} Upgrade : Knight Class : When using [Pierce], has a chance of inflicting Lv. {1} [Fatal Wound].
++{0} Upgrade : Matk +{1}%, Casting Time reduced by {2}%,
++{0} Upgrade : Matk +{1}%, Casting Time reduced by {2}%, Cast delay reduces by {3}%
++{0} Upgrade : Reduces casting of [Guillotine Fist], when using [Fury] and auto-casts Lv. {1} [Zen].
++{0} Upgrade : When attacking, has a chance of casting
++{0} Upgrade : When attacking, the chance of casting Lv. {1} [Fatal Wound] +{2}%
++{0} Upgrade : When physically attacking, has a chance of adding ATK +{1} for {2} seconds.
++{0} Upgrade : When using Lv. {1} [Lord of Vermilion], Lv. {2} [Meteor Storm] or Lv. {3} [Storm Gust],
++{0} Upgrade : When using [Bash], has a chance of activating Lv. {1} [Fatal Wound].
++{0} Upgrade : When using [Gloria Domini], will also cast Lv.{1} [Lex Aeterna].
++{0} Upgrade : When using [Heal], has a chance of casting Lv. {1} [Heal].
++{0} Upgrade : When using [Sightless Mind], has a chance of inflicting [Bleed] in a {1}x{2} area
++{0} Upgrade : When using [Trigger Happy Shot], auto-casts Lv.{1} [Coin Flip].
++{0} Upgrade : [Gunslinger Mine] attack strength increase based on refine level.
++{0} Upgrade : has a chance of Inflicting [Stun] when normally attacking, increae in attack speed(Delay after ataccking reduces by {1}%)
++{0} Upgrade : {1}% increase in Casting Time of [Tracking] skill,
++{0} Upgrade: Decreases SP Consumption by {1}%
++{0} Upgrade: Decreases SP Consumption of all skills by {1}%.
++{0} Upgrade: Pierces {1}% physical defense of ^FF0000Demi-Human^000000 race, ^FF0000[Slaughter]^000000 Lv {2} (Damage bonus of Slaughter increases up to the Refine Level {3}.)
++{0} Upgrade: Random chance to inflict ^663399Bleeding^000000 on {1}x{2} cells when using Raid skill.
++{0} Upgrade: When using [Pressure], will also cast Level {1} [Lex Aeterna].
++{0} Vibration Shadow Weapon
++{0} Yorscalp Armor
++{0} Yorscalp Boots
++{0} Yorscalp Crown of Execution
++{0} Yorscalp Crown of Judgment
++{0} Yorscalp Manteau
++{0} Yorscalp Muffler
++{0} Yorscalp Robe
++{0} Yorscalp Shoes
++{0}% Attack Speed
++{0}% Damage using the Cold Bolt, Fire Bolt and Lightning Bolt skills.
++{0}% Damage using the Cold Bolt, Fire Bolt, and Lightning Bolt skills.
++{0}% Damage.
++{0}% Heal damage on Undead monsters
++{0}% Heal damage on ^6666CCUndead^000000 monsters.
++{0}% Heal damage on ^FF0000Undead^000000 race.
++{0}% Heaven Drive Damage
++{0}% Heaven's Drive Damage
++{0}% Shield Chain and
++{0}% and MaxSP +{1}%,
++{0}% resistance to ^777777Neutral^000000 elemental attacks
+,...... alias, Fenrir.
+,..very effective
+- Acid Bottle
+- Arc Bishop
+- Boarding Halter
+- Costume Abacus in Mouth^000000
+- Costume Afro Wig^000000
+- Costume Alice Von Friesinger Hat {0}
+- Costume Alice Wig
+- Costume Always Watching
+- Costume Amistr Cap
+- Costume Amistr cap
+- Costume Ancient Elven Ear
+- Costume Anemos Mask^000000
+- Costume Angel Fluttering
+- Costume Angel Guidance
+- Costume Angel Spirit
+- Costume Angel Stair
+- Costume Angel Veil
+- Costume Angelring Furhat
+- Costume Angelring Hairpin
+- Costume Angelring Hat^000000
+- Costume Anubis Hat(Upper)
+- Costume Assassin's Mask
+- Costume Baby Penguin
+- Costume Bat Stole
+- Costume Bau Alma's Dog Ears
+- Costume Beelzebub Crown
+- Costume Bijofnil Wings
+- Costume Birdcage of Paradise
+- Costume Black Angel Mini Silk Hat
+- Costume Black Cat
+- Costume Black Cat Hood
+- Costume Black Evil Druid Hat
+- Costume Black Fluttering Butterfly
+- Costume Black Fox Ears Ribbon
+- Costume Black Frame Glasses(Lower)
+- Costume Black Khalitzburg Knight Helm
+- Costume Black Magenta Ribbons
+- Costume Black Rabbit Bonnet
+- Costume Black Shiba Inu Hat
+- Costume Blessing of Angel
+- Costume Blessing of Fallen Angel
+- Costume Blinking Eyes
+- Costume Blinking Thin Eyes
+- Costume Bloody Stop Bandage
+- Costume Blowing Scattered Sakura
+- Costume Blue Ears Accessory
+- Costume Blue Eyes Makeup
+- Costume Blue Frill Ribbon
+- Costume Blue Headdress
+- Costume Blue Magician Hat^000000
+- Costume Blue Mouton Life
+- Costume Blue Rear Ribbon
+- Costume Blue Ribbon(Mid)
+- Costume Blue Rose Eyepatch
+- Costume Blue Rose Ornament
+- Costume Book of Magic
+- Costume Bouncing Hair (Blue)
+- Costume Bouncing Hair (Green)
+- Costume Bouncing Hair (Red)
+- Costume Bouncing Hair (Yellow)

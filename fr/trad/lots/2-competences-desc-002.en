@@ -1,0 +1,250 @@
+[Lv {0}]: ^777777Block chance {1}%^000000
+[Lv {0}]: ^777777Block: {1} Hits^000000
+[Lv {0}]: ^777777CON +{1}^000000
+[Lv {0}]: ^777777Critical +{1}, Critical Damage +{2}%^000000
+[Lv {0}]: ^777777Critical +{1}, FLEE +{2},
+[Lv {0}]: ^777777Critical +{1}, HIT +{2},
+[Lv {0}]: ^777777DEF +{1} / INT/VIT/MDEF +{2}^000000
+[Lv {0}]: ^777777DEF +{1}, MDEF +{2},
+[Lv {0}]: ^777777DEF +{1}^000000
+[Lv {0}]: ^777777DEF -{1}%, {2}% chance^000000
+[Lv {0}]: ^777777DEX +{1}^000000
+[Lv {0}]: ^777777DEX/AGI +{1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Damage +{1}%,
+[Lv {0}]: ^777777Damage +{1}%, Damage taken -{2}%^000000
+[Lv {0}]: ^777777Damage +{1}%, Defense -{2}%^000000
+[Lv {0}]: ^777777Damage +{1}, ASPD +{2}%, MaxSP +{3}%^000000
+[Lv {0}]: ^777777Damage +{1}, Attack Speed +{2}%^000000
+[Lv {0}]: ^777777Damage +{1}, Critical + {2}^000000
+[Lv {0}]: ^777777Damage +{1}, Critical +{2}, MaxSP +{3}%^000000
+[Lv {0}]: ^777777Damage +{1}, INT +{2}, MaxSP +{3},
+[Lv {0}]: ^777777Damage +{1}, {2}% Poison chance^000000
+[Lv {0}]: ^777777Damage and resistance +{1}^000000
+[Lv {0}]: ^777777Duration: {1} seconds, Up to {2} hits^000000
+[Lv {0}]: ^777777Duration: {1} seconds/AP Cost: {2}^000000
+[Lv {0}]: ^777777Duration: {1} seconds/AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777FLEE +{1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777FLEE +{1}, Perfect Dodge +{2}^000000
+[Lv {0}]: ^777777FLEE +{1}, {2}nd Classes: FLEE +{3}^000000
+[Lv {0}]: ^777777FLEE +{1}^000000
+[Lv {0}]: ^777777Freezing Chance: {1}%^000000
+[Lv {0}]: ^777777HIT +{1}%, Damage +{2}%, Critical +{3}^000000
+[Lv {0}]: ^777777HIT +{1}, Attack Speed +{2}%^000000
+[Lv {0}]: ^777777HIT +{1}, Damage +{2}^000000
+[Lv {0}]: ^777777HIT and Range +{1}^000000
+[Lv {0}]: ^777777HP +{1}^000000
+[Lv {0}]: ^777777HP: {1}+(^0000FFTalisman Mastery^777777 Lv x{2})
+[Lv {0}]: ^777777Hits: {1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Holy Elemental Magic Damage +{1}%^000000
+[Lv {0}]: ^777777Ice Wall HP: {1}^000000
+[Lv {0}]: ^777777MATK +{1}%^000000
+[Lv {0}]: ^777777MATK {1}%
+[Lv {0}]: ^777777MATK {1}% +(^0000FFLesson^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777MATK {1}% each Hit^000000
+[Lv {0}]: ^777777MATK {1}%(Center)/{2}%(Edge)^000000
+[Lv {0}]: ^777777MATK {1}%, Blind Chance: {2}%^000000
+[Lv {0}]: ^777777MATK {1}%, Duration: {2} seconds,
+[Lv {0}]: ^777777MATK {1}%, Duration: {2} seconds^000000
+[Lv {0}]: ^777777MATK {1}%, Frozen Chance: {2}%^000000
+[Lv {0}]: ^777777MATK {1}%, Hits: {2}^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFClimax^777777)
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFCursed Targets^777777)^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^0000FFIce Mist^777777)
+[Lv {0}]: ^777777MATK {1}%/{2}%(^00A100Angel/Demon^777777)^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^00A100Demon/Undead^777777),
+[Lv {0}]: ^777777MATK {1}%/{2}%(^00A100Plant/Insect^000000)^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^00A100Undead/Dragon^777777)/
+[Lv {0}]: ^777777MATK {1}+(^0000FFMastery^777777 Lv x{2})%/
+[Lv {0}]: ^777777MATK {1}+(^0000FFSelf Study Sorcery^777777 Lv x{2})%
+[Lv {0}]: ^777777MATK {1}+(^0000FFSelf Study Sorcery^777777 Lv x{2})%^000000
+[Lv {0}]: ^777777MDEF +{1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777Max Lv. {1} Skill, Attack Speed +{2}%^000000
+[Lv {0}]: ^777777Max Spirit Spheres: {1},
+[Lv {0}]: ^777777MaxHP +{1}%, received Healing +{2}%^000000
+[Lv {0}]: ^777777MaxHP +{1}, Holy Resistance: +{2}%^000000
+[Lv {0}]: ^777777MaxSP +{1}%, SP Consumption -{2}%^000000
+[Lv {0}]: ^777777MaxSP +{1}%, SP Recovery +{2}%^000000
+[Lv {0}]: ^777777MaxSP +{1}%^000000
+[Lv {0}]: ^777777MaxSP +{1}, Recover {2} SP/{3} sec.^000000
+[Lv {0}]: ^777777Maximum Items: {1}^000000
+[Lv {0}]: ^777777Maximum Weight +{1}%^000000
+[Lv {0}]: ^777777Melee/Ranged Physical Damage +{1}%
+[Lv {0}]: ^777777Meteorites: {1}, Hits: {2}, Stun Chance: {3}%^000000
+[Lv {0}]: ^777777Movement Speed: {1}%,
+[Lv {0}]: ^777777P.ATK +{1}, Duration: {2} seconds^000000
+[Lv {0}]: ^777777P.ATK+ {1}/HIT+ {2}^000000
+[Lv {0}]: ^777777P.ATK/S.MATK +{1}, HIT +{2}^000000
+[Lv {0}]: ^777777Potion Recovery and Success Rate +{1}%^000000
+[Lv {0}]: ^777777RES +{1}/ MRES +{2}/ Duration: {3} seconds^000000
+[Lv {0}]: ^777777Range +{1}, HIT +{2}%^000000
+[Lv {0}]: ^777777Ranged Physical Damage +{1}%, 
+[Lv {0}]: ^777777Reduced Damage: {1}^000000
+[Lv {0}]: ^777777Reflected Damage: {1}%^000000
+[Lv {0}]: ^777777Restores ({1} + {2}% of MaxHP) HP^000000
+[Lv {0}]: ^777777Restores ({1} + {2}% of MaxSP) SP^000000
+[Lv {0}]: ^777777SP +{1}^000000
+[Lv {0}]: ^777777SPL +{1}^000000
+[Lv {0}]: ^777777STR,INT,DEX +{1}, HIT +{2},
+[Lv {0}]: ^777777Small +{1}%/Medium +{2}%/Large +{3}%^000000
+[Lv {0}]: ^777777Small -{1}%, Medium -{2}%, Large -{3}%^000000
+[Lv {0}]: ^777777Steal Chance: {1}%^000000
+[Lv {0}]: ^777777Stone Curse chance: {1}%^000000
+[Lv {0}]: ^777777Stun Chance: {1}%^000000
+[Lv {0}]: ^777777Success Chance {1}% +(^0000FFLesson^777777 Lv)^000000
+[Lv {0}]: ^777777Success Chance {1}%, Resistance -{2}%^000000
+[Lv {0}]: ^777777Success Rate: {1}%^000000
+[Lv {0}]: ^777777Targets: {1}, Healing: {2}
+[Lv {0}]: ^777777Up to {1} cells^000000
+[Lv {0}]: ^777777Variable Casting Time -{1}%,
+[Lv {0}]: ^777777{1} Hits per Wall, Duration: {2} seconds^000000
+[Lv {0}]: ^777777{1} Zeny, {2}% Stun Chance^000000
+[Lv {0}]: ^777777{1} Zeny, {2}~{3} Damage^000000
+[Lv {0}]: ^777777{1} cells Backward^000000
+[Lv {0}]: ^777777{1}% ATK^000000
+[Lv {0}]: ^777777{1}% Base Chance^000000
+[Lv {0}]: ^777777{1}% Chance, Duration: {2} seconds^000000
+[Lv {0}]: ^777777{1}% Damage Amplification^000000
+[Lv {0}]: ^777777{1}% Damage, HIT +{2}%^000000
+[Lv {0}]: ^777777{1}% MATK, {2}x{3} AoE^000000
+[Lv {0}]: ^777777{1}% Overcharge^000000
+[Lv {0}]: ^777777{1}% Success Chance^000000
+[Lv {0}]: ^777777{1}% Success Rate^000000
+[Lv {0}]: ^777777{1}% chance, HIT +{2}%^000000
+[Lv {0}]: ^777777{1}~{2} Zeny^000000
+[Lv {0}]:^777777 + {1} Agi ^000000
+[Lv {0}]:^777777 + {1}% Maximum HP & Heals {2}HP ^000000
+[Lv {0}]:^777777 + {1}% Maximum SP & {2}% Less SP Usage ^000000
+[Lv {0}]:^777777 +{1} Flee Rate & {2} Perfect Dodge ^000000
+[Lv {0}]:^777777 +{1} Hit ^000000
+[Lv {0}]:^777777 +{1} maximum refine level ^000000
+[Lv {0}]:^777777 +{1}% ASPD ^000000
+[Lv {0}]:^777777 +{1}% Critical Rate ^000000
+[Lv {0}]:^777777 +{1}% ^000000
+[Lv {0}]:^777777 +{1}% damage ^000000
+[Lv {0}]:^777777 -{1} Agi, -{2} SP, {3} sec ^000000
+[Lv {0}]:^777777 -{1}% Move SPD & -{2}% Attack SPD ^000000
+[Lv {0}]:^777777 After attack delay -{1}% ^000000
+[Lv {0}]:^777777 Agi and Dex +{1}% for {2} sec ^000000
+[Lv {0}]:^777777 Area {1}x{2}, {3} sec, Agi -{4} ^000000
+[Lv {0}]:^777777 Atk {1}%, +{2} Hit ^000000
+[Lv {0}]:^777777 Atk {1}%, +{2}% Accuracy ^000000
+[Lv {0}]:^777777 Block Chance {1}%, {2} Sec ^000000
+[Lv {0}]:^777777 Damage +{1}%, Def -{2}% ^000000
+[Lv {0}]:^777777 Damage +{1}, ASPD +{2}%, Flee -{3}, {4} seconds duration ^000000
+[Lv {0}]:^777777 Damage +{1}, After attack delay -{2}% ^000000
+[Lv {0}]:^777777 Damage +{1}, lasts {2} sec ^000000
+[Lv {0}]:^777777 Def +{1} ^000000
+[Lv {0}]:^777777 Dex +{1} ^000000
+[Lv {0}]:^777777 Duration {1} Sec ^000000
+[Lv {0}]:^777777 HP +{1} every {2} sec ^000000
+[Lv {0}]:^777777 Hit +{1}%, Damage +{2}%, Crit +{3} ^000000
+[Lv {0}]:^777777 Hit +{1}, ASPD +{2}% ^000000
+[Lv {0}]:^777777 Hit +{1}, Range +{2} ^000000
+[Lv {0}]:^777777 Matk +{1}% ^000000
+[Lv {0}]:^777777 MaxSP +{1}% ^000000
+[Lv {0}]:^777777 MaxSP +{1}%, SP regen +{2}% ^000000
+[Lv {0}]:^777777 Range and Hit +{1} ^000000
+[Lv {0}]:^777777 SP +{1} every {2} Sec. ^000000
+[Lv {0}]:^777777 SP +{1} every {2} sec ^000000
+[Lv {0}]:^777777 Vend {1} items ^000000
+[Lv {0}]:^777777 {1} HP ^000000
+[Lv {0}]:^777777 {1} SP ^000000
+[Lv {0}]:^777777 {1} Sec cast time, {2} SP ^000000
+[Lv {0}]:^777777 {1} sec, Mdef +{2} ^000000
+[Lv {0}]:^777777 {1} zeny, {2}% Stun chance ^000000
+[Lv {0}]:^777777 {1}% Chance ^000000
+[Lv {0}]:^777777 {1}% Chance, {2} delay ^000000
+[Lv {0}]:^777777 {1}% Discount ^000000
+[Lv {0}]:^777777 {1}% Faster Cast & {2}% Less Delay ^000000
+[Lv {0}]:^777777 {1}% Move Speed/{2}% damage Speed ^000000
+[Lv {0}]:^777777 {1}% Movement speed ^000000
+[Lv {0}]:^777777 {1}% Overcharge ^000000
+[Lv {0}]:^777777 {1}% Success, Target Attack +{2}%, Defense -{3}% ^000000
+[Lv {0}]:^777777 {1}% block chance ^000000
+[Lv {0}]:^777777 {1}% chance of destroying ^000000
+[Lv {0}]:^777777 {1}% damage Returned ^000000
+[Lv {0}]:^777777 {1}% damage, Aim Time {2} sec ^000000
+[Lv {0}]:^777777 {1}% damage, Area {2}x{3} cells ^000000
+[Lv {0}]:^777777 {1}% damage, Consume {2} bullets ^000000
+[Lv {0}]:^777777 {1}% damage, Cost {2} Zeny ^000000
+[Lv {0}]:^777777 {1}% damage, Knock back {2} cell ^000000
+[Lv {0}]:^777777 {1}% of MaxHP, block {2} attacks ^000000
+[Lv {0}]:^777777 {1}% of Maximum HP, {2} attacks ^000000
+[Lv {0}]:^777777 {1}~{2} Zeny ^000000
+^0000FFCommune With Kisul^777777: AoE: {0}x{1} cells^000000
+^00A100Demi-Human/Angel^777777: additional +{0}%,
+^CC3399Requirement: Coin Flip {0}^000000
+further increases the success rate.^000000
+per Hit^000000
+received Damage -{0}%^000000
+to the caster's ^CC6600Base Level^777777 and ^CC6600CON^777777.
+{0} SP Consumption^000000
+{0}%(Secondary)/AoE: {1}x{2} cells^000000
+{0}%(^0000FFEnhanced^777777) per Hit/
+{0}%(^00A100Boss^777777)^000000
+{0}%(^00A100Demi-Human/Angel^777777)^000000
+{0}%(^00A100Demi-Human/Dragon^777777)/AoE: {1}x{2} cells^000000
+{0}+(^0000FFMastery^777777 Lv x{1})%(^0000FFHoly Shield^777777)
+{0}+(^0000FFShadow Dance^777777 Lv x{1})%(^0000FFRising^777777) per Hit
+{0}+(^0000FFSorcery^777777 Lv x{1})% per Hit(Explosion)
+{0}+(^0000FFSorcery^777777 Lv x{1})% per Hit(Field)
+{0}+(^0000FFSorcery^777777 Lv x{1})%(Explosion)
+AGI -{0}^000000
+AP Recovery: ^0054FF{0}/{1}/{2}/{3}/{4}^000000
+Consumes {0} ^990099Bullet^777777s.
+Consumes {0} ^990099Spirit Spheres^777777.^000000
+Description: ^777777Sets a trap with a {0}x{1} range
+Description: ^777777This skill is only enabled
+Element: ^FF0000Fire ^000000
+Requires ^990099Musical Instrument^777777.^000000
+Requires ^990099Whip^777777.^000000
+Requires a ^990099Musical Instrument^777777 or ^990099Whip^777777.
+Skill Form: ^3F0099Active (Toggle)^000000
+Skill Form: ^6666CCEnsemble ^000000
+The damage element is according
+[Lv {0}]: ^777777ATK {1}+(^0000FFSelf Study Tactics^777777 Lv x{2})% per Hit^000000
+[Lv {0}]: ^777777ATK {1}+(^0000FFShadow Dance^777777 Lv x{2})%/
+[Lv {0}]: ^777777Activation Chance {1}%, Level {2} Skill,
+[Lv {0}]: ^777777AoE: {1}x{2} cells, Duration: {3} seconds,
+[Lv {0}]: ^777777DEF +{1}%, HP +{2}
+[Lv {0}]: ^777777Damage +{1}, After Attack Delay -{2}%
+[Lv {0}]: ^777777Freezing Time: {1} seconds,
+[Lv {0}]: ^777777Hits: {1}/AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777Increases ASPD(After Attack Delay -{1}%)^000000
+[Lv {0}]: ^777777MATK {1}% per Hit\AoE: {2}x{3} cells^000000
+[Lv {0}]: ^777777MATK {1}%/{2}%(^00A100Dragon/Formless^777777)^000000
+[Lv {0}]: ^777777Maximum Attack Power: {1}%^000000
+[Lv {0}]: ^777777Movement Speed Penalty: {1}%^000000
+[Lv {0}]: ^777777One-Handed Weapons: ATK {1}%,
+[Lv {0}]: ^777777Success Chance {1}%,
+[Lv {0}]: ^777777{1} Hits, {2} SP Consumption^000000
+[Lv {0}]: ^777777{1} SP, {2} Hits^000000
+[Lv {0}]: ^777777{1}% ATK per Hit, HIT +{2}%^000000
+[Lv {0}]:^777777 +((BaseLV+Luk+Dex)/{1})% damage ^000000
+[Lv {0}]:^777777 Damage: ({1}+BaseLV%) x {2} Missiles ^000000
+[Lv {0}]:^777777 lasts {1} sec ^000000
+[Lv {0}]:^777777MATK {1}+(^0000FFSorcery^777777 Lv x{2})%/
+^FF0000Soul Linkers cannot perform this skill. ^000000
+^FF0000Soul Linkers cannot perform this skill.^000000
+depending on the skill level.^000000
+the caster's ^CC6600Base Level^777777 and ^CC6600POW^777777.^000000
+to the ^0000FFSky Mastery^777777 skill level,
+to the caster's ^CC6600Base Level^777777.^000000
+AP Cost: ^FF0000{0}/{1}/{2}/{3}/{4}^000000
+Consumes {0} ^990099Arrow^777777.^000000
+Consumes {0} ^990099Coin^777777.^000000
+Consumes {0} ^990099Special Alloy Trap^777777.^000000
+Damage increases when ^0000FFEnrage: Wolf^777777 is active.
+MATK +{0}, Duration {1} seconds^000000
+Type: ^000099Stance Skill^000000
+Type: ^000099Trap (Hidden)^000000
+Type: ^FF0000Special Physical Ranged^000000
+[Lv {0}]: ^777777ATK +{1}%^000000
+[Lv {0}]: ^777777ATK {1}%/+{2}%(Knockback),
+[Lv {0}]: ^777777AoE: {1} cells^000000
+[Lv {0}]: ^777777Cell: {1}%, Wall: {2}%, {3} SP/{4} sec.^000000
+[Lv {0}]: ^777777Duration: {1} seconds
+[Lv {0}]: ^777777MaxHP +{1}%^000000
+[Lv {0}]: ^777777{1} Hits, ^00A100Undead^777777 +{2}%,
+[Lv {0}]:^777777 Lasts {1}Secs/{2} SP ^000000
+[Lv {0}]:^777777 {1} Attacks, {2} sec ^000000

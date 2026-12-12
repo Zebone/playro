@@ -1,0 +1,250 @@
+Telekinesis Intense
+Tempering
+Tempest Flap
+Temporary Communion
+Terra Burst
+Terra Drive
+Terra Harvest
+Terra Wave
+Tetra Vortex
+The Apple of Idun
+The Blaze Shield lasts for {0} seconds, but is automatically canceled after inflicting its maximum number of strikes.
+The Falcon's Attack Range is equal to the level of Vulture's Eye skill +{0}. ^000000
+The Flee Rate is affected by Agi, and Musical Lesson skill of the caster. The Perfect Dodge rate is affected by Luk, and Musical Lesson of the caster. ^000000
+The Increase Recovery skill does not affect HP Recovery While Moving. ^000000
+The One Fighter Rises
+The SP drain only works for targeted spells, not area spells. ^000000
+The Shield's weight and refine level affect the amount of damage that is inflicted.
+The Vigilante at Night
+The Whole Protection
+The ^0000FFBattle Warrior^777777's stats increases based on
+The ^0000FFBlaze Shield^777777 lasts for {0} seconds,
+The ^0000FFBlessing^777777 effect goes up
+The ^0000FFDual Cannon^777777's stats increases based on
+The ^0000FFFalcon^777777's ^CC6600Attack Range^777777 is {0} cells plus
+The ^0000FFFlip Flap^777777 effect is applied at the
+The ^0000FFHeal^777777 effect goes up based on
+The ^0000FFIce Pillar^777777 lasts for {0} seconds
+The ^0000FFIncrease Agility^777777 effect goes up
+The ^0000FFInfinity^777777's stats increases based on
+The ^0000FFKyrie Eleison^777777 effect goes up
+The ^0000FFMirage Clone^777777 uses skills in response to
+The ^0000FFMirage Clone^777777s last for {0} seconds,
+The ^0000FFMother Net^777777's stats increases based on
+The ^0000FFSonic Brand^777777 duration depends on
+The ^0000FFSonic Claw^777777 skill can be used
+The ^0000FFSunrise^777777, ^0000FFNoon^777777 and ^0000FFSunset^777777
+The ^663399Curse^777777 status and duration are affected
+The ^990099Aiming Count^777777 can be accumulated
+The ^CC6600ATK^777777 further increases based on the
+The ^CC6600Casting Time^777777 can not be canceled.^000000
+The ^CC6600HIT^777777 increases with the skill level.
+The ^CC6600HP^777777 of the ^0000FFIce Wall^777777 depends
+The ^CC6600MATK^777777 further increases based on the
+The absorbotion and activation chance
+The accuracy rate increased by this skill is affected by Dancing Lesson skill level and Dex of the caster. ^000000
+The alpha's final claw suffocates the prey.
+The amount of Critical Rate increased by this skill is affected by Dancing Lesson skill level and Luk of the caster. ^000000
+The amount of Maximum SP increased by this skill is affected by Dancing Lesson skill and Int of the caster.
+The amount of SP consumption reduced by this skill is affected by Dancing Lesson skill and Int of the caster. ^000000
+The amount of SP restored by this skill is affected by the character's MaxSP. ^000000
+The amount of casting time reduced by this skill is affected by Dex and Musical Lesson skill level of the caster. The amount of delay after skill use is affected by Int and Musical Lesson skill level of the caster. Suffragium, the Priest skill, doesn't associate in this skill. ^000000
+The amount of moving speed decreased by this skill is affected by Dancing Lesson skill level and Agi of the caster. ^000000
+The amount of remaining HP affects the damage inflicted, and each cast of this skill will always reduce the caster's HP to {0}. ^000000
+The amount of restored HP is affected by the
+The amount of this skill's damage is affected by the skill's level and the weight of items carried in the Pushcart. ^000000
+The amount recovered additionally increases
+The area targeted by Watery Evasion will increase the damage of the Freezing Spear skill, and enables the use of Water Ball and Aqua Benedicta for other players.
+The attack's element is affected by the type of Kunai thrown.
+The barrier will disappear after a period of time.
+The base range of this skill is {0} cells.
+The buffs from different elements
+The cast time of this skill is twice the cast time of the Call Spirits skill. ^000000
+The caster can have a maximum of {0} coins, and increasing this skill's level raises the success rate of flipping a coin that will show heads.
+The caster can't use other skills while this skill
+The caster gains the effect to increase
+The caster gains the effect to increase the
+The caster will continously spend SP through the duration of the performed Ensemble skill.
+The chance increase is not added to the current one, e.g. having this skill at LV {0} will not give {1}% Triple Attack/Counter Kick but just double the chance for those skills to occur. ^000000
+The chance of causing ^663399Blind^777777 status is reduced
+The chance of inflicting ^663399Blind^777777 is reduced
+The chance of inflicting ^663399Stun^777777 status is
+The clone has ^CC6600HP^777777 and will disappear
+The damage bonus further increases based
+The damage depends on the amount of Weapon
+The damage factor depends on the target's size.
+The damage increase depends on skill level
+The damage increases according to the
+The damage is influenced by the ^990099Shield^777777s
+The damage of ^0000FFAcidified^777777-type skills further
+The damage of the following skills is increased:
+The durability of the shield is affected by {0}%
+The duration further increases based on the
+The duration increases based on the
+The duration is reduced by ^CC6600DEX^777777 and ^CC6600VIT^777777
+The effect will be canceled if the weapon
+The element of the damage depends
+The explosion's effect varies according to the type of bullet.
+The falling damage is determined by the
+The fire arrow then explodes upon impact
+The first claw, imbued with primal rage,
+The flames will not push back enemies within their range, but they do have a chance of damaging the weapons of enemies.
+The formula for success is believed to be SuccessRate = {0} + {1}*SkillLV + (BaseLV + Int)/{2} - Target Mdef where SuccessRate is expressed as a percentage. Duration is halved on players. Does not work against Boss monsters. ^000000
+The formula is MonsterLV x Drain. The Drain amount is ({0}+{1}*SkillLV)% (e.g. killing a LV {2} Enemy with a LV {3} Soul Drain will give you {4} SP). This skill also increases your Maximum SP by {5}% per SkillLV.
+The gust of wind caused by your ^0000FFHawk^777777,
+The higher the level the lower the values, up to SkillLV {0} which has no speed reductions.
+The higher your level is when compared to the monster, the higher the chance of this skill working.
+The instinct of a sky predator wraps around
+The level of this skill affects the chance of success. ^000000
+The mark is still visible even when the target
+The maximum skill level that the caster
+The nearer the target is to the caster, the greater the chance of inflicting the Stun status.
+The number of attacks depends on
+The number of attacks increases according
+The number of falling catnip
+The number of meteorites ranges from {0}~{1}
+The number of possible protected party members is {0}*SkillLV. Should the HP of Crusader drop below {1}%, Devotion will be canceled. ^000000
+The power of ^0000FFDragon Breath^777777 depends on
+The power of the universe creates a imitative
+The pulse of madness pulses violently,
+The seething instinct of the alpha
+The skill ^0000FFFallen Empire^777777 can be used in
+The skill cannot be used outside
+The skill cannot be used, when the location
+The skill deactivates when your ^CC6600HP^777777 or
+The skill level also defines how many
+The skill level also increases the chance of
+The skill level used for the random Bolt-type spell depends on current skill level of Caprice.
+The skill's effect is canceled when the party member moves out of the skill's range or dies.
+The stack resets if the caster moves or changes
+The success rate of stealing items is affected by the skill level of the Thief skill, ^008800Steal^777777. ^000000
+The target will not reward any EXP points or
+The targeted enemy receives {0}% damage damage, and nearby monsters will be pushed away {1} cells and stunned for {2} sec.
+The targeted trap skills cannot be used
+The thrown grenade explodes {0} times with an
+The total amount of damage is divided among the enemies damaged by this skill.
+The triggered spell depends on the level used.
+The weight of the ^990099Axe^777777 affects
+The wildness of the Raptor is enraged,
+The wildness of the wolf is enraged,
+There are already set rules to what can
+These two effects are supposed to stack with each other when used by more than one Smith in a party. Changing from a mace/axe to any other weapon (including bare fists) cancels the effect.
+Third Consecration
+Third Exorcism Flame
+Third Flame Bomb
+Third Punish
+This HP restoration is affected by VIT and enhanced by an additional {0} HP with the /doridori command. ^000000
+This SP restoration is affected by MaxSP and enhanced by an additional {0} SP with the /doridori command.
+This Skill also enables you to parry the following skills: Bash, Bowling Bash, Pierce, Spiral Pierce, Brandish Spear, Spear Boomerang, Shield Boomerang, Grand Cross, Asura Strike, Soul Breaker, Double Strafing, Arrow Shower and Investigate.
+This ^CC6600DEF^777777 further increases based on the
+This ^CC6600HP^777777 restoration is affected by ^CC6600VIT^777777
+This ^CC6600SP^777777 restoration is affected by ^CC6600MaxSP^777777
+This area will also enable the use of ^000099Water Ball^777777 and ^000099Aqua Benedicta^777777.
+This area will also increase the duration of Fire Wall so that it lasts {0} times longer.
+This attack has a chance of causing Stun and Blind effects on targets within the skill's range. A sucessful hit will cause the enemy to receive {0}% more damage for a certain number of hits. However, boss only get {1}% more damage. ^000000
+This attack has a chance of causing ^663399Stun^777777
+This can only be used to remember character skills, and cannot enable the use of skills exclusive to monsters. Raising skill level will affect the level of skill that remembered. ^000000
+This can only be used when ^990099Axe^777777 or
+This can only be used when an Axe or Mace class weapon is equipped. ^000000
+This damage enhancement will not apply to Boss monsters.
+This is a Critical Attack that is calculated as the caster's Critical Attack Rate +{0}. ^000000
+This skill Requires^0000ff {0} Blue Gemstone ^000000,^ffff00{1} Yellow Gemstone^777777,^ee0000 {2} Red Gemstone ^000000 and {3} Holy Water. ^000000
+This skill allows caster to control the
+This skill also adds +{0} STR and +{1} ATK. ^000000
+This skill also adds +{0} ^CC6600STR^777777 and
+This skill also improves the amount of HP that are healed by the Heal skill by {0}% per SkillLV (sitting is of course not required). ^000000
+This skill can be canceled by casting it once again. ^000000
+This skill can be followed up with
+This skill can be followed up with Combo Finish. ^000000
+This skill can only be used during the
+This skill can only be used during the ^008800Explosion Spirits status^777777. ^000000
+This skill can't be used on ^00A100Boss^777777
+This skill cannot be cast in areas that are adjacent to obstacles. ^000000
+This skill cannot be casted along with
+This skill cannot be removed by ^990099Clearance^777777
+This skill cannot be used in PVP, WoE
+This skill cannot be used on other Crusaders. The level difference between the caster and the target must be equal or less than {0} (within normal EXP share range).
+This skill cannot be used on players
+This skill cannot be used to block or evade
+This skill cannot be used to block or evade magic based attacks. ^000000
+This skill cannot be used with ^0000FFMadness
+This skill cannot offer protection from magic or
+This skill cannot offer protection from magic or long ranged attacks.
+This skill consumes some HP along with the SP cost. ^000000
+This skill does not affect characters
+This skill fails, if the current ^CC6600Weight^777777
+This skill has a small chance of causing Blind status to the caster.
+This skill has a {0} second duration, and cannot be used together with the Madness Canceller skill.
+This skill has no effect in guild siege / WoE. Can only be used on yourself, your spouse, children or other Soul Linkers; if used on someone else, the caster will be stunned for {0} sec (not reduced by Vit). ^000000
+This skill has {0} sec after cast delay. ^000000
+This skill has {0} seconds after cast delay. ^000000
+This skill ignores Def and Mdef and damage modification cards for size and family, but not elemental element. There is also a ({0}*SkillLV+{1})% chance to stun targets for {2} seconds. This trap will affect Players in PVP zones, including the user.
+This skill increases your ASPD by [(LV+Dex+Luk)/{0}]%. ^000000
+This skill increases your Flee Rate by (LV+Dex+Luk)/{0}. ^000000
+This skill increases your Vit Defense by (LV+Dex+Luk)/{0}. If Def changes during its duration, the skill is cancelled. ^000000
+This skill inflicts additional damage
+This skill inflicts additional damage against
+This skill instantly moves the caster to a targeted cell, ignoring obstacles in the caster's way. ^000000
+This skill is canceled if the caster is
+This skill is canceled when caster dies, but otherwise it has no duration.
+This skill is cancelled if the caster is Silenced during the casting of Gospel. ^000000
+This skill is cancelled if this Party Member is more than {0} cells away from the caster. ^000000
+This skill is disabled during WoE. ^000000
+This skill is followed by a {0} second delay in
+This skill is only available in PvP/Siege area.
+This skill is only available to regular monsters.^000000
+This skill is only usable if the ^990099Homunculus^777777
+This skill is unaffected by items or skills that remove Gemstone requirements.
+This skill lasts for {0} minute and the caster
+This skill lasts for {0} minute, and caster must wait {1} minutes before using this skill again. Can only be used during guild sieges. ^000000
+This skill only inflicts {0}% of its damage on other players, but it has the chance of damaging that player's weapon or armor.
+This skill only works on DemiHuman, Angel and Demon type monsters and, obviously, does not work against Boss monsters. ^000000
+This skill requires an Acolyte, Priest or High Priest to be adjacent to the caster in order to function.
+This skill will cancel Land Protector on areas that have been enchanted by that skill.
+This skill will increase every Stat for friendly {0}st Transcendent characters based on their Base Level, but each Stat bonus will not exceed +{1}. ^000000
+This skill's effect on Attack and Movement Speeds does not apply to Boss monsters.
+This skill's level affects its duration and rate of success. ^000000
+This skill's level affects its rate of success. ^000000
+This skill's level affects the Attack Power and the success rate of causing abnormal status effects.
+This skill's level affects the number of strikes from Napalm Vulcan. ^000000
+This skill's level affects the number of strikes.
+This skill's level affects the success rate.^000000
+This skill's level also affects its cast time
+This skill's level also affects its cast time and delay. ^000000
+This skill's success rate increases if the caster has higher DEX than the target. ^000000
+This skill's success rate is affected by
+This skill's success rate is affected by the level difference between caster and target. Boss monsters are unaffected by Intimidate. ^000000
+This skills overall damage is affected by cards you have in your weapon, weapon element, size and element of the target and it might miss depending on your Dex. ^000000
+Thorns Trap
+Through the ^0000FFTemporary Communion^777777 with
+Throw Tomahawk
+Throw Venom Knife
+Throws a talisman imbued with the power
+Throws {0} Weapon Aura at a target, leaving a
+Thundering Call
+Thundering Cannon
+Thundering Focus
+Thundering Orb
+Tiger Cannon
+Tiger Cannon^777777 in extremely fast succession.
+Tiger Fist
+Tiger Knuckle Fist
+Time^777777 bonus and ^CC6600HIT^777777 reduction. If the
+Times Hit | Total Damage ^000000
+Tinder Breaker
+To switch the elemental into ^0000FFWaiting^777777 mode,
+Tomahawk Throwing
+Tooth of Warg
+Tornado Kick
+Tornado Stance
+Tornado Storm
+Totem of Tutelary
+Tower, {0} minutes after use delay.^000000
+Toxin Of Mandara
+Trample
+Transcendence
+Transformation: Wereraptor
+Transformation: Werewolf
+Trap Research
+Trap^777777 on screen.
+Trap^777777, ^0000FFSwift Trap^777777, ^0000FFSolid Trap^777777 and ^0000FFFlame Trap^777777.^000000

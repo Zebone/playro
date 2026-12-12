@@ -1,0 +1,250 @@
+Description: ^777777Tame monster as if a taming item was used on it. This skill is exclusively cast through ^008800Abracadabra^777777. ^000000
+Description: ^777777Target shows an emotion [?].
+Description: ^777777Targeted Party Member receives a bonus to all Stats equal to half of the Stats of the caster.
+Description: ^777777Targeted party member
+Description: ^777777Targets an area and set it on fire by throwing a Bottle Grenade.
+Description: ^777777Targets an area of {0}x{1}
+Description: ^777777Teleport the caster to other area. ^000000
+Description: ^777777Teleports caster to other
+Description: ^777777Teleports to Glastheim
+Description: ^777777Teleports to Niflheim, {0}
+Description: ^777777Teleports to Prontera, {0}
+Description: ^777777Teleports to the ^0000FFGlacial Monolith^777777,
+Description: ^777777Temporarily coats
+Description: ^777777Temporarily converts
+Description: ^777777Temporarily converts targeted area into marshland that will reduce the Movement Speed, AGI and DEX of all targets by half.
+Description: ^777777Temporarily enchants equipped weapon with the ^663399Poison^777777 elemental.
+Description: ^777777Temporarily enhance caster's Defense and Magic Defense while decreasing Movement and Attack Speed.
+Description: ^777777Temporarily fixing ^0000FFHomunculus^777777'
+Description: ^777777Temporarily increase ASPD by +({0}*SkillLV)% and Attack Power by ({1}+{2}*SkillLV)% of Filir (maybe the increase is only {3}+{4}*SkillLV?).
+Description: ^777777Temporarily increase Attack Speed with Two Handed Sword Class Weapons. ^000000
+Description: ^777777Temporarily increase Attack Speed.
+Description: ^777777Temporarily increase Def of the Homunculus and the player. ^000000
+Description: ^777777Temporarily increase Filir
+Description: ^777777Temporarily increase the Flee Rate of your Homunculus by {0}+{1}*SkillLV.
+Description: ^777777Temporarily increase the moving
+Description: ^777777Temporarily increase your mind
+Description: ^777777Temporarily increases Defense on self and party members on screen for the duration of skill. ^000000
+Description: ^777777Temporarily increases Str, Dex and Int of the target and removes Curse and Stone Curse effect. ^000000
+Description: ^777777Temporarily increases ^CC6600Attack
+Description: ^777777Temporarily increases ^CC6600INT^777777,
+Description: ^777777Temporarily increases ^CC6600STR^777777,
+Description: ^777777Temporarily increases attack speed and damage at the cost of reducing Flee rate and movement speed.
+Description: ^777777Temporarily increases attack speed with two-handed sword. If you unequip the sword, this effect will dissapear. ^000000
+Description: ^777777Temporarily increases caster's Critical Attack rate for period of time. During the Explosion Spirits tatus, SP regen is reduced by {0}%.
+Description: ^777777Temporarily increases party
+Description: ^777777Temporarily increases party member's resistance to Demon and Holy elemental monsters. ^000000
+Description: ^777777Temporarily shrinks a
+Description: ^777777Tempts all enemies that are
+Description: ^777777The angry spirits of Picky
+Description: ^777777The caster receives
+Description: ^777777The caster sings
+Description: ^777777The guild Guardians gain bonuses to their Maximum HP, Atk and ASPD. ^000000
+Description: ^777777The mercenary gives all of its remaining HP to the summoner and dies. Any excess HP is discarded. ^000000
+Description: ^777777The power of this skill is unleashed when linked to a Soul Linker using the Star Gladiator Spirit (if not linked, the SP is wasted and nothing happens).
+Description: ^777777The spirit of delicious
+Description: ^777777The study
+Description: ^777777The studying of Soul Guiding
+Description: ^777777The target
+Description: ^777777This Benedictio Sanctissimi Sacramenti blessing endows the armor of all onscreen party members with the Holy elemental.
+Description: ^777777This ^0000FFBenedictio Sanctissimi
+Description: ^777777This invocation can only be used on others and will not work on caster. Reduces cast time of a skill for a single cast. ^000000
+Description: ^777777This leaves a painful wound
+Description: ^777777This skill activates when used and deactivates if used again or the duration expires.
+Description: ^777777This skill amplifies the spell damage by boosting your Matk for the first spell (yes, only one spell) following this skill. The bonus is {0}% per SkillLV. ^000000
+Description: ^777777This skill can be activated
+Description: ^777777This skill can only be
+Description: ^777777This skill can only be cast
+Description: ^777777This skill can only be used
+Description: ^777777This skill can only be used near Warp Portal inside WoE maps during WoE times.
+Description: ^777777This skill creates an absolutely perfect defense zone of {0}x{1} cells around the caster that blocks any type of attack out of~ or into this area.
+Description: ^777777This skill enables a {0}% chance
+Description: ^777777This skill has a chance of inflicting the Silence status on the selected target. Does not work against Boss monsters. The chance is equal to {0} - (TargetVit + TargetLuk/{1}) + Int/{2} %.
+Description: ^777777This skill has the chance
+Description: ^777777This skill has the chance of destroying an equipped weapon or armor when used in PvP zones on other players, or to decrease Attack Power or Defense when used on monsters.
+Description: ^777777This skill is disabled once
+Description: ^777777This skill is disabled once a character changes to an advanced job, such as Star Gladiator or Soul Linker.
+Description: ^777777This skill is only enabled during Cart Boost status.
+Description: ^777777This skill will burn all SP the target has, thus damaging it with its own SP. Since this damage is done to the mental system, it will be decreased by the target's Mdef.
+Description: ^777777This skill's effects will
+Description: ^777777This skill's effects will only activate for Job Lv. {0} characters.
+Description: ^777777This works exactly like the Acolyte's Heal skill, healing the target HP. The healed amount depends only on the Homunculus's LV and Int. ^000000
+Description: ^777777Throw an axe to inflict damage
+Description: ^777777Throws Huuma Shuriken that will damage its target and any nearby nemies.
+Description: ^777777Throws ^990099Huuma Shuriken^777777 that
+Description: ^777777Throws ^990099Kunais^777777 to all
+Description: ^777777Throws a Berserk Potion at the target, that takes effect ignoring class restrictions, but the target still needs to be BaseLV {0} or more. ^000000
+Description: ^777777Throws a Kunai that will strike its target {0} times in one attack.
+Description: ^777777Throws a Shuriken at a target from a distance of up to {0} cells away from the caster.
+Description: ^777777Throws a ^990099Fire Bottle^777777 on the
+Description: ^777777Throws a ^990099Haze of Icy Snow^777777
+Description: ^777777Throws a ^990099Haze of Mother Earth^777777
+Description: ^777777Throws a ^990099Haze of Prominence^777777,
+Description: ^777777Throws a ^990099Huuma Shuriken^777777
+Description: ^777777Throws a ^990099Huuma Shuriken^777777 filled
+Description: ^777777Throws a ^990099Kunai^777777 at {0} cell on the
+Description: ^777777Throws a ^990099Kunai^777777 that will
+Description: ^777777Throws a ^990099Potion^777777 to an ally
+Description: ^777777Throws a ^990099Shuriken^777777 at a
+Description: ^777777Throws a bundle of grenades
+Description: ^777777Throws a concentrated
+Description: ^777777Throws a grenade towards
+Description: ^777777Throws a lightning sphere
+Description: ^777777Throws a poisoned Dagger with a high chance of poisoning the target. This Skill requires you to have a Dagger equipped and uses up this item when executed. ^000000
+Description: ^777777Throws a potion to an ally that will immediately take effect. Skill level determines the type of potion thrown, so increasing this skill's level makes more kinds of potions usable with this skill. ^000000
+Description: ^777777Throws a powerful volley of
+Description: ^777777Throws a sharp spear of lightning
+Description: ^777777Throws a shield, inflicting
+Description: ^777777Throws a spear at a target
+Description: ^777777Throws a talisman at one target
+Description: ^777777Throws a talisman at the
+Description: ^777777Throws an ^990099Axe^777777 like a
+Description: ^777777Throws an ^990099Explosive Kunai^777777
+Description: ^777777Throws an amulet
+Description: ^777777Throws coins at a target to
+Description: ^777777Throws coins at a target to inflict an amount of Defense piercing damage equal to the amount of zeny spent in the attack.
+Description: ^777777Throws fruit bombs or
+Description: ^777777Throws the talisman
+Description: ^777777Throws your shield to inflict
+Description: ^777777Throws {0} grenades towards
+Description: ^777777To preserve magic by
+Description: ^777777Trains a ^0000FFHawk^777777 to follow
+Description: ^777777Tramples a {0}x{1} area around
+Description: ^777777Transcends the truth and
+Description: ^777777Transfer one of your Spirit Spheres to another party member. Uses up {0} Spirit Sphere. ^000000
+Description: ^777777Transfers abnormal status
+Description: ^777777Transfers all of your Spirit Spheres
+Description: ^777777Transfers caster's ^990099Spirit
+Description: ^777777Transfers one's will on the shield
+Description: ^777777Transfers your spiritual
+Description: ^777777Transform caster's face into an
+Description: ^777777Transforms the ground into
+Description: ^777777Transforms yourself into
+Description: ^777777Transmogrify a target into a Boss monster for the skill's duration. This skill is exclusively cast through ^008800Abracadabra^777777. ^000000
+Description: ^777777Transmogrify a target into a Poring for
+Description: ^777777Transmogrify a target into a Poring for the skill's duration. This skill is exclusively cast through ^008800Abracadabra^777777. ^000000
+Description: ^777777Transmogrify a target into a ^00A100Boss^777777 monster
+Description: ^777777Triples your HP recovery speed when sitting. This skill cancels out immediately if you stand up, use items, change equip or are hit by somebody else. ^000000
+Description: ^777777Turns one set trap back into a Trap item. You only get one trap even if you needed two for setting it. Can be used with an Ankle Snare that has already caught a target, but in this case you will not get a Trap item. Only works with your own traps. ^000000
+Description: ^777777Turns your ^0000FFSuperior Spirit^777777
+Description: ^777777Twists the ground around you
+Description: ^777777Understands the laws of nature and increase the user's ^CC6600MATK^777777.^000000
+Description: ^777777Unleashes a barrage of
+Description: ^777777Unleashes a strong wave attack
+Description: ^777777Unleashes the powerful spirit
+Description: ^777777Uplifts a wide land and
+Description: ^777777Upon being attacked with a
+Description: ^777777Upon being attacked with a skill, using Magic Rod has a chance of giving the SP that the enemy has used for the skill to the caster instead of damage.
+Description: ^777777Usable only when mounted
+Description: ^777777Usable when {0} ^0000FFMirage Clone^777777s
+Description: ^777777Use ^990099Soul Energy^777777 to sacrifice your
+Description: ^777777Use one of the Bolt-type spells. Homunculus decides randomly which one it uses, you can not influence its decision.
+Description: ^777777Use sharp ice to inflict
+Description: ^777777Use the knowledge of
+Description: ^777777Use the power of Ulle,
+Description: ^777777Use the power of rage to increase
+Description: ^777777Use the powerful recovery
+Description: ^777777Uses a certain amount of Zeny to deal high damage to target. ^000000
+Description: ^777777Uses a magic skill learned
+Description: ^777777Uses a quick freezer to
+Description: ^777777Uses evil spirits to inflict
+Description: ^777777Uses telekinesis power to
+Description: ^777777Uses the ^0000FFWarg's^777777 senses to
+Description: ^777777Uses the power of God
+Description: ^777777Uses the power of greed to
+Description: ^777777Uses the power of rage to
+Description: ^777777Uses the star constellation to drop
+Description: ^777777Uses {0} SP to restore {1} HP. ^000000
+Description: ^777777Uses {0} ^CC6600SP^777777 to create
+Description: ^777777Uses {0} ^CC6600SP^777777 to create a fire
+Description: ^777777Uses {0} ^CC6600SP^777777 to inflict ^FF0000Fire^777777
+Description: ^777777Uses {0} ^CC6600SP^777777 to restore {1} ^CC6600HP^777777.^000000
+Description: ^777777Uses {0} ^CC6600SP^777777 to summon ^009999Holy^777777
+Description: ^777777Uses {0} ^CC6600SP^777777 to summon a fire
+Description: ^777777Using ^0000FFPierce^777777, ^0000FFSpiral Pierce^777777,
+Description: ^777777Using ^990099Chulho^777777's sharp claws,
+Description: ^777777Vaporizes Homunculus into a form that is much easier to carry around. This skill is only usable if Homunculus has at least {0}% of its MaxHP.
+Description: ^777777Warps you to the town of El Dicastes. ^000000
+Description: ^777777Weakens an enemy so that it
+Description: ^777777Weakens an enemy so that it will receive twice as much damage from the next attack that hits it. Ineffective against enemies afflicted by the ^663399Frozen^777777 or ^663399Stone Curse^777777 status. ^000000
+Description: ^777777Weakens the enemy's
+Description: ^777777When Star Gladiator uses Counter Kick, all Monks in the same party will have their Triple Attack chance increased.
+Description: ^777777When ^0000FFDemonic Fire^777777 and ^0000FFFire
+Description: ^777777When a target under this
+Description: ^777777When activated, this skill endows the caster with the Endure effect and increased Attack Power and Accuracy, but will also temporarily reduce Defense. ^000000
+Description: ^777777When active, this skill
+Description: ^777777When an attack successfully
+Description: ^777777When attacking with ^990099Dagger^777777
+Description: ^777777When equipped with ^990099Two-Handed
+Description: ^777777When meditating (sitting), you will have a better SP Recovery as well as increase your Maximum SP.
+Description: ^777777When more than {0} Rogues sit beside each other, they will not be attacked by monsters with the exception of Bosses. ^000000
+Description: ^777777When struck by this skill, the target will then explode after a few seconds, dealing splash damage around it and poisoning enemies by chance.
+Description: ^777777When targeted with a ranged or
+Description: ^777777When there are {0} ^00A100Rogue^777777s sit
+Description: ^777777When this trap activated,
+Description: ^777777When this trap activates,
+Description: ^777777When two or more Taekwon class characters sit next to each other, HP will be restored for both characters.
+Description: ^777777When two or more Taekwon class characters sit next to each other, SP will be restored for both characters.
+Description: ^777777When you die, you are immediately resurrected with ({0}*SkillLV)% HP. After being resurrected Kaizel is dispelled but you have a {1} seconds lasting Kyrie Eleison buff.
+Description: ^777777When you login the game on a map (only login, NOT by walking/teleporting) that is designated as Place of the Sun, or Moon, or Stars, this passive skill grants you increased weight capacity at +({0}*SkillLV)%.
+Description: ^777777When you use this skill, all items within {0} cells of the Blacksmith will straight go to his inventory.
+Description: ^777777When your HP goes below {0}%, you gain the effect of Provoke L{1} on yourself. That means +{2}% damage and -{3}% Vit Def. The effect lasts until the character returns to more than {4}% HP. The skill can be set to activate or not. The skill will even function after it has drained all your SP. ^000000
+Description: ^777777While this buff lasts, every time you are successfully attacked (skill attacks are not affected), it takes {0}*SkillLV SP and heals {1}*SkillLV HP. If you receive many attacks in a short time, the skill heal you for the total of the attacks (up to the heal limit).
+Description: ^777777Wind of silence. Give certain ^CC6600HP^777777
+Description: ^777777Wind with Flowers ^000000
+Description: ^777777Wind with Flowers^000000
+Description: ^777777Wink at a target to inflict the
+Description: ^777777With ^0000FFPoisoning Weapon^777777
+Description: ^777777With the help of a steady
+Description: ^777777With the mysterious magical power
+Description: ^777777You automatically block attacks with a success chance of ({0}*SkillLV)%. This allows you to Auto Guard melee and ranged attacks with your two-handed sword.
+Description: ^777777You can activate a spell,
+Description: ^777777You can choose a variety of
+Description: ^777777You can shoot fireworks to celebrate the {0}th anniversary of Ragnarok Online.^000000
+Description: ^777777You can use this skill anytime in a map designated as \"Place of the Moon\" (in other maps the skill don't trigger and the SP is not spent).
+Description: ^777777You can use this skill anytime in a map designated as \"Place of the Stars\" (in other maps the skill don't trigger and the SP is not spent).
+Description: ^777777You can use this skill anytime in a map designated as \"Place of the Sun\" (in other maps the skill don't trigger and the SP is not spent).
+Description: ^777777You do an attack that calculates damage using your Matk instead of Atk but is decreased using enemy's Def, not Mdef.
+Description: ^777777You receive the power of sanctuary
+Description: ^777777You scream out at a single target, causing the 'Confusion' status ailment. Does not work against Boss monsters. ^000000
+Description: ^777777Your ^0000FFHawk^777777 inflicts
+Description: ^777777{0} target and all enemies
+Description: ^777777{0}x{1} cells, Fire element splash attack with Atk of ({2}+{3}*SkillLV)% and a +{4}*SkillLV bonus to HIT. Enemies hit by the attack are pushed back {5} cells. Drains {6} HP per use, but cannot kill character.
+Description: ^777777{0}x{1} cells, ranged splash attack with an Atk of ({2}+{3}*SkillLV)%. Enemies hit by the attack are pushed back {4} cells. Requires an equipped bow. Only {5} arrow is consumed. ^000000
+Description:^000000
+Description^777777: Teleports to Thanatos
+Destruction^777777 causes to double the damage
+Destructive Hurricane
+Detects enemies with a heightened sense
+Detonator
+Devotion (Sacrifice)
+Diamond Dust
+Diamond Storm
+Different effects are granted depending
+Different effects are triggered depending on
+Dilectio Heal
+Dimension Door
+Disarm has a range of {0} cells.
+Distorted Crescent
+Divest FAW
+Divinus Flos
+Do note this skill does not bypass the order of who gets an item first, so you cannot use this skill to snatch an item when another player has the first priority over the item dropped. ^000000
+Document of Sun Moon Star
+Does not overlap with ^0000FFPrestige^777777 effect.^000000
+Does not stack with other skills that directly increase ASPD. ^000000
+Does not work on Boss and Plant monsters. If not tripped by the end of the duration, the Skid Trap will turn back into a Trap item on the floor and can be reclaimed. ^000000
+Does not work on ^00A100Boss^777777 monsters.^000000
+Dominion Impulse
+Doram race, this skill will increase
+Double Bowling Bash
+Double Slash
+Double Strafe {0}, Arrow Shower {1}^000000
+Doubles damage to the target whose
+Dragon Breath
+Dragon Breath - Water
+Dragon Combo
+Dragon Howling
+Dragon Tail (Magic Beast Tail)
+Dragon Training
+Dragonic Aura
+Dragonic Breath
