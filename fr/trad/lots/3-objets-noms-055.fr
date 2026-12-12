@@ -1,0 +1,250 @@
+Sort de fleur de glace (Breeze Shooting)
+Sort de fleur de glace (incantateur)
+Sort de fleur de glace (Chop Chop Slash)
+Sort de fleur de glace (Cloud Buster)
+Sort de fleur de glace (Comet Expansion)
+Sort de fleur de glace (Crazy Cannon)
+Sort de fleur de glace (Crimson Strain)
+Sort de fleur de glace (critique)
+Sort de fleur de glace (Cross Petal)
+Sort de fleur de glace (Explosion maudite)
+Sort de fleur de glace (Cutter Break)
+Sort de fleur de glace (Cutter Slasher)
+Sort de fleur de glace (DEX)
+Sort de fleur de glace (Des Hammer Dance)
+Sort de fleur de glace (Diamond Grave)
+Sort de fleur de glace (Souffle draconique)
+Sort de fleur de glace (drain de vie)
+Sort de fleur de glace (drain d'âme)
+Sort de fleur de glace (Espa)
+Sort de fleur de glace (Eswhoo)
+Sort de fleur de glace (archer expert)
+Sort de fleur de glace (Exploding Flake Wind)
+Sort de fleur de glace (attaque fatale)
+Sort de fleur de glace (Fatal Flash)
+Sort de fleur de glace (fatal)
+Sort de fleur de glace (esprit combatif)
+Sort de fleur de glace (Fire Howling Tail)
+Sort de fleur de glace (Firing Shot)
+Sort de fleur de glace (incantation fixe)
+Sort de fleur de glace (Flame Ice Wind)
+Sort de fleur de glace (Flash Falling)
+Sort de fleur de glace (Genesis Pressure)
+Sort de fleur de glace (attaque guidée)
+Sort de fleur de glace (Gust Hail)
+Sort de fleur de glace (récupération de HP)
+Sort de fleur de glace (soin)
+Sort de fleur de glace (Hell Arrow)
+Sort de fleur de glace (Hell Tornado)
+Sort de fleur de glace (Holy Judex)
+Sort de fleur de glace (Hundred Wave)
+Sort de fleur de glace (hyper magie)
+Sort de fleur de glace (hyper corps à corps)
+Sort de fleur de glace (hyper distance)
+Sort de fleur de glace (INT)
+Sort de fleur de glace (Jack Lightning)
+Sort de fleur de glace (LUK)
+Sort de fleur de glace (Lucky Strike)
+Sort de fleur de glace (soin magique)
+Sort de fleur de glace (puissance magique)
+Sort de fleur de glace (âme magique)
+Sort de fleur de glace (défense magique)
+Sort de fleur de glace (force magique)
+Sort de fleur de glace (magicien)
+Sort de fleur de glace (Magnusmus)
+Sort de fleur de glace (Melee Duple)
+Sort de fleur de glace (mental)
+Sort de fleur de glace (contre-miroir)
+Sort de fleur de glace (Moon Kick)
+Sort de fleur de glace (Nature)
+Sort de fleur de glace (Over Power)
+Sort de fleur de glace (défense physique)
+Sort de fleur de glace (force physique)
+Sort de fleur de glace (force de puissance)
+Sort de fleur de glace (Power of Land)
+Sort de fleur de glace (Puissance de la vie)
+Sort de fleur de glace (Power of Savage)
+Sort de fleur de glace (puissant)
+Sort de fleur de glace (Prominence Burst)
+Sort de fleur de glace (Rainstorm)
+Sort de fleur de glace (Rampage Lightning)
+Sort de fleur de glace (rejet de réflexion)
+Sort de fleur de glace (robuste)
+Sort de fleur de glace (récupération de SP)
+Sort de fleur de glace (STR)
+Sort de fleur de glace (Shadow Spell)
+Sort de fleur de glace (tireur)
+Sort de fleur de glace (Sonic Impact)
+Sort de fleur de glace (Sound Metal)
+Sort de fleur de glace (vitesse)
+Sort de fleur de glace (Spell Buster)
+Sort de fleur de glace (Storm Buster Trip)
+Sort de fleur de glace (Storm Gale)
+Sort de fleur de glace (Tiger Empire)
+Sort de fleur de glace (Tornado Swing)
+Sort de fleur de glace (Unlimited Vital)
+Sort de fleur de glace (VIT)
+Sort de fleur de glace (Varetyr Wave)
+Sort de fleur de glace (vitalité)
+Sort de fleur de glace (Vulcan Boomerang)
+Sort de fleur de glace (Vulcan Shooting)
+Sort de fleur de glace (guerrier)
+Carte Ice Gangu
+Carte Ice Ghost
+Carte Ice Horn
+Gelée de glace
+Carte Ice Needle
+Rune de glace
+Boîte de runes de glace ({0})
+Enchantement de rune de glace
+Fragment de rune de glace
+Amélioration de rune de glace
+Vis à glace
+Parchemin de glace
+Carte Ice Seahorse
+Œuf d'hippocampe de glace
+Encas glacé
+Bonbon étoile de glace
+Lot de pierres de glace
+Carte Ice Straw
+Tube de glace
+Boîte d'oreilles ailes de glace
+Oreilles ailes de glace
+Pic à glace
+Carte Icewind
+Œuf d'Icewind
+Carte Icewind's Egg
+Rosaire Ichthys
+Fiole d'acide de stalactite
+Poing de stalactite
+Parchemin d'invocation de kunai stalactite
+Fouet de stalactite
+Carte Icy Blast
+Récompense d'activation de la côte glacée
+Récompense d'achèvement de la côte glacée
+Récompense de l'ensemble côte glacée {0}
+Bracelet d'identification de spécimen
+Oreilles à plume d'Idun
+Pack tout-puissant d'Ifrit
+Pack tout-puissant d'Ifrit ({0})
+Cube d'ombre de classe d'Ifrit
+Pack de booster de force d'Ifrit
+Pack de booster de force d'Ifrit ({0})
+Pack de bradium HD d'Ifrit
+Pack de carnium HD d'Ifrit
+Pack d'elunium HD d'Ifrit
+Pack d'oridecon HD d'Ifrit
+Pack infini d'Ifrit
+Pack infini d'Ifrit ({0})
+Boîte de costume Nyangvine d'Ifrit
+Parchemin de costume Nyangvine d'Ifrit
+Pack de booster de puissance d'Ifrit
+Pack de booster de puissance d'Ifrit ({0})
+Pack de minerai d'affinage d'Ifrit
+Pack de minerai d'affinage d'Ifrit ({0})
+Cube d'ombre d'Ifrit
+Boîte de coup d'ombre d'Ifrit
+Pack de booster de vitesse d'Ifrit
+Pack de booster de vitesse d'Ifrit ({0})
+Pack de trois potions de vie d'Ifrit
+Pack de trois potions de vie d'Ifrit ({0})
+Pack illimité d'Ifrit
+Pack illimité d'Ifrit ({0})
+Boîte d'oreille d'Ifrit
+Casquette d'Ignis
+Cube d'ombre d'ignition
+Pack d'amélioration illusion (lié)
+Apocalypse d'illusion
+Pomme d'archer d'illusion
+Cape de l'ancien seigneur d'illusion
+Gants de combat combo d'illusion
+Dague de riposte d'illusion
+Bon d'équipement d'illusion
+Gemme d'illusion
+Héraut de Dieu d'illusion
+Huuma neige voletante d'illusion
+Huuma Shuriken ailé d'illusion
+Épée immatérielle d'illusion
+Infiltrator d'illusion
+Pilote de fer d'illusion
+Longue masse d'illusion
+Boîte de coup de module d'illusion
+Épée au clair de lune d'illusion
+Cache-nez d'illusion
+Coiffe d'infirmière d'illusion
+Robe de Puente d'illusion
+Cube de renfort d'illusion
+Anneau d'illusion
+Carte Illusion Sara
+Sceau d'illusion
+Os de jambe de Ghoul aiguisé d'illusion
+Chaussures d'illusion
+Anneau crâne d'illusion
+Lance spectrale d'illusion
+Bâton de Bordeaux d'illusion
+Pierre d'illusion
+Hache de guerre d'illusion
+Bâton de sorcellerie d'illusion
+Carte Ilse El Heine
+Fragment de carte d'Ilse El Heine
+Carte Immortal Corps Officer
+Œuf immortel
+Boîte de magie immortelle
+Parchemin de magie immortelle
+Armure d'ombre immortelle
+Pendentif d'ombre immortel
+Boîte de ragoût d'immortalité
+Bouclier d'ombre d'Athéna immunisé
+Boîte de coup d'Athéna immunisé
+Bottes immunisées
+Immunité niveau {0}
+Immunité Lv {0}
+Manteau immunisé
+Armure d'ombre immunisée
+Bouclier immunisé
+Boîte de bouclier immunisé
+Boîte de bouclier immunisé
+Chapeau d'Imp
+Parchemin de combinaison de chapeau d'Imp
+Dispositif de réglage de Cratère d'impact
+Rune imparfaite
+Lot impérial A
+Plume impériale
+Gant impérial
+Garde impériale
+Âme d'Imperial Guard (Pluie en croix)
+Âme d'Imperial Guard (Croix impériale)
+Âme d'Imperial Guard (Pression impériale)
+Âme d'Imperial Guard (Sur-entaille)
+Âme d'Imperial Guard (Lance radieuse)
+Âme d'Imperial Guard (Tir au bouclier)
+Permis de modification magique impérial (armure)
+Permis de modification magique impérial (vêtement)
+Permis de modification physique impérial (armure)
+Permis de modification physique impérial (vêtement)
+Ticket d'affinage impérial
+Anneau impérial
+Lance impériale
+Sac d'Amistr de concentration améliorée
+Boîte normale PC Café améliorée
+Boîte platine PC Café améliorée
+Boîte argent PC Café améliorée
+Collants améliorés
+Manteau d'impulsion
+Encens
+Sac d'encens
+Boîte de {0} parchemins d'Augmentation d'agilité
+Récupération accrue
+Récupération accrue
+Corne d'Incubus
+Chapeau commémoratif de l'indépendance
+Certificat d'indépendance
+Bandeau à plumes indien
+Filet indien
+Bandeau indien
+Chapeau solo indifférent
+Bandana indonésien
+Boîte indonésienne {0}
+Sakkat de l'indépendance indonésienne
+Amulette infaillible
+Inferno
