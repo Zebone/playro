@@ -1,0 +1,250 @@
+Frappe éclair
+Soif de sang
+Vent qui souffle !!
+Déplacement corporel
+Chirurgie du cerveau
+Éveille l'instinct profond de l'utilisateur pour augmenter
+Dans le mille
+Boutique d'achat
+Appel de l'Homunculus
+Appel des esprits
+Utilisable uniquement sur vous-même, votre conjoint, vos enfants ou d'autres Soul Linkers ; si elle est utilisée sur quelqu'un d'autre, le lanceur est étourdi pendant {0} s (non réduit par la Vit). ^000000
+Caprice
+Révolution du chariot
+Anéantissement du chariot
+Annulation d'incantation
+Roque
+Maîtrise de la cavalerie
+Action en chaîne
+Combo en chaîne
+Combo d'écrasement en chaîne
+Changer de chariot
+Changer d'instruction
+Bénédiction chaotique
+Attaque chargée
+Protection chimique de l'armure
+Protection chimique du casque
+Protection chimique du bouclier
+Protection chimique de l'arme
+Mue de la cigale
+Changement de classe
+Piège Claymore
+Dissimulation
+Confinement
+Trait de glace
+Coma
+Finition de combo
+Viens à moi, mon chou~
+Compression
+Consomme {0} Réparation A^000000
+Consomme {0} Réparation B^000000
+Consomme {0} ^990099potion d'enduit avancée^777777.^000000
+Consomme {0} ^990099gemme bleue^777777 et
+Consomme {0} ^990099balle.^777777
+Consomme {0} ^990099balle^777777.
+Consomme {0} ^990099pièces^777777.^000000
+Consomme {0} ^990099bouteille de feu^777777.^000000
+Consomme {0} ^990099pierre de flamme^000000.
+Consomme {0} ^990099eau bénite^777777.^000000
+Consomme {0} ^990099pierre de glace^000000.
+Consomme {0} ^990099kunai^777777.^000000
+Consomme {0} ^990099capsule de machine^777777.^000000
+Consomme {0} ^990099bouteille de plante^777777.^000000
+Consomme {0} ^990099énergie d'âme^777777, au niveau {1}
+Consomme {0} ^990099graine de plante épineuse^777777.^000000
+Consomme {0} ^990099grenade à lancer^777777
+Consomme {0} ^990099pierre de vent^000000.
+Consomme {0} ^990099gemme jaune^777777.^000000
+Coup de pied riposte
+Pétard
+Fracas
+Vacarme fou
+Création de poison mortel
+Création de convertisseur élémentaire
+Entaille en croix
+Esprit du Croisé
+Culture
+Guérison
+Les dégâts augmentent en outre selon le ^CC6600niveau de base^777777 et la ^CC6600VIT^777777 de l'^0000FFHomunculus^777777.^000000
+Leçon de danse
+Défenseur
+Défenseur (aura défensive)
+Défense
+Déluge
+Fléau des démons
+Description : ^777777Compétence de combo qui peut être
+Description : ^777777Absorbe l'esprit de
+Description : ^777777Ne s'applique qu'en état ^0000FFWereraptor^777777.
+Description : ^777777Ne s'applique qu'en état ^0000FFWerewolf^777777.
+Description : ^777777Utilisable en mode WoE et PVP
+Description : ^777777Utilisable uniquement pendant
+Description : ^777777Utilisable uniquement quand ^0000FFJugement^777777
+Description : ^777777Utilisable uniquement à portée
+Description : ^777777Lance une illusion sur une
+Description : ^777777Poursuit et charge vers
+Description : ^777777Consomme {0} ^990099balle^777777s pour
+Description : ^777777Crée une puissante explosion
+Description : ^777777Inflige des dégâts d'élément ^0000BBEau^777777
+Description : ^777777Inflige des dégâts à toutes les cibles
+Description : ^777777Inflige des dégâts à la cible
+Description : ^777777Inflige des dégâts magiques à
+Description : ^777777Permet la trempe de
+Description : ^777777Permet d'utiliser les
+Description : ^777777Confère une chance de réduire
+Description : ^777777Confère une chance d'infliger
+Description : ^777777Confère la capacité d'ignorer
+Description : ^777777Améliore la connaissance de
+Description : ^777777Augmente la ^CC6600vitesse d'attaque^777777
+Description : ^777777Augmente la ^CC6600vitesse d'attaque^777777 quand
+Description : ^777777Augmente les ^CC6600MaxHP^777777 et
+Description : ^777777Augmente le ^CC6600poids maximum
+Description : ^777777Augmente le ^CC6600S.MATK^777777
+Description : ^777777Augmente la ^CC6600vitesse d'attaque^777777
+Description : ^777777Augmente les dégâts de la
+Description : ^777777Augmente le taux de réussite
+Description : ^777777Infliger le ^663399gel^777777 aux ennemis
+Description : ^777777Inflige des dégâts d'élément ^0000BBEau^777777
+Description : ^777777Inflige des dégâts d'élément ^33CC00Vent^777777
+Description : ^777777Inflige des dégâts physiques au corps à corps
+Description : ^777777Inflige des dégâts physiques à distance
+Description : ^777777Inflige des dégâts physiques à distance à
+Description : ^777777Disponible uniquement en lien
+Description : ^777777Disponible uniquement en style ^0000FFCombattant^777777
+Description : ^777777Disponible uniquement en style ^0000FFCombattant^777777.
+Description : ^777777Utilisable uniquement pendant
+Description : ^777777Ordonne à votre ^0000FFfaucon^777777 d'infliger
+Description : ^777777Repousse une cible
+Description : ^777777Réduit les dégâts subis de la part de
+Description : ^777777Retire les graffitis d'un drapeau de guilde.
+Description : ^777777Nécessite un niveau de métier d'au moins {0}. Triple vos HP et les restaure (jusqu'au nouveau maximum triplé), double vos dégâts, augmente votre ASPD de {1}%,
+Description : ^777777Place une ^0000FFFAW
+Description : ^777777Lance un talisman
+Description : ^777777Utilise le pouvoir de Kisul pour tracer
+Description : ^777777Grâce à la connaissance de
+Description : ^777777Grâce à la connaissance des points de pression
+Description : ^777777Grâce à la mystérieuse magie
+Description : ^777777Quand deux ^00A100Taekwon^777777 ou plus
+Description : ^777777Avec le pouvoir de la mer
+Description : ^ee0000 Cette compétence a été retirée par
+Desperado
+Détection
+Désintoxication
+Désarmement
+Remise
+Dissipation
+Dissonance
+Protection divine
+Esquive
+Ne se cumule pas avec ^00A100Cardinal^777777 :
+Double attaque
+Double incantation
+Double tir
+Double tir
+Dragonologie
+Instructeur
+Chaque incantation consomme {0} pierre de flamme. ^000000
+Chaque incantation consomme {0} pierre de glace. ^000000
+Chaque incantation consomme {0} pierre de vent. ^000000
+Chaque incantation nécessite {0} ^008800gemme bleue^777777. ^000000
+Pique de terre
+Élément : ^33CC00Vent ^000000
+Esquive d'urgence
+Appel d'urgence
+Enchantement de poison mortel
+Enchantement de poison
+Fabrication de pierres enchantées
+Encore
+Endurance
+Manteau d'énergie
+Envenimement
+Eska
+Eske
+Esma
+Estin
+Estun
+Eswoo
+Chaos éternel
+Dragon explosif
+Foi
+Pouvoir de la foi^777777, ^0000FFJugement^777777 ou ^0000FFTroisième exorcisme
+Assaut du faucon
+Maîtrise de la fauconnerie
+Coup fatal
+Offensive du doigt
+Boule de feu
+Trait de feu
+Pilier de feu
+Mur de feu
+Premiers soins
+Premier vent
+Contrôle des flammes
+Lance-flammes
+Pétales enflammés
+Flash
+Mouvement rapide
+Jet
+Retournement de tatami
+Fortune
+Baiser de la Fortune
+Incantation libre
+Lance gelante
+Plongeon glacé
+Nova de givre
+Arme de givre
+Poussée d'adrénaline totale
+Protection chimique totale
+Récupération totale
+Dépouillement total
+Fourneau^777777. Le taux de réussite augmente
+Ganbantein
+Fièvre Gatling
+Gloria
+Bonne nuit, mon cœur
+Grande croix
+Gravité
+Gravity.^000000
+Grand commandement
+Avidité
+Grimtooth
+Recherche sur les gardiens
+Extension de guilde
+Délai d'incantation de {0} secondes.
+Soin
+Soin de l'Homunculus
+Poussée céleste
+Cachette
+Fixation de la garde
+Croix sacrée
+Lumière sacrée
+Cependant, elle ne peut pas être utilisée pendant
+Cependant, cette compétence ne peut pas être utilisée
+Fredonnement
+Esprit du Chasseur
+Tu me manques
+Je me sacrifierai pour toi
+Je te sauverai
+Mur de glace
+Si ABR, ^0000FFInfinity^777777 est invoqué,
+Si une ^990099mitrailleuse Gatling^777777 est équipée,
+Si un ^990099fusil^777777 est équipé,
+Si l'effet ^0000FFMidi^777777 est actif, s'applique
+Si la cible est marquée par la ^0000FFMarque sonore^777777
+Si ^0000FFBénédiction du Sud^777777 est active,
+Si vous avez l'effet ^0000FFBouclier sacré^777777,
+Ignore la défense physique de la cible et
+Impositio Manus
+Amélioration de la concentration
+Concentration améliorée {0}^000000
+Amélioration de l'esquive
+De plus, installe une ^663399zone de distorsion^777777
+Récupération de HP accrue
+Récupération de SP accrue
+Inflige des dégâts physiques fixes à la cible.
+Inflige des dégâts physiques au corps à corps {0} fois à
+Inflige plus de dégâts et touche {0} fois
+Inflige plus de dégâts si la
+Inflige plus de dégâts sous l'effet de
+Inflige des dégâts physiques à distance à la
+Inflige {0}x dégâts aux cibles affectées
+Mort instantanée
+Dans l'abîme
