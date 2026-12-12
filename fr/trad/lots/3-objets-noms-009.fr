@@ -1,0 +1,250 @@
+Œuf de Bongun
+Boîte de tickets d'échange de Bongun
+Chapeau de Bongun
+Livre sur la vraie vie
+Livre de la houle
+Livre de la bourrasque
+Livre de magie
+Livre de la Terre mère
+Boîte de livre de prières
+Boîte de livre des morts
+Livre du diable
+Marque-page souvenir
+Pack d'amélioration d'arme booster phase {0}
+Boost {0}
+Bottes
+Livre emprunté
+Carte Boss Egnigem
+Lancer de bouteille
+Parchemin de rameau
+Bouquet
+Carte Bow Guardian
+Dé à coudre d'archer
+Décoration de dé à coudre d'archer
+Boîte d'arc du mal
+Boîte
+Boîte de somnolence
+Boîte de mélancolie
+Boîte de souvenirs
+Boîte d'opportunité
+Boîte d'essoufflement
+Boîte de rancœur
+Boîte de tempêtes
+Boîte de sucre
+Boîte de soleil
+Boîte de tonnerre
+Casquette de garçon
+Cœur pur de garçon
+Bradium
+Boîte de bradium
+Fragments de bradium
+Carte Bradium Golem
+Marteau de pierre de bradium
+Insigne de bravoure
+Drapeau national du Brésil
+Drapeau brésilien
+Chapeau drapeau brésilien
+Boîte de chapeau drapeau brésilien
+Pain
+Souffle d'esprit
+Carte Breeze
+Brique
+Parchemin de ruban de mariée
+Poupée en pont
+Brigan
+Lumière vive
+Carte Brilight
+Boîte de chapeau brillant
+Boîte de Brisingamen à garder
+Boîte de Brisingamen R
+Jeton de Brisingamen
+Épée large
+Jus de pomme gâté
+Jus de banane gâté
+Jus de carotte gâté
+Puce cassée {0}
+Couronne brisée
+Moteur cassé
+Outil agricole cassé
+Jus de raisin gâté
+Débris de pistolet cassé
+Corne brisée
+Pipe en corne brisée
+Jarre d'alcool brisée
+Aiguille cassée
+Pièce cassée
+Emblème de pharaon brisé
+Coquille brisée
+Fusil à pompe cassé
+Shuriken cassé
+Boîte d'épée brisée
+Thermomètre cassé
+Carapace de tortue brisée
+Chocolat de bronze
+Chaton tombant marron
+Anneau de famille de Jenoss marron
+Carte Brown Rat
+Racine marron
+Écharpe marron
+Bon point
+Journal de Bruspetti
+Brusti
+Pièce d'armure de Brynhild
+Boîte de pièces de Brynhild
+Jeton de chewing-gum
+Boîte de {0} chewing-gums
+Boîte de chewing-gums ({0})
+Chewing-gum+
+Bûche de Noël
+Seau
+Bob
+Bouclier rond
+Parchemin de Bouddha
+Crinière de bandit buffle
+Patte d'insecte
+Licence de boutique d'achat en gros
+Balle
+Mille
+Petit pain
+Lot de nourriture
+Serpent emballé
+Carte Bungisngis
+Boîte de chapeau oreilles de lapin
+Brûlure
+Poupée de démon noir brûlée
+Arc ardent
+Carapace d'insecte ardente
+Plume ardente
+Feu ardent
+Collerette ardente
+Cœur ardent
+Fer à cheval ardent
+Pièce brûlée
+Morceaux de papier brûlés
+Arbre brûlé
+Boucher
+Carte Butoijo
+Barrette papillon
+Aile de papillon
+Carte Buwaya
+Poupée de Buwaya
+Byeollungum
+Carte Byorgue
+Pièce de classe C
+C.RATE Lv {0}
+CON Lv {0}
+CRT Lv {0}
+Cacao
+Fève de cacao
+Aiguille de cactus
+Boîte de bouclier d'ombre de Cadi
+Boîte de couronne du Cancer
+Boîte de diadème du Cancer
+Parchemin du Cancer
+Bonbon
+Sucre d'orge
+Porte-bonbons
+Banane en conserve
+Boîte de bananes en conserve
+Boulet de canon
+Casquette
+Cape de l'ancien seigneur
+Boîte de couronne du Capricorne
+Boîte de diadème du Capricorne
+Capricorne
+Boîte de couronne du Capricorne
+Boîte de diadème du Capricorne
+Pierre du Capricorne
+Carte Captain Ferlock
+Chapeau de capitaine
+Oisillon captif
+Corde de capture
+Piège de capture
+Livre capturé
+Lude capturé
+Novus capturé
+Lapin capturé
+Mouton capturé
+Âme capturée
+Tatacho capturé
+Wanderman capturé
+Carte Caramel
+Carte Carat
+Pièce de carte
+Carte Ibeu
+Pierre de Cardinal II (vêtement)
+Pierre de Cardinal (vêtement)
+Carnium
+Boîte de diadème de carnaval
+Boîte de chapeau de carnaval
+Œuf surprise de carnaval
+Carpe
+Carotte
+Jus de carotte
+Pièces de chariot
+Caskinya
+Pierre d'incantation (vêtement)
+Chaudron en fonte
+Coffre au trésor du château
+Ragoût simple
+Certificat d'investissement de Patte de chat
+Ticket de Patte de chat
+Prospectus promotionnel de l'entrepôt Patte de chat
+Œuf de Cat O Nine Tails
+Carte Cat O' Nine Tails
+Œil de chat
+Biscuit de bord du chat
+Carte Caterpillar
+Fruit d'herbe à chat
+Crêpe au caviar
+Carte Cecil Damon
+Document de célébration
+Carte Celia
+Carte Cendrawasih
+Plume de Cendrawasih
+Carte Cenere
+Carte Centipede
+Carte Centipede Larva
+Instrument de cérémonie
+Cotte de mailles
+Carte Champion
+Pierre de Champion II (bas)
+Pierre de Champion II (milieu)
+Pierre de Champion II (haut)
+Boîte de cartes Chaos
+Pack d'émeraude du chaos
+Carte Character Ben
+Carte Character Lee
+Boîte de changement de position de personnage
+Coupon de changement de position de personnage
+Carte Character Project
+Carte Character Week
+Carte Character Year
+Charbon
+Carte Charge Basilisk
+Carte Charleston
+Composant de Charleston
+Carte Charleston n°{0}
+Lotus charmant
+Parchemin rouge charmant
+Ruban charmant
+Lubrifiant bon marché
+Pack d'encouragement
+Pack d'encouragement ({0})
+Sifflet d'encouragement
+Fromage
+Chef roi Orlean vol. {0}
+Parchemin d'armure de protection chimique
+Boîte de parchemins d'armure de protection chimique
+Parchemin de casque de protection chimique
+Boîte de parchemins de casque de protection chimique
+Boîte de parchemins de bouclier de protection chimique
+Parchemin d'arme de protection chimique
+Boîte de parchemins d'arme de protection chimique
+Boîte d'anneau chimique
+Boîte de chaussures d'ombre chimiques
+Carte Chen
+Carte Chepet
+Parchemin de fleur de cerisier
+Coffre de la mort
+Boîte de chewing-gum R II
