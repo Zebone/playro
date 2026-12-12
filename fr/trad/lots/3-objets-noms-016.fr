@@ -1,0 +1,250 @@
+Pierre de High Priest II (bas)
+Pierre de High Priest II (milieu)
+Pierre de High Priest II (haut)
+Pierre de High Priest (bas)
+Pierre de High Priest (milieu)
+Pierre de High Priest (haut)
+Boîte d'arme supérieure
+Kunai de vent violent
+Carte High Wizard
+Pierre de High Wizard II (bas)
+Pierre de High Wizard II (milieu)
+Pierre de High Wizard II (haut)
+Carte Hill Wind
+Carte Hillslion
+Hinalle
+Feuille de Hinalle
+Livre d'histoire de Prontera
+Pierre de HIT (bas)
+Carte Hode
+Carte Hodremlin
+Œuf de Hodremlin
+Houe
+Carte Holden
+Chapeau de fête
+Fils plus saints
+Carte Hollow Archer Skeleton
+Carte Hollow Bongun
+Carte Hollow Munak
+Carte Hollow Sohee
+Boîte porte-bonheur des fêtes du houx
+Caisse porte-bonheur des fêtes du houx
+Brin de houx
+Amulette sacrée
+Parchemin d'armure sacrée
+Flèche sacrée
+Carquois de flèches sacrées
+Boulet de canon sacré
+Œuf Ténèbres sacrées
+Élément Sacré (armure)
+Parchemin élémentaire sacré
+Bille sacrée
+Robe sacrée
+Boîte de sabre sacré
+Fils sacrés
+Eau bénite
+HolyMom Blaze
+Kit de cuisine maison
+Biscuit fait maison
+Boîte de bouclier d'ombre d'Homère
+Cadeau du pays natal
+Miel
+Boîte de miel
+Crêpe au miel
+Pot de miel
+Gâteau de riz au miel
+Songpyun au miel
+Capuche
+Corne
+Carte Horn
+Boîte de corne de l'enfer
+Corne de Tendrilion
+Carte Hornet
+Carte Horong
+Cheveux horribles
+Bouche horrible
+Œuf d'horreur
+Fer à cheval
+Thé chaud
+Comment cultiver des gènes de plantes
+Comment fabriquer une bombe-banane
+Comment fabriquer une bombe-coco
+Comment fabriquer une bombe-melon
+Comment fabriquer une bombe-ananas
+Comment fabriquer une bombe-pomme
+Comment fabriquer des potions de haute qualité
+Carte Howard Alt-Eisen
+Feuille énorme
+Énorme gerbe de fleurs
+Coussin câlin d'Alice
+Cinquième œuf de Huginn
+Premier œuf de Huginn
+Quatrième œuf de Huginn
+Deuxième œuf de Huginn
+Sixième œuf de Huginn
+Troisième œuf de Huginn
+Livre de cuisine humaine
+Carte Human Kimera
+Carte Humanoid Chimera
+Poupée pendue
+Arc de chasseur
+Carte Hunter Fly
+Œuf de Hunter Fly
+Boîte de tickets d'échange de Hunter Fly
+Carte Hunter Wolf
+Chaussures de chasseur
+Flèche de chasse
+Carquois de flèches de chasse
+Corde de chasse
+Boîte de lance de chasse
+Huuma Shuriken flamboyant
+Boîte de Huuma Shuriken flamboyant
+Boîte de toniques de Hwergelmir
+Boule d'Hydra
+Carte Hydra
+Carte Hydrolancer
+Œuf de Hyegun
+Carte Hylozoist
+Pierre de Hyper Novice II (vêtement)
+Pierre de Hyper Novice (vêtement)
+Bâton de l'hypnotiseur
+Je t'aime
+Pétard Je t'aime
+Boîte de pétards Je t'aime
+Bâtonnet biscuit d'INT
+Pierre de conversion d'INT (bas)
+Potion de réduction d'INT
+Boîte de potions de réduction d'INT
+INT+{0} DEX-{1}
+INT+{0} VIT-{1}
+Coupon IPOD
+Carte Iara
+Amulette de glace
+Balle de glace
+Bonbon glacé
+Glace
+Boîte de chapeau glace
+Cristal de glace
+Cube de glace
+Fauchon de glace
+Feux d'artifice de glace
+Huuma Shuriken lune de glace
+Pic à glace
+Boîte de pic à glace
+Morceau de glace
+Écaille de glace
+Carte Ice Titan
+Kunai stalactite
+Boîte d'identification
+Boîte porte-bonheur des ides de mars
+Carte Idul Fitri
+Carte Ifrit
+Pack de minerai d'affinage HD d'Ifrit
+Fleur d'illusion
+Flèche immatérielle
+Carquois de flèches immatérielles
+Épée immatérielle
+Cœur immortel
+Ragoût d'immortalité
+Parchemin d'immunité
+Carte Imp
+Œuf d'Imp
+Pierre d'Imperial Guard (vêtement)
+Boîte dorée PC Café améliorée
+Boîte en bois PC Café améliorée
+Carte Incantation Samurai
+Boîte de poupée d'Incarnation of Morocc
+Grenade incendiaire
+Pack de grenades incendiaires
+Curry incroyablement épicé
+Carte Incubus
+Œuf d'Incubus
+Boîte de coupons d'échange d'Incubus
+Indestructible (armure)
+Gâteau de riz indien
+Point indigo
+Parchemin indigo
+Indonésie
+Boîte d'Infiltrator
+Potion d'éveil infinie
+Potion berserk infinie
+Ticket Patte de chat infini
+Boîte de tickets Patte de chat infinis ({0} jour)
+Carte Infinite Chimera
+Potion de concentration infinie
+Carte Infinite Eclipse
+Carte Infinite Eddga
+Aile de mouche infinie
+Boîte d'ailes de mouche infinies
+Boîte de grandes ailes de mouche infinies
+Boîte de grandes ailes de mouche infinies V
+Boîte de grandes ailes de mouche infinies {0} jour
+Grande aile de mouche infinie
+Parchemin de Cupidité infini
+Carte Infinite Orc Hero
+Carte Infinite Osiris
+Carte Infinite Phreeoni
+Carte Infinite Tao Gunka
+Carte Infinite Toad
+Carte Infinite Vocal
+Carte Infinite Wandering Wolf
+Boîte infinie
+Boîte infinie ({0})
+Carte Injustice
+Boule d'encre
+Pack de costume peinture à l'encre
+Citrouille inorganique
+Pierre d'Inquisitor II (vêtement)
+Pierre d'Inquisitor (vêtement)
+Chaussures du collectionneur d'insectes
+Antenne d'insecte
+Patte d'insecte
+Boîte d'anneau insecticide
+Boîte de chaussures d'ombre insecticides
+Chemise à l'envers
+Assurance
+Certificat d'assurance {0} heures
+Parchemin d'amplification de l'intellect
+Pierre d'intelligence (haut)
+Plan d'invasion
+Boîte de bons d'extension d'inventaire ({0})
+Écaille inversée
+Boîte invisible
+Parchemin d'invisibilité
+Ticket d'invitation
+Invitation des ténèbres
+Invitation au duel
+Carte Ipodus
+Iris
+Fer
+Flèche de fer
+Carquois de flèches de fer
+Bottes de fer
+Boîte de fer
+Boulet de canon en fer
+Coffre en fer
+Pilote de fer
+Carte Iron Fist
+Marteau de fer
+Vierge de fer
+Clou en fer
+Minerai de fer
+Ver de fer
+Pierre runique Isia
+Carte Isilla
+Carte Isis
+Œuf d'Isis
+Boîte de tickets d'échange d'Isis
+Parchemin de mercenaire d'Isis
+Expertise d'objet
+Pierre d'expertise d'objet (bas)
+Couteau d'ivoire
+Lance d'ivoire
+Ailes d'Ixion
+Izidor
+Poudre magique JJangu
+Boîte de poudre magique JJangu {0} jours
+Manuel de combat JOB
+Souvenirs de Jack
+Citrouille de Jack
+Veste
