@@ -72,11 +72,11 @@ Portée : ^777777AoE de {0}x{1}^000000
 ^0000FFBénédiction des quatre directions^777777 :
 Nécessite un ^990099instrument de musique^777777 ou un ^990099fouet^777777.^000000
 Portée : ^777777{0} cases^000000
-au ^CC6600Base Level^777777 et au ^CC6600SPL^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777 et au ^CC6600SPL^777777 du lanceur.^000000
 selon la chance de ^CC6600critique^777777 du lanceur.
 ^0000FFCommunion avec Chulho^777777 :
 les dégâts augmentent en outre selon
-au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur.
+au ^CC6600niveau de base^777777 et au ^CC6600POW^777777 du lanceur.
 {0}^CC3399Prérequis : terminer la quête ^000000
 AoE : losange ({0} cases)^000000
 MATK {0}+(^0000FFMaîtrise des talismans^777777 Lv x{1})%
@@ -105,15 +105,15 @@ Type : ^339900Fabrication^000000
 [Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise^777777 Lv x{2})%
 [Lv {0}] :^777777 {1} coups ^000000
 [Lv {0}] :^777777 {1}% de MATK ^000000
-au ^CC6600Base Level^777777 et au ^CC6600SPL^777777 du lanceur.
+au ^CC6600niveau de base^777777 et au ^CC6600SPL^777777 du lanceur.
 [Lv {0}] : ^777777MATK {1}+(^0000FFSorcellerie^777777 Lv x{2})%/
 [Lv {0}] :^777777 {1} s ^000000
 Description : ^777777Utilisable uniquement sous forme de ^0000FFloup-garou^777777.
 Type : ^000099Compétence d'ensemble^000000
 Type : ^339900Invocation^000000
-au ^CC6600Base Level^777777 et à l'^CC6600INT^777777 du lanceur.^000000
-au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur,
-au ^CC6600Base Level^777777 et au ^CC6600POW^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777 et à l'^CC6600INT^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777 et au ^CC6600POW^777777 du lanceur,
+au ^CC6600niveau de base^777777 et au ^CC6600POW^777777 du lanceur.^000000
 Description : ^777777Utilisable uniquement sous forme d'^0000FFhomme-rapace^777777.
 [Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise^777777 Lv x{2})% par coup
 [Lv {0}] : ^777777Chance de réussite {1}%^000000
@@ -143,12 +143,12 @@ Description : ^777777Invoque l'esprit de
 Forme : ^339900Active, piège ^000000
 [Lv {0}] : ^777777ATK {1}%/AoE : {2}x{3} cases
 ^0000FFCommunion avec Hyunrok^777777 :
-le ^CC6600Base Level^777777 et le ^CC6600SPL^777777 du lanceur.
+le ^CC6600niveau de base^777777 et le ^CC6600SPL^777777 du lanceur.
 [Lv {0}] : ^777777ATK {1}% par coup
 [Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFOmbre suprême^777777)
 [Lv {0}] : ^777777Délai après attaque -{1}%^000000
 et les ennemis alentour.
-le ^CC6600Base Level^777777 et le ^CC6600POW^777777 du lanceur.
+le ^CC6600niveau de base^777777 et le ^CC6600POW^777777 du lanceur.
 Consomme {0} SP toutes les {1} secondes.^000000
 Consomme {0} ^990099talisman d'âme^777777.^000000
 Description : ^777777Utilisable uniquement quand

@@ -1,0 +1,250 @@
+[Lv {0}] : ^777777Chance de blocage {1}%^000000
+[Lv {0}] : ^777777Blocage : {1} coups^000000
+[Lv {0}] : ^777777CON +{1}^000000
+[Lv {0}] : ^777777Critique +{1}, dégâts critiques +{2}%^000000
+[Lv {0}] : ^777777Critique +{1}, FLEE +{2},
+[Lv {0}] : ^777777Critique +{1}, HIT +{2},
+[Lv {0}] : ^777777DEF +{1} / INT/VIT/MDEF +{2}^000000
+[Lv {0}] : ^777777DEF +{1}, MDEF +{2},
+[Lv {0}] : ^777777DEF +{1}^000000
+[Lv {0}] : ^777777DEF -{1}%, {2}% de chance^000000
+[Lv {0}] : ^777777DEX +{1}^000000
+[Lv {0}] : ^777777DEX/AGI +{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts +{1}%,
+[Lv {0}] : ^777777Dégâts +{1}%, dégâts subis -{2}%^000000
+[Lv {0}] : ^777777Dégâts +{1}%, défense -{2}%^000000
+[Lv {0}] : ^777777Dégâts +{1}, ASPD +{2}%, MaxSP +{3}%^000000
+[Lv {0}] : ^777777Dégâts +{1}, vitesse d'attaque +{2}%^000000
+[Lv {0}] : ^777777Dégâts +{1}, critique + {2}^000000
+[Lv {0}] : ^777777Dégâts +{1}, critique +{2}, MaxSP +{3}%^000000
+[Lv {0}] : ^777777Dégâts +{1}, INT +{2}, MaxSP +{3},
+[Lv {0}] : ^777777Dégâts +{1}, {2}% de chance d'empoisonnement^000000
+[Lv {0}] : ^777777Dégâts et résistance +{1}^000000
+[Lv {0}] : ^777777Durée : {1} secondes, jusqu'à {2} coups^000000
+[Lv {0}] : ^777777Durée : {1} secondes/coût en AP : {2}^000000
+[Lv {0}] : ^777777Durée : {1} secondes/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777FLEE +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777FLEE +{1}, esquive parfaite +{2}^000000
+[Lv {0}] : ^777777FLEE +{1}, {2}es classes : FLEE +{3}^000000
+[Lv {0}] : ^777777FLEE +{1}^000000
+[Lv {0}] : ^777777Chance de gel : {1}%^000000
+[Lv {0}] : ^777777HIT +{1}%, dégâts +{2}%, critique +{3}^000000
+[Lv {0}] : ^777777HIT +{1}, vitesse d'attaque +{2}%^000000
+[Lv {0}] : ^777777HIT +{1}, dégâts +{2}^000000
+[Lv {0}] : ^777777HIT et portée +{1}^000000
+[Lv {0}] : ^777777HP +{1}^000000
+[Lv {0}] : ^777777HP : {1}+(^0000FFMaîtrise des talismans^777777 Lv x{2})
+[Lv {0}] : ^777777Coups : {1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts magiques d'élément Sacré +{1}%^000000
+[Lv {0}] : ^777777HP du mur de glace : {1}^000000
+[Lv {0}] : ^777777MATK +{1}%^000000
+[Lv {0}] : ^777777MATK {1}%
+[Lv {0}] : ^777777MATK {1}% +(^0000FFLeçon^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777MATK {1}% par coup^000000
+[Lv {0}] : ^777777MATK {1}% (centre)/{2}% (bord)^000000
+[Lv {0}] : ^777777MATK {1}%, chance d'aveuglement : {2}%^000000
+[Lv {0}] : ^777777MATK {1}%, durée : {2} secondes,
+[Lv {0}] : ^777777MATK {1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777MATK {1}%, chance de gel : {2}%^000000
+[Lv {0}] : ^777777MATK {1}%, coups : {2}^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFApogée^777777)
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFCibles maudites^777777)^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^0000FFBrume glacée^777777)
+[Lv {0}] : ^777777MATK {1}%/{2}%(^00A100Ange/Démon^777777)^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^00A100Démon/Mort-vivant^777777),
+[Lv {0}] : ^777777MATK {1}%/{2}%(^00A100Plante/Insecte^000000)^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^00A100Mort-vivant/Dragon^777777)/
+[Lv {0}] : ^777777MATK {1}+(^0000FFMaîtrise^777777 Lv x{2})%/
+[Lv {0}] : ^777777MATK {1}+(^0000FFÉtude autonome de la sorcellerie^777777 Lv x{2})%
+[Lv {0}] : ^777777MATK {1}+(^0000FFÉtude autonome de la sorcellerie^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777MDEF +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777Compétence de Lv {1} max., vitesse d'attaque +{2}%^000000
+[Lv {0}] : ^777777Sphères spirituelles max. : {1},
+[Lv {0}] : ^777777MaxHP +{1}%, soins reçus +{2}%^000000
+[Lv {0}] : ^777777MaxHP +{1}, résistance au Sacré : +{2}%^000000
+[Lv {0}] : ^777777MaxSP +{1}%, consommation de SP -{2}%^000000
+[Lv {0}] : ^777777MaxSP +{1}%, récupération de SP +{2}%^000000
+[Lv {0}] : ^777777MaxSP +{1}%^000000
+[Lv {0}] : ^777777MaxSP +{1}, récupère {2} SP/{3} s.^000000
+[Lv {0}] : ^777777Objets max. : {1}^000000
+[Lv {0}] : ^777777Poids maximum +{1}%^000000
+[Lv {0}] : ^777777Dégâts physiques au corps à corps/à distance +{1}%
+[Lv {0}] : ^777777Météorites : {1}, coups : {2}, chance d'étourdissement : {3}%^000000
+[Lv {0}] : ^777777Vitesse de déplacement : {1}%,
+[Lv {0}] : ^777777P.ATK +{1}, durée : {2} secondes^000000
+[Lv {0}] : ^777777P.ATK+ {1}/HIT+ {2}^000000
+[Lv {0}] : ^777777P.ATK/S.MATK +{1}, HIT +{2}^000000
+[Lv {0}] : ^777777Récupération des potions et taux de réussite +{1}%^000000
+[Lv {0}] : ^777777RES +{1}/ MRES +{2}/ durée : {3} secondes^000000
+[Lv {0}] : ^777777Portée +{1}, HIT +{2}%^000000
+[Lv {0}] : ^777777Dégâts physiques à distance +{1}%,
+[Lv {0}] : ^777777Dégâts réduits : {1}^000000
+[Lv {0}] : ^777777Dégâts renvoyés : {1}%^000000
+[Lv {0}] : ^777777Rend ({1} + {2}% des MaxHP) HP^000000
+[Lv {0}] : ^777777Rend ({1} + {2}% des MaxSP) SP^000000
+[Lv {0}] : ^777777SP +{1}^000000
+[Lv {0}] : ^777777SPL +{1}^000000
+[Lv {0}] : ^777777STR,INT,DEX +{1}, HIT +{2},
+[Lv {0}] : ^777777Petit +{1}%/moyen +{2}%/grand +{3}%^000000
+[Lv {0}] : ^777777Petit -{1}%, moyen -{2}%, grand -{3}%^000000
+[Lv {0}] : ^777777Chance de vol : {1}%^000000
+[Lv {0}] : ^777777Chance de pétrification : {1}%^000000
+[Lv {0}] : ^777777Chance d'étourdissement : {1}%^000000
+[Lv {0}] : ^777777Chance de réussite {1}% +(^0000FFLeçon^777777 Lv)^000000
+[Lv {0}] : ^777777Chance de réussite {1}%, résistance -{2}%^000000
+[Lv {0}] : ^777777Taux de réussite : {1}%^000000
+[Lv {0}] : ^777777Cibles : {1}, soin : {2}
+[Lv {0}] : ^777777Jusqu'à {1} cases^000000
+[Lv {0}] : ^777777Temps d'incantation variable -{1}%,
+[Lv {0}] : ^777777{1} coups par mur, durée : {2} secondes^000000
+[Lv {0}] : ^777777{1} zenys, {2}% de chance d'étourdissement^000000
+[Lv {0}] : ^777777{1} zenys, {2}~{3} de dégâts^000000
+[Lv {0}] : ^777777{1} cases en arrière^000000
+[Lv {0}] : ^777777{1}% d'ATK^000000
+[Lv {0}] : ^777777{1}% de chance de base^000000
+[Lv {0}] : ^777777{1}% de chance, durée : {2} secondes^000000
+[Lv {0}] : ^777777{1}% d'amplification des dégâts^000000
+[Lv {0}] : ^777777{1}% de dégâts, HIT +{2}%^000000
+[Lv {0}] : ^777777{1}% de MATK, AoE de {2}x{3}^000000
+[Lv {0}] : ^777777{1}% de surcharge^000000
+[Lv {0}] : ^777777{1}% de chance de réussite^000000
+[Lv {0}] : ^777777{1}% de taux de réussite^000000
+[Lv {0}] : ^777777{1}% de chance, HIT +{2}%^000000
+[Lv {0}] : ^777777{1}~{2} zenys^000000
+[Lv {0}] :^777777 + {1} Agi ^000000
+[Lv {0}] :^777777 + {1}% de HP maximum et soigne {2} HP ^000000
+[Lv {0}] :^777777 + {1}% de SP maximum et {2}% de SP utilisés en moins ^000000
+[Lv {0}] :^777777 +{1} de taux de Flee et {2} d'esquive parfaite ^000000
+[Lv {0}] :^777777 +{1} Hit ^000000
+[Lv {0}] :^777777 +{1} au niveau d'affinage maximum ^000000
+[Lv {0}] :^777777 +{1}% d'ASPD ^000000
+[Lv {0}] :^777777 +{1}% de taux critique ^000000
+[Lv {0}] :^777777 +{1}% ^000000
+[Lv {0}] :^777777 +{1}% de dégâts ^000000
+[Lv {0}] :^777777 -{1} Agi, -{2} SP, {3} s ^000000
+[Lv {0}] :^777777 -{1}% de vitesse de déplacement et -{2}% de vitesse d'attaque ^000000
+[Lv {0}] :^777777 Délai après attaque -{1}% ^000000
+[Lv {0}] :^777777 Agi et Dex +{1}% pendant {2} s ^000000
+[Lv {0}] :^777777 Zone {1}x{2}, {3} s, Agi -{4} ^000000
+[Lv {0}] :^777777 Atk {1}%, +{2} Hit ^000000
+[Lv {0}] :^777777 Atk {1}%, +{2}% de précision ^000000
+[Lv {0}] :^777777 Chance de blocage {1}%, {2} s ^000000
+[Lv {0}] :^777777 Dégâts +{1}%, Def -{2}% ^000000
+[Lv {0}] :^777777 Dégâts +{1}, ASPD +{2}%, Flee -{3}, durée de {4} secondes ^000000
+[Lv {0}] :^777777 Dégâts +{1}, délai après attaque -{2}% ^000000
+[Lv {0}] :^777777 Dégâts +{1}, dure {2} s ^000000
+[Lv {0}] :^777777 Def +{1} ^000000
+[Lv {0}] :^777777 Dex +{1} ^000000
+[Lv {0}] :^777777 Durée {1} s ^000000
+[Lv {0}] :^777777 HP +{1} toutes les {2} s ^000000
+[Lv {0}] :^777777 Hit +{1}%, dégâts +{2}%, Crit +{3} ^000000
+[Lv {0}] :^777777 Hit +{1}, ASPD +{2}% ^000000
+[Lv {0}] :^777777 Hit +{1}, portée +{2} ^000000
+[Lv {0}] :^777777 Matk +{1}% ^000000
+[Lv {0}] :^777777 MaxSP +{1}% ^000000
+[Lv {0}] :^777777 MaxSP +{1}%, régénération de SP +{2}% ^000000
+[Lv {0}] :^777777 Portée et Hit +{1} ^000000
+[Lv {0}] :^777777 SP +{1} toutes les {2} s. ^000000
+[Lv {0}] :^777777 SP +{1} toutes les {2} s ^000000
+[Lv {0}] :^777777 Vend {1} objets ^000000
+[Lv {0}] :^777777 {1} HP ^000000
+[Lv {0}] :^777777 {1} SP ^000000
+[Lv {0}] :^777777 {1} s d'incantation, {2} SP ^000000
+[Lv {0}] :^777777 {1} s, Mdef +{2} ^000000
+[Lv {0}] :^777777 {1} zenys, {2}% de chance d'étourdissement ^000000
+[Lv {0}] :^777777 {1}% de chance ^000000
+[Lv {0}] :^777777 {1}% de chance, délai de {2} ^000000
+[Lv {0}] :^777777 {1}% de remise ^000000
+[Lv {0}] :^777777 Incantation {1}% plus rapide et {2}% de délai en moins ^000000
+[Lv {0}] :^777777 {1}% de vitesse de déplacement/{2}% de vitesse d'attaque ^000000
+[Lv {0}] :^777777 {1}% de vitesse de déplacement ^000000
+[Lv {0}] :^777777 {1}% de surcharge ^000000
+[Lv {0}] :^777777 {1}% de réussite, attaque de la cible +{2}%, défense -{3}% ^000000
+[Lv {0}] :^777777 {1}% de chance de blocage ^000000
+[Lv {0}] :^777777 {1}% de chance de détruire ^000000
+[Lv {0}] :^777777 {1}% des dégâts renvoyés ^000000
+[Lv {0}] :^777777 {1}% de dégâts, temps de visée {2} s ^000000
+[Lv {0}] :^777777 {1}% de dégâts, zone de {2}x{3} cases ^000000
+[Lv {0}] :^777777 {1}% de dégâts, consomme {2} balles ^000000
+[Lv {0}] :^777777 {1}% de dégâts, coûte {2} zenys ^000000
+[Lv {0}] :^777777 {1}% de dégâts, recul de {2} case ^000000
+[Lv {0}] :^777777 {1}% des MaxHP, bloque {2} attaques ^000000
+[Lv {0}] :^777777 {1}% des HP maximum, {2} attaques ^000000
+[Lv {0}] :^777777 {1}~{2} zenys ^000000
+^0000FFCommunion avec Kisul^777777 : AoE : {0}x{1} cases^000000
+^00A100Demi-humain/Ange^777777 : +{0}% supplémentaires,
+^CC3399Prérequis : Pile ou face {0}^000000
+augmente encore le taux de réussite.^000000
+par coup^000000
+dégâts subis -{0}%^000000
+au ^CC6600niveau de base^777777 et à la ^CC6600CON^777777 du lanceur.
+Consommation de {0} SP^000000
+{0}% (secondaire)/AoE : {1}x{2} cases^000000
+{0}%(^0000FFRenforcé^777777) par coup/
+{0}%(^00A100Boss^777777)^000000
+{0}%(^00A100Demi-humain/Ange^777777)^000000
+{0}%(^00A100Demi-humain/Dragon^777777)/AoE : {1}x{2} cases^000000
+{0}+(^0000FFMaîtrise^777777 Lv x{1})%(^0000FFBouclier sacré^777777)
+{0}+(^0000FFDanse de l'ombre^777777 Lv x{1})%(^0000FFAscension^777777) par coup
+{0}+(^0000FFSorcellerie^777777 Lv x{1})% par coup (explosion)
+{0}+(^0000FFSorcellerie^777777 Lv x{1})% par coup (champ)
+{0}+(^0000FFSorcellerie^777777 Lv x{1})% (explosion)
+AGI -{0}^000000
+Récupération d'AP : ^0054FF{0}/{1}/{2}/{3}/{4}^000000
+Consomme {0} ^990099balle^777777(s).
+Consomme {0} ^990099sphères spirituelles^777777.^000000
+Description : ^777777Pose un piège d'une portée de {0}x{1}
+Description : ^777777Cette compétence n'est activée
+Élément : ^FF0000Feu ^000000
+Nécessite un ^990099instrument de musique^777777.^000000
+Nécessite un ^990099fouet^777777.^000000
+Nécessite un ^990099instrument de musique^777777 ou un ^990099fouet^777777.
+Forme : ^3F0099Active (bascule)^000000
+Forme : ^6666CCEnsemble ^000000
+L'élément des dégâts dépend
+[Lv {0}] : ^777777ATK {1}+(^0000FFÉtude autonome des tactiques^777777 Lv x{2})% par coup^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFDanse de l'ombre^777777 Lv x{2})%/
+[Lv {0}] : ^777777Chance d'activation {1}%, compétence de niveau {2},
+[Lv {0}] : ^777777AoE : {1}x{2} cases, durée : {3} secondes,
+[Lv {0}] : ^777777DEF +{1}%, HP +{2}
+[Lv {0}] : ^777777Dégâts +{1}, délai après attaque -{2}%
+[Lv {0}] : ^777777Durée du gel : {1} secondes,
+[Lv {0}] : ^777777Coups : {1}/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Augmente l'ASPD (délai après attaque -{1}%)^000000
+[Lv {0}] : ^777777MATK {1}% par coup\AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777MATK {1}%/{2}%(^00A100Dragon/Informe^777777)^000000
+[Lv {0}] : ^777777Puissance d'attaque maximale : {1}%^000000
+[Lv {0}] : ^777777Pénalité de vitesse de déplacement : {1}%^000000
+[Lv {0}] : ^777777Armes à une main : ATK {1}%,
+[Lv {0}] : ^777777Chance de réussite {1}%,
+[Lv {0}] : ^777777{1} coups, consommation de {2} SP^000000
+[Lv {0}] : ^777777{1} SP, {2} coups^000000
+[Lv {0}] : ^777777{1}% d'ATK par coup, HIT +{2}%^000000
+[Lv {0}] :^777777 +((BaseLV+Luk+Dex)/{1})% de dégâts ^000000
+[Lv {0}] :^777777 Dégâts : ({1}+BaseLV%) x {2} missiles ^000000
+[Lv {0}] :^777777 dure {1} s ^000000
+[Lv {0}] :^777777MATK {1}+(^0000FFSorcellerie^777777 Lv x{2})%/
+^FF0000Les Soul Linkers ne peuvent pas utiliser cette compétence. ^000000
+^FF0000Les Soul Linkers ne peuvent pas utiliser cette compétence.^000000
+selon le niveau de la compétence.^000000
+le ^CC6600niveau de base^777777 et le ^CC6600POW^777777 du lanceur.^000000
+du niveau de la compétence ^0000FFMaîtrise du ciel^777777,
+au ^CC6600niveau de base^777777 du lanceur.^000000
+Coût en AP : ^FF0000{0}/{1}/{2}/{3}/{4}^000000
+Consomme {0} ^990099flèche^777777.^000000
+Consomme {0} ^990099pièce^777777.^000000
+Consomme {0} ^990099piège en alliage spécial^777777.^000000
+Les dégâts augmentent quand ^0000FFLoup enragé^777777 est actif.
+MATK +{0}, durée {1} secondes^000000
+Type : ^000099Compétence de posture^000000
+Type : ^000099Piège (caché)^000000
+Type : ^FF0000Physique spécial à distance^000000
+[Lv {0}] : ^777777ATK +{1}%^000000
+[Lv {0}] : ^777777ATK {1}%/+{2}% (recul),
+[Lv {0}] : ^777777AoE : {1} cases^000000
+[Lv {0}] : ^777777Case : {1}%, mur : {2}%, {3} SP/{4} s.^000000
+[Lv {0}] : ^777777Durée : {1} secondes
+[Lv {0}] : ^777777MaxHP +{1}%^000000
+[Lv {0}] : ^777777{1} coups, ^00A100Mort-vivant^777777 +{2}%,
+[Lv {0}] :^777777 Dure {1} s/{2} SP ^000000
+[Lv {0}] :^777777 {1} attaques, {2} s ^000000
