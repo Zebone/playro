@@ -1,0 +1,250 @@
+Carte Secret Wing Philopontes
+Récompense de l'ensemble secret {0}
+Chapeau de Sedora
+Poing sismique
+Selendang
+Dispositif d'autodestruction
+Songpyeon fait maison
+Boîte de costume mi-long
+Amulette de victoire Sente
+Parchemin sentimental
+Boucle d'oreille d'ombre sentimentale
+Pendentif d'ombre sentimental
+Arme d'ombre sentimentale
+Parchemin de Sento
+Soupe de gâteau de riz de Seollal
+Boîte de bouclier d'ombre de rechargement séparé
+Chapeau de Seppl
+Boîte de costume de septembre
+Boîte de coup de pierre d'enchantement de costume de septembre
+Boîte de costume de septembre {0}
+Ailes séraphiques
+Couronnette de séraphin
+Chaussures d'ombre de séraphin
+Relique de Sethrumnir
+Éclat de sept étoiles
+Dispositif de réglage de Violente averse
+Carte Sewage Cramp
+Carte Sewage Venenum
+Carte Sewage Waterfall
+Souvenir de Seyren
+Entraves
+Carte Shadist
+Boîte d'armure et d'arme d'ombre
+Boîte d'armure et d'arme d'ombre
+Boîte d'assortiment d'ombre
+Grande boîte d'ombre
+Boîte d'ombre
+Boîte de boîte d'ombre II
+Ensemble de boîte d'ombre II
+Changeur d'ombre
+Changeur d'ombre (armure vers arme)
+Armure de combat de Shadow Chaser
+Bottes de combat de Shadow Chaser
+Carte Shadow Chaser Gertie (jRO)
+Bouclier d'ombre de Shadow Chaser
+Arme d'ombre de Shadow Chaser
+Pierre de Shadow Chaser (bas)
+Pierre de Shadow Chaser (milieu)
+Pierre de Shadow Chaser (haut)
+Shadow Chaser (bas)
+Shadow Chaser (milieu)
+Shadow Chaser (haut)
+Âme de Shadow Cross (Entaille en croix)
+Âme de Shadow Cross (Entaille éternelle)
+Âme de Shadow Cross (Cratère d'impact)
+Âme de Shadow Cross (Impact sauvage)
+Âme de Shadow Cross (Coup d'ombre)
+Cube d'ombre (armure)
+Cube d'ombre (boucle d'oreille)
+Cube d'ombre (pendentif)
+Cube d'ombre (bouclier)
+Cube d'ombre (chaussures)
+Dispositif de réglage de Danse de l'ombre
+Effet d'ombre (milieu)
+Effet d'ombre (milieu)
+Essence d'ombre
+Boîte d'essence d'ombre ({0})
+Ticket d'échange d'ombre
+Échangeur d'ombre (arme vers bouclier)
+Garde d'ombre
+Artisanat d'ombre
+Carte Shadow Jailer
+Kunai d'ombre
+Parchemin d'invocation de kunai d'ombre
+Brume d'ombre
+Lot d'orbes d'ombre
+Boîte de coup d'option aléatoire d'ombre
+Anneau d'ombre
+Parchemin d'ombre II
+Boîte de grimoire d'ombre
+Boîte de sélection de grimoire d'ombre
+Cube de remodelage de bâton d'ombre
+Boîte de coup d'ombre
+Armes d'ombre
+Marteau d'affinage d'ombre {0}
+Shadowdecon
+Boîte de gemmes de shadowdecon
+Minerai de shadowdecon
+Cube d'ombre de Shadow Spell
+Shafka
+Anneau de chaman
+Anneau fleur de trèfle
+Métamorphe
+Forme du serpent déchu
+Éclat de colère
+Éclat de condoléances
+Éclat d'empathie
+Éclat de gris
+Éclat de bonheur
+Éclat d'horreur
+Éclat de regret
+Éclat de rancœur
+Éclat de repos
+Éclat de chagrin
+Éclat de souhaits
+Poisson partagé
+Manteau de Sharel
+Carte Shark Family
+Chapeau requin
+Fragment d'os pointu
+Carte Sharp Magic
+Carquois aiguisé
+Griffes de loup acérées
+Revolver de tireur d'élite
+Volonté du tireur d'élite
+Cube d'ombre de Shatter Buster
+Crème à raser
+Mousse à raser
+Châle d'affection
+Châle du jugement
+Sachet mouton
+Coquille de conscience
+Résistance d'abri
+Boîte de résistance d'abri
+Vêtements de berger
+Insigne de shérif
+Manteau du shérif
+Boîte de sélection de costume Shiba dit
+Pack d'affinage enrichi Shiba dit
+Pack d'expérience Shiba dit
+Pack d'affinage très enrichi Shiba dit
+Pack Nyangvine Shiba dit
+Parchemin d'œuf de familier carte de bouclier
+Boîte de parchemins d'œuf de familier carte de bouclier
+Parchemin de carte de bouclier
+Boîte de parchemins de carte de bouclier
+Dispositif de réglage de Chaîne de bouclier
+Dispositif de réglage de Tir au bouclier
+Bouclier du chaos bouillonnant
+Bouclier de la mort
+Bouclier de l'ange déchu
+Bouclier de la terre informe
+Bouclier de la grande eau
+Bouclier de la flamme vivante
+Bouclier de Naga
+Bouclier du vent sans nom
+Pierre magique bleue brillante
+Pierre magique pourpre brillante
+Œuf brillant
+Talisman aubergine brillant
+Serre-tête ampoule brillante
+Diamant d'Heroria brillant
+Émeraude d'Heroria brillante
+Rubis d'Heroria brillant
+Saphir d'Heroria brillant
+Topaze d'Heroria brillante
+Corail de glace brillant
+Accessoire de puissance magique brillant
+Anneau brillant
+Carte Shining Seaweed
+Tige d'algue brillante
+Pierre de cœur fleur de neige brillante
+Extrait de pierre de mana flocon brillant
+Lame de lance brillante
+Tranchant de lance brillant
+Spore brillante
+Tournesol brillant
+Pierre magique coucher de soleil brillante
+Trapézoèdre brillant
+Pierre magique turquoise brillante
+Âme de Shinkiro & Shiranui (Canon de sang-froid)
+Âme de Shinkiro & Shiranui (Canon des ténèbres)
+Âme de Shinkiro & Shiranui (Canon du dragon doré)
+Âme de Shinkiro & Shiranui (Shuriken Huuma - Construction)
+Âme de Shinkiro & Shiranui (Shuriken Huuma - Prise)
+Âme de Shinkiro & Shiranui (Kunai - Distorsion)
+Âme de Shinkiro & Shiranui (Kunai - Réfraction)
+Âme de Shinkiro & Shiranui (Canon de flammes rouges)
+Âme de Shinkiro & Shiranui (Danse de l'ombre)
+Âme de Shinkiro & Shiranui (Éclair d'ombre)
+Âme de Shinkiro & Shiranui (Canon tonnant)
+Couteau de poche de Shinobi
+Bouton de poupée brillant
+Parchemin de DEF physique brillant
+Anneau brillant
+Coquillage rond brillant
+Perruque brillante
+Parchemin d'œuf de familier carte de chaussures
+Boîte de parchemins d'œuf de familier carte de chaussures
+Parchemin de carte de chaussures
+Boîte de parchemins de carte de chaussures
+Chaussures d'affection
+Chaussures d'espoir
+Chaussures de Judex
+Chaussures du jugement
+Chaussures du pèlerin
+Chaussures de la faille
+Chaussures de survie
+Chaussures de bravoure
+Chaussures du sage
+Cube d'ombre de tir
+Étoile filante
+Pierre de tir
+Cheveux courts de chauve-souris
+Courte corde de liaison
+Bottes de chasse à court terme
+Cotte de chasse à court terme
+Manteau de chasse à court terme
+Boîte de mégaphone hurlant
+Bonnet de douche
+Haute casquette tape-à-l'œil
+Chapeau de prêtresse
+Effet de rétrécissement (milieu)
+Effet de rétrécissement (milieu)
+Carte Shulan
+Chocolat fait main timide
+Calot
+Casquette militaire de siège
+Grand ruban de siège
+Fard à joues de siège
+Bottes de siège
+Casquette de garçon de siège
+Couronne de siège
+Oreilles d'elfe de siège
+Heaume à nageoire de siège
+Jambières de siège
+Bandeau Kafra de siège
+Manteau de siège
+Parchemin de téléportation sur carte de siège II
+Cache-nez de siège
+Plastron de siège
+Robe de siège
+Sakkat de siège
+Chaussures de siège
+Tenue de siège
+Gentleman sucré de siège
+Boîte de parchemins de téléportation de siège ({0})
+Parchemin de téléportation de siège argent
+Tiare de siège
+Épingle à cheveux de Vane de siège
+Masque de Zorro de siège
+Carte Sieglouse
+Parchemin de Sienna Execrate
+Sac d'Amistr de vision
+Parchemin de Sigrun
+Armure d'ombre de Sigrun
+Boîte d'ombre de Sigrun
+Bouclier d'ombre de Sigrun
+Parchemin de combinaison d'ailes de Sigrun
+Carte Silent Maya
