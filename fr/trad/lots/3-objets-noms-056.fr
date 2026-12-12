@@ -1,0 +1,250 @@
+Œuf d'Inferno
+Boîte de potions berserk infinies {0} jours
+Boîte de tickets Patte de chat infinis ({0} jours)
+Boîte de tickets Patte de chat infinis ({0} jour)
+Boîte de tickets Patte de chat infinis ({0} jours)
+Boîte d'ailes de mouche infinies ({0} jour)
+Boîte d'ailes de mouche infinies ({0} semaine)
+Boîte de grandes ailes de mouche infinies ({0} jour)
+Boîte de grandes ailes de mouche infinies {0} heures
+Boîte quotidienne de grandes ailes de mouche infinies
+Boîte de parchemins de Cupidité infinis ({0} heure)
+Boîte de tous les boosters infinis
+Arc infini
+Boîte infinie II
+Dague infinie
+Boisson infinie
+Pistolet infini
+Masse infinie
+Parchemin infini
+Parchemin de combinaison d'ombre infinie
+Boucle d'oreille d'ombre infinie
+Pendentif d'ombre infini
+Boîte de sélection d'ombre infinie
+Boîte de bouclier d'ombre infini
+Grimoire d'ombre infini
+Boîte de coup d'ombre infinie
+Arme d'ombre infinie
+Boîte d'arme d'ombre infinie
+Shuriken infini
+Bâton infini
+Épée à deux mains infinie
+Violon infini
+Fil infini
+Boîte infinie II ({0})
+Carte Ingrid
+Cache-œil de blessé
+Boîte de sélection peinture à l'encre
+Âme d'Inquisitor (Explosion de flammes ardentes)
+Âme d'Inquisitor (Explosion dévastatrice)
+Âme d'Inquisitor (Extermination)
+Âme d'Inquisitor (Foi)
+Âme d'Inquisitor (Judgement)
+Bénédiction des insectes
+Arme d'ombre filet à insectes
+Insecticide
+Insigne insecticide
+Anneau insecticide
+Boîte d'anneau insecticide II
+Boîte d'anneau insecticide {0}
+Chaussures d'ombre insecticides
+Armure d'ombre d'insomnie
+Chaussures d'ombre d'insomnie
+Chaussures d'ombre d'insomniaque II
+Pack d'assurance
+Boîte de packs d'assurance ({0})
+Boîte de {0} packs d'assurance
+Intellect
+Pierre d'intelligence (milieu)
+Pierre d'intelligence (milieu)
+Boucle d'oreille d'ombre intelligente
+Pendentif d'ombre intelligent
+Carte Intermediate Rgan
+Coquille d'œuf de Rgan intermédiaire
+Jeton de défense contre l'invasion
+Bon d'extension d'inventaire
+Gâteau de riz gluant à écaille inversée
+Vêtements du dieu invincible
+Vêtements du saint invincible
+Boîte cadeau d'événement d'invitation
+Iron Cain
+Boîte de boulet de canon en fer
+Cube de remodelage de clou de fer
+Bouclier de fer
+Cube de remodelage de bâton de fer
+Poignet de fer
+Chapeau de manie d'Irwin
+Est-ce un bouton étoile ?!
+Carte Isaac
+Carte Isaac Wagner
+Sang d'Isabela
+Sang d'Isabella
+Carte Issgard Crafting Contest
+Marteau d'affinage d'artisanat d'Issgard
+Marteau d'affinage de couronne d'Issgard
+Boîte de sélection de couronne d'Issgard
+Cristal d'Issgard
+Cristal d'Issgard (assassin)
+Cristal d'Issgard (berserker)
+Cristal d'Issgard (bourreau)
+Cristal d'Issgard (grand mage)
+Cristal d'Issgard (mage)
+Cristal d'Issgard (tireur d'élite)
+Cristal d'Issgard (tireur)
+Cristal d'Issgard (guerrier)
+Carte Ivan Wigner
+Fragment de carte d'Ivan Wigner
+Boîte de poudre magique JJangu ({0} jours)
+Boîte de poudre magique JJangu ({0} mois)
+Jack
+Chauve-souris du château de Jack
+Cube d'ombre de Jack
+Jack le dandy
+Veste du showman incroyable
+Carte Jackonette
+Bibelot de jade
+Visage de jaguar
+Chapeau jaguar
+Boîte de poudre magique Jangu
+Boîte de costume de janvier
+Coupon d'échange de costume de janvier
+Boîte de récompense de l'événement de janvier
+Livre japonais {0}
+Écusson de jaspe
+Couronne de Jaty
+Jejecap
+Morceau de carte Jellopy
+Carte Jennifer
+Boîte de coupons beauté de Jeremy
+Coupon beauté de Jeremy II
+Carte Jeweled Ungoliant
+Carte Jewelry Ant
+Anneau à bijoux
+Ballon Jinn Marin
+Ballon Jinn Poring
+Pipe de Jiraiya
+Carte Jitterbug (jRO)
+Boîte de manuels de combat de métier ({0})
+Boîte de {0} manuels de combat de métier
+Potion de métier
+Jokers Wild
+Jolly Roger
+Ceinture de Jonin
+Jormungand
+Catéchisme de Jormungandr
+Carte Jormungandr Church Bishop
+Carte Jormungandr Church Shaman
+Carte Jormungandr Guardian
+Carte Jormungandr Sanctuary Cleaner
+Carte Jormungandr Sanctuary Guardian
+Joie de la victoire
+Chapeau joystick
+Cube d'ombre de Judex
+Boîte de chapeau de juge
+Parchemin de combinaison de chapeau de juge
+Saucisses juteuses
+Dague en jujubier
+Juliette de Rachel
+Boîte de costume animal de juillet
+Parchemin vert de juillet
+Parchemin vert de juillet II
+Boîte spéciale de l'événement de paiement de juillet
+Ticket Yggdrasil de juillet {0}
+Boîte de costume de juin {0}
+Ticket Yggdrasil de juin {0}
+Tube à essai de Jungkea
+Carte Jungle Mandragora (jRO)
+Fragment de carte de la justice
+Masque kabuki
+Boîte de costume de Kachua
+Boîte d'elunium enrichi de Kachua
+Boîte d'oridecon enrichi de Kachua
+Boîte de bradium HD de Kachua
+Boîte de carnium HD de Kachua
+Boîte d'elunium HD de Kachua
+Boîte secrète de Kachua
+Boîte secrète de Kachua Amérique du Nord
+Clé secrète de Kachua
+Boîte Kafra
+Boîte de buff Kafra ({0} jours)
+Buff Kafra ({0} jours)
+Buff Kafra ({0} heure)
+Costume Kafra
+Bandeau Kafra
+Anneau Kafra
+Parchemin Kafra
+Bandeau du personnel Kafra
+Cloche de stockage Kafra
+Boîte de cloche de stockage Kafra
+Caftan
+Kagekiri
+Cube d'ombre de Kagerou
+Chocolat fait main d'anniversaire de Kaito
+Kalasag
+Kalasag (Bayani)
+Boîte cadeau amusante de Kanda
+Kandoura
+Kannam sur la tête
+Chapeau Karada Meguricha
+Lot de Kardui B
+Oreilles de Kardui
+Robe de Kardui
+Pierre de vent du karma
+Pierre de Karnos (vêtement)
+Pierre de Karnos (bas)
+Pierre de Karnos (milieu)
+Pierre de Karnos (haut)
+Boîte cadeau de parchemins de Kasa
+Cube d'ombre de katar
+Katar du frisson
+Cube de remodelage de katar du frisson
+Katar de vitesse
+Katar de l'esprit vicieux
+Carte Kathryne
+Carte Kathryne Wigner
+Katzbalger
+Carte Kaya Toss
+Keraunos
+Keris
+Keris Naga
+Armure de chevalier de Khalitzburg
+Morceau de carte de Khalitzburg
+Khukuri
+Boîte de poudre magique enfant ({0} mois)
+Œuf de Kiel-D-{0}
+Chapeau de maternelle
+Dague d'embrasement
+Armure d'ombre de l'oiseau-roi
+Roi carotte
+Gâteau du roi carotte
+Bon d'échange d'œuf de King Kong
+Pain melon royal
+Chapeau grosse crevette
+Boîte de chapeau poupée du roi tigre
+Anneau du roi des esprits
+Garde du roi
+Chapeau du roi
+Larmes du roi
+Boîte de coup antique de l'oiseau-roi
+Arme d'ombre de l'oiseau-roi
+Bouclier du royaume
+Cube de remodelage de Kiri no Tsuyu
+Armure de Kirin
+Ailes de Kirin
+Corne de Kirin
+Couteau de cuisine
+Ruban à clochette oreilles de kitsune
+Masque de kitsune
+Bandeau chaton
+Boîte d'ensemble chaton
+Kkakkung
+Armure d'ombre de Knight
+Chaussures d'ombre de Knight
+Insigne de chevalier d'honneur
+Casquette militaire de chevalier
+Insigne de chevalier
+Bonnet tricoté de l'eau
+Lettre nouée
+Manteau noué
+Cube d'ombre de Flèche de poing
+Chapeau Koneko
