@@ -1,0 +1,250 @@
+Boîte de Fire Brand
+Boîte de poing
+Boîte de Flamberge
+Boîte d'encyclopédie géante
+Clé dorée
+Boîte d'ailes de papillon vert ({0})
+Lance-grenades
+Boîte de guitare
+Boîte d'elunium HD ({0})
+Boîte d'oridecon HD ({0})
+Boîte de Jamadhar
+Boîte de lance de cavalerie
+Boîte de fusil à levier
+MaxSP+{0}
+Boîte de Nagan
+Boîte d'observateur
+Vieille boîte bleue
+Boîte de hache orque
+Boîte d'ailes de papillon rouge ({0})
+Boîte de chaussures rafraîchissantes
+SP+{0}
+Boîte de tunique spirituelle
+Boîte d'assommoir
+Boîte de hache à deux mains
+Orbe du loup (critique) Lv {0}
+[Hors vente] Buff Kafra ({0} jours)
+Boîte de parchemins d'Augmentation d'agilité ({0})
+Biscuit porte-bonheur
+Boîte de mégaphones ({0})
+Boîte de parchemins d'Amplification mystique ({0})
+Boîte d'ailes de papillon jaune ({0})
+Boîte d'une nuit d'été
+Boîte d'invocation d'Alice ({0})
+Boîte de bouche en colère
+Boîte de parchemins d'Assumptio ({0})
+Boîte de catalogues du chasseur d'affaires ({0})
+Boîte d'herbe bleue
+Boîte de chapeau de petit ami
+Chewing-gum
+Boîte de toast croustillant
+Boîte de heaume de Randgris sombre
+Boîte de poudre magique du journal
+Boîte d'invocation de Disguise ({0})
+Boîte de Fraxinus
+Boîte de chapeau d'ami
+Mitrailleuse Gatling
+Boîte de chapeau de petite amie
+Pièce d'or
+Parchemin de Cupidité
+Boîte de chapeau de membre de guilde
+Boîte de bradium HD ({0})
+HP+{0}
+Boîte de masque de hockey
+Boîte de Huuma Shuriken roue géante
+Boîte d'épée immatérielle
+Cuisine variée niveau {0}
+Boîte de chance
+Boîte de poudre magique magique
+MaxHP+{0}
+Médaille d'honneur
+Boîte d'invocation de Mimic ({0})
+Boîte de poudre magique mini-cœur
+Boîte d'oreilles de chat
+Boîte de coupons PC Café
+Boîte de chapeau de membre du groupe
+Parchemin d'œuf de familier
+Bretzel
+Boîte de chapeau ramen
+Boîte de fouet Rante
+Boîte d'armure récupératrice
+Boîte de lunettes rouges
+Boîte de Brocca raffinée
+Boîte de bandeau sombre raffiné
+Boîte de grande hache raffinée
+Boîte de casque de héros orque raffiné
+Boîte de manteau de survie raffiné
+Boîte de Quadrille raffiné
+Boîte d'anneau spirituel raffiné
+Boîte de bâton de survie raffiné
+Boîte de potions de régénération ({0})
+Boîte de gelée royale
+Boîte de parchemins d'armure sacrée ({0})
+Boîte de parchemins d'armure d'ombre ({0})
+Boîte de coquille de résistance
+Boîte de manteau de Silf
+Œuf de gashapon spécial
+Boîte de bâton de soin
+Ragoût d'immortalité
+Super œuf de familier
+Boîte de chapeau attentionné
+Joyau de dimension temporelle (force) Lv {0}
+Boîte de tomahawk
+Coffre au trésor
+Boîte d'esprit d'Umbala
+Carte Val'khiri
+Boîte de hors-la-loi de l'Ouest
+Boîte de masque murmurant
+Pack {0} heures vol. {1}
+Ticket {0} juin
+Pack {0} temps vol. {1}
+Diamant {0} carats
+Boîte de manuels de combat ({0})
+Scorpions du désert à la vapeur
+Boîte de bombes acides ({0})
+Aigu Lv {0}
+Aigu Lv{0}
+Adamantin Lv {0}
+Affection Lv {0}
+Affection Lv{0}
+Délai après attaque Lv {0}
+Amplification {0}
+Boîte de manuels de combat
+Boîte de bonbons ({0})
+Incantateur Lv {0}
+Boîte de coupons de teinture de vêtements
+Boîte de couteau de combat
+Réconfort Lv {0}
+Queues de Nine Tail cuites
+Rune de corruption Lv {0}
+Costume chapeau de souris
+Œuf diabolique
+Dégoût Lv {0}
+Boîte de parchemins de téléportation de donjon {0}
+Rune de terre Lv {0}
+Archer expert Lv {0}
+Archer expert Lv{0}
+Combattant expert Lv {0}
+Magicien expert Lv {0}
+Extinction Lv {0}
+Esprit combatif Lv {0}
+Esprit combatif Lv{0}
+Rune de flamme Lv {0}
+Fleur
+Boîte de nourriture vol. {0}
+Boîte de poudre magique du débutant
+Cristal frontalier (mort) Lv {0}
+Cristal frontalier (terre) Lv {0}
+Cristal frontalier (esprit combatif) Lv {0}
+Cristal frontalier (flamme) Lv {0}
+Cristal frontalier (gel) Lv {0}
+Cristal frontalier (bien et mal) Lv {0}
+Cristal frontalier (immortel) Lv {0}
+Cristal frontalier (vie) Lv {0}
+Cristal frontalier (poison) Lv {0}
+Cristal frontalier (orgueil) Lv {0}
+Cristal frontalier (prudence) Lv {0}
+Cristal frontalier (régiment) Lv {0}
+Cristal frontalier (sagesse) Lv {0}
+Cristal frontalier (vanité) Lv {0}
+Cristal frontalier (volonté) Lv {0}
+Cristal frontalier (détermination) Lv {0}
+Sort de fleur glaciaire (rang magique) Lv {0}
+Sort de fleur glaciaire (rang physique) Lv {0}
+Boîte de verres d'illusion ({0})
+Boîte de ruban vert
+Bonheur Lv {0}
+Hit Plus Lv {0}
+Boîte de parchemins d'armure sacrée ({0})
+Horreur Lv {0}
+Rune de glace Lv {0}
+Boîte de poudre magique JJangu
+Boîte de manuels de combat JOB
+Pièce Kafra
+Boîte de poudre magique enfant
+Ticket de montée de niveau ({0}~{1})
+Boîte d'assurance vie ({0})
+Boîte de poudre magique ange de l'amour
+Lv {0}
+MATK Lv {0}
+Boîte de bonbons magiques ({0})
+Essence magique Lv {0}
+Essence magique Lv{0}
+Boîte de chapeau de lapin magique
+Fleur magique Lv {0}
+Feuille magique Lv {0}
+Orbe magique Lv {0}
+Malveillance du dieu serpent (ATK) Lv {0}
+Malveillance du dieu serpent (ATK) Lv{0}
+Malveillance du dieu serpent (DEF) Lv {0}
+Malveillance du dieu serpent (DEF) Lv{0}
+Malveillance du dieu serpent (MATK) Lv {0}
+Malveillance du dieu serpent (MATK) Lv{0}
+Maître archer Lv {0}
+Maître archer Lv{0}
+Boîte de mégaphones
+Courage Lv {0}
+Courage Lv{0}
+Mystère du dieu serpent (ATK) Lv {0}
+Mystère du dieu serpent (ATK) Lv{0}
+Mystère du dieu serpent (DEF) Lv {0}
+Mystère du dieu serpent (DEF) Lv{0}
+Mystère du dieu serpent (MATK) Lv {0}
+Mystère du dieu serpent (MATK) Lv{0}
+Parchemin d'Amplification mystique ({0})
+Fleur physique Lv {0}
+Feuille physique Lv {0}
+Rune de poison Lv {0}
+Orbe de puissance Lv {0}
+Rune de purification Lv {0}
+Rage Lv {0}
+Boîte de potions de vie rapides ({0})
+Reçu
+Boîte de Corsair raffiné
+Boîte d'aile de Diablo raffinée
+Regret Lv {0}
+Boîte de bouclier de renfort
+Rancœur Lv {0}
+Repos Lv {0}
+S. Puissance d'attaque Lv {0}
+S. Incantation Lv {0}
+S. Critique Lv {0}
+S. Puissance magique Lv {0}
+S. Mental Lv {0}
+S. Vitalité Lv {0}
+Boîte de parchemins d'armure d'ombre ({0})
+Boucle d'oreille d'ombre
+Pendentif d'ombre
+Orbe de tireur Lv {0}
+Boîte d'étoile filante
+Sceau de concentration Lv {0}
+Sceau de créativité Lv {0}
+Sceau de puissance Lv {0}
+Sceau de sort Lv {0}
+Sceau d'endurance Lv {0}
+Sceau de sagesse Lv {0}
+Boîte d'actinidia {0}
+Rune d'âme Lv {0}
+Aigreur Lv {0}
+Sort Lv{0}
+Orbe de sort Lv {0}
+Amas d'étoiles d'intelligence Lv {0}
+Amas d'étoiles de chance Lv {0}
+Amas d'étoiles de résistance Lv {0}
+Amas d'étoiles de force Lv {0}
+Étoile de maître archer Lv {0}
+Étoile de courage Lv {0}
+Étoile tranchante Lv {0}
+Étoile de vitesse Lv {0}
+Étoile de sort Lv {0}
+Étoile d'esprit Lv {0}
+Étoile de vitalité Lv {0}
+Rune de tempête Lv {0}
+Sympathie Lv {0}
+TEST{0}
+Tolérance Lv {0}
+Inflexible Lv {0}
+Inflexible Lv{0}
+Agilité de Varmundt Lv {0}
+Éclat de Varmundt Lv {0}
+Concentration de Varmundt Lv {0}
