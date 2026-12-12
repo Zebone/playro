@@ -235,7 +235,7 @@ Une technique de coup de pied qui attaque la cible et
 Jusqu'à {0} toiles d'araignée peuvent être tirées à la fois.
 Jusqu'à {0} ^009900Forge explosive^777777 peuvent être installées.^000000
 Un monstre ou joueur dans la zone d'un sort de Bourbier ne peut pas bénéficier d'Augmentation d'agilité.
-Une incantation réussie dissipe Augmentation d'agilité, Ruée d'adrénaline, Accélération à deux mains, Accélération de lance et Boost de chariot. Les effets de cette compétence se combinent avec Bourbier sous la forme Agi/{0}-{1}+SkillLV.
+Une incantation réussie dissipe Augmentation d'agilité, Poussée d'adrénaline, Accélération à deux mains, Accélération de lance et Boost de chariot. Les effets de cette compétence se combinent avec Bourbier sous la forme Agi/{0}-{1}+SkillLV.
 Un total de {0} attaques peuvent être déviées après l'incantation de cette compétence.
 Un piège sur lequel personne n'a marché est libéré
 ABR - Guerrier de combat

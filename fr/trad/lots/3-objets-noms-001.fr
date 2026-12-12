@@ -118,7 +118,7 @@ Orbe de puissance Lv{0}
 Orbe de sort Lv{0}
 Sort {0}
 Booster ({0})
-Boîte de parchemins de Ruée d'adrénaline ({0})
+Boîte de parchemins de Poussée d'adrénaline ({0})
 Boîte de parchemins de Bénédiction ({0})
 Ballon de costume rang {0}
 Boîte de grandes ailes de mouche ({0})

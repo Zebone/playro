@@ -1,0 +1,250 @@
+Lettre à Elly
+Lettre à l'épouse
+Boîte de montée de niveau
+Parchemin de Poussée d'adrénaline niveau {0}
+Parchemin d'Aspersio niveau {0}
+Parchemin d'Assumptio niveau {0}
+Boîte de parchemins d'Assumptio niveau {0} ({1})
+Parchemin de Bénédiction niveau {0}
+Trait de glace niveau {0}
+Parchemin de Trait de glace niveau {0}
+Pique de terre niveau {0}
+Parchemin de Pique de terre niveau {0}
+Boule de feu niveau {0}
+Parchemin de Boule de feu niveau {0}
+Trait de feu niveau {0}
+Parchemin de Trait de feu niveau {0}
+Mur de feu niveau {0}
+Parchemin de Mur de feu niveau {0}
+Parchemin d'Augmentation d'agilité niveau {0}
+Trait de foudre niveau {0}
+Parchemin de Trait de foudre niveau {0}
+Frappe d'âme niveau {0}
+Parchemin de Frappe d'âme niveau {0}
+Téléportation niveau {0}
+Parchemin de Marche du vent niveau {0}
+Fusil à levier
+Lex Aeterna
+Parchemin de Lex Aeterna
+Boîte de parchemins de Lex Aeterna
+Boîte de chaussures d'ombre de libération
+Parchemin de bonnet phrygien
+Boîte de chapeau statue de la Liberté
+Couronne de la Balance
+Baguette d'os de liche
+Boîte de baguette d'os de liche
+Carte Licheniyes
+Carte Lichtern Blue
+Carte Lichtern Green
+Carte Lichtern Red
+Carte Lichtern Yellow
+Drain de vie
+Assurance vie
+Boîte d'assurance vie
+Certificat d'assurance vie
+Boîte de certificats d'assurance vie ({0})
+Boîte de potions de vie
+Boîte de potions de vie IV
+Boîte de potions de vie IV ({0})
+Boîte de potions de vie ({0})
+Boîte de ruban de vie II
+Boîte de ruban de vie III
+Potion d'éveil légère
+Boîte de potions d'éveil légères
+Potion berserk légère
+Boîte de potions berserk légères
+Boîte de lumière
+Potion de concentration légère
+Granule de lumière
+Potion orange légère
+Boîte de potions orange légères
+Potion rouge légère
+Boîte de potions rouges légères
+Shuriken de lumière
+Potion blanche légère
+Boîte de potions blanches légères
+Potion jaune légère
+Boîte de potions jaunes légères
+Étui à munitions de foudre
+Grenade de foudre
+Pack de grenades de foudre
+Pack de sphères de foudre
+Point vert citron
+Manuel de combat limité
+Boîte de manuels de combat limités
+Carte Limited Diego
+Manuel de combat JOB limité
+Carte Limited Manny
+Booster de puissance limité
+Carte Limited Scrat
+Carte Limited Sid
+Balle liquide condensée
+Liste d'échange des jetons d'honneur
+Boîte de poupée petit ange
+Petite corne maléfique
+Petite aile maléfique
+Carte Little Fatum
+Poupée petit fantôme
+Œuf de Little Isis
+Petite pomme pas mûre
+Braise
+Ver de terre vivant
+Carte Lock Step
+Pendentif médaillon
+Bûche
+Parchemin d'invocation de Loki
+Chocolat fait maison de Loki
+Murmures de Loki
+Carte Lola
+Carte Loli Ruri
+Œuf de Loli Ruri
+Boîte de coupons d'échange de Loli Ruri
+Parchemin d'invocation de Loli Ruri
+Biscuits de Noël solitaires
+Cadeaux de Noël solitaires
+Long canon
+Long bois de chauffage
+Longue corne
+Boîte de longue corne
+Longue corde
+Lance de Longinus
+Indice de Lope
+Anneau de Lope
+Carte Lord Knight
+Pierre de Lord Knight II (bas)
+Pierre de Lord Knight II (milieu)
+Carte Lord Morocc
+Parchemin de Seigneur vermillon
+Boîte de parchemins de Seigneur vermillon
+Objets perdus
+Carte Lottery
+Enveloppe de loterie
+Billet de loterie
+Feuille de lotus
+Boîte de costume de Louise
+Coupon beauté de Louise
+Costume de ville
+Album photo complet de Louyang
+Poudre magique ange de l'amour
+Bloc d'amour
+Baguette d'amour
+Joli parchemin du Verseau
+Jolie tartelette choco
+Livre de Loykrathong
+Lamentation de Lucifer
+Carte Luciola Vespa
+Confiture de miel de Luciola
+Œuf de chance A{0}
+Bonbon porte-bonheur
+Sucre d'orge porte-bonheur
+Boîte de broche porte-bonheur
+Trèfle porte-bonheur
+Pièce porte-bonheur
+Jour de chance
+Œuf de chance
+Œuf de chance II
+Œuf de chance III
+Œuf de chance IV
+Œuf de chance VIII
+Parchemin libre porte-bonheur
+Boîte de Nyangvine porte-bonheur II ({0})
+Boîte de Nyangvine porte-bonheur III ({0})
+Boîte de Nyangvine porte-bonheur ({0})
+Potion de chance
+Gâteau de riz porte-bonheur
+Soupe porte-bonheur
+Pierre de chance (haut)
+Boîte porte-bonheur d'août de Lucy
+Caisse porte-bonheur d'août de Lucy
+Carte Lude
+Bloc d'argile magique
+Carte Lunatic
+Œuf de Lunatic
+Boîte de tickets d'échange de Lunatic
+Boîte de chapeau de Lunatic
+Panier-repas
+Cheveux de Lusalka
+Luth
+Nouilles froides de Lutie
+Pierre runique Lux Anima
+Bouton luxueux
+Carte-clé luxueuse
+Cuisine occidentale luxueuse
+Médicament de combat de luxe
+Boîte de médicaments de combat de luxe
+Chocolat de luxe
+Boîte de Noël de luxe
+Morceau de tissu de luxe
+Bouteille de whisky de luxe
+MATK +{0}
+MATK+{0}% (bas)
+Boîte de chasse aux MVP
+Parchemin de monstre MVP
+Bon MVP
+Maamoul
+Pierre de Mabang (bas)
+Macapuno
+Boîte de masse de la folie
+Lunettes de macho
+Maquereau
+Lapin fou
+Parchemin du lapin fou
+Parchemin du lapin fou II
+Carburant de Mado Gear
+Carte Maero of Thanatos
+Lingot de bronze magique
+Bonbon magique
+Œillet magique
+Argile magique
+Gourde magique
+Poudre magique magique
+Boîte de poudre magique magique {0} jours
+Champignon magique
+Peinture magique
+Potion magique
+Pierre de puissance magique (double)
+Pierre de puissance magique (bas)
+Pierre de puissance magique (milieu)
+Pierre de puissance magique (haut)
+Balle de pierre magique
+Étui à munitions de pierre magique
+Pierre magique (bas)
+Pierre magique (haut)
+Pomme magique
+Lame magique
+Boîte de livre magique
+Cristal magique du labyrinthe
+Plume magique
+Lithographie magique
+Fleur de neige magique
+Pierre magique (bas)
+Montre magique
+Carte Magmaring
+Casquette de Magni
+Parchemin de Magnificat
+Boîte de parchemins de Magnificat
+Loupe
+Carte Magnolia
+Boîte de brise-mailles
+Colis postal
+Boîte de chèvre majestueuse
+Carte Majoruros
+Pinceau de relooking
+Makibishi
+Boîte de conserve pour chat de Malang
+Boîte de crabe des neiges de Malang {0} jours
+Boîte de crabe des neiges de Malang {0} heure
+Conserve spéciale de Malangdo
+Carte Male Thiefbug
+Carte Malicious Baby Ghost
+Coquille de Malranghan
+Album photo de Mammi
+Portrait d'homme
+Mana +
+Cristal de mana
+Menottes
+Carte Manananggal
+Festin impérial mandchou-han
+Mandoline
+Carte Mandragora
+Pot de fleurs de Mandragora
