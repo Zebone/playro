@@ -1,0 +1,250 @@
+Boîte du {0}e anniversaire de mariage RO
+Pièce ROS
+Boîte ROS FESTA
+Boîte cadeau ROS
+Pièce d'or ROS
+Boîte de candidat ROS Corée
+Boîte de participant ROS Corée
+Boîte du représentant ROS Corée {0}e place
+Boîte du représentant ROS Corée {0}e place
+Boîte du représentant ROS Corée {0}re place
+Boîte cadeau de l'événement d'avant-première ROS
+Empreinte commémorative ROS{0}
+Casquette du {0}e anniversaire de RO
+Couronne RPC {0}e
+Couronne RPC {0}re
+Couronne RPC{0} {1}e
+Enveloppe de pain d'anniversaire RWC
+Pétard de célébration RWC {0}
+Couronne de champion RWC ({0}e)
+Couronne de champion RWC ({0}e)
+Couronne de champion RWC ({0}er)
+Épingle commémorative RWC
+Couronne de victoire RWC ({0}e)
+Ticket de réinitialisation d'enchantement RWC
+Boîte de tickets de réinitialisation d'enchantement RWC
+Boîte de {0} tickets de réinitialisation d'enchantement RWC
+Ticket d'événement RWC
+Couronne de gloire RWC
+Couronne de gloire RWC ({0}e)
+Broche en or RWC
+Ticket d'initialisation RWC
+Boîte de tickets d'initialisation RWC
+Boîte de {0} tickets d'initialisation RWC
+Couteau souvenir RWC
+Masse souvenir RWC
+Bâton souvenir RWC
+Bouche hurlante RWC
+Broche en argent RWC
+Statue RWC (vainqueur)
+Statue RWC ({0}e)
+Objets bons RWC
+RWC {0} Indonésie
+Œuf RWC{0}
+Cache-oreilles lapin
+Capuche de héros lapin
+Bonnet tricoté lapin
+Boîte de chapeau de lapin magique
+Parchemin de combinaison de chapeau de lapin magique
+Chapeau à ruban lapin
+Récompense d'activation du collectionneur Rabre
+Récompense d'achèvement du collectionneur Rabre
+Récompense de l'ensemble collectionneur Rabre {0}
+Chapeau raton laveur
+Parchemin de combinaison d'ombre de race
+Boîte de coup d'ombre de race
+Ticket d'audit de course
+Cube d'affinage +{0} de casquette de course
+Épice osée
+Marteau d'affinage de diadème radieux
+Marteau d'affinage d'arme radieuse
+Rage de Luster
+Boîte commémorative du Ragfest
+Carte Ragfest Stamp
+Boîte de récompense du niveau {0} de Ragnarok Arena
+Boîte de récompense de pré-inscription de Ragnarok Arena
+Boîte commémorative de la sortie des émoticônes Ragnarok
+Boîte du festival Ragnarok
+Boîte de soutien de l'événement Ragnarok Inven
+Édition limitée Ragnarok
+Bottes de pluie (OSM)
+Pain arc-en-ciel
+Coquille d'œuf arc-en-ciel
+Coffre au trésor de l'événement arc-en-ciel
+Long poulpe arc-en-ciel
+Chapeau Poring arc-en-ciel
+Écharpe arc-en-ciel
+Boîte d'écharpe arc-en-ciel II
+Boîte d'écharpe arc-en-ciel III
+Étoile arc-en-ciel
+Cube d'ombre de Rainstorm
+Carte Rake Hand
+Dague de Raksasa
+Cube d'ombre de Déchaînement explosif
+Test aléatoire
+Souvenir de Randel
+Boîte de costume aléatoire
+Ensemble de marteaux d'affinage aléatoires
+Ensemble de boîtes d'ombre aléatoires
+Pierre de distance (milieu)
+Pierre de distance (milieu)
+Boîte de booster de distance
+Réduction des dégâts physiques à distance {0}%
+Résistance physique à distance +{0}%
+Pierre de distance (milieu)
+Armure de combat de Ranger
+Bottes de combat de Ranger
+Bouclier d'ombre de Ranger
+Arme d'ombre de Ranger
+Carte Ranger Shecil
+Carte Ranger Shecil (jRO)
+Pendentif d'ombre rapide
+Rose de l'extase
+Perruque rasta
+Casquette corbeau
+Boîte de casquette corbeau
+Cube de remodelage de poing rayon
+Carte Razrygz Mock Siege
+Marteau d'affinage du faux siège de Razrygz
+Lecture du volume {0} de la bibliothèque de Yuno
+Manuel de combat réel
+Pierre de réalité
+Écharpe rebelle
+Carte Rebellion Cotness
+Carte Rebellion Dien
+Carte Rebellion Elena Volkova
+Carte Rebellion Est Loveroy
+Carte Rebellion Gony
+Boîte de soutien de saut de Rebellion
+Carte Rebellion Lookie
+Carte Rebellion Ridsh
+Cube d'ombre de Rebellion
+Boîte de Rebellion
+Boîte de remerciement de recertification
+Note d'enregistrement
+Pierre de récupération (milieu)
+Pierre de récupération (milieu)
+Tract de recrutement
+Grande manche rectangulaire
+Armure récupératrice
+Boîte d'armure récupératrice
+Cendre rouge
+Bébé dragon rouge
+Bandana rouge
+Béret rouge
+Bonnet rouge
+Chewing-gum rouge
+Chewing-gum rouge
+Serre-tête lapin rouge
+Canette rouge
+Collier trèfle rouge
+Clochette de collier rouge
+Fragment de cristal rouge
+Cristal rouge du temps
+Chapeau de Deviruchi rouge
+Orbe du dragon rouge
+Chapeau de robe rouge
+Bottes éco rouges
+Sac d'éther rouge
+Effet d'esprit combatif rouge
+Gemme de cœur de flamme rouge
+Fouet de flamme rouge
+Chapeau fleur rouge
+Bourse de gemmes rouges
+Activateur d'herbe rouge
+Capuche rouge
+Écaille inversée rouge
+Red Kindle Hal
+Lanterne rouge
+Tube à essai de liquide rouge
+Cube de remodelage d'épée du lotus rouge
+Red Mangmo Hal
+Chapeau de marche rouge
+Parchemin de combinaison de chapeau de marche rouge
+Carte Red Pepper
+Chapeau de docteur rouge
+Bandana de pirate rouge
+Carte Red Pitaya
+Queue de pitaya rouge
+Bandeau pompon rouge
+Boîte de bandeau pompon rouge
+Robe rouge
+Écharpe rouge
+Chaussures rouges de Louise
+Sceau de soie rouge
+Sombrero rouge
+Sac carré rouge
+Empreinte d'étoile rouge
+Empreinte d'étoile rouge (vêtement)
+Bottes bas rouges
+Sirop rouge
+Ruban à queue rouge
+Masque de tigre rouge
+Casquette rouge et blanche
+Chapeau à ailes rouges
+Redilite
+Redium
+Réduction de l'incantation fixe
+Boîte d'événement d'affinage
+Boîte de minerai d'affinage VI
+Boîte de minerai d'affinage VI ({0})
+Boîte de minerai d'affinage VII
+Boîte de minerai d'affinage VII ({0})
+Boîte de minerai d'affinage XI
+Boîte de minerai d'affinage XI ({0})
+Boîte de minerai d'affinage XV, ensemble de {0}
+Boîte de minerai d'affinage XV ({0})
+Hache sanglante raffinée
+Brocca raffinée
+Chapeau de Deviruchi raffiné
+Chat tombant raffiné
+Grande hache raffinée
+Livre relié raffiné
+Casque de héros orque raffiné
+Eau bénite raffinée
+Chapeau de Lunatic raffiné
+Boîte de brise-mailles raffiné
+Cube d'ombre de pénétration raffiné
+Quadrille raffiné
+Bâton de survie raffiné
+Boîte de brise-épée raffiné
+Cube d'ombre de tempête raffiné
+Enveloppe de certificat d'affinage
+Boîte de minerai d'affinage II
+Boîte de minerai d'affinage IV
+Boîte de minerai d'affinage IV ({0} ensembles)
+Boîte de minerai d'affinage IV ({0})
+Boîte de minerai d'affinage IX (ensemble de {0})
+Boîte de minerai d'affinage IX ({0})
+Boîte de minerai d'affinage VIII
+Boîte de minerai d'affinage VIII ({0})
+Boîte de minerai d'affinage X
+Boîte de minerai d'affinage X ({0})
+Boîte de minerai d'affinage XII
+Boîte de minerai d'affinage XII ({0})
+Boîte de minerai d'affinage XIII
+Boîte de minerai d'affinage XIII ({0})
+Boîte de minerai d'affinage XIV
+Boîte de minerai d'affinage XIV ({0})
+Boîte de minerai d'affinage XIX
+Boîte de minerai d'affinage XIX ({0})
+Boîte de minerai d'affinage XVI
+Boîte de minerai d'affinage XVI ({0})
+Boîte de minerai d'affinage XVII
+Boîte de minerai d'affinage XVII ({0})
+Boîte de minerai d'affinage XVIII
+Boîte de minerai d'affinage XVIII ({0})
+Boîte de minerai d'affinage ({0})
+Chaussures rafraîchissantes
+Boîte de régénération ({0})
+Boîte de régénération {0}
+Carte Regenschirm Scientist
+Boîte d'équipement de chasse de Regia
+Carte Reginleif
+Carte Regret of Thanatos
+Conserve pour chat de Malangdo renforcée
+Carte Reinhardt Lugenburg
+Fragment de carte de Reinhardt Lugenburg
+Carte Rekenber As
+Carte Rekenber Chairman Rekenber
+Carte Rekenber Guard
