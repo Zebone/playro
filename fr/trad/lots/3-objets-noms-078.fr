@@ -1,0 +1,250 @@
+Bottes du héros antique
+Bottes du héros antique
+Lame jumelle du roi antique
+Vêtements de l'éclipse lunaire antique
+Livre antique de Prontera
+Couteau renforcé antique
+Résonance antique
+Jambières de garde royal antique
+Bouclier antique d'Aeon
+Bouclier antique d'Aeon
+Arc aile d'ange
+Bouclier d'ange
+Tenue d'Angeling
+Tenue d'Angeling
+Tenue anti-conjurateur
+Manteau anti-magie
+Violoncelle antique
+Anneau Anulus
+Chaussures de forme-pensée apathique
+Armure d'Apollon-LT
+Pomme d'archer
+Anneau du Verseau
+Lance aquatique
+Lance aquatique-LT
+Manteau arabe
+Boucle d'oreille d'ombre d'Arbit
+Pendentif d'ombre d'Arbit
+Châle de l'arbitre
+Chapeau d'Arc Angeling
+Chapeau d'Arc Angeling
+Marteau d'arcanite
+Arme d'ombre d'Archbishop
+Anneau d'archange
+Ailes d'archange
+Ailes d'archange
+Arme d'ombre du paradis avancée d'Archbishop
+Arme d'ombre d'Archbishop
+Arme d'ombre booster d'Archbishop
+Livre de base d'Archer
+Bottes de combat d'Arch Mage
+Arc expérimental
+Argen Blanco
+Boucle d'oreille d'ombre de bras
+Pendentif d'ombre de bras
+Arme d'ombre de bras
+Armure du dirigeable
+Armure de basalte
+Armure de Chiyou
+Armure de Genbu
+Armure grise
+Armure de la puissance ascendante
+Masse booster poing d'armes
+Arc booster de flèches
+Armure d'ombre de flèche
+Bouclier d'ombre de flèche
+Chaussures d'ombre de flèche
+Boucle d'oreille d'ombre de Vulcain de flèches
+Pendentif d'ombre de Vulcain de flèches
+Arme d'ombre de Vulcain de flèches
+Boîte de {0} parchemins d'Aspersio
+Tenue d'assaut
+Robe d'Assaulter
+Boîte de {0} parchemins d'Assumptio
+Armure d'Astrée
+Bottes de l'aube de l'astrologue
+Jambières booster d'attaque
+Manteau booster d'attaque
+Plastron booster d'attaque
+Anneau booster d'attaque
+Sandales de l'autorité
+Armure d'ombre de Sort automatique
+Boucle d'oreille d'ombre de Sort automatique
+Pendentif d'ombre de Sort automatique
+Bouclier d'ombre de Sort automatique
+Chaussures d'ombre de Sort automatique
+Arme d'ombre de Sort automatique
+Armure automatique type A
+Armure automatique type A (liée)
+Armure automatique type B
+Armure automatique type B (liée)
+Puce de combat automatique L
+Puce de combat automatique L (liée)
+Puce de combat automatique R
+Puce de combat automatique R (liée)
+Booster automatique L
+Booster automatique L (lié)
+Booster automatique R
+Booster automatique R (lié)
+Aile-moteur automatique type A
+Aile-moteur automatique type A (liée)
+Aile-moteur automatique type B
+Aile-moteur automatique type B (liée)
+Jambe automatique type A
+Jambe automatique type A (liée)
+Jambe automatique type B
+Jambe automatique type B (liée)
+Saveur d'automne
+Avarezo
+Métal d'Avaritia
+Mitrailleuse Gatling du vengeur
+Pistolet-grenade du vengeur
+Fusil du vengeur
+Fusil à pompe du vengeur
+Hache à deux mains du vengeur
+Vengeur-LT
+Cape d'évitement
+Chaussures creuses éveillées
+Bottes du groupe Eden éveillé I
+Bottes du groupe Eden éveillé II
+Bottes du groupe Eden éveillé III
+Bottes du groupe Eden éveillé IV
+Bottes du groupe Eden éveillé V
+Chapeau du groupe Eden éveillé I
+Chapeau du groupe Eden éveillé II
+Manteau du groupe Eden éveillé I
+Manteau du groupe Eden éveillé II
+Manteau du groupe Eden éveillé III
+Uniforme du groupe Eden éveillé I
+Uniforme du groupe Eden éveillé II
+Uniforme du groupe Eden éveillé III
+Uniforme du groupe Eden éveillé IV
+Uniforme du groupe Eden éveillé V
+Bottes du groupe Paradis éveillé I
+Bottes du groupe Paradis éveillé II
+Bottes du groupe Paradis éveillé III
+Bottes du groupe Paradis éveillé IV
+Bottes du groupe Paradis éveillé V
+Chapeau du groupe Paradis éveillé I
+Chapeau du groupe Paradis éveillé II
+Manteau du groupe Paradis éveillé I
+Manteau du groupe Paradis éveillé II
+Manteau du groupe Paradis éveillé III
+Uniforme du groupe Paradis éveillé I
+Uniforme du groupe Paradis éveillé II
+Uniforme du groupe Paradis éveillé III
+Uniforme du groupe Paradis éveillé IV
+Uniforme du groupe Paradis éveillé V
+Hache de Thanos
+Lance à une main azur
+Bavoir de marcassin
+Chapeau poupée de Bacsojin
+Chapeau poupée de Bacsojin-LT
+Chapeau de Bacsojin
+Lance booster de Banishing Cannon
+Armure d'ombre de Banishing Cannon
+Bouclier d'ombre de Banishing Cannon
+Chaussures d'ombre de Banishing Cannon
+Corne de Baphomet
+Fouet en fil barbelé
+Fouet en fil barbelé-LT
+Aventure de base
+Manuel de combat de base
+Boîte de manuels de combat de base
+Manuel de terrain de base
+Boîte de manuels de terrain de base
+Sarong batik
+Manteau d'aura de combat
+Boîte de manuels de combat [{0}]
+Poing en bauxite
+Claymore à faisceau-OS
+Claymore à faisceau-OSAD
+Arbalète Beargun
+Chaussures en cuir de bête
+Couronne de Beelzebub
+Parchemin de combinaison de couronne de Beelzebub
+Parchemin de combinaison de couronne de Beelzebub
+Queue de renard de débutant
+Épée de Genetic débutant
+Épée de Geneticist débutant
+Marque du débutant
+Arc de Ranger débutant
+Revolver de Rebel débutant
+Revolver de Rebellion débutant
+Arc de Wanderer et Minstrel débutant
+Bottes du débutant
+Chapeau du débutant
+Anneau du débutant
+Bottes du débutant
+Bible écarlate
+Écharpe de la biosphère
+Rideword mordant
+Sac à dos chat noir
+Cercle noir
+Plume noire
+Katar-lame
+Katar-lame-LT
+Blasti-OS
+Blasti-OSAD
+Armure d'ombre de Explosion de flammes ardentes
+Chaussures d'ombre de Explosion de flammes ardentes
+Bible bénie
+Couteau béni
+Couteau béni-LT
+Œuf écarlate de bénédiction
+Boîte de {0} parchemins de Bénédiction
+Lance bloquante
+Rapière de sang
+Bandage sanglant
+Arc sanglant
+Robe sanglante de Celine-LT
+Armure d'ombre de floraison
+Chaussures d'ombre de floraison
+Lunettes de plongée de Blubby
+Boîte d'aile de papillon bleu
+Boîte de {0} ailes de papillon bleu
+Bâton de cristal bleu
+Bâton de cristal bleu-LT
+Plastron du dragon bleu
+Anneau du dragon bleu
+Bâton de flamme bleue
+Marteau bleu
+Anneau bleu de Kvasir
+Chapeau de mage bleu
+Chapeau de magicien bleu
+Pendentif mental bleu
+Pendentif mental bleu-LT
+Ruban arrière bleu
+Croix du Sud bleue (jRO)
+Lance bleue
+Bâton bleu
+Violon bleu
+Baguette bleue
+Fouet bleu
+Broyeur à boulons
+Revolver à boulons
+Tireur à boulons
+Boltijin
+Collier de servitude
+Livre de diamant
+Livre d'Acolyte
+Livre d'Archer
+Livre d'aventure de base
+Livre de concentration
+Livre de Gunslinger
+Livre de Magician
+Livre de Merchant
+Livre de Ninja
+Livre de sorcellerie
+Livre du dieu soleil
+Livre de Super Novice
+Livre de Swordman
+Livre de TaeKwon
+Livre de l'Apocalypse
+Livre de Thief
+Livre de l'Apocalypse
+Livre du soleil ardent
+Livre de la lune rouge
+Livre du dieu soleil
+Boucle d'oreille d'ombre de boomerang
+Pendentif d'ombre de boomerang
