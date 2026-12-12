@@ -1,0 +1,250 @@
+Boîte de carte d'extension d'emplacement de personnage
+Œuf Personnages
+Œuf Personnages II
+Carte Charcoaring
+Chaussures de Charel
+Carte Charge Basilisk (jRO)
+Pièces d'amélioration de Charleston (physique)
+Pièces d'amélioration de Charleston (distance)
+Collier d'herbe charme
+Charme du cœur de flamme
+Charme de la grande nature
+Charme du bonheur
+Charme du gel mystique
+Charme du vent brut
+Œuf de costume d'animal charmant
+Œuf de costume d'animal charmant ({0})
+Œuf charmant
+Chaussures du poursuivant
+Maillot de corps bon marché
+Insigne d'encouragement
+Pack d'encouragement IV
+Pack d'encouragement IV ({0})
+Pack d'encouragement V
+Pack d'encouragement V ({0})
+Pack d'encouragement plus
+Pack d'encouragement plus ({0})
+Pack d'encouragement plus II
+Pack d'encouragement plus II ({0})
+Pack d'encouragement plus III
+Pack d'encouragement plus III ({0})
+Boîte d'écharpe de supporter II
+Écharpe de supporter X
+Snack au fromage en bouche
+Toque de chef
+Fouet Chemeti
+Insigne chimique
+Sac chimique
+Parchemin de bouclier de protection chimique
+Parchemin de bouclier de protection chimique
+Anneau chimique
+Boîte d'anneau chimique II
+Boîte d'anneau chimique {0}
+Chaussures d'ombre chimiques
+Souvenir de Chen
+Insigne cerise
+Gâteau fleur de cerisier
+Gâteau de riz fleur de cerisier
+Parchemin des fleurs de cerisier
+Brindille de cerisier en bouche
+Coffre de la bête divine
+Chewing-gum
+Boîte de chewing-gum
+Boîte de chewing-gum II
+Boîte de chewing-gum III
+Macaron moelleux
+Parchemin de combinaison de chapeau poussin
+Chapeau de poulet
+Œuf de Child Admin Alpha
+Cube de remodelage de canne glaçante
+Souffle glacial
+Œuf de costume glacial
+Livre de sorts glacial
+Tunique glaciale
+Couronne chinoise
+Artisanat chinois
+Boîte de voile de mariée chinois
+Gangjeong choco
+Bâtonnet choco en bouche
+Bombe au chocolat
+Soupe de gâteau de riz au chocolat
+Soupe de gâteau de riz au chocolat
+Boîte cadeau de Noël
+Pack de Noël limité au compte I
+Pack de Noël limité au compte II
+Boîte de Noël
+Pack de sélection de costume de Noël
+Boîte cadeau de Noël
+Parchemin de familier de Noël
+Chapeau sapin de Noël
+Épée en métal chromé
+Épée à deux mains en métal chromé
+Talisman de ver de terre dodu
+Gangu de glace dodu
+Crevette Lunaforma dodue
+Portrait de Chulho
+Chapeau arbre Chun
+Sandwich à la viande épaisse
+Boîte de sélection de costume de Chuseok
+Boîte de sélection de costume de Chuseok II
+Boîte d'événement de Chuseok
+Ticket cadeau de Chuseok
+Cigarette
+Roche de cendres
+Pack de collaboration Cinnamoroll (vêtement)
+Pack de collaboration Cinnamoroll I
+Pack de collaboration Cinnamoroll II
+Pack de collaboration Cinnamoroll III
+Boîte de sélection de costume Cinnamoroll
+Diadème de survie
+Couvre-chef circulaire
+Circulation de la vie
+Chapeau cédrat
+Récompense d'activation du soutien civil
+Récompense d'achèvement du soutien civil
+Tenue de Claire
+Insigne bruyant
+Anneau bruyant
+Boîte d'anneau bruyant II
+Boîte d'anneau bruyant {0}
+Chaussures d'ombre bruyantes
+Cube de remodelage de Huuma Shuriken de clarté
+Boîte de pierres d'enchantement de classe
+Boîte de pierres d'enchantement de classe I (vêtement)
+Boîte de pierres d'enchantement de classe III (vêtement)
+Boîte de pierres d'enchantement de classe IV (vêtement)
+Réduction de classe {0}%
+Cube d'armure d'ombre de classe
+Parchemin de combinaison d'ombre de classe
+Cube de boucle d'oreille d'ombre de classe
+Cube de pendentif d'ombre de classe
+Cube de bouclier d'ombre de classe
+Cube de chaussures d'ombre de classe
+Grimoire d'ombre de classe (magique)
+Grimoire d'ombre de classe (physique)
+Cube d'arme d'ombre de classe
+Boîte de pierre de classe {0} (vêtement)
+Boîte de pierre de classe {0} (bas)
+Boîte de pierre de classe {0} (milieu)
+Boîte de pierre de classe {0} (haut)
+Boîte de pierre de classe (bas)
+Boîte de pierre de classe (milieu)
+Boîte de pierre de classe (haut)
+Boîte de ruban charmant classique
+Boîte de chapeau poussin classique
+Boîte de lapin tombant classique
+Œuf classique
+Œuf classique II
+Œuf classique III
+Boîte de chapeau mini-hélice classique
+Boîte de chapeau de parade classique
+Boîte de serre-tête Pecopeco classique
+Boîte de chapeau ramen classique
+Boîte de lunettes à monture rouge classiques
+Boîte de chapeau mouton classique
+Boîte de location {0} semaines d'Underneath Cyclone classique
+Boîte de chapeau de vacances classique
+Parchemin de combinaison de chapeau à plume classique
+Rupture de la terre de Claytos
+Neige propre
+Lot de plans de purification
+Eau claire
+Boîte de chapeau de diplômé ecclésiastique
+Boîte de sélection d'ombre astucieuse
+Boîte de bouclier d'ombre astucieux
+Grimoire d'ombre astucieux
+Boîte de coup d'ombre astucieuse
+Boîte d'arme d'ombre astucieuse
+Carte Cliolima
+Broche
+Armure d'ombre de camouflage
+Boucle d'oreille d'ombre de camouflage
+Pendentif d'ombre de camouflage
+Bouclier d'ombre de camouflage
+Chaussures d'ombre de camouflage
+Arme d'ombre de camouflage
+Œuf d'horloge
+Engrenage d'horloge
+Marteau d'affinage du sous-sol de la tour de l'horloge
+Œuf de Clock Tower Manager
+Mécanisme (ATK)
+Mécanisme (délai après attaque)
+Mécanisme (délai après compétence)
+Mécanisme (CON)
+Mécanisme (CRT)
+Mécanisme (MATK)
+Mécanisme (P.ATK)
+Mécanisme (POW)
+Mécanisme (S.MATK)
+Mécanisme (SPL)
+Mécanisme (STA)
+Mécanisme (incantation variable)
+Mécanisme (WIS)
+Heaume fermé
+Vêtements de plongeur
+Vêtements du bonheur
+Pack de costume nuage
+Boîte de sélection de costume nuage
+Coton nuage
+Rouleau synthétique trèfle
+Nez de clown
+Cube d'ombre de Cluster
+Amas de cauchemars
+Manteau en écailles de dragon
+Manteau de manchot empereur
+Chapeau de coati
+Coca-Cola
+Canette de Coca-Cola
+Parchemin d'armure froide
+Armure d'ombre de Trait de glace
+Boîte froide
+Cube d'ombre de souffle froid
+Cœur froid
+Eau bénite froide
+Flocon de neige froid
+Gemme goutte d'eau froide
+Boîte de collection
+Œuf de collection
+Boîte de coup de collection
+Collection de puissance magique
+Récompense d'activation collective
+Récompense d'achèvement collective
+Lunette de couleur
+Corail coloré
+Branches fleuries colorées
+Aiguille colorée
+Parchemin d'œuf de familier coloré
+Bottes de combat
+Gants de combat combo
+Viens Alice
+Boîte Viens Alice
+Viens Edward
+Boîte Viens Edward
+Réponse avancée du commandant
+Manteau du commandant
+Réponse du commandant
+Horloge commémorative
+Pièce commémorative
+Épée de cavalerie compagne
+Jus de fruits complexe
+Boîte d'ombre de composition
+Boîte de coup d'ombre de composition
+Extincteur compressé
+Heaume Compu Me
+Potion de sirop bleu concentré
+Potion de sirop doré concentré
+Potion de sirop rouge concentré
+Extrait de météore de concentration
+Pierre runique magique condensée
+Poison condensé
+Potion de soulagement condensée
+Regret de Sakrai condensé
+Colère de Sakrai condensée
+Larmes de Tiara condensées
+Boîte de costume confirmé
+Dispositif de réglage de Conflag Lightning
+Robe de consultation
+Livre de cartes contaminé
+Carte Contaminated Dark Lord
+Carte Contaminated Raydric Archer
+Carte Contaminated Raydric
