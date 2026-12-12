@@ -1,0 +1,250 @@
+Pendentif d'ombre physique
+Bouclier d'ombre physique
+Chaussures d'ombre physiques
+Arme d'ombre physique
+Boîte d'arme d'ombre physique
+Capuche de Piamette
+Oreilles bleues de Piamette
+Oreilles marron de Piamette
+Oreilles rouges de Piamette
+Coquille d'œuf de Picky
+Cube d'ombre de ruée de Picky
+Morceau de cinq
+Morceau d'impression
+Morceau d'inspiration
+Morceau de connaissance
+Morceau de bouclier
+Morceau de carapace de tortue
+Boîte de coup d'ombre perforée
+Bâton perçant
+Carte Pierrotzoist
+Tirelire cochon
+Marteau-piqueur
+Aiguilles de pin
+Jus de baies Pingui
+Jus de baies de Pinguicula
+Corsage de Pinguicula
+Dispositif de réglage de Tir d'aileron
+Serre-tête ange rose
+Bulle d'Angeling rose
+Serre-tête lapin rose
+Serre-tête lapin rose
+Œuf de gashapon casquette rose
+Œuf de gashapon chat rose
+Chaton tombant rose
+Effet de lueur rose (milieu)
+Effet de lueur rose (milieu)
+Carte Pink Lucky
+Chapeau de pyjama rose
+Chapeau caca rose
+Épingle à cheveux Poring rose
+Ruban rose
+Chapeau moulin à vent
+Pipe
+Parchemin de combinaison de manteau de capitaine pirate
+Bandage d'œil de pirate
+Folie du pirate
+Fierté du pirate
+Couronne des Poissons
+Diadème des Poissons
+Parchemin des Poissons
+Boîte de fragments noir de jais
+Fragment de pierre d'illusion noir de jais
+Ruban noir de jais
+Énergie dimensionnelle noir de jais
+Essence dimensionnelle noir de jais
+Pierre frontalière noir de jais
+Pierre d'illusion noir de jais
+Chapeau pizza
+Carte Plaga
+Carte Plagarion
+Boîte de force d'affinage Plalock
+Chapeau avion
+Bénédiction des plantes
+Armure d'ombre de Plasterus
+Armure d'ombre de Plasterus II
+Chaussures d'ombre de Plasterus
+Anneau de platine
+Bouclier de platine
+Shotel de platine
+Crème oignon Pocket Chicken
+Assaisonnement Pocket Chicken
+Poulet frit épicé Pocket
+Carte Poe
+Carte Poe Richard
+Boîte d'ensemble Asta Poenitentia
+Boîte d'ensemble arme à feu Poenitentia
+Boîte d'ensemble Gladius Poenitentia
+Boîte d'ensemble deux épées Poenitentia
+Marteau d'affinage d'arme Poenitentia
+Chapeau de la poétesse Natalia
+Carquois de flèches empoisonnées
+Pack de fioles de poison
+Étui à balles empoisonnées
+Boulet de canon empoisonné
+Boîte de boulets de canon empoisonnés
+Manteau de poison
+Bouclier de poison
+Sphère empoisonnée
+Chapeau de Poison Spore
+Pierre de poison
+Carte Poisonous
+Magie empoisonnée
+Lance de violence empoisonnée
+Carte de poker en bouche
+Visage impassible
+Casquette ours polaire
+Boîte de hache d'arme
+Pole XO
+Carte Polluted Silk Frog
+Carte Polluted Silk Snail
+Parchemin de sort pollué
+Boîte cadeau de queue de cheval
+Chapeau caca
+Buff du festival du pop-corn
+Chapeau pop-corn
+Fragment de carte du pape
+Chocolat fait main du pape
+Ballon de Poporing
+Chapeau de Poporing
+Insigne Poring
+Ticket d'enchantement ballon Poring
+Ballon Poring
+Gâteau Poring
+Capsule Poring
+Chapeau fedora Poring
+Boucles d'oreilles fille Poring
+Chapeau Poring
+Ticket de réinitialisation de l'île Poring
+Kombucha Poring
+Lettre Poring
+Récurant Poring
+Parchemin Poring
+Éponge Poring
+Boîte de lunettes de soleil Poring
+Lunettes de soleil Poring+
+Coffre au trésor Poring
+Boîte de {0} chapeaux Poring
+Boîte spéciale de Poring
+Pomme de terre au porc
+Chaussures de Pororoca
+Lot de chaussures de Pororoca A
+Portrait du chevalier commandant
+Chapeau opossum
+Chips
+Guide de création de potions
+Guide de création de potions
+Potion de bénédiction I
+Potion de bénédiction II
+Potion de bénédiction III
+Potion de bénédiction IV
+Potion de bénédiction V
+Potion de bénédiction VI
+Pierre en pot
+Puissance
+Fragment de carte de la force
+Extrait de météore de puissance
+Fragment de météorite de puissance
+Poudre de météorite de puissance
+Dispositif de récupération de puissance
+Parchemin de puissance
+Boucle d'oreille d'ombre de puissance
+Pendentif d'ombre de puissance
+Pouvoir de Thor
+Bras motorisé
+Bottes motorisées
+Cotte motorisée
+Réservoir motorisé
+Parchemin de combinaison d'essence dimensionnelle puissante
+Essence dimensionnelle puissante
+Carte Powerful Magic
+Boîte de potions de résilience puissantes {0}
+Essence d'âme puissante
+Parchemin de combinaison d'essence d'âme puissante
+Carte Pray Giver
+Précieuse racine de plante
+Boîte de pièces d'anniversaire premium
+Dispositif d'amélioration automatique premium (magique)
+Dispositif d'amélioration automatique premium (physique)
+Carte Premium Black
+Pièce noire premium
+Appel booster premium
+Boîte cadeau booster premium
+Boîte de buffs premium
+Pass premium de réduction de pénalité de mort ({0} heure)
+Pass premium de taux de drop ({0} heure)
+Pass premium d'expérience ({0} heure)
+Boîte cadeau premium
+Boîte dorée premium
+Boîte de chapeau premium
+Lubrifiant premium
+Boîte normale premium
+Boîte platine premium
+Boîte de rations premium ({0} jour)
+Boîte de service de rations premium
+Personnel de service premium
+Pass premium d'offre spéciale ({0} heure)
+Coffret cadeau d'apprivoisement premium
+Coffret cadeau d'apprivoisement premium II
+Boîte en bois premium
+Faire semblant d'être assassiné
+Jolie petite bougie
+Jolie vieille poupée
+Jolies chaussures cochon
+Coquille épineuse
+Armure d'ombre de Priest
+Chaussures d'ombre de Priest
+Eau bénite du prêtre
+Relique du prêtre
+Carte Prime Corruption Root
+Carte Primitive Rgan
+Couteau de princesse
+Carte Princess Meer
+Principes de la magie
+Couteau de Prinsense
+AC-B{0}-OS imprimé
+Plante d'addiction imprimée
+Arc de visée Fides adultéré imprimé
+Hache Fides adultérée imprimée
+Baliste Fides adultérée imprimée
+Bible Fides adultérée imprimée
+Corde-chaîne Fides adultérée imprimée
+Chakram Fides adultéré imprimé
+Griffe Fides adultérée imprimée
+Huuma Shuriken en croix Fides adultéré imprimé
+Arbalète Fides adultérée imprimée
+Dague Fides adultérée imprimée
+Baguette sombre Fides adultérée imprimée
+Modèle de queue de renard Fides adultéré imprimé
+Baguette queue de renard Fides adultérée imprimée
+Mitrailleuse Gatling Fides adultérée imprimée
+Lance gardienne Fides adultérée imprimée
+Épée gardienne Fides adultérée imprimée
+Harpe Fides adultérée imprimée
+Huuma Shuriken Fides adultéré imprimé
+Katar Fides adultéré imprimé
+Poing Fides adultéré imprimé
+Lance de cavalerie Fides adultérée imprimée
+Lanceur Fides adultéré imprimé
+Masse Fides adultérée imprimée
+Livre de magie Fides adultéré imprimé
+Livre lunaire Fides adultéré imprimé
+Livre du poison Fides adultéré imprimé
+Rapière Fides adultérée imprimée
+Revolver Fides adultéré imprimé
+Ruban Fides adultéré imprimé
+Fusil Fides adultéré imprimé
+Baguette Fides adultérée imprimée
+Sceptre Fides adultéré imprimé
+Fusil à pompe Fides adultéré imprimé
+Bâton d'âme Fides adultéré imprimé
+Livre de poussière d'étoile Fides adultéré imprimé
+Bâton à deux mains Fides adultéré imprimé
+Épée à deux mains Fides adultérée imprimée
+Violon Fides adultéré imprimé
+Baguette Fides adultérée imprimée
+Armure automatique imprimée type A
+Armure automatique imprimée type B
+Puce de combat automatique imprimée L
+Puce de combat automatique imprimée R
+Booster automatique imprimé L
