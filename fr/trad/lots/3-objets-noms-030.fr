@@ -1,0 +1,250 @@
+Boîte du {0}e anniversaire
+Carte du {0}e anniversaire
+Boîte porte-bonheur de célébration du {0}e anniversaire
+Caisse porte-bonheur de célébration du {0}e anniversaire
+Chapeau du {0}e anniversaire
+Boîte porte-bonheur du {0}e anniversaire
+Boîte aléatoire des {0} ans
+Potion d'ASPD améliorée
+Manteau du dirigeable
+Anneau tout-en-un
+Chapeau solo en colère
+Diadème du Verseau
+Manuel de combat {0}%
+Surcot de combat
+Hache bleue
+Livre du soleil ardent
+Boîte d'arc de Rudra
+Diadème du Cancer
+Broche de Celine
+Boîte de chewing-gum R
+Boîte de chewing-gum R
+Boîte de chewing-gum R II
+Boîte de chewing-gum R III
+Parchemin du chrysanthème
+Costume chapeau d'aventurier
+Costume masque d'alchimiste
+Costume heaume d'Alphonse
+Costume capuche chat noir
+Costume sac chat géant
+Costume roi cheval
+Costume masque de lion
+Costume chapeau de magicien
+Costume observateur
+Costume tête de citrouille
+Costume arc-en-ciel
+Costume chapeau bonhomme de neige
+Costume masque de tigre
+Costume chapeau serpent blanc
+Rose écarlate
+Bâton écarlate
+Arme d'ombre de coup critique
+Masque de tengu corbeau
+Couronne du saint
+Joli collier d'herbe
+Crinière sombre
+Chaussures de démon
+Livre d'invocation de Disguise
+Anneau du dragon
+Chapeau de Duneyrr
+Bottes élémentaires
+Casquette d'ingénieur
+Boîte d'échange de Brisingamen éphémère
+Bottes de Ferlock
+Manteau de Ferlock
+Boîte de manuels de terrain {0}%
+Armure de l'esprit des flammes
+Modèle de queue de renard
+Collier d'herbe fraîche
+Sceau du joueur
+Couronne des Gémeaux
+Panier cadeau
+Armure de Goibne
+Chapeau pomme verte
+Serre-tête
+Bâton de fer
+Boîte d'assurance vie ({0})
+Boîte de potions de concentration légères
+Lindy Hop
+Masque d'assassin de Loki
+Pierre de Lord Knight II (haut)
+Boîte de costume du jardin de l'amour
+Fureur du volcan de Lucius
+Chaussures Doram de luxe
+Tenue Doram de luxe
+Arme d'ombre d'exorciste magique
+Booster magique
+Chapeau de magicien
+Ticket premium de Midgard
+Livre d'invocation de Mimic
+Boîte de Mjolnir R
+Chapeau de magicien modifié
+Amplificateur de poupée mécanique modifié
+Châle de Morphée
+Boîte de {0} parchemins d'Amplification mystique
+Cape magique en mithril
+Bottes de l'épéiste sans nom
+Capuche de nécromancien
+Vieille âme ardente
+Vieux diadème d'os
+Vieille capuche de lapin camouflé
+Vieux bandeau de pilote (jaune)
+Vieux cygne mourant
+Vieux chapeau de pierre magique
+Vieux murmure de Midas
+Vieille mitre
+Vieux diadème runique
+Vieux murmure du vent
+Orbes de survie
+Colis de l'étranger XV
+Boîte de fioles de poison {0}
+Boîte de {0} parchemins de Bourbier
+RAG{0}
+Pierre de Ranger II (vêtement)
+Pierre de cristal brut
+Chapeau de la république
+Anneau d'archevêque
+Arc royal
+Boîte de bouclier d'ombre de sauvegarde
+Diadème du Sagittaire
+Diadème du Scorpion
+Carte Sealed Phreeoni
+Exécuteur silencieux
+Petite boîte de manuels de combat
+Petits rubans
+Anneau de sprint
+Scorpion à la vapeur
+Chapeau fraise
+Pierre de Super Novice (bas)
+Boîte de poissons superbes {0}
+Pièce de supplément STR
+Cube d'ombre de Sura
+Parchemin de natation
+Couronne du Taureau
+Diadème du Taureau
+Seringue jouet
+Bâton à deux mains
+Couvre-chef non identifié
+Baguette non identifiée
+Bouteille de liquide inconnu
+Relique inconnue
+Oreilles d'aile de victoire
+Symbole du guerrier
+Sifflet
+Pierre de Whitesmith II (haut)
+Chapeau de mage jaune
+Boîte de costume de février {0}
+Boîte de trèfle à {0} feuilles en bouche R III
+Carte  Rigid Earth Deleter
+Chapeau 'Merica
+Boîte de chapeau 'Merica
+Boîte 'Merica
+(Événement) Ticket de fin de l'épisode {0}
+(Limité) Jeton de Ziegfried
+(Limité) Boîte de jetons de Ziegfried ({0})
+(Limité) Elunium enrichi
+(Limité) Oridecon enrichi
+Carte (Limited)Gym Membership
+(Limité) Boîte de carte d'abonnement de gym ({0})
+(Limité) Bradium HD
+(Limité) Carnium HD
+(Limité) Neuralyseur I
+(Limité) Boîte de neuralyseur I
+(Limité) Neuralyseur II
+(Limité) Boîte de neuralyseur II ({0})
+(Limité) Ancien coupon de réinitialisation des stats
+(Limité) Boîte de {0} bradium haute densité
+(Limité) Boîte de {0} cranium haute densité
+(Limité) Bâton neutralisant {0}
+(Limité) Boîte de bâton neutralisant {0}
+(Limité) Coupon de réinitialisation {0}
+(Limité) Coupon de réinitialisation des stats {0}
+Boîte de sélection d'ombre toute-puissante +{0}
+Cube d'amélioration d'arme de héros antique +{0}
+Boîte de heaume de foi +{0}
+Marteau d'affinage d'équipement de Yorscalp +{0}
+Boîte de sélection +{0} [A] Couronne du bien et du mal (Night Watch)
+Boîte de bouclier +{0} [A] Lance de la colère
+Boîte +{0} [A] Dagues jumelles de la colère
+Boîte de sélection +{0} [C] Couronne du bien et du mal (Night Watch)
+Boîte de bouclier +{0} [C] Lance de la colère
+Boîte +{0} [C] Dagues jumelles de la colère
+<Extrême>
+Sac de pièces de rang A
+Un cadeau au cœur de pomme
+Plan A-FLEE
+Plan A-Hit
+A-MDEF
+Plan A-MDEF
+A-Mdef
+Plan A-Tolérance
+A-ji et Geffen
+Capsule ABR
+Chapeau AFK
+Boîte de bâtonnets biscuit d'AGI
+Bénédiction d'AGI
+Pierre de conversion d'AGI (milieu)
+Pierre de conversion d'AGI (milieu)
+Pierre d'ASPD (double)
+ASPD+{0} (double)
+Boulier en bouche
+Boîte de coup d'ombre d'absolution
+Boîte de sélection d'ombre d'absorption
+Boîte de bouclier d'ombre d'absorption
+Grimoire d'ombre d'absorption
+Boîte d'arme d'ombre d'absorption
+Absorption des esprits niveau {0}
+Branche fleurie abondante
+Robe abusive
+Œuf d'Abysmal Knight
+Âme d'Abyss Chaser (Dague de l'abîme)
+Âme d'Abyss Chaser (Flamme abyssale)
+Âme d'Abyss Chaser (Carré de l'abîme)
+Âme d'Abyss Chaser (Tir en réaction en chaîne)
+Âme d'Abyss Chaser (Rupture en poursuite)
+Âme d'Abyss Chaser (Tir en poursuite)
+Âme d'Abyss Chaser (Coup adroit)
+Âme d'Abyss Chaser (Tir frénétique)
+Âme d'Abyss Chaser (Depuis l'abîme)
+Âme d'Abyss Chaser (Hit and Sliding)
+Robe des abysses
+Éclat de gemme des abysses
+Carte Abyss Knight Commander
+Joyau magique des abysses
+Rune magique des abysses
+Minerai de rune magique des abysses
+Miroir des abysses
+Œuf de costume ninja des abysses
+Dispositif de réglage d'Carré de l'abîme
+Épée des abysses
+Essence abyssale
+Carte Abyssman
+Hache de l'académie
+Insigne de l'académie
+Boîte d'insigne de l'académie
+Chapeau de fin d'études de l'académie
+Boîte de chapeau de fin d'études de l'académie
+Chapeau de nouvel élève de l'académie
+Boîte de chapeau de nouvel élève de l'académie
+Épée de l'académie
+Boîte d'insigne de l'académie
+Accélérateur
+Minerai d'amélioration d'accessoire (supérieur)
+Minerai d'amélioration d'accessoire (intermédiaire)
+Minerai d'amélioration d'accessoire (inférieur)
+Minerai d'amélioration d'accessoire (supérieur+)
+Pierre d'amélioration d'accessoire (supérieur)
+Pierre d'amélioration d'accessoire (intermédiaire)
+Pierre d'amélioration d'accessoire (inférieur)
+Pierre d'amélioration d'accessoire (supérieur+)
+Boîte de sélection de carte as en bouche
+Bouclier d'Achille
+Pack de {0} bombes acides
+Boîte de bombes acides ({0})
+Boîte de bombes acides {0}
+Dispositif de réglage de zone acidifiée
+Boîte de cartes d'Acolyte
+Figurine d'Acolyte
+Manuel d'Acolyte
+Pack d'Acolyte
+Boîte de cartes d'ensemble d'Acolyte
