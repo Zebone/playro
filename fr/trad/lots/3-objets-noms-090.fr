@@ -1,0 +1,250 @@
+Insigne éclair du roi Schmidt
+Insigne des cent chances du roi Schmidt
+Manteau du roi Schmidt
+Insigne de puissance du roi Schmidt
+Insigne de corps rigide du roi Schmidt
+Tenue du roi Schmidt
+Chapeau poupée du roi tigre
+Anneau du roi des abysses
+Cotte du roi
+Arme d'ombre antique de l'oiseau-roi
+Kiri no Tsuyu-LT
+Kiri no Tsuyu
+Fard à paupières de Kitana (OSM)
+Masque de Kitana (OSM)
+Armure d'ombre de Flèche de poing
+Bouclier d'ombre de Flèche de poing
+Chaussures d'ombre de Flèche de poing
+Poing écarlate
+Poing de Thanos
+Capuche du collectionneur (OSM)
+Œuf de Komodo
+Manteau en pierre de Kongo
+Chaussures en pierre de Kongo
+Kshatra Vairya
+Armure d'ombre de kunai
+Bouclier d'ombre de kunai
+Arme d'ombre de kunai
+Armure d'ombre de kunai shuriken
+Chaussures d'ombre de kunai shuriken
+Kuroiro-OS
+Kuroiro-OSAD
+Soutane de LUK
+Lance de cavalerie écarlate
+Bouclier de Laphine
+Bouclier de Lapine
+Grand modèle de queue de renard
+Dernière aube
+Armure en cuir de lave
+Bottes en cuir de lave
+Capuche en cuir de lave
+Manteau en cuir de lave
+Cache-nez en cuir de lave
+Robe en cuir de lave
+Sandales en cuir de lave
+Chaussures en cuir de lave
+Tenue en cuir de lave
+Amulette feuille
+Armure d'ombre de l'esprit feuille
+Chaussures d'ombre de l'esprit feuille
+Œil gauche d'un sorcier
+Chaussures du dragon légendaire
+Manteau de l'artiste légendaire
+Bouclier de pierre légendaire
+Anneau du Lion
+Armure d'ombre niveau {0}
+Boucle d'oreille d'ombre niveau {0}
+Pendentif d'ombre niveau {0}
+Bouclier d'ombre niveau {0}
+Chaussures d'ombre niveau {0}
+Arme d'ombre niveau {0}
+Manteau magique de Léviathan
+Cache-nez magique de Léviathan
+Pack de {0} assurances vie
+Lame de lumière
+Lame de lumière-LT
+Boîte de potions de centre de lumière
+Harpe de puissance lumineuse
+Étincelle de puissance lumineuse
+Baguette queue de renard de force lumineuse
+Éclaboussure de foudre
+Armure d'ombre du marais de foudre
+Chaussures du marais de foudre
+Soda au citron vert en bouche
+Lindy Hop (jRO)
+Couronne de lion
+Petit jardin
+Petite coiffe alpha
+Petite coiffe bêta
+Diadème de Liu Kang (OSM)
+Masque d'assassin de Loki
+Cotte de plates de Lola
+Longue queue de renard de soin
+Armure d'ombre du seigneur porteur
+Boucle d'oreille d'ombre du seigneur porteur
+Pendentif d'ombre du seigneur porteur
+Chaussures d'ombre du seigneur porteur
+Pierre de Lord Knight II (haut
+Seigneur élémentaire
+Seigneur de gloire
+Loud Park
+Chapeau cœur adorable
+Serviteur loyal de Morocc
+Fléau de Lucis
+Parchemin porte-bonheur
+Vêtements de l'éclipse lunaire
+Queue de renard booster de Picky lunatique
+Lunatic sur l'épaule
+Boum de la luxure
+Broyeur de la luxure
+Pointeur de la luxure
+Fracas de la luxure
+Perce de Luxuria
+Amulette feuille luxueuse
+Amulette lapin luxueuse
+Cape Doram de luxe
+Amulette thon de luxe
+Boîte de parchemins d'Assumptio Lv{0} {1}
+Boîte de parchemins de Bénédiction Lv{0} {1}
+Armure d'ombre M. d'Abyss Chaser
+Boucle d'oreille d'ombre M. d'Abyss Chaser
+Pendentif d'ombre M. d'Abyss Chaser
+Chaussures d'ombre M. d'Abyss Chaser
+Armure d'ombre M. d'Arch Mage
+Boucle d'oreille d'ombre M. d'Arch Mage
+Pendentif d'ombre M. d'Arch Mage
+Chaussures d'ombre M. d'Arch Mage
+Armure d'ombre M. de Biolo
+Boucle d'oreille d'ombre M. de Biolo
+Pendentif d'ombre M. de Biolo
+Chaussures d'ombre M. de Biolo
+Armure d'ombre M. de Cardinal
+Boucle d'oreille d'ombre M. de Cardinal
+Pendentif d'ombre M. de Cardinal
+Chaussures d'ombre M. de Cardinal
+Armure d'ombre M. de Dragon Knight
+Boucle d'oreille d'ombre M. de Dragon Knight
+Pendentif d'ombre M. de Dragon Knight
+Chaussures d'ombre M. de Dragon Knight
+Armure d'ombre M. d'Elemental Master
+Boucle d'oreille d'ombre M. d'Elemental Master
+Pendentif d'ombre M. d'Elemental Master
+Chaussures d'ombre M. d'Elemental Master
+Armure d'ombre M. de Hyper Novice
+Boucle d'oreille d'ombre M. de Hyper Novice
+Pendentif d'ombre M. de Hyper Novice
+Chaussures d'ombre M. de Hyper Novice
+Armure d'ombre M. d'Imperial Guard
+Boucle d'oreille d'ombre M. d'Imperial Guard
+Pendentif d'ombre M. d'Imperial Guard
+Chaussures d'ombre M. d'Imperial Guard
+Armure d'ombre M. d'Inquisitor
+Boucle d'oreille d'ombre M. d'Inquisitor
+Pendentif d'ombre M. d'Inquisitor
+Chaussures d'ombre M. d'Inquisitor
+Armure d'ombre M. de Meister
+Boucle d'oreille d'ombre M. de Meister
+Pendentif d'ombre M. de Meister
+Chaussures d'ombre M. de Meister
+Armure d'ombre M. de Night Watch
+Boucle d'oreille d'ombre M. de Night Watch
+Pendentif d'ombre M. de Night Watch
+Chaussures d'ombre M. de Night Watch
+Armure d'ombre M. de Shadow Cross
+Boucle d'oreille d'ombre M. de Shadow Cross
+Pendentif d'ombre M. de Shadow Cross
+Chaussures d'ombre M. de Shadow Cross
+Armure d'ombre M. de Shinkiro et Shiranui
+Boucle d'oreille d'ombre M. de Shinkiro et Shiranui
+Pendentif d'ombre M. de Shinkiro et Shiranui
+Chaussures d'ombre M. de Shinkiro et Shiranui
+Armure d'ombre M. de Sky Emperor
+Boucle d'oreille d'ombre M. de Sky Emperor
+Pendentif d'ombre M. de Sky Emperor
+Chaussures d'ombre M. de Sky Emperor
+Armure d'ombre M. de Soul Ascetic
+Boucle d'oreille d'ombre M. de Soul Ascetic
+Pendentif d'ombre M. de Soul Ascetic
+Chaussures d'ombre M. de Soul Ascetic
+Armure d'ombre M. de Spirit Handler
+Boucle d'oreille d'ombre M. de Spirit Handler
+Pendentif d'ombre M. de Spirit Handler
+Chaussures d'ombre M. de Spirit Handler
+Armure d'ombre M. de Troubadour et Trouvère
+Boucle d'oreille d'ombre M. de Troubadour et Trouvère
+Pendentif d'ombre M. de Troubadour et Trouvère
+Chaussures d'ombre M. de Troubadour et Trouvère
+Armure d'ombre M. de Windhawk
+Boucle d'oreille d'ombre M. de Windhawk
+Pendentif d'ombre M. de Windhawk
+Chaussures d'ombre M. de Windhawk
+MH-P{0}-OS
+MH-P{0}-OSAD
+Potion d'augmentation de MaxSP (moyenne)
+Masse écarlate
+Lapin fou-LT
+Armure d'ombre de Broyeur de folie
+Chaussures d'ombre de Broyeur de folie
+Livre de base de Mage
+Boîte de cartes de Mage
+Décoration de mage
+Figurine de Mage
+Chapeau de mage
+Manuel de Mage
+Pack de Mage
+Boîte de cartes d'ensemble de Mage
+Absolveur magique
+Manteau de barrière magique
+Cache-nez de barrière magique
+Armure d'ombre d'exorciste corrompu magique
+Arme d'ombre d'eau bénite du bourreau magique
+Armure d'ombre d'exorciste corrompu magique
+Dague booster fatale magique
+Arme d'ombre filet à insectes de pêche magique
+Robe protectrice magique
+Arme d'ombre de chasse aux ciseaux magique
+Épée magique-LT
+Épée de Thanatos de l'épéiste magique
+Épée de Thanatos de l'épéiste magique-FA
+Arme d'ombre tueuse de dragons vibrante magique
+Claus magique
+Queue de renard magique à la libellule posée
+Collier d'herbe magique
+Armure d'ombre du maître magique
+Boucle d'oreille d'ombre du maître magique
+Pendentif d'ombre du maître magique
+Chaussures d'ombre du maître magique
+Bouclier d'ombre de sort magique
+Arme d'ombre de sort magique
+Boîte de cartes de Magician
+Décoration de magicien
+Figurine de Magician
+Bonnet tricoté de magicien
+Manuel de Magician
+Pack de Magician
+Boîte de cartes d'ensemble de Magician
+Boucle d'oreille d'ombre de Magnus
+Pendentif d'ombre de Magnus
+Arme d'ombre de Magnus
+Brise-mailles
+Mémoire principale
+Armure d'ombre de Sort automatique majeur
+Boucle d'oreille d'ombre de Sort automatique majeur
+Pendentif d'ombre de Sort automatique majeur
+Chaussures d'ombre de Sort automatique majeur
+Ballon Poring mâle
+Mamaragan
+Armure d'ombre de mammouth
+Boucle d'oreille d'ombre de mammouth
+Pendentif d'ombre de mammouth
+Bouclier d'ombre de mammouth
+Chaussures d'ombre de mammouth
+Arme d'ombre de mammouth
+Manteau gris
+Manteau de la bête mystique : automne
+Manteau de la bête mystique : printemps
+Manteau de la bête mystique : été
+Manteau de la bête mystique : hiver
+Armure de Mars-LT
+Bouclier d'ombre de maître
+Arme d'ombre de maître
