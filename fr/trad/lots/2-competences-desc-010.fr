@@ -1,0 +1,250 @@
+les monstres touchés par cette compétence,
+monstres.^000000
+davantage des techniques qui empruntent
+aux membres du groupe proches pendant une certaine durée.
+ne s'active pas sans ^990099sphères spirituelles^777777.
+obstacle sur votre chemin.^000000
+de la compétence ^0000FFEsma^777777.^000000
+de la ^0000FFGalaxie scintillante^777777 du lanceur.
+sur les cibles équipées d'^990099armes^777777.
+sur les cibles qui ont déjà un
+du niveau et des stats du lanceur et de la cible.
+sur l'écran du lanceur.
+selon le ^0000FFVent doux^777777 utilisé.^000000
+réduit une fois la ^CC6600puissance d'attaque^777777 de la
+ne s'active que si le ^00A100Bard/Dancer^777777 du groupe
+membre du groupe ou au lanceur.^000000
+des dégâts physiques à la cible et aux ennemis
+joueurs alentour. Augmente
+selon le nombre de ^990099sphères spirituelles^777777 possédées. La compétence
+portée. Augmente l'attaque si équipé
+des dégâts physiques à distance aux ennemis dans
+subissent une baisse de ^CC6600vitesse de déplacement ^777777 et
+réduite par l'immunité de la cible.
+supprime la consommation de ^990099sphères spirituelles^777777
+récupère le ^990099piège^777777.
+un délai de secondes qui permet de lancer
+du niveau de la compétence, du ^CC6600niveau de base^777777 et du ^CC6600SPL^777777 du lanceur.
+la compétence se déclenche à nouveau. Pour
+l'état pendant {0} secondes.
+aux ennemis alentour en {0} coups et
+aux ennemis alentour à sa portée.
+la cible et les ennemis alentour.
+la zone ciblée de {0}x{1} cases pendant {2} secondes,
+du niveau de la compétence ^0000FFÉtude autonome de la sorcellerie^777777,
+le ^CC6600niveau de base^777777 et le ^CC6600CRT^777777 du lanceur.
+le ^CC6600niveau de base^777777 et le ^CC6600POW^777777 du lanceur et
+les stats du lanceur.
+la cible et les ennemis alentour.
+cette compétence, porter deux armes à
+à toutes les cibles à portée.
+au ^0000FFHomunculus^777777 : ^CC6600niveau de base^777777 et ^CC6600INT^777777.^000000
+au ^0000FFHomunculus^777777 : ^CC6600niveau de base^777777 et ^CC6600VIT^777777.^000000
+au ^0000FFHomunculus^777777 : ^CC6600niveau de base^777777.
+au ^0000FFHomunculus^777777 : ^CC6600niveau de base^777777.^000000
+au niveau de la compétence ^0000FFHuuma Shuriken - Saisie^777777,
+au ^CC6600niveau de base^777777 et à l'^CC6600AGI^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777 et à la ^CC6600CON^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777 et à l'^CC6600INT^777777 du lanceur.
+au ^CC6600niveau de base^777777 et au ^CC6600POW^777777 du lanceur
+au ^CC6600niveau de base^777777 et à la ^CC6600STR^777777 du lanceur,
+au ^CC6600niveau de base^777777, au ^CC6600POW^777777 du lanceur,
+à la cible et inflige des dégâts ^009999Neutres^777777
+au ^CC6600niveau de base, à la LUK, à la DEX^777777 de l'utilisateur et
+à l'arme de vous-même ou d'un membre du groupe
+deux ^990099pierres runiques^777777 sont utilisées ensemble, l'
+utilisée sur des cibles qui ont déjà un
+utilisée avec ^0000FFLumière du soleil^777777 et
+quand le lanceur touche une cible.
+quand le ^00A100Bard/Dancer^777777 du groupe est dans un rayon de {0}x{1} cases.
+sous l'effet ^0000FFRapport de recherche^777777.
+qui prend la propriété élémentaire de
+n'inflige pas de dégâts, mais toutes les cibles
+avec une armure d'élément ^0000BBEau^777777 ou un monstre ^0000BBEau^777777
+avec une armure d'élément ^33CC00Vent^777777 ou un monstre ^33CC00Vent^777777
+avec une arme de type ^990099katar^777777.^000000
+avec une armure d'élément ^CC5500Terre^777777 ou un monstre ^CC5500Terre^777777
+avec une armure d'élément ^FF0000Feu^777777 ou un monstre ^FF0000Feu^777777
+avec une faible chance de provoquer aussi l'état ^663399gel^777777
+avec deux armes. Sans avoir appris
+avec le niveau de la compétence.^000000
+à portée de la compétence pendant {0} secondes.
+dans la zone alentour.
+{0} ^663399dard d'abeille^777777
+{0} ^663399potion berserk^777777
+{0} ^663399aiguille de cactus^777777
+{0} ^663399fiole vide^777777
+{0} ^663399spore vénéneuse^777777
+{0} ^663399canine venimeuse^777777
+{0} ^990099acier avec {1} ^990099fer^777777, {2} ^990099charbon^777777 et {3} ^990099mini
+{0} secondes. Plus efficace quand
+{0} secondes. Ne se cumule pas avec d'autres
+{0}% de Tir rapide dans le trou/durée : {1} secondes^000000
+{0}^CC3399Prérequis : Coup puissant {1} ^000000
+{0}^CC3399Prérequis : Appel des esprits {1} ^000000
+{0}^CC3399Prérequis : Trait de glace {1} ^000000
+{0}^CC3399Prérequis : Leçon de danse {1},
+{0}^CC3399Prérequis : Fléau des démons {1} ^000000
+{0}^CC3399Prérequis : Remise {1} ^000000
+{0}^CC3399Prérequis : Esquive {1} ^000000
+{0}^CC3399Prérequis : Enchantement de poison {1} ^000000
+{0}^CC3399Prérequis : Foi {1} ^000000
+{0}^CC3399Prérequis : Trait de feu {1} ^000000
+{0}^CC3399Prérequis : Flash {1} ^000000
+{0}^CC3399Prérequis : Soin {1}^000000
+{0}^CC3399Prérequis : Cachette {1} ^000000
+{0}^CC3399Prérequis : Augmentation d'agilité {1} ^000000
+{0}^CC3399Prérequis : Trempe du fer {1} ^000000
+{0}^CC3399Prérequis : Trait de foudre {1} ^000000
+{0}^CC3399Prérequis : Leçon de musique {1},
+{0}^CC3399Prérequis : Frappe napalm {1} ^000000
+{0}^CC3399Prérequis : Frappe napalm {1}, Frappe d'âme {2} ^000000
+{0}^CC3399Prérequis : Frappe napalm {1}, Frappe d'âme {2}^000000
+{0}^CC3399Prérequis : Œil de hibou {1} ^000000
+{0}^CC3399Prérequis : Monte de Peco Peco {1} ^000000
+{0}^CC3399Prérequis : Percée {1} ^000000
+{0}^CC3399Prérequis : Provocation {1} ^000000
+{0}^CC3399Prérequis : Charrette {1} ^000000
+{0}^CC3399Prérequis : Bond d'ombre {1} ^000000
+{0}^CC3399Prérequis : Bouclier boomerang {1} ^000000
+{0}^CC3399Prérequis : Vision {1}, Boule de feu {2} ^000000
+{0}^CC3399Prérequis : Piège glissant {1} ^000000
+{0}^CC3399Prérequis : Forge d'épée {1} ^000000
+{0}^CC3399Prérequis : Maîtrise de la lance {1} ^000000
+{0}^CC3399Prérequis : Vol de pièces {1} ^000000
+{0}^CC3399Prérequis : Malédiction de pierre {1} ^000000
+{0}^CC3399Prérequis : Malédiction de pierre {1}^000000
+{0}^CC3399Prérequis : Retrait de bouclier {1} ^000000
+{0}^CC3399Prérequis : Téléportation {1} ^000000
+{0}^CC3399Prérequis : Maîtrise du lancer {1} ^000000
+{0}^CC3399Prérequis : Pistage {1} ^000000
+{0}^CC3399Prérequis : Maîtrise de l'épée à deux mains {1} ^000000
+{0}^CC3399Prérequis : Portail de téléportation {1} ^000000
+ > [ATK +{0}%]
+ > [Toutes les stats +{0}]
+ > [FLEE +{0}]
+ > [HIT +{0}]
+ > [Récupération de HP +{0}%]
+ > [MATK +{0}%]
+ > [MaxHP +{0}%]
+ > [MaxSP +{0}%]
+ > [Consommation de SP des compétences -{0}%]
+ > [Récupération de SP +{0}%]^000000
+ Mains guérisseuses +{0}%^000000
+((^0000FFTalisman^777777+^0000FFMaîtrise de l'âme^777777 Lv) x{0}) par coup%,
+(Activé au plus haut niveau parmi les compétences acquises)^000000
+(élément Terre)^777777 pour tenter de changer l'élément
+(dégâts de chute), ^0000FFTempête de Jupitel^777777,
+(élément Feu)^777777 pour tenter de changer l'élément
+(dégâts du champ de gravitation) de (niveau de la compétence)% et
+(Cependant, après ^0000FFCoucher de lune^777777, seule la puissance
+(Cependant, après ^0000FFCoucher de soleil^777777, seule la puissance
+(Si elle est lancée pendant l'état ^0000FFCamouflage extrême^777777,
+(Si ^0000FFBénédiction des quatre directions^777777 est déjà
+(Ennemis normaux : {0}%, ennemis Boss : {1}%)
+(Non affecté par la consommation de ^CC6600SP^777777
+(Oh ! Douce nuit)
+(petit : x{0} / moyen : x{1} / grand : x{2})
+(L'effet ^663399Cauchemar^777777 est annulé).
+(élément Eau)^777777 pour tenter de changer l'élément
+(élément Vent)^777777 pour tenter de changer l'élément
+(Il vous faut au moins {0} pour utiliser cette compétence).^000000
+(^CC6600C.Rate^777777) de chance pour {0} membre du groupe ou le lanceur.^000000
+(^ff0000Ennemi^777777 / ^cc0099Homunculus^777777 / ^99cc00Joueur^777777) ^000000
+(sauf monstres ^00A100Boss, Démon, Insecte^777777).
+(hors monstres de type ^00A100Boss^777777).
+(quel que soit le niveau d'^0000FFApogée^777777).^000000
+({0} + ^CC6600niveau de base^777777)% de ^CC6600MATK^777777 et a le
+({0}% contre les monstres ^00A100Boss^777777 et les ^00A100joueurs^777777)
+({0} : {1} fois/{2}-{3} : {4} fois/{5} ou plus : {6} fois)
+* Botte de crevettes : ^777777Augmente de {0} s la durée du bonus d'ATK et de MATK.^000000
+* Météore d'herbe à chat : ^777777Lance instantanément Lance de tige d'actinidia en cas d'attaque physique à distance ou d'attaque magique pendant {0} s.^000000
+* Poudre d'herbe à chat : ^777777Augmente l'esquive parfaite de niveau de base/{0} pendant {1} s.^000000
+* Crevette fraîche : ^777777Double votre régénération de HP.^000000
+* Battement de carotte lunatique
+* Herbe Nyang : ^777777Augmente la MATK selon le niveau de base pendant {0} s.^000000
+* Picorage difficile
+* Cicatrice de Tarou
+* Fête des crevettes : ^777777Double votre régénération de HP et celle des membres du groupe.^000000
+* Torsion de racine d'actinidia : ^777777Augmente la MATK selon le niveau de base pendant {0} s.^000000
+* Lance de tige d'actinidia : ^777777Augmente la vitesse de déplacement pendant {0} s.^000000
+* Esprit sauvage
+* Ventre de thon : ^777777Réduit le temps de recharge des compétences de {0} s.^000000
+* Fête du thon : ^777777Améliore la défense du thon.^000000
++(Tir en réaction en chaîne Lv x{0})%^000000
++{0} ^CC6600AGI^777777 pendant {1} minute.
++{0} de dégâts.^000000
+- Poème de Bragi et Baiser de la fortune liés.
+- Sifflet et Fredonnement liés.
+- Les Alchemist ayant Pharmacie LV {0} peuvent utiliser Alchimie crépusculaire I.
+- Toutes les compétences de chant/danse affectent aussi le Bard/Dancer lui-même.
+- Permet la régénération de SP en état Explosion critique. ^000000
+- Permet d'utiliser la compétence Lancer de berserk.
+- Assassin Cross du crépuscule et Ne m'oublie pas liés.
+- Annule Feu démoniaque^000000
+- Réduit les HP, le HIT et le FLEE^000000
+- Réduit les dégâts à distance et au corps à corps
+- Dégâts de Feu démoniaque +{0}%
+- Durée de Feu démoniaque : +{0} secondes^000000
+- Feu démoniaque devient Démonstration acide
+- Feu démoniaque devient Bombes fumigènes
+- Feu démoniaque devient Gaz lacrymogène
+- Dissipation ne retire plus vos buffs.
+- L'efficacité de Fléau des bêtes augmente selon la Str des Hunter/Sniper.
+- Convertisseur élémentaire de flamme :
+- Convertisseur élémentaire de givre :
+- Tube de verre, Rosée matinale d'Yggdrasil, Graine de vie, {0} de chaque.
+- Si Double tir est au LV {0}, une nouvelle compétence, Tir des bêtes, devient disponible. ^000000
+- S'il y a un Super Novice dans le groupe, l'Alchemist peut aussi utiliser Alchimie crépusculaire II.
+- S'il y a un TaeKwon dans le groupe, l'Alchemist peut aussi utiliser Alchimie crépusculaire III. ^000000
+- Augmente les dégâts de Feu démoniaque
+- Augmente le FLEE^000000
+- Augmente l'efficacité de Lancer de potion de BaseLV% du Soul Linker (si le Soul Linker est BaseLV {0}, Lancer de potion soigne +{1}%.
+- Convertisseur élémentaire de foudre :
+- Les potions créées par un alchimiste haut placé au classement ont un effet accru.
+- Nécessite le guide de création de potions dans l'inventaire. ^000000
+- Le coût en SP des compétences de combo est réduit.
+- Convertisseur élémentaire sismique :
+- Signe^777777 dans un rayon de {0}x{1} cases autour de la cible et peut infliger
+- Le bonus de Str de Tunnel Drive dure {0} minutes et la vitesse de marche augmente aussi. ^000000
+- Les Super Novice au-delà du LV {0} ont {1}% de chance d'effacer la dernière mort, ce qui restaure les {2}% d'EXP perdus.
+- Les Super Novice au-delà du LV {0} peuvent temporairement équiper TOUS les couvre-chefs haut/milieu/bas.
+- Les Super Novice au-delà du LV {0} peuvent temporairement équiper les dagues, épées à {2} mains, haches, masses et bâtons de LV {1}. ^000000
+- Pomme d'Idun et À votre service liés.
+- L'attaque Combo final devient une attaque de zone de {0}x{1} cases.
+- Pendant le chant/la danse, la vitesse de marche augmente.
+- Dégâts de ^0000FFCanon de sang-froid^777777 +{0}%^000000
+- Dégâts de ^0000FFCanon du dragon doré^777777 +{0}%^000000
+- Dégâts de ^0000FFCanon de flamme rouge^777777 +{0}%^000000
+- Dégâts de ^0000FFCanon tonnerre^777777 +{0}%^000000
+commande /doridori pendant ^0000FFPause joyeuse^777777
+/organize ''Nom du groupe''
+> {0} fois avec ^0000FFBénédiction de l'Est^777777
+> {0} fois avec ^0000FFBénédiction des quatre directions^777777
+> {0} fois avec ^0000FFBénédiction du Nord^777777
+> {0} fois avec ^0000FFBénédiction du Sud^777777
+> {0} fois avec ^0000FFBénédiction de l'Ouest^777777
+Un tambour sur le champ de bataille
+Le Marchand de sable est invisible, mais tout joueur qui voit le Hunter poser le piège peut le voir tant qu'il ne s'éloigne pas. Toute compétence révélant l'invisibilité révèle le piège. Ce piège affecte les joueurs en zone PVP, y compris l'utilisateur.
+Un sifflet
+Un lanceur qui consomme l'énergie de la
+Un charme qui renforce la magie liée à
+Une lance de plumes imprégnée de vent transperce
+Une fleur explose au bout d'un moment, infligeant des
+Une technique de coup de pied qui attaque la cible et
+Jusqu'à {0} toiles d'araignée peuvent être tirées à la fois.
+Jusqu'à {0} ^009900Forge explosive^777777 peuvent être installées.^000000
+Un monstre ou joueur dans la zone d'un sort de Bourbier ne peut pas bénéficier d'Augmentation d'agilité.
+Une incantation réussie dissipe Augmentation d'agilité, Ruée d'adrénaline, Accélération à deux mains, Accélération de lance et Boost de chariot. Les effets de cette compétence se combinent avec Bourbier sous la forme Agi/{0}-{1}+SkillLV.
+Un total de {0} attaques peuvent être déviées après l'incantation de cette compétence.
+Un piège sur lequel personne n'a marché est libéré
+ABR - Guerrier de combat
+ABR - Double canon
+ABR - Infini
+ABR - Réseau mère
+Maîtrise ABR
+L'AGI et la DEX peuvent être réduites de {0} au maximum. Les joueurs ne subissent que la moitié de l'effet. ^000000
+Coût en AP : ^FF0000AP {0}/{1}/{2}/{3}/{4}^000000
+Coût en AP : ^FF0000{0}/{1}/{2}/{3}^000000
+Récupération d'AP : ^0054FFniveau de la compétence x {0}^000000
+Récupération d'AP : ^0054FF{0} (Lv {1}~{2}), {3}(Lv {4}~{5})^000000
