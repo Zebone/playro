@@ -19,11 +19,11 @@ jobs:
           pip3 install --break-system-packages pyyaml || pip3 install pyyaml
           rustup toolchain install 1.97.1 --profile minimal --target x86_64-pc-windows-gnu
 
-      - name: Textes anglais
-        run: ios/scripts/build-english.sh
-
       - name: Traduction française
         run: fr/preparer.sh
+
+      - name: Textes anglais
+        run: ios/scripts/build-english.sh
 
       - name: Correctif MinGW (__try/__finally -> do/while)
         run: |
@@ -74,11 +74,11 @@ jobs:
           printf '%s\n' "$KP" > "$HOME/playro-key/playro.jks.pass"
           echo "PLAYRO_ANDROID_KEYSTORE=$HOME/playro-key/playro.jks" >> "$GITHUB_ENV"
 
-      - name: Textes anglais
-        run: ios/scripts/build-english.sh
-
       - name: Traduction française
         run: fr/preparer.sh
+
+      - name: Textes anglais
+        run: ios/scripts/build-english.sh
 
       - name: Compilation Android
         run: android/build.sh
