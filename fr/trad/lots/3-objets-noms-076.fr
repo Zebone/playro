@@ -1,0 +1,250 @@
+[Événement] Manuel de combat
+[Événement] Boisson du challenger
+[Événement] Costume coupon
+[Événement] Boîte de matériaux d'artisanat d'équipement
+[Événement] Grande aile de mouche
+[Événement] Verre d'illusion
+[Événement] Parchemin de Cupidité
+[Événement] Haute cuisine
+[Événement] Songpyeon au miel
+[Événement] Fiole de poudre d'illusion
+[Événement] Bon d'extension d'inventaire
+[Événement] Parchemin d'Aspersio LV{0}
+[Événement] Parchemin d'Assumptio LV{0}
+[Événement] Assurance vie
+[Événement] Eau de Mimir
+[Événement] Boisson de puissance
+[Événement] Potion rapide
+[Événement] Potion de régénération
+[Événement] Petite potion de défense
+[Événement] Petite potion de défense magique
+[Événement] Boisson illimitée
+[Événement] Bénédiction de Valdur
+[Événement] Fleur laissée par le fantôme
+[Événement] Sceau du fantôme
+[En vente] Manuel de combat JOB
+[En vente] Petite canette de mana
+[En vente] Potion amincissante blanche
+[Gunslinger] Boîte de âme magique
+[Gunslinger] Boîte de preuve de rébellion
+[Kachua] Coupon de points
+[Kachua] Sac à dos d'aventurier
+[Kachua] Ailes d'ange déchu
+[Kachua] Lacma
+[Limité] Pack de manuels de combat
+[Limité] Pack de fruits Nyangvine Cinnamoroll I (boîte de pierres {0})
+[Limité] Pack de fruits Nyangvine Cinnamoroll II (boîte de pierres {0})
+[Limité] Pack de fruits Nyangvine Cinnamoroll III (boîte de pierres {0})
+[Limité] Elunium enrichi
+[Limité] Oridecon enrichi
+Carte [Limited] Gym Membership
+[Limité] Boîte de carte d'abonnement de gym ({0})
+[Limité] Bradium HD
+[Limité] Boîte de bradium HD (forgeron) ({0})
+[Limité] Boîte de bradium HD ({0})
+[Limité] Carnium HD
+[Limité] Boîte de carnium HD (forgeron) ({0})
+[Limité] Boîte de cranium HD ({0})
+[Limité] Boîte d'elunium HD (forgeron) ({0})
+[Limité] Boîte d'elunium HD (Hollgrehenn) ({0})
+[Limité] Boîte d'elunium HD ({0})
+[Limité] Boîte d'oridecon HD (forgeron) ({0})
+[Limité] Boîte d'oridecon HD (Hollgrehenn) ({0})
+[Limité] Boîte d'oridecon HD ({0})
+[Limité] Bon d'extension d'inventaire
+[Limité] Boîte de bons d'extension d'inventaire ({0})
+[Limité] Boîte de coup de Lapine
+[Limité] Boîte de coup de Lapine {0}
+[Limité] Boîte de potions de vie
+[Limité] Boîte de potions de mana
+[Limité] Neuralyseur I
+[Limité] Boîte de neuralyseur I
+[Limité] Neuralyseur II
+[Limité] Boîte de neuralyseur II ({0})
+[Limité] Pack de fruits Nyangvine (boîte de pierres {0})
+[Limité] Pack de fruits Nyangvine I
+[Limité] Pack de fruits Nyangvine II
+[Limité] Pack de fruits Nyangvine III
+[Limité] Pack de fruits Nyangvine IV
+[Limité] Ancien coupon de réinitialisation des stats
+[Limité] Jeton de Siegfried
+[Limité] Boîte de jetons de Siegfried ({0})
+[Limité] Bâton neutralisant {0}
+[Limité] Boîte de bâton neutralisant {0}
+[Limité] Coupon de réinitialisation {0}
+[Limité] Coupon de réinitialisation des stats {0}
+[Hors vente] Scorpions du désert à la vapeur
+[Hors vente] Boîte de grandes ailes de mouche infinies {0} heures
+[Hors vente] Potion bleue
+[Hors vente] Bonbon
+[Hors vente] Sucre d'orge
+[Hors vente] Chocolat
+[Hors vente] Boisson chocolatée
+[Hors vente] Potion verte
+[Hors vente] Chocolat fait main
+[Hors vente] Chocolat blanc fait main
+[Hors vente] Bonbon porte-bonheur
+[Hors vente] Sucre d'orge porte-bonheur
+[Hors vente] Biscuit porte-bonheur
+[Hors vente] Potion de Novice
+[Hors vente] Potion orange
+[Hors vente] Morceau de gâteau
+[Hors vente] Potion rouge
+[Hors vente] Potion amincissante rouge
+[Hors vente] Boulette de riz
+[Hors vente] Biscuit bien cuit
+[Hors vente] Chocolat blanc
+[Hors vente] Potion blanche
+[Hors vente] Potion amincissante blanche
+[Hors vente] Potion jaune
+[Hors vente] Potion amincissante jaune
+[Hors vente] Bâtonnet biscuit d'AGI
+[Hors vente] Abrasif
+[Hors vente] Boîte d'abrasifs ({0})
+[Hors vente] Manuel de combat avancé
+[Hors vente] Manuel de combat avancé
+[Hors vente] Potion de buff tout-en-un
+[Hors vente] Potion de soin tout-en-un
+[Hors vente] Tout-puissant
+[Hors vente] Boîte toute-puissante ({0})
+[Hors vente] Anodyne
+[Hors vente] Potion d'éveil
+[Hors vente] Manuel de combat
+[Hors vente] Manuel de combat et chewing-gum
+[Hors vente] Potion berserk
+[Hors vente] Boîte de parchemins de Bénédiction ({0})
+[Hors vente] Aile de papillon bleu
+[Hors vente] Potion bleue
+[Hors vente] Boîte de potions bleues ({0})
+[Hors vente] Licou d'embarquement ({0} jours)
+[Hors vente] Boîte de licou d'embarquement
+[Hors vente] Boîte de booster
+[Hors vente] Boîte de protection brillante ({0})
+[Hors vente] Parchemin de protection brillant
+[Hors vente] Boîte de chewing-gum ({0})
+[Hors vente] Boîte de parchemins de buff
+[Hors vente] Bûche de Noël
+[Hors vente] Bonbon
+[Hors vente] Sucre d'orge
+Carte [NotForSale] Character Slot Expansion
+[Hors vente] Gâteau fleur de cerisier
+[Hors vente] Chocolat
+[Hors vente] Boisson chocolatée
+[Hors vente] Boîte de coupons de teinture de vêtements
+[Hors vente] Potion de concentration
+[Hors vente] Nine Tail cuit
+[Hors vente] Boîte de queues de Nine Tail cuites ({0})
+[Hors vente] Eau maudite
+[Hors vente] Bâtonnet biscuit de DEX
+[Hors vente] Cocktail souffle du dragon
+[Hors vente] Boîte de cocktails souffle du dragon ({0})
+[Hors vente] Boîte de premiers secours
+[Hors vente] Aile de mouche
+[Hors vente] Booster de force
+[Hors vente] Verre d'illusion
+[Hors vente] Aile de papillon vert
+[Hors vente] Potion verte
+[Hors vente] Chocolat fait main
+[Hors vente] Chocolat blanc fait main
+[Hors vente] Pâtisserie au miel
+[Hors vente] Tonique de Hwergelmir
+[Hors vente] Boîte de toniques de Hwergelmir ({0})
+[Hors vente] Bâtonnet biscuit d'INT
+[Hors vente] Boîte de parchemins d'Augmentation d'agilité ({0})
+[Hors vente] Boîte de tickets Patte de chat infinis ({0} jour)
+[Hors vente] Boîte de tickets Patte de chat infinis ({0} jours)
+[Hors vente] Boîte d'ailes de mouche infinies ({0} jours)
+[Hors vente] Boisson infinie
+[Hors vente] Manuel de combat JOB
+[Hors vente] Manuel de combat JOB
+[Hors vente] Buff Kafra ({0} jour)
+Carte [NotForSale] Kafra
+[Hors vente] Boîte de cartes Kafra ({0})
+[Hors vente] Gâteau de riz coréen
+[Hors vente] Bâtonnet biscuit de LUK
+[Hors vente] Parchemin de Bénédiction niveau {0}
+[Hors vente] Parchemin d'Augmentation d'agilité niveau {0}
+[Hors vente] Assurance vie
+[Hors vente] Boîte de potions de vie ({0})
+[Hors vente] Bonbon porte-bonheur
+[Hors vente] Sucre d'orge porte-bonheur
+[Hors vente] Biscuit porte-bonheur
+[Hors vente] Bonbon magique
+[Hors vente] Fruit de Mastela
+[Hors vente] Boîte de fruits de Mastela
+[Hors vente] Potion de vie moyenne
+[Hors vente] Mégaphone
+[Hors vente] Potion de vie mystérieuse
+[Hors vente] Poudre mystique
+[Hors vente] Neutralisant
+[Hors vente] Aile de mouche de Novice
+[Hors vente] Potion de Novice
+[Hors vente] Potion orange
+[Hors vente] Boîte de potions orange ({0})
+[Hors vente] Morceau de gâteau
+[Hors vente] Fiole de poison
+[Hors vente] Boîte de potions
+[Hors vente] Booster de puissance
+[Hors vente] Boîte de boosters de puissance ({0})
+[Hors vente] Boîte de booster premium
+[Hors vente] Boîte d'abonnement premium ({0} jours)
+[Hors vente] Gâteau arc-en-ciel
+[Hors vente] Booster rouge
+[Hors vente] Aile de papillon rouge
+[Hors vente] Potion rouge
+[Hors vente] Boîte de potions rouges ({0})
+[Hors vente] Potion amincissante rouge
+[Hors vente] Potion de régénération
+[Hors vente] Boulette de riz
+[Hors vente] Gelée royale
+[Hors vente] Boîte de gelée royale
+[Hors vente] Bâtonnet biscuit de STR
+[Hors vente] Pâtisserie au sésame
+[Hors vente] Parchemin de DEF physique brillant
+[Hors vente] Potion de lenteur
+[Hors vente] Petite potion de vie
+[Hors vente] Boîte de petites potions de vie ({0})
+[Hors vente] Petite potion de mana
+[Hors vente] Bonbon pétillant
+[Hors vente] Potion spéciale
+[Hors vente] Booster de vitesse
+[Hors vente] Potion de vitesse
+[Hors vente] Tarière spirituelle
+[Hors vente] Scorpions du désert à la vapeur
+[Hors vente] Boîte de scorpions du désert à la vapeur ({0})
+[Hors vente] Langue à la vapeur
+[Hors vente] Boîte de langues à la vapeur ({0})
+[Hors vente] Ragoût d'immortalité
+[Hors vente] Boîte de ragoûts d'immortalité ({0})
+[Hors vente] Poche à douceurs
+[Hors vente] Jeton de Siegfried
+[Hors vente] Lot de parchemins de transformation
+[Hors vente] Bénédiction de Tyr
+[Hors vente] Bâtonnet biscuit de VIT
+[Hors vente] Biscuit bien cuit
+[Hors vente] Chocolat blanc
+[Hors vente] Potion blanche
+[Hors vente] Boîte de potions blanches
+[Hors vente] Boîte de potions blanches ({0})
+Boîte de [Hors vente] Potion amincissante blanche
+[Hors vente] Aile de papillon jaune
+[Hors vente] Potion jaune
+[Hors vente] Boîte de potions jaunes ({0})
+[Hors vente] Potion amincissante jaune
+[Hors vente] Graine d'Yggdrasil
+[Hors vente] Boîte de graines d'Yggdrasil
+[Hors vente] Potion de buff tout-en-un du {0}e anniversaire
+[Hors vente] Abrasif
+[Hors vente] Parchemin de Bénédiction Lv {0}
+[Hors vente] Aile de papillon bleu
+[Hors vente] Aile de papillon vert
+[Hors vente] Parchemin d'Augmentation d'agilité Lv{0}
+[Hors vente] Fruit de Mastela
+[Hors vente] Potion de vie moyenne
+[Hors vente] Aile de papillon rouge
+[Hors vente] Gelée royale
+[Hors vente] Petite potion de vie
+[Hors vente] Tarière spirituelle
+[Hors vente] Jeton de Siegfried
+[Récompense] Clé secrète de Kachua
+[Campagne de sécurité] Buff Kafra ({0} jour)
