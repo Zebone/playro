@@ -1,0 +1,250 @@
+Grimoire d'ombre de vraie gemme
+Boîte de coup d'ombre de vraie gemme
+Boîte de vraie armure de chasse
+Vraies bottes de chasse
+Vrai anneau magique de chasse
+Vraie cotte de chasse
+Vrai manteau de chasse
+Vrai anneau physique de chasse
+Vraie boisson infinie
+Vrai booster de puissance limité
+Vraie potion de vie moyenne
+Vraie eau de vie moyenne
+Vraie potion mentale
+Vraie potion de vie mystérieuse
+Vraie eau de vie mystérieuse
+Vraie petite potion de vie
+Vraie petite potion de mana
+Vraie petite eau de vie
+Vraie bénédiction de Tyr
+Conque trompette
+Cube de remodelage de conque trompette
+Vérité de la vie
+Parchemin de Tsunade
+Chapeau toucan
+Carte Tuktakson
+Carte Tulip
+Épingle à cheveux tulipe
+Accordeur
+Énergie dimensionnelle turquoise
+Essence dimensionnelle turquoise
+Pierre frontalière turquoise
+Pierre d'illusion turquoise
+Fragment de pierre d'illusion turquoise
+Pierre magique turquoise
+Chapeau tortue
+Boîte d'affinage de l'île aux tortues
+Double barrette papillon
+Carte Twin Caput
+Double tranchant de Naght Sieger (B)
+Double tranchant de Naght Sieger (R)
+Bonnet de Père Noël bleu à deux pompons
+Rubans rouges jumeaux
+Boîte d'affinage des jumeaux
+Carte Two Eyes Dollocaris
+Baguette chat à deux mains - drapeau poisson
+Épée à deux mains de l'esprit vicieux
+Lunettes type {0}
+Bénédiction de Tyr
+Chapeau Poring OVNI
+Ulfhedinn
+Récompense d'activation d'Ulrali Machina
+Récompense d'achèvement d'Ulrali Machina
+Boîte ultime V ({0})
+Ultimate Hal
+Changeur de mode ultime
+Carte Ultimate Rasgandr
+Boîte ultime V, ensemble de {0}
+Carte Ultra Limacina
+Ora Ora ultra-puissant
+Bouclier magique ultraléger
+Esprit d'Umbala
+Boîte d'esprit d'Umbala {0} jours
+Chapeau parapluie
+Œuf incassable
+Carte Uncanny Frus
+Carte Uncanny Skogul
+Parchemin d'œuf de familier indistinct
+Boucle d'oreille d'ombre anti-malédiction
+Pendentif d'ombre anti-malédiction
+Pendentif d'ombre anti-malédiction II
+Bénédiction des morts-vivants
+Morceau de carte du serviteur mort-vivant
+Épée non identifiée
+Armure d'ombre d'Underneath
+Bouclier d'ombre d'Underneath
+Boîte d'affinage sous-marine
+Lance d'ondine
+Boucle d'oreille d'ombre antigel
+Pendentif d'ombre antigel
+Arme d'ombre antigel
+Arme d'ombre antigel II
+Carte Unfrost Flower
+Heaume de licorne
+Corne de licorne
+Bottes non identifiées
+Boîte non identifiée
+Insecte non identifié
+Carte Unidentified Creature
+Arme non identifiée
+Catalogue universel argent
+Cantaloup inconnu
+Carte Unknown Creature
+Fragment de météorite inconnu
+Parchemin inconnu
+Carte Unknown Swordsman
+Carte Unleashed Magic
+Boîte illimitée III
+Boîte illimitée III ({0})
+Boîte illimitée IV
+Boîte illimitée IV ({0})
+Boîte illimitée VI
+Boîte illimitée VI ({0})
+Boîte illimitée ({0})
+Ensemble illimité de {0} boîtes
+Ensemble illimité de {0} boîtes
+Descellement des dimensions
+Parchemin de descellement
+Gemme intacte
+Tenue d'aventurier améliorée
+Livre amélioré
+Bottes améliorées
+Arc amélioré
+Bouclier rond amélioré
+Broche améliorée
+Manteau long amélioré
+Dague améliorée
+Chapeau éléphant amélioré
+Tenue de soirée améliorée
+Boîte de tenue de soirée améliorée
+Jambières améliorées
+Boîte de jambières améliorées
+Garde améliorée
+Capuche améliorée
+Huuma Shuriken amélioré
+Katar amélioré
+Masse améliorée
+Cotte de mailles améliorée
+Manteau amélioré
+Enchantement d'équipement minier amélioré
+Cache-nez amélioré
+Pièce d'amélioration - booster
+Pièce d'amélioration - moteur
+Pièce d'amélioration - canon
+Pièce d'amélioration - plaque
+Revolver amélioré
+Robe sainte améliorée
+Bouclier amélioré
+Chaussures améliorées
+Vêtements de voleur améliorés
+Boîte de vêtements de voleur améliorés
+Collant amélioré
+Boîte de collant amélioré
+Hache à deux mains améliorée
+Lance à deux mains améliorée
+Bâton à deux mains amélioré
+Épée à deux mains améliorée
+Marteau d'affinage de casque OS amélioré
+Marteau d'affinage d'arme OS amélioré
+Carte Urochs
+Cadeau VIP
+Cadeau du {0}e anniversaire VIP
+Boîte de bâtonnet biscuit de VIT
+Bénédiction de VIT
+Pierre de conversion de VIT (milieu)
+Pierre de conversion de VIT (milieu)
+Cadeau VVIP
+Cadeau du {0}e anniversaire VVIP
+Vajra
+Chapeau de la Saint-Valentin
+Cœur de la Saint-Valentin
+Parchemin de la Saint-Valentin
+Jeton de la Saint-Valentin
+Œuf de Valerian
+Manteau de Vali
+Armure de Valkyrie
+Cape de Valkyrie
+Diadème de Valkyrie
+Goutte de Valkyrie
+Bandeau à plume de Valkyrie
+Marteau de Valkyrie
+Armure de la Valkyrie Ingrid
+Fragment d'armure de la Valkyrie Ingrid
+Couteau de Valkyrie
+Manteau de Valkyrie
+Heaume de la Valkyrie Randgris
+Armure de la Valkyrie Reginleif
+Fragment d'armure de la Valkyrie Reginleif
+Anneau de Valkyrie
+Robe de Valkyrie
+Parchemin de Valkyrie
+Bouclier de Valkyrie
+Chaussures de Valkyrie
+Regret de Valkyrie
+Chaussures de la vallée
+Bravoure des héros antiques
+Damascus de l'assassin vaillant
+Katzbalger de l'Assaulter vaillant
+Arbalète de combat vaillante
+Poing de combat vaillant
+Lariat de combat vaillant
+Livre de stratégie de combat vaillant
+Guitare du champ de bataille vaillante
+Étoile du matin du champ de bataille vaillante
+Katar du carnage vaillant
+Lame du gladiateur vaillant
+Huuma Shuriken frontal vaillant
+Hache de bataille démente vaillante
+Boîte d'affinage vampire
+Heaume de Vanargand
+Carte Vanilaqus
+Glace à la vanille
+Cube d'ombre de Varetyr
+Parchemin de lance de Varetyr
+Pierre d'incantation variable (milieu)
+Pierre d'incantation variable (milieu)
+Pierre d'incantation variable (double)
+Pierre d'incantation variable (vêtement)
+Réduction du temps d'incantation variable (double)
+Carte Variant Dolor
+Carte Variant Plaga
+Carte Variant Twin Caput
+Carte Variant Venenum
+Boîte de chapeaux variés
+Jur variés
+Ticket Varmeal
+Marteau d'affinage d'armure de Varmundt
+Poupée en coton de Varmundt
+Aile de téléportation vers le manoir de Varmundt
+Cristal de Varmundt (poison) Lv {0}
+Note de Varmundt
+Boîte de runes de Varmundt
+Note de Varmundt
+Hache de Vecer
+Carte Velelling
+Vellelopy
+Carte Venedi
+Carte Venenum
+Essence de venin
+Puissance magique du venin
+Amélioration magique du venin
+Rune de venin
+Boîte de runes de venin ({0})
+Enchantement de rune de venin
+Fragment de rune de venin
+Amélioration de rune de venin
+Armure d'insecte venimeux
+Œuf porte-bonheur de Vénus
+Coda verdoyante
+Récompense d'activation de la vermine
+Récompense d'achèvement de la vermine
+Récompense de l'ensemble vermine {0}
+Carte Verporta
+Carte Verporte
+Noyau de Verus
+Chapeau poupée très mignonne
+Fer très dur
+Coquille violette très solide
+Bonbon très sucré
+Barre de bonbon très sucrée
+Cristal très inhabituel
