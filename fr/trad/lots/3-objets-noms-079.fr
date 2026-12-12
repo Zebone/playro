@@ -1,0 +1,250 @@
+Arme d'ombre de boomerang
+Lance de cavalerie boost-OS
+Lance de cavalerie boost-OSAD
+Masque booster type A
+Masque booster type B
+Masque booster type C
+Pierre de modification booster (physique)
+Écharpe booster type A
+Écharpe booster type B
+Écharpe booster type C
+Armure d'ombre booster
+Boucle d'oreille d'ombre booster
+Pendentif d'ombre booster
+Bouclier d'ombre booster
+Chaussures d'ombre booster
+Chaussures booster
+Hache boostée
+Arc boosté
+Dague boostée
+Queue de renard boostée
+Gatling boostée
+Guitare boostée
+Trou boosté
+Katar boosté
+Poing boosté
+Nindo boosté
+Baguette d'âme boostée
+Grimoire boosté
+Sphère boostée
+Bâton boosté
+Épée boostée
+Texte boosté
+Épée à deux mains boostée
+Fouet boosté
+Bottes du dirigeable
+Bottes du bien et du mal (Abyss Chaser)
+Bottes du bien et du mal (Arch Mage)
+Bottes du bien et du mal (Biolo)
+Bottes du bien et du mal (Cardinal)
+Bottes du bien et du mal (Dragon Knight)
+Bottes du bien et du mal (Elemental Master)
+Bottes du bien et du mal (Hyper Novice)
+Bottes du bien et du mal (Imperial Guard)
+Bottes du bien et du mal (Inquisitor)
+Bottes du bien et du mal (Meister)
+Bottes du bien et du mal (Night Watch)
+Bottes du bien et du mal (Shadow Cross)
+Bottes du bien et du mal (Shinkiro et Shiranui)
+Bottes du bien et du mal (Sky Emperor)
+Bottes du bien et du mal (Soul Ascetic)
+Bottes du bien et du mal (Spirit Handler)
+Bottes du bien et du mal (Troubadour et Trouvère)
+Bottes du bien et du mal (Windhawk)
+Bottes grises
+Bottes d'agilité inconnue
+Bottes de dextérité inconnue
+Bottes de vie inconnue
+Bottes de chance inconnue
+Bottes de puissance magique inconnue
+Bottes de puissance inconnue
+Armure d'ombre du maître archer
+Boucle d'oreille d'ombre du maître archer
+Pendentif d'ombre du maître archer
+Chaussures d'ombre du maître archer
+Arc écarlate
+Arc de Rudra
+Arc de Thanos
+Armure d'ombre de marque
+Bouclier d'ombre de marque
+Chaussures d'ombre de marque
+Cache-nez brave
+Chaussures braves
+Tenue brave
+Fard à paupières bleu vif
+Pendule brillant
+Ailes dorées brillantes
+Collier d'améthyste de lumière brillante
+Anneau d'améthyste de lumière brillante
+Collier d'aigue-marine de lumière brillante
+Anneau d'aigue-marine de lumière brillante
+Collier d'émeraude de lumière brillante
+Anneau d'émeraude de lumière brillante
+Collier de rubis de lumière brillante
+Anneau de rubis de lumière brillante
+Collier de saphir de lumière brillante
+Anneau de saphir de lumière brillante
+Collier de zircon de lumière brillante
+Anneau de zircon de lumière brillante
+Armure rapide brillante
+Épée large de Thanos
+Broche du héros
+Anneau marron de Kvasir
+Chapeau de mage marron
+Chapeau de magicien marron
+Baguette arc de brute
+Hache de brute
+Damascus de brute
+Mitrailleuse Gatling de brute
+Guitare de brute
+Arc de chasseur de brute
+Huuma Shuriken de brute
+Katar de brute
+Lariat de brute
+Lanceur de brute
+Étoile du matin de brute
+Pistolet de brute
+Fusil de brute
+Fusil à pompe de brute
+Lance de brute
+Parchemin de Bouddha
+Couronne de taureau
+Poing ardent-OS
+Poing ardent-OSAD
+Flamme éclatante
+Katana du tengu C
+Veau Anaconda
+Veau Diamond Back
+Veau King Cobra
+Veau Python
+Renard blanc apaisant
+Anneau du Cancer
+Cancer[
+Sac à bonbons (distance)
+Sac à bonbons (magie)
+Sac à bonbons (magique)
+Sac à bonbons (distance)
+Rapière canon-OS
+Rapière canon-OSAD
+Carotte en bouche
+Boucle d'oreille d'ombre de Canon de chariot
+Pendentif d'ombre de Canon de chariot
+Arme d'ombre de Canon de chariot
+Armure d'ombre de Tornade du chariot
+Bouclier d'ombre de Tornade du chariot
+Chaussures d'ombre de Tornade du chariot
+Carte de la ville du château
+Coiffe de chat
+Anneau de ruse du chat
+Hache à deux mains de chat - thon noir
+Parchemin œil de chat
+Modèle de queue de renard booster d'herbe à chat
+Armure d'ombre d'herbe à chat
+Bouclier d'ombre d'herbe à chat
+Arme d'ombre d'herbe à chat
+Couronne de joyau céleste
+Ruban de Celine
+Robe de Celine
+Ruban de Celine
+Boucle d'oreille d'ombre de centrage
+Pendentif d'ombre de centrage
+Armure en cuir de Cérès-LT
+Bâton booster de Chain Jack
+Boucle d'oreille d'ombre de Chain Press
+Pendentif d'ombre de Chain Press
+Arme d'ombre de Chain Press
+Boucle d'oreille d'ombre de chaîne
+Pendentif d'ombre de chaîne
+Arme d'ombre de chaîne
+Gant de champion
+Collier du chaos
+Épée du chaos
+Écharpe de supporter
+Écharpe de supporter II
+Écharpe de supporter III
+Écharpe de supporter IV
+Écharpe de supporter VI
+Écharpe de supporter VIII
+Écharpe de supporter
+Écharpe de supporter II
+Écharpe de supporter III
+Écharpe de supporter IV
+Écharpe de supporter VI
+Écharpe de supporter VIII
+Gant chimique
+Éventail fleur de cerisier
+Canne glaçante
+Canne glaçante-LT
+Feux d'artifice chinois
+Enveloppe du Nouvel An chinois
+Pastel chinois
+Armure de Chiyou
+Arbre gardien de Noël
+Œuf porte-bonheur chronosien
+Parchemin porte-bonheur chronosien
+Amulette de ver de terre dodu
+Boucle d'oreille d'ombre griffe de Chulho
+Pendentif d'ombre griffe de Chulho
+Diadème de Kriemhild
+Diadème de Kriemhild
+Carte de circuit-OS
+Carte de circuit-OSAD
+Circulation de la vie : automne
+Circulation de la vie : printemps
+Circulation de la vie : été
+Circulation de la vie : hiver
+Ruban agrume
+Huuma Shuriken de clarté
+Huuma Shuriken de clarté-LT
+Chapeau à plume classique
+Épée griffe
+Bottes du clergé
+Manteau du clergé
+Anneau du clergé
+Bouclier d'ombre astucieux
+Arme d'ombre astucieuse
+Sens horaire
+Éclatement de nuage
+Haut-de-forme trèfle
+Armure d'ombre de Cluster
+Bouclier d'ombre de Cluster
+Chaussures d'ombre de Cluster
+Armure d'ombre de souffle froid
+Bouclier d'ombre de souffle froid
+Chaussures d'ombre de souffle froid
+Collier de servitude
+Lunette de couleur (jRO)
+Gâteau de riz coloré
+Encyclopédie complète
+Bouclier d'ombre de concentration
+Arme d'ombre de concentration
+Boucle d'oreille d'ombre d'embrasement
+Pendentif d'ombre d'embrasement
+Protection de la constellation
+Armure critique convertible
+Aile critique convertible
+Armure magique convertible
+Aile magique convertible
+Armure physique convertible
+Aile physique convertible
+Boîte de chapeau FB cool
+Boîte de chapeau cool {0}
+Chapeau ballon de football cool
+Injection de liquide de refroidissement
+Bouclier de corail
+Couteau de jardin corrodé
+Armure d'ombre d'exorciste corrompu
+Arme d'ombre d'exorciste corrompu
+Tissu de rune de poison corrompu
+Costume morceau d'automne
+Costume mini-moi d'AI Nabi
+Costume toque universitaire (rouge)
+Costume sac d'aventure
+Costume mini-moi du pape aventurier
+Costume carte de l'aventurier
+Costume mini-moi d'Agnes
+Costume deux couettes aériennes (blond)
+Costume deux couettes aériennes (argent)
+Costume sac carré d'alchimiste
+Costume Alexandre
+Costume balai d'Alice
