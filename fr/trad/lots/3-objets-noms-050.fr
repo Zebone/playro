@@ -1,0 +1,250 @@
+Carte Geneticist Flamel(MVP)
+Guitare de la brise douce
+Cœur doux
+Fez de gentleman
+Récompense d'activation de Geoborg
+Récompense d'achèvement de Geoborg
+Bandeau de géographe
+Gerhard Von Deviruchi XIII
+Souvenir de Gertie
+Chapeau de recruteur de petite amie
+Bandana fantôme
+Carte Ghost Cube
+Effet fantôme (milieu)
+Effet fantôme (milieu)
+Herbe fantôme
+Artefact du navire fantôme (capitaine du navire fantôme)
+Carte Ghost Wolf
+Fantôme de l'illusion
+Ballon de Ghostring
+Tenue de Ghostring
+Hache géante
+Lot de géant A
+Carte Giant Caput
+Encyclopédie géante
+Boîte de grande aile de mouche
+Boîte de {0} grandes ailes de mouche
+Heaume géant
+Œuf de Giant Hornet
+Lance de cavalerie géante
+Feuille géante de l'herbe d'immortalité
+Bouclier géant
+Protection du géant
+Cadeau nouveau départ
+Cadeau d'excuses
+Cadeau d'Izlude
+Bottes gigantesques
+Parchemin de combinaison de souffle du serpent gigantesque
+Lame gigantesque
+Arc gigantesque
+Boucle d'oreille d'ombre gigantesque
+Pendentif d'ombre gigantesque
+Poupée fille
+Nœud chinois de la fille
+Journal de la fille
+Naïveté de la fille
+Œuf sélection filles II
+Œuf sélection filles III
+Œuf sélection filles IV
+Extrait de Glacia
+Récompense d'activation du glacier
+Cube d'affinage +{0} d'armure du glacier
+Récompense d'achèvement du glacier
+Récompense d'activation quotidienne du glacier
+Récompense d'achèvement quotidienne du glacier
+Puissance miaou de fleur glaciaire (AGI)
+Puissance miaou de fleur glaciaire (au-dessus de tout)
+Puissance miaou de fleur glaciaire (délai après compétence)
+Puissance miaou de fleur glaciaire (force totale)
+Puissance miaou de fleur glaciaire (attaque)
+Puissance miaou de fleur glaciaire (berserker)
+Puissance miaou de fleur glaciaire (CON et CRT)
+Puissance miaou de fleur glaciaire (incantateur)
+Puissance miaou de fleur glaciaire (DEX)
+Puissance miaou de fleur glaciaire (défense)
+Puissance miaou de fleur glaciaire (archer expert)
+Puissance miaou de fleur glaciaire (rapide)
+Puissance miaou de fleur glaciaire (fatal)
+Puissance miaou de fleur glaciaire (esprit combatif)
+Puissance miaou de fleur glaciaire (incantation fixe)
+Puissance miaou de fleur glaciaire (grand mage)
+Puissance miaou de fleur glaciaire (gardien)
+Puissance miaou de fleur glaciaire (attaque guidée)
+Puissance miaou de fleur glaciaire (INT)
+Puissance miaou de fleur glaciaire (intelligence)
+Puissance miaou de fleur glaciaire (LUK)
+Puissance miaou de fleur glaciaire (défense magique)
+Puissance miaou de fleur glaciaire (force magique)
+Puissance miaou de fleur glaciaire (puissance magique)
+Puissance miaou de fleur glaciaire (résistance magique)
+Puissance miaou de fleur glaciaire (tireur d'élite)
+Puissance miaou de fleur glaciaire (mental)
+Puissance miaou de fleur glaciaire (Over Power)
+Puissance miaou de fleur glaciaire (POW et STA)
+Puissance miaou de fleur glaciaire (défense physique)
+Puissance miaou de fleur glaciaire (force physique)
+Puissance miaou de fleur glaciaire (puissance physique)
+Puissance miaou de fleur glaciaire (résistance physique)
+Puissance miaou de fleur glaciaire (force de puissance)
+Puissance miaou de fleur glaciaire (puissant)
+Puissance miaou de fleur glaciaire (robuste)
+Puissance miaou de fleur glaciaire (SPL et WIS)
+Puissance miaou de fleur glaciaire (STR)
+Puissance miaou de fleur glaciaire (vitesse)
+Puissance miaou de fleur glaciaire (sort)
+Puissance miaou de fleur glaciaire (VIT)
+Puissance miaou de fleur glaciaire (vitalité)
+Puissance miaou de fleur glaciaire (mage)
+Puissance miaou de fleur glaciaire (tireur)
+Puissance miaou de fleur glaciaire (guerrier)
+Puissance miaou de fleur glaciaire (Tir enflammé)
+Sort de fleur glaciaire (Flamme abyssale)
+Sort de fleur glaciaire (Explosion de flammes ardentes)
+Sort de fleur glaciaire (Rupture en poursuite)
+Sort de fleur glaciaire (Tir en poursuite)
+Sort de fleur glaciaire (Matraquage de Chulho)
+Sort de fleur glaciaire (Entaille en croix)
+Sort de fleur glaciaire (Divinus Flos)
+Sort de fleur glaciaire (Percée draconique)
+Sort de fleur glaciaire (Explosion de poussière)
+Sort de fleur glaciaire (Canonnade d'énergie)
+Sort de fleur glaciaire (Hit and Sliding)
+Sort de fleur glaciaire (Puissance spirituelle de Hyunrok)
+Sort de fleur glaciaire (Croix impériale)
+Sort de fleur glaciaire (Pression impériale)
+Sort de fleur glaciaire (Chute de minuit)
+Sort de fleur glaciaire (Poudre mystérieuse)
+Sort de fleur glaciaire (Coup puissant)
+Sort de fleur glaciaire (Lance radieuse)
+Sort de fleur glaciaire (Rhythmic Wave)
+Sort de fleur glaciaire (Frappe de charge)
+Sort de fleur glaciaire (Lune céleste)
+Sort de fleur glaciaire (Soleil céleste)
+Sort de fleur glaciaire (Coup de pied de lumière stellaire)
+Sort de fleur glaciaire (Tir sauvage)
+Sort de fleur glaciaire (ATK)
+Sort de fleur glaciaire (Dague de l'abîme)
+Sort de fleur glaciaire (Carré de l'abîme)
+Sort de fleur glaciaire (Acidified Zone)
+Sort de fleur glaciaire (Adoramus)
+Sort de fleur glaciaire (délai après compétence)
+Sort de fleur glaciaire (Trait visé)
+Sort de fleur glaciaire (Arbitrium)
+Sort de fleur glaciaire (Canon de bras)
+Sort de fleur glaciaire (Tempête de flèches)
+Sort de fleur glaciaire (vitesse d'attaque)
+Sort de fleur glaciaire (Hache boomerang)
+Sort de fleur glaciaire (Piétinement à la hache)
+Sort de fleur glaciaire (Tornade de hache)
+Sort de fleur glaciaire (Coup dans le dos)
+Sort de fleur glaciaire (Point de bannissement)
+Sort de fleur glaciaire (CRI)
+Sort de fleur glaciaire (Lance canon)
+Sort de fleur glaciaire (Canon de chariot)
+Sort de fleur glaciaire (Tornade du chariot)
+Sort de fleur glaciaire (Météore d'herbe à chat)
+Sort de fleur glaciaire (Tir en réaction en chaîne)
+Sort de fleur glaciaire (Hache-hache)
+Sort de fleur glaciaire (Chulho)
+Sort de fleur glaciaire (griffe)
+Sort de fleur glaciaire (Comète)
+Sort de fleur glaciaire (Embrasement)
+Sort de fleur glaciaire (Entaille riposte)
+Sort de fleur glaciaire (Herbe folle)
+Sort de fleur glaciaire (Crescive Bolt)
+Sort de fleur glaciaire (Impact en croix)
+Sort de fleur glaciaire (Pluie en croix)
+Sort de fleur glaciaire (Lacération en croix)
+Sort de fleur glaciaire (Entaille en croix)
+Sort de fleur glaciaire (Crystal Magic)
+Sort de fleur glaciaire (Explosion maudite)
+Sort de fleur glaciaire (Coup adroit)
+Sort de fleur glaciaire (Poussière de diamant)
+Sort de fleur glaciaire (Tempête de diamants)
+Sort de fleur glaciaire (Double coup de bowling)
+Sort de fleur glaciaire (Double entaille)
+Sort de fleur glaciaire (Queue du dragon)
+Sort de fleur glaciaire (Double lumière)
+Sort de fleur glaciaire (Foreuse de terre)
+Sort de fleur glaciaire (Poussée de terre)
+Sort de fleur glaciaire (Tombe de terre)
+Sort de fleur glaciaire (Sceau de terre)
+Sort de fleur glaciaire (Elemental Spell)
+Sort de fleur glaciaire (Espa)
+Sort de fleur glaciaire (Eswhoo)
+Sort de fleur glaciaire (Entaille éternelle)
+Sort de fleur glaciaire (Exorcisme de l'âme malveillante)
+Sort de fleur glaciaire (Exploding Flake Wind)
+Sort de fleur glaciaire (Explosion dévastatrice)
+Sort de fleur glaciaire (Poudre explosive)
+Sort de fleur glaciaire (Extermination)
+Sort de fleur glaciaire (foi)
+Sort de fleur glaciaire (Menace fatale)
+Sort de fleur glaciaire (Pluie de plumes)
+Sort de fleur glaciaire (Bombe leurre)
+Sort de fleur glaciaire (Danse du feu)
+Sort de fleur glaciaire (Flame Ice Wind)
+Sort de fleur glaciaire (Flare Magic)
+Sort de fleur glaciaire (Flash Falling)
+Sort de fleur glaciaire (Framen)
+Sort de fleur glaciaire (Croc frénétique)
+Sort de fleur glaciaire (Tir frénétique)
+Sort de fleur glaciaire (Tempête de vent)
+Sort de fleur glaciaire (Rayon de la Genèse)
+Sort de fleur glaciaire (Nova glaciaire)
+Sort de fleur glaciaire (Éclat glaciaire)
+Sort de fleur glaciaire (grenade)
+Sort de fleur glaciaire (Taille et tranche)
+Sort de fleur glaciaire (Marteau de Dieu)
+Sort de fleur glaciaire (faucon)
+Sort de fleur glaciaire (Hell's Jack)
+Sort de fleur glaciaire (Hesperus Lit)
+Sort de fleur glaciaire (Frappe Hogogong)
+Sort de fleur glaciaire (Croix sacrée)
+Sort de fleur glaciaire (Cent lances)
+Sort de fleur glaciaire (Huuma Shuriken)
+Sort de fleur glaciaire (Brise de Hyunrok)
+Sort de fleur glaciaire (Canon de Hyunrok)
+Sort de fleur glaciaire (Éclaboussure de glace)
+Sort de fleur glaciaire (Rupture d'ignition)
+Sort de fleur glaciaire (Illusion Soul Magic)
+Sort de fleur glaciaire (Cratère d'impact)
+Sort de fleur glaciaire (Judex)
+Sort de fleur glaciaire (Judgement)
+Sort de fleur glaciaire (Jupitel Thunder)
+Sort de fleur glaciaire (Flèche de poing)
+Sort de fleur glaciaire (Poing propulsé)
+Sort de fleur glaciaire (kunai)
+Sort de fleur glaciaire (Terre de foudre)
+Sort de fleur glaciaire (Seigneur vermillon)
+Sort de fleur glaciaire (Frappe de carotte lunatique)
+Sort de fleur glaciaire (MATK)
+Sort de fleur glaciaire (Broyeur de folie)
+Sort de fleur glaciaire (Chargeur pour un)
+Sort de fleur glaciaire (magique - élément)
+Sort de fleur glaciaire (magique - race)
+Sort de fleur glaciaire (magique - taille)
+Sort de fleur glaciaire (Épines chaotiques)
+Sort de fleur glaciaire (Méga coup sonique)
+Sort de fleur glaciaire (Furie métallique)
+Sort de fleur glaciaire (Son métallique)
+Sort de fleur glaciaire (Tempête de météores)
+Sort de fleur glaciaire (Meteor Thunder)
+Sort de fleur glaciaire (Écrasement puissant)
+Sort de fleur glaciaire (Moon Kick)
+Sort de fleur glaciaire (lune)
+Sort de fleur glaciaire (Napalm Gravitation)
+Sort de fleur glaciaire (Ninja Cannon)
+Sort de fleur glaciaire (Une seule balle)
+Sort de fleur glaciaire (Marque suprême)
+Sort de fleur glaciaire (Sur-entaille)
+Sort de fleur glaciaire (Petitio)
+Sort de fleur glaciaire (physique - élément)
+Sort de fleur glaciaire (physique - race)
+Sort de fleur glaciaire (physique - taille)
+Sort de fleur glaciaire (Coup de bec)
+Sort de fleur glaciaire (Tir d'aileron)
+Sort de fleur glaciaire (Destructeur de poison)
+Sort de fleur glaciaire (Coup puissant tournoyant)
+Sort de fleur glaciaire (Prominence Burst)
+Sort de fleur glaciaire (Onde psychique)
