@@ -65,7 +65,7 @@ Entaille en croix
 Esprit du Croisé
 Culture
 Guérison
-Les dégâts augmentent en outre selon le ^CC6600niveau de base^777777 et la ^CC6600VIT^777777 de l'^0000FFHomunculus^777777.^000000
+Les dégâts augmentent en outre selon l'^0000FFHomunculus (^CC6600niveau de base^777777 et ^CC6600VIT^777777).^000000
 Leçon de danse
 Défenseur
 Défenseur (aura défensive)
