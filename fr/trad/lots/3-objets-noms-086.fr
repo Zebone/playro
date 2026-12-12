@@ -1,0 +1,250 @@
+Masse d'Eden I
+Masse d'Eden II
+Masse d'Eden III
+Revolver d'Eden I
+Revolver d'Eden II
+Revolver d'Eden III
+Sabre d'Eden I
+Sabre d'Eden II
+Sabre d'Eden III
+Slayer d'Eden I
+Slayer d'Eden II
+Slayer d'Eden III
+Lance d'Eden I
+Bâton d'Eden I
+Bâton d'Eden II
+Bâton d'Eden III
+Hache à deux mains d'Eden I
+Fouet d'Eden I
+Armure d'ombre d'Effltio
+Chaussures d'ombre d'Effltio
+Crépinette d'œuf
+Mini-chapeau œuf
+Sceau des huit trigrammes
+Mante d'Einherjar
+Modèle de queue de renard élaboré
+Renard électrique-OS
+Renard électrique-OSAD
+Origine élémentaire
+Boucle d'oreille booster élémentaire
+Cache-nez booster élémentaire
+Robe booster élémentaire
+Chaussures booster élémentaires
+Origine élémentaire
+Possession élémentaire
+Anneau élémentaire
+Bâton booster de sort élémentaire
+Esprits élémentaires
+Fiole vide
+Livre envahi
+Arc envahi
+Dague envahie
+Queue de renard envahie
+Huuma Shuriken envahi
+Instrument envahi
+Katar envahi
+Poing envahi
+Masse envahie
+Fusil envahi
+Lance envahie
+Bâton envahi
+Épée envahie
+Hache à deux mains envahie
+Lance à deux mains envahie
+Bâton à deux mains envahi
+Épée à deux mains envahie
+Fouet envahi
+Fin de l'horizon (jRO)
+Fin du monde
+Marteau-piqueur moteur
+Tissu de rune de poison corrompu gravé
+Armure de rune de terre ardente gravée
+Tenue de rune de tempête glacée gravée
+Armure d'écailles de Naga gravée
+Bouclier d'écailles de Naga gravé
+Gant d'Orlean gravé
+Robe d'Orlean gravée
+Serveur d'Orlean gravé
+Corsage de Pinguicula gravé
+Robe de rune de purification de l'âme gravée
+Manteau de survie gravé
+Broche goutte d'eau gravée
+Cape magique réformatrice améliorée
+Anneau du seigneur des flammes amélioré
+Anneau de résonance amélioré
+Bottes du gardien du temps améliorées
+Chapeau du gardien du temps amélioré
+Manteau du gardien du temps amélioré
+Robe du gardien du temps améliorée
+Bouclier du gardien du temps amélioré
+Bottes du gardien du temps améliorées
+Chapeau du gardien du temps amélioré
+Manteau du gardien du temps amélioré
+Robe du gardien du temps améliorée
+Bouclier du gardien du temps amélioré
+Bottes magiques entrelacées
+Chaussures magiques entrelacées
+Armure magique entrelacée
+Manteau magique entrelacé
+Cache-nez magique entrelacé
+Robe magique entrelacée
+Contondant de l'envie
+Boîte d'échange de Brisingamen éphémère
+Boîte d'échange de Megingjord éphémère
+Boîte d'échange de Megingjord éphémère
+Boîte de costume de l'équinoxe
+Livre de sorts de réparation d'équipement
+Robe de l'effaceur
+Collier érodé
+Peau d'Érymanthe
+Bâton booster d'Es
+Armure d'ombre d'Es
+Bouclier d'ombre d'Es
+Arme d'ombre d'Es
+Espetar
+Bouclier d'esprit
+Établir
+Estal
+Boucle d'oreille d'ombre de Entaille éternelle
+Pendentif d'ombre de Entaille éternelle
+Anneau de tout
+Bâton booster de malédiction maléfique
+Boucle d'oreille d'ombre de malédiction maléfique
+Pendentif d'ombre de malédiction maléfique
+Chaussures d'ombre de malédiction maléfique
+Gant maléfique
+Gant de fil maléfique
+Armure d'excellente dextérité
+Grande épée d'exécution
+Arme d'ombre d'eau bénite du bourreau
+Cotte d'Exia
+Yeux du ninja exilé
+Cape Doram exclusive
+Chaussures Doram exclusives
+Exodus Joker XIII
+Armure d'ombre de Exorcisme de l'âme malveillante
+Chaussures d'ombre de Exorcisme de l'âme malveillante
+Armure d'ombre d'exorciste corrompue
+Bible d'exorciste
+Bible d'exorciste-LT
+Chaussures d'exorciste
+Armure temporelle exotique-LT
+Bottes temporelles exotiques-LT
+Manteau temporel exotique-LT
+Cotte des Exousiai
+Bouclier d'ombre d'expérience
+Arme d'ombre d'expérience
+Casquette chèvre expérimentale
+Boucle d'oreille d'ombre d'explosion
+Pendentif d'ombre d'explosion
+Boucle d'oreille d'ombre explosive
+Pendentif d'ombre explosif
+Œil de Junon
+Œil de Junon
+Yeux d'illusion
+Corne de la reine Faceworm
+Souffle de Fafnir
+Heaume de Fafnir
+Écaille de Fafnir
+Armure de l'étoile pâle
+Robe de l'étoile pâle
+Tenue de l'étoile pâle
+Fée d'Eden
+Faux pot en alliage-LT
+Tireur Falken
+Manteau de protection déchu
+Anneau du séraphin déchu
+Falx
+Casquette de justicier Farfalle
+Farthezan
+Armure d'ombre du maître fatal
+Boucle d'oreille d'ombre du maître fatal
+Pendentif d'ombre du maître fatal
+Chaussures d'ombre du maître fatal
+Fataliste
+Fataliste-LT
+Bouclier à plumes
+Plume en bouche
+Boucle d'oreille d'ombre de feinte
+Pendentif d'ombre de feinte
+Arme d'ombre de feinte
+Gant de combattante
+Ballon Poring femelle
+Chaîne de Fenrir
+Bâton de Fenrir
+Bottes de Ferlock (jRO)
+Manteau de Ferlock (jRO)
+Tenue de Ferlock
+Tenue de Ferlock (jRO)
+Bandeau de Ferra (N-OSM)
+Boîte de manuels de terrain [{0}]
+Boîte de manuels de terrain {0}
+Armure de rune de terre ardente
+Anneau de la flamme ardente et du démon blanc
+Cinquième élément
+Gant de combattant
+Bandage du dieu combattant
+Finisseur
+Boucle d'oreille d'ombre de souffle de feu
+Pendentif d'ombre de souffle de feu
+Arme d'ombre de souffle de feu
+Mitrailleuse Gatling booster de Pluie de feu
+Armure de rune de feu
+Bottes de rune de feu
+Manteau de rune de feu
+Armure d'ombre de premier courant explosif
+Bouclier d'ombre de premier courant explosif
+Arme d'ombre de premier courant explosif
+Arme d'ombre filet à insectes de pêche
+Armure d'ombre de bombe de flamme
+Chaussures d'ombre de bombe de flamme
+Boîte de gemme de flamme
+Aile d'ange battante
+Boucle d'oreille d'ombre de Flare Bloom
+Pendentif d'ombre de Flare Bloom
+Boucle d'oreille d'ombre de Flare Dance
+Pendentif d'ombre de Flare Dance
+Chaussures d'ombre de Flare Dance
+Gioia flottante
+Sphères de tai-chi flottantes
+Floraison
+Parchemin floral
+Chaussures pissenlit duveteuses
+Chaussures poisson duveteuses
+Pyjama requin duveteux
+Lance bloquante Flush
+Broyeur à boulons Flush
+Revolver à boulons Flush
+Tireur à boulons Flush
+Épée griffe Flush
+Bâton détecteur Flush
+Huuma Shuriken broyeur Flush
+Détecteur de joyaux Flush Mk{0}
+Détecteur de métaux Flush MK{0}
+Détecteur de métaux Flush MK{0}-{1}
+Marteau en caoutchouc Flush
+Queue de renard de sécurité Flush
+Poing de sécurité Flush
+Luth de sécurité Flush
+Manuel de sécurité Flush
+Sabre de sécurité Flush
+Fouet de sécurité Flush
+Hache-scie Flush
+Baguette de soudure Flush
+Boucle d'oreille d'ombre de concentration
+Pendentif d'ombre de concentration
+Chaîne de pied
+Grimoire interdit
+Condensateur de force
+Livre fortifié
+Claymore fortifiée
+Dague fortifiée
+Tranchant fortifié
+Baguette fortifiée
+Lance fortifiée
+Bâton fortifié
+Baguette fortifiée
+Fortrage
+Armure d'ombre des quatre dieux porteurs
+Chaussures d'ombre des quatre dieux porteurs
+Boîte de trèfle à quatre feuilles en bouche {0}
