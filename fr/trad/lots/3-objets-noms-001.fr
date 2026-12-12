@@ -1,0 +1,250 @@
+Chapeau non identifié
+Chapeau
+Ruban non identifié
+Accessoire non identifié
+Vêtement non identifié
+Accessoire
+Armure non identifiée
+Casque non identifié
+Chaussures non identifiées
+Ruban
+Bâton non identifié
+Masque non identifié
+Casque
+Épée non identifiée
+Serre-tête non identifié
+Masque
+Serre-tête
+Vêtement
+Dague non identifiée
+Chaussures
+Accessoire d'ombre non identifié
+Épée
+Armure d'ombre non identifiée
+Habit
+Lance non identifiée
+Arc non identifié
+Arme d'ombre non identifiée
+Dague
+Boule de loto {0}
+Masse non identifiée
+Chaussures d'ombre non identifiées
+Bouclier non identifié
+Bâton
+Livre non identifié
+Lunettes non identifiées
+Hache non identifiée
+Lunettes
+Bouclier
+Bouclier d'ombre non identifié
+Katar non identifié
+Masse
+Armure
+Certificat d'armure sûre jusqu'à +{0}
+Certificat d'arme sûre jusqu'à +{0}
+Lance
+Carte du royaume
+Fouet non identifié
+Arc
+Poing non identifié
+Instrument non identifié
+Hache
+Pendentif d'ombre non identifié
+Boîte de pierres d'enchantement de costume {0}
+Armure d'ombre
+Katar
+Arme d'ombre
+Boîte bonus {0}
+Accessoire d'ombre
+Huuma Shuriken non identifié
+Revolver non identifié
+Bouclier d'ombre
+Livre
+Booster ({0})
+Chaussures d'ombre
+Fouet
+Fusil non identifié
+AGI+{0}
+DEX+{0}
+INT+{0}
+LUK+{0}
+STR+{0}
+VIT+{0}
+Poing
+Instrument de musique
+Boîte de montée de niveau ({0})
+Ticket de mission {0}
+Carte chinoise {0}
+Revolver
+Strophe du printemps {0}
+Mitrailleuse Gatling non identifiée
+Fusil à pompe non identifié
+Colis de l'étranger {0}
+Huuma Shuriken
+Lance-grenades non identifié
+Parchemin d'archer {0}
+Barrière de la constellation ({0})
+Parchemin d'escrimeur {0}
+Livre de cuisine niveau {0}
+Vie d'automne Lv {0}
+Vie de printemps Lv {0}
+Vie d'été Lv {0}
+Vie d'hiver Lv {0}
+MDEF+{0}
+Fruit magique Lv {0}
+Bonté de papier
+Fruit physique Lv {0}
+Parchemin de lancier {0}
+Boîte de présence du {0}e anniversaire - jour {1}
+Boîte de premiers secours ({0})
+MATK+{0}%
+ATK+{0}%
+Yuebing
+Boîte de soutien à la progression ({0})
+DEF+{0}
+Ticket de fin de l'épisode {0}
+Coupon gratuit {0}
+Boîte de montée de niveau (Lv{0})
+Orbe mystique
+Réacteur de récupération {0}
+Boîte de noyau de Vesper raffiné {0}
+Bon
+Boîte d'écharpe de supporter
+Lv{0}
+Pack de costumes Nyangvine à points I (boîte de pierres {0})
+Pack de costumes Nyangvine à points II (boîte de pierres {0})
+Pack de costumes Nyangvine à points III (boîte de pierres {0})
+Orbe de puissance Lv{0}
+Orbe de sort Lv{0}
+Sort {0}
+Booster ({0})
+Boîte de parchemins de Ruée d'adrénaline ({0})
+Boîte de parchemins de Bénédiction ({0})
+Ballon de costume rang {0}
+Boîte de grandes ailes de mouche ({0})
+Boîte de parchemins de Cupidité ({0})
+Boîte de présence {0} jours
+Gâteau de lune à lettres
+Fusil
+Parchemin de téléportation
+Boîte de parchemins de téléportation
+Noyau de Vesper {0}
+[Limité] Pack de fruits Nyangvine I (boîte de pierres {0})
+[Limité] Pack de fruits Nyangvine II (boîte de pierres {0})
+[Limité] Pack de fruits Nyangvine III (boîte de pierres {0})
+Pack {0} heures vol. {1}
+Boîte de scorpions du désert à la vapeur ({0})
+Boîte de cocktails souffle du dragon ({0})
+Boîte de toniques de Hwergelmir ({0})
+Boîte de petites potions de vie ({0})
+Boîte de langues à la vapeur ({0})
+Pack Vigorgra vol. {0}
+Pack {0} heures vol. {1}
+Boîte de parchemins d'Aspersio ({0})
+Boîte de cartes Kafra ({0})
+Boîte de parchemins de Bourbier ({0})
+Boîte de parchemins de Marche du vent ({0})
+Joyau aigu Lv {0}
+Aigu {0} Lv
+Joyau adamantin Lv {0}
+Joyau d'affection Lv {0}
+Affection {0} Lv
+ArchLine {0} Lv
+Boîte de miroirs convexes ({0})
+Rune de poison corrompu Lv {0}
+Boîte de pierres d'enchantement de costume {0}
+Bénédiction du rêve {0}
+Boîte de parchemins de téléportation de donjon II ({0})
+Archer expert {0}
+Joyau d'attaque féroce Lv {0}
+Rune de terre ardente Lv {0}
+Esprit combatif {0}
+Boîte cadeau
+Joyau de grand artisan Lv {0}
+Rune de tempête glacée Lv {0}
+Boîte de manuels de combat JOB ({0})
+Friandise de lune à lettres {0}
+Prime niveau {0}
+Boîte de loto {0}
+Joyau d'essence magique Lv {0}
+Essence magique {0} Lv
+Graine magique Lv {0}
+Orbe magique Lv{0}
+Joyau de maître archer Lv {0}
+MaxHP+{0}%
+Boîte de potions mentales ({0})
+Joyau de courage Lv {0}
+Courage {0} Lv
+Boîte de parchemins d'œuf de familier {0}
+Graine physique Lv {0}
+Résistance aux joueurs {0}
+Résistance aux joueurs +{0}%
+Fragment d'archive
+Boîte de chat tombant raffiné
+Tranchant Lv {0}
+Tranchant {0}
+Orbe de tireur Lv{0}
+Rune de purification de l'âme Lv {0}
+Joyau de sort Lv {0}
+Sort Lv {0}
+Super œuf de familier {0}
+Joyau de ténacité Lv {0}
+Boîte de bénédictions de Tyr ({0})
+Orbe de guerrier Lv{0}
+Adamantin {0} Lv
+Série fantaisie {0}
+Chocolat fait main
+Boîte de parchemins d'Augmentation d'agilité ({0})
+Boîte de parchemins d'œuf de familier
+Boîte de rations premium ({0} jours)
+Fusil à pompe
+Boîte de ragoûts d'immortalité ({0})
+Boîte d'abrasifs ({0})
+Carte bleue {0}
+Boîte de cartes de Noël
+Boîte de costume {0}
+Boîte de livraison
+Cocktail souffle du dragon
+Rapport d'expédition vol. {0}
+FLEE+{0}
+Boîte d'anneau R de Freya
+Boîte de bracelet spirituel de Freya
+Boîte de diadème spirituel de Freya
+Boîte de robe spirituelle de Freya
+Boîte de sandales spirituelles de Freya
+Boîte d'écharpe spirituelle de Freya
+Boîte de bouclier spirituel de Freya
+Tonique de Hwergelmir
+Boîte de potions de vie moyennes ({0})
+Boîte de neuralyseur
+Boîte de pièces PC Café {0}
+Morceau de parchemin étrange {0}
+Rubis arc-en-ciel
+Ruban
+Boost de stat {0}
+Langue à la vapeur
+Coup puissant {0}
+Boîte de super œufs de familier carte {0}
+Super œuf de familier carte {0}
+Boîte de super œufs de familier {0}
+Boîte de jetons de Siegfried ({0})
+Plaque transparente
+Carte au trésor {0}
+Boîte de noyau de Vesper {0}
+Boîte de queues de Nine Tail cuites ({0})
+Biscuit de la fortune
+Boîte de fioles de poison ({0})
+Tube à essai inconnu
+Emblème commémoratif {0}e rang
+Marteau d'échange de ticket d'affinage d'arme +{0} Lv{1}
+Boîte de soutien à l'aventurier ({0})
+Boîte d'anneau tout-en-un
+Boîte d'ailes de papillon bleu ({0})
+Boîte de chewing-gum
+Boîte de chewing-gum ({0})
+Boîte de masque papillon
+Boîte de claymore
+Boîte de Damascus
+Boîte de parchemins de téléportation de donjon ({0})
+Boîte d'elunium enrichi ({0})
+Boîte d'oridecon enrichi ({0})
