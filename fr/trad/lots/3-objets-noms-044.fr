@@ -1,0 +1,250 @@
+Œuf de Dancing Marionette
+Acide dangereux
+Parchemin d'œuf de familier dangereux
+Âge sombre
+Basilium sombre
+Bible sombre
+Livre sombre
+Boîte de boulet de canon sombre
+Carte Dark Face Worm
+Carte Dark Face Worm (jRO)
+Œuf de costume fantaisie sombre
+Œuf de Dark Illusion
+Œuf de Dark Lord
+Œuf de Dark Priest
+Heaume de Randgris sombre
+Morceau d'écaille rouge sombre
+Rose sombre
+Chapeau du seigneur serpent noir
+Pierre sombre
+Dispositif de réglage de Canon des ténèbres
+Yeux des ténèbres
+Heaume des ténèbres
+Parchemin des ténèbres
+Morceau d'écaille rouge sombre
+Carte Data Recovery
+Bouclier de David
+Bâton de Dea
+Boîte de branches mortes {0}
+Cuillère du mort
+Carte Deadre
+Carte Deadsera
+Carte Deadween
+Corsage de la mort
+Conduite de la mort
+Essence de mort
+Feu de la mort
+Guidance de la mort
+Boucle de la mort
+Note de la mort
+Rune de mort
+Boîte de runes de mort ({0})
+Enchantement de rune de mort
+Fragment de rune de mort
+Amélioration de rune de mort
+Carte Death Witch
+Poisson des profondeurs pourri
+Boîte porte-bonheur de décembre
+Boîte de costume robotique de décembre
+Géographe décoratif
+Cloche dorée décorative
+Champignon décoratif
+Réduit l'incantation fixe
+Insigne croisé
+Anneau croisé
+Boîte d'anneau croisé II
+Boîte d'anneau croisé {0}
+Boîte de runes des profondeurs abyssales
+Serre-tête ange profond
+Lunettes de soleil bleu profond
+Cristal de froid profond
+Énergie de froid profond
+Essence de froid profond
+Rune de froid profond
+Spécimen de froid profond
+Cristal de corruption profonde
+Énergie de corruption profonde
+Essence de corruption profonde
+Rune de corruption profonde
+Spécimen de corruption profonde
+Cristal de terre profonde
+Énergie de terre profonde
+Essence de terre profonde
+Rune de terre profonde
+Spécimen de terre profonde
+Cristal de flamme profonde
+Énergie de flamme profonde
+Essence de flamme profonde
+Rune de flamme profonde
+Spécimen de flamme profonde
+Cristal de poison profond
+Énergie de poison profond
+Essence de poison profond
+Rune de poison profond
+Cristal de purification profonde
+Énergie de purification profonde
+Essence de purification profonde
+Rune de purification profonde
+Spécimen purifié profond
+Crabe des profondeurs
+Carte Deep Sea Deviace
+Carte Deep Sea King Dramoh
+Carte Deep Sea Kraken
+Patte de Kraken des profondeurs
+Carte Deep Sea Marse
+Carte Deep Sea Merman
+Carte Deep Sea Obeaune
+Carte Deep Sea Phen
+Carte Deep Sea Sedora
+Coquillages des profondeurs
+Carte Deep Sea Sropho
+Carte Deep Sea Strouf
+Carte Deep Sea Swordfish
+Carte Deep Sea Witch
+Couronne de la sorcière des profondeurs
+Cristal d'âme profonde
+Énergie d'âme profonde
+Essence d'âme profonde
+Rune d'âme profonde
+Spécimen d'âme profonde
+Cristal de tempête profonde
+Énergie de tempête profonde
+Essence de tempête profonde
+Rune de tempête profonde
+Spécimen de tempête profonde
+Spécimen de venin profond
+Ragoût de viande au goût intense
+Boîte de booster par défaut
+Boîte de parchemins de défense II
+Boîte de parchemins de défense II ({0})
+Boîte de parchemins de défense III
+Boîte de parchemins de défense III ({0})
+Boîte de {0} parchemins de défense
+Pierre de défense (milieu)
+Chapeau poupée de Defolty
+Maïs délicieux
+Jus délicieux
+Sucette délicieuse
+Viande délicieuse
+Porc délicieux
+Bénédiction des semi-humains
+Récompense d'activation du demi-dieu
+Récompense d'achèvement du demi-dieu
+Récompense de l'ensemble demi-dieu {0}
+Bénédiction des démons
+Carte Demon God's Apostle Ahat
+Carte Demon God's Apostle Shinaim
+Arc du dieu démon
+Dague du dieu démon
+Marteau du dieu démon
+Katar du dieu démon
+Épée à deux mains du dieu démon
+Serre-tête de démon
+Marteau d'affinage du château du roi démon
+Masque de démon
+Pack de démon
+Cube de remodelage de tir du pourfendeur de démons
+Lunettes de démon
+Main de démon
+Masque de démon
+Anneau de démon
+Essence démoniaque
+Chaussures de démoniste
+Dendeng balado
+Boîte de poupée d'Alice déprimée
+Gravure d'armure de rune des profondeurs
+Boîte de runes des profondeurs
+Matériaux de recherche du {0}er étage des profondeurs
+Prince du désert
+Œuf de Desert Wolf
+Carte Despair God Morocc
+Parchemin de destruction
+Fragment de carte du diable
+Pack du diable
+Casquette de l'école des diables
+Boîte A de l'adorateur du diable
+Heaume d'os du diable
+Sbire du diable
+Symbole du diable
+Ballon de Devilring
+Chapeau de Devilring
+Ballon de Deviruchi
+Chapeau de Deviruchi
+Casque audio de Deviruchi
+Rosée du vieil arbre
+Pierre de dextérité (milieu)
+Pierre de dextérité (milieu)
+Armure d'ombre adroite
+Arme d'ombre adroite
+Poche Dgrade
+Armure de Diabolus
+Bottes de Diabolus
+Manteau de Diabolus
+Anneau de Diabolus
+Robe de Diabolus
+Diadème
+Diadème de Brynhild
+Parchemin de Poussière de diamant
+Bague en diamant
+Bouclier de diamant
+Boîte de poudre magique du journal ({0} jours)
+Boîte de poudre magique du journal ({0} mois)
+Journal du grand Basil
+Chapeau dé
+Carte Dien
+Précieuse enveloppe de Dien
+Carte Diligent Andre
+Carte Diligent Andre Larva
+Carte Diligent Deniro
+Carte Diligent Piere
+Carte Diligent Soldier Andre
+Carte Diligent Vitata
+Amplificateur d'armure du glacier sombre
+Extracteur du glacier sombre
+Dispositif de renfort du glacier sombre
+Amélioration d'arme du glacier sombre
+Amplificateur dimensionnel
+Carte Dimension Glaze East
+Carte Dimension Glaze North
+Carte Dimension Glaze South
+Carte Dimension Glaze West
+Carte Dimension Ground East
+Carte Dimension Ground North
+Carte Dimension Ground South
+Carte Dimension Ground West
+Joyau dimensionnel
+Décoration de joyau dimensionnel
+Carte Dimension Lava East
+Carte Dimension Lava North
+Carte Dimension Lava South
+Carte Dimension Lava West
+Carte Dimension Venom East
+Carte Dimension Venom North
+Carte Dimension Venom South
+Carte Dimension Venom West
+Cristal du monde dimensionnel (mort)
+Cristal du monde dimensionnel (terre)
+Cristal du monde dimensionnel (esprit combatif)
+Cristal du monde dimensionnel (flamme)
+Cristal du monde dimensionnel (gel)
+Cristal du monde dimensionnel (bien et mal)
+Cristal du monde dimensionnel (immortel)
+Cristal du monde dimensionnel (vie)
+Cristal du monde dimensionnel (poison)
+Cristal du monde dimensionnel (orgueil)
+Cristal du monde dimensionnel (prudence)
+Cristal du monde dimensionnel (régiment)
+Cristal du monde dimensionnel (sagesse)
+Cristal du monde dimensionnel (vanité)
+Cristal du monde dimensionnel (volonté)
+Cristal du monde dimensionnel (détermination)
+Fragment de cristal dimensionnel
+Boîte à musique de cristal dimensionnel
+Carte Dimensional Death East
+Carte Dimensional Death North
+Carte Dimensional Death South
+Carte Dimensional Death West
+Fragment de carte de la terre dimensionnelle
+Feuille d'écologie dimensionnelle (mort)
+Feuille d'écologie dimensionnelle (terre et froid extrême)
+Feuille d'écologie dimensionnelle (terre)
