@@ -1,0 +1,250 @@
+Orbe de modification automatique (drain d'âme)
+Orbe de modification automatique (archer expert)
+Orbe de modification automatique (rapide)
+Orbe de modification automatique (fatal)
+Orbe de modification automatique (incantation fixe)
+Orbe de modification automatique (récupération de HP)
+Orbe de modification automatique (soin)
+Orbe de modification automatique (INT)
+Orbe de modification automatique (LUK)
+Orbe de modification automatique (défense magique)
+Orbe de modification automatique (soin magique)
+Orbe de modification automatique (puissance magique)
+Orbe de modification automatique (âme magique)
+Orbe de modification automatique (force magique)
+Orbe de modification automatique (mental)
+Orbe de modification automatique (contre-miroir)
+Orbe de modification automatique (force de puissance)
+Orbe de modification automatique (puissant)
+Orbe de modification automatique (force à distance)
+Orbe de modification automatique (force de récupération)
+Orbe de modification automatique (rejet de réflexion)
+Orbe de modification automatique (robuste)
+Orbe de modification automatique (récupération de SP)
+Orbe de modification automatique (STR)
+Orbe de modification automatique (tireur)
+Orbe de modification automatique (sort)
+Orbe de modification automatique (VIT)
+Orbe de modification automatique (vitalité)
+Boîte de module automatique
+Boîte de coup de module automatique
+Module automatique (Acid Explosion)
+Module automatique (Aimed Storm)
+Module automatique (Angle Shot)
+Module automatique (Banishing Cannon)
+Module automatique (Berserk Slash)
+Module automatique (Boost Cannon)
+Module automatique (Breeze Shooting)
+Module automatique (Cannon Tornado)
+Module automatique (Cluster)
+Module automatique (Cold Flare)
+Module automatique (Comet Vortex)
+Module automatique (Crazy Mandragora)
+Module automatique (Crimson Strain)
+Module automatique (Entaille en croix)
+Module automatique (Explosion maudite)
+Module automatique (Cutter Slasher)
+Module automatique (Des Hammer Dance)
+Module automatique (Diamond Grave)
+Module automatique (Double Bolt)
+Module automatique (Souffle draconique)
+Module automatique (Drive Press)
+Module automatique (Duple Lica)
+Module automatique (Espa)
+Module automatique (Eswhoo)
+Module automatique (Exploding Flake Wind)
+Module automatique (Fatal Flash)
+Module automatique (Fatal Raid)
+Module automatique (Fire Howling Tail)
+Module automatique (Firing Shot)
+Module automatique (Flame Ice Wind)
+Module automatique (Flash Falling)
+Module automatique (Genesis Pressure)
+Module automatique (Holy Judex)
+Module automatique (Hundred Spiral)
+Module automatique (Jack Lightning)
+Module automatique (Lucky Strike)
+Module automatique (Magnusmus)
+Module automatique (Metal Echo)
+Module automatique (Moon Kick)
+Module automatique (Over Power)
+Module automatique (Power of Land)
+Module automatique (Puissance de la vie)
+Module automatique (Puissance de la mer)
+Module automatique (Prominence Burst)
+Module automatique (Raging Combo)
+Module automatique (Rampage Arrow)
+Module automatique (Réverbération)
+Module automatique (Shadow Spell)
+Module automatique (Sonic Impact)
+Module automatique (Spell Buster)
+Module automatique (Storm Buster Trip)
+Module automatique (Tiger Empire)
+Module automatique (Tornado Swing)
+Module automatique (Unlimited Vital)
+Module automatique (Vulcan Severe)
+Module automatique (Warm Wave)
+Module automatique (Wave Break)
+Orbe automatique (Acid Explosion)
+Orbe automatique (Aimed Storm)
+Orbe automatique (Angle Shot)
+Orbe automatique (Banishing Cannon)
+Orbe automatique (Berserk Slash)
+Orbe automatique (Boost Cannon)
+Orbe automatique (Breeze Shooting)
+Orbe automatique (Cannon Tornado)
+Orbe automatique (Chop Chop Slash)
+Orbe automatique (Cluster)
+Orbe automatique (Cold Flare)
+Orbe automatique (Comet Vortex)
+Orbe automatique (Crazy Mandragora)
+Orbe automatique (Crimson Strain)
+Orbe automatique (Entaille en croix)
+Orbe automatique (Explosion maudite)
+Orbe automatique (Cutter Slasher)
+Orbe automatique (Des Hammer Dance)
+Orbe automatique (Diamond Grave)
+Orbe automatique (Double Bolt)
+Orbe automatique (Souffle draconique)
+Orbe automatique (Drive Press)
+Orbe automatique (Duple Lica)
+Orbe automatique (Espa)
+Orbe automatique (Eswhoo)
+Orbe automatique (Exploding Flake Wind)
+Orbe automatique (Fatal Flash)
+Orbe automatique (Fatal Raid)
+Orbe automatique (Fire Howling Tail)
+Orbe automatique (Firing Shot)
+Orbe automatique (Flame Ice Wind)
+Orbe automatique (Flash Falling)
+Orbe automatique (Genesis Pressure)
+Orbe automatique (Gust Hail)
+Orbe automatique (Holy Judex)
+Orbe automatique (Hundred Spiral)
+Orbe automatique (Jack Lightning)
+Orbe automatique (Lucky Strike)
+Orbe automatique (Magnusmus)
+Orbe automatique (Metal Echo)
+Orbe automatique (Moon Kick)
+Orbe automatique (Nature)
+Orbe automatique (Over Power)
+Orbe automatique (Power of Land)
+Orbe automatique (Puissance de la vie)
+Orbe automatique (Puissance de la mer)
+Orbe automatique (Prominence Burst)
+Orbe automatique (Raging Combo)
+Orbe automatique (Rampage Arrow)
+Orbe automatique (Réverbération)
+Orbe automatique (Shadow Spell)
+Orbe automatique (Sonic Impact)
+Orbe automatique (Spell Buster)
+Orbe automatique (Storm Buster Trip)
+Orbe automatique (Tiger Empire)
+Orbe automatique (Tornado Swing)
+Orbe automatique (Unlimited Vital)
+Orbe automatique (Vulcan Severe)
+Orbe automatique (Warm Wave)
+Orbe automatique (Wave Break)
+Projecteur automatique
+Cube de renfort automatique
+Pack d'amélioration automatique (lié)
+Bandeau d'automne
+Morceau de gelée de lumière d'automne
+Carte Autumn Word
+Vengeur
+Rugissement sanglant du vengeur
+Claymore du vengeur
+Pistolet du vengeur
+Arc de chasseur du vengeur
+Huuma Shuriken du vengeur
+Jamadhar du vengeur
+Lance de cavalerie du vengeur
+Cube de remodelage du vengeur
+Bâton de sorcier du vengeur
+Chapeau d'aviateur
+Robe d'éveil
+Dispositif de réglage de Piétinement à la hache
+Dispositif de réglage de Tornade de hache
+Ayam
+Chapeau du roi d'Ayothaya
+Azoth
+Clou d'Aztoe
+Diadème azur
+Carte Azure Princess
+Blouse azur
+Sac de pièces de rang B
+BM{0}
+Parchemin de l'indépendance BR
+Parchemin de l'indépendance BR
+Bébé Devilring
+Tétine de bébé
+Boîte de sélection de sac Baby Shark
+Carte Baby Shark
+Boîte de sélection de poupée Baby Shark
+Boîte de sélection de capuche Baby Shark
+Sac à dos
+Boîte de chapeau poupée de Bacsojin
+Parchemin de combinaison de chapeau poupée de Bacsojin
+Parchemin de Bacsojin
+Baculum Daemonicum
+Insigne de Manny
+Insigne de justicier
+Sac de preuves du mérite de Sapha
+Campanule appât
+Tatouage Agimat de Bakonawa
+Armure d'écailles de Bakonawa
+Armure d'écailles de Bakonawa (Bayani)
+Chapeau ballon
+Balmung
+Chapeau en feuille de bambou
+Béret banane
+Chapeau banane
+Bandage
+Bandana
+Barbe de bandit
+Déguisement de bandit
+Chapeau de bandit
+Parchemin de combinaison de bandana de bandit
+Tatouage Agimat de Bangungot
+Bottes du cauchemar Bayani de Bangungot
+Bottes du cauchemar de Bangungot
+Cube d'ombre de Banishing Cannon
+Baiser de maîtresse Banshee
+Bao Bao
+Parchemin de Bapho Jr
+Œuf de Bapho Jr.
+Œuf de Baphomet
+Boîte de cornes de Baphomet
+Parchemin d'allié Baphomet Jr
+Carte Baphomet Jr.
+Œuf de Baphomet Jr.
+Carte Baphomet Junior
+Boîte de barre d'agilité
+Boîte de barre de connaissance
+Boîte de barre de chance
+Boîte de barre de force
+Fil barbelé
+Cube de remodelage de fouet en fil barbelé
+Boîte de cartes de Bard/Dancer
+Armure d'ombre de Bard
+Chaussures d'ombre de Bard
+Boîte de cartes de Bard/Dancer
+Catalogue du chasseur d'affaires
+Catalogue du chasseur d'affaires
+Morceau d'écorce d'érable
+Short en écorce
+Écorce de ver des marais
+Mauvais œil du baron
+Heaume tonneau
+Générateur de barrière
+Jeton de barrière renforcée (bronze)
+Jeton de barrière renforcée (or)
+Jeton de barrière renforcée (arc-en-ciel)
+Jeton de barrière renforcée (argent)
+Boîte de barres de farce
+Guitare basse
+Récompense d'activation du sous-sol
+Récompense d'achèvement du sous-sol
+Livre d'aventure de base
+Basilica Lv {0}
+Basilica {0} Lv
