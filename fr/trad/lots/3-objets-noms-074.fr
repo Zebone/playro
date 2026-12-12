@@ -1,0 +1,250 @@
+Couvre-chef de Vesper
+Parchemin de combinaison de couvre-chef de Vesper
+Amulette de vétéran
+Armure d'ombre tueuse de dragons vibrante
+Arme d'ombre vibrante
+Livre de l'esprit vicieux
+Dague de l'esprit vicieux
+Poing de l'esprit vicieux
+Huuma Shuriken de l'esprit vicieux
+Katar de l'esprit vicieux
+Lance de cavalerie de l'esprit vicieux
+Masse de l'esprit vicieux
+Baguette de l'esprit vicieux
+Sabre de l'esprit vicieux
+Lance de l'esprit vicieux
+Bâton de l'esprit vicieux
+Épée à deux mains de l'esprit vicieux
+Violon de l'esprit vicieux
+Fil de l'esprit vicieux
+Couronnette victorieuse
+Serre-tête de victoire
+Insigne de justicier
+Insigne de justicier (G)
+Insigne de justicier (D)
+Arc de justicier
+Jeton du Viking
+Clé du sous-sol de la villa
+Carte Violen
+Serre-tête lapin violet
+Œuf violet
+Peur violette
+Violon de l'esprit vicieux
+Diadème de la Vierge
+Boîte de fleur vitale
+Bouclier d'ombre vital
+Chaussures d'ombre vitales
+Boucle d'oreille d'ombre de vitalité
+Boucle d'oreille d'ombre de vitalité II
+Pendentif d'ombre de vitalité
+Pierre de vitalité (milieu)
+Pierre de vitalité (milieu)
+Marteau d'affinage d'arme Vivatus
+Carte Void Mimic
+Couteau du volcan
+Carte Volimpet
+Carte Volkering
+Chapeau de voyage
+Cube d'ombre de Vulcan
+Ver vulnérable
+Carte Vulring
+Chapeau poupée W
+Ticket W
+Boîte de tickets W ({0} pièces)
+Assistance WIS
+Renforcement WIS
+Potion de réduction de WIS
+WIS+{0}
+Manteau Wakwak
+Baguette d'affection
+Baguette d'affection II
+Baguette occulte
+Balle de Wanderer
+Cube d'ombre de Wanderer
+Bouclier d'ombre de Wanderer
+Arme d'ombre de Wanderer
+Carte Wanderer Trentini (jRO)
+Manteau long du vagabond
+Manteau du vagabond
+Sakkat du vagabond
+Œuf de poupée canard errant
+Casque du roi loup errant
+Parchemin de combinaison de casque du roi loup errant
+Carte Warlock Kathryne (jRO)
+Carte Warlock Kathryne(MVP)
+Carte Warlock Katrinn
+Carte Warlock Katrinn(MVP)
+Bouclier d'ombre de Warlock
+Arme d'ombre de Warlock
+Pierre de Warlock II (bas)
+Pierre de Warlock II (milieu)
+Pierre de Warlock II (haut)
+Robe de combat de Warlock
+Baguette de combat de Warlock
+Baguette magique de Warlock
+Parchemin du seigneur de guerre
+Parchemin du cœur chaleureux
+Parchemin du bouclier chaleureux
+Vin chaud chaleureux
+Sort déformé (magie)
+Sort déformé (corps à corps)
+Sort déformé (magie)
+Mandat de l'arbitre
+Mandat de l'huissier
+Lame du guerrier
+Arc du guerrier
+Pistolet du guerrier
+Marteau du guerrier
+Chapeau chat lunaire du guerrier
+Lance du guerrier
+Baguette du guerrier
+Cube d'affinage +{0} de heaume du guerrier
+Anneau brillant du guerrier
+Bravoure du guerrier
+Carte Wasted Intermediate Rgan
+Chargeur usagé
+Carte Wasted Primitive Rgan
+Boîte de hors-la-loi des terres désolées
+Lubrifiant de montre
+Orbe de cristal d'eau
+Pierre de cristal d'eau
+Manteau du dragon d'eau
+Convertisseur élémentaire d'eau
+Filtre à eau
+Immunité à l'eau
+Chapeau nénuphar
+Pierre magique d'eau
+Armure de l'esprit de l'eau
+Broche goutte d'eau
+Chapeau pastèque
+Cœur de pastèque
+Pudding à la pastèque
+Tranche de pastèque
+Crinière ondulée
+Minerai d'amélioration d'arme (supérieur)
+Minerai d'amélioration d'arme (intermédiaire)
+Minerai d'amélioration d'arme (inférieur)
+Minerai d'amélioration d'arme (supérieur+)
+Boîte de dispositif de modification d'arme (magie)
+Boîte de dispositif de modification d'arme (physique)
+Dispositif de modification d'arme (magie)
+Dispositif de modification d'arme (physique)
+Boîte de remodelage d'arme (avancée)
+Boîte de remodelage d'arme (intermédiaire)
+Boîte de remodelage d'arme (inférieure)
+Pierre d'amélioration d'arme (supérieur)
+Pierre d'amélioration d'arme (intermédiaire)
+Pierre d'amélioration d'arme (inférieur)
+Pierre d'amélioration d'arme (supérieur+)
+Boîte de prévisions météo
+Boîte de bulletin météo
+Parchemin météo
+Mariage maudit
+Couteau désherbeur
+Weihna
+Chapeau Weissbier
+Weisswurst
+Sceau de bienvenue
+Pack Bienvenue à Midgard
+Masque de soudeur
+Viande bien rôtie
+Crayon bien mâchouillé
+Viande séchée bien séchée
+Trèfle bien séché
+Grâce de l'Ouest
+Carte Wheel of Fortune
+Whidium
+Tenue de Whikebain
+Queue noire de Whikebain
+Fouet de l'équilibre
+Fouet de la reine
+Tablier blanc
+Effet de corps blanc (milieu)
+Effet de corps blanc (milieu)
+Chapeau cédrat blanc
+Chemise éco blanche
+Plume blanche
+Pack de tenue de renard blanc
+Bouclier en or blanc
+Mouchoir blanc
+Œuf de White Knight
+Parchemin de White Lady
+Chapeau de musang blanc
+Carte White Porcellio
+Bonnet de lapin blanc
+Ruban blanc
+Robe blanche
+Chemise blanche
+Boîte de potions amincissantes blanches ({0})
+Larme du serpent blanc
+Casquette d'étudiant blanche
+Sirop blanc
+Bottes à ailes blanches
+Broche à ailes blanches
+Manteau à ailes blanches
+Tenue à ailes blanches
+Parchemin de combinaison d'oreilles de chat noir de Wickebine
+Boîte cadeau de parchemins de Wicked Nymph
+Orbe malveillant
+Herbe large
+Perruque
+Ticket d'échange premium de Wigner
+Griffe de bête sauvage
+Piège à sanglier
+Dispositif de réglage de Feu sauvage
+Fleur sauvage
+Carte Wild Hornet (jRO)
+Cavalier de Poring sauvage
+Chapeau de Wild Rose
+Fragment de carte de Wilheim Lugenburg
+Carte Wilhelm Lugenburg
+Volonté du héros antique
+Volonté du guerrier épuisé
+Lot d'amulettes de vent
+Parchemin d'armure de vent
+Manteau du dragon de vent
+Convertisseur élémentaire de vent
+Éventail du vent
+Immunité au vent
+Gemme magique de vent
+Pierre magique de vent
+Cube d'ombre de pétale de lance du vent
+Armure de l'esprit du vent
+Lot de pierres de vent
+Murmure du vent
+Guide du vent
+Clé de remontage
+Windhawk
+Âme de Windhawk (Crescive Bolt)
+Âme de Windhawk (Piège d'aveuglement profond)
+Âme de Windhawk (Piège de flammes)
+Âme de Windhawk (Tempête de vent)
+Âme de Windhawk (Ruée du faucon)
+Âme de Windhawk (Piège solide)
+Âme de Windhawk (Piège rapide)
+Papier de fenêtre
+Papier de fenêtre à motif de lune
+Armure d'ombre venteuse
+Bouclier d'ombre venteux
+Coupe à vin
+Récompense d'activation de l'aile
+Récompense d'achèvement de l'aile
+Œuf Ailes
+Plume d'aile du pégase floral
+Casque audio ailé
+Œuf Ailes II
+Bâton ailé
+Lunettes de style ailé
+Aile de Mistress
+Ailes d'Asmodée
+Ailes des ténèbres
+Ailes de l'ange déchu
+Ailes de Kirin
+Ailes de lumière
+Ailes de séraphin
+Ailes de victoire
+Boîte de costume de l'événement d'hiver
+Chapeau d'hiver
+Œuf de Midgard d'hiver
+Boîte de costume du pays des merveilles d'hiver
+Fil de l'esprit vicieux
