@@ -1,0 +1,250 @@
+Œuf de Whisper
+Masque de Whisper
+Effet de corps blanc
+Œillet blanc
+Chocolat blanc
+Teintures blanches
+Herbe blanche
+Boîte d'herbes blanches
+Carte White Knight
+Carte White Lady
+Masque blanc
+Papier blanc
+Potion blanche
+Boîte de potions blanches
+Poudre blanche
+Sève de Raffle blanche
+Potion amincissante blanche
+Boîte de potions amincissantes blanches
+Chapeau serpent blanc
+Écaille de serpent blanc
+Patte d'araignée blanche
+Pétard du White Day
+Boîte de pétards du White Day
+Pierre de Whitesmith II (bas)
+Pierre de Whitesmith II (milieu)
+Barbecue entier
+Rôti entier
+Carte Wickebine Tres
+Œuf de Wicked Nymph
+Parchemin de Wicked Nymph
+Boîte de parchemins de Wicked Nymph ({0})
+Ticket de tombola Wii
+Carte Wild Honet
+Carte Wild Rider
+Carte Wild Rose
+Contrat de Wild Rose
+Œuf de Wild Rose
+Boîte de chapeau de Wild Rose
+Baie de serpent sauvage
+Volonté du maître
+Volonté des ténèbres rouges
+Volonté du guerrier
+Volonté des ténèbres
+Carte Willow
+Œuf de Willow
+Amulette de vent
+Carquois de flèches de vent
+Boîte de convertisseurs de vent
+Élément Vent (armure)
+Général du vent
+Carte Wind Ghost
+Marteau du vent
+Pierre de vent
+Parchemin de type vent
+Vent de verdure
+Pierre de Windhawk (vêtement)
+Boîte de verres à vin d'illusion ({0})
+Aile de libellule
+Aile d'Icare
+Aile de chauve-souris rouge
+Récompense de l'ensemble aile {0}
+Boîte porte-bonheur des merveilles de l'hiver
+Caisse porte-bonheur des merveilles de l'hiver
+Fouet en fil de fer
+Parchemin de sagesse
+Boîte à souhaits
+Parchemin de la jeune fille des souhaits
+Sable d'étoile de sorcière
+Médaille de sorcière
+Parchemin de sort de sorcière
+Tonique de sorcière
+Fleur fanée
+Rose immarcescible
+Carte Wizard of Veritas
+Boîte de {0} parchemins de téléportation WoE
+Boîte de {0} potions violettes WoE
+Griffe de loup
+Flûte de loup
+Orbe du loup (mage) Lv {0}
+Clé de femme
+Moustache de femme
+Portrait de femme
+Lot pour femmes
+Médaille des femmes
+Carte Wood Goblin
+Bloc de bois
+Coffre en bois
+Flûte en bois
+Nœud de bois
+Carte Wooden Golem
+Cœur en bois
+Armure en bois
+Rosaire en bois
+Carte Wootan Fighter
+Carte Wootan Shooter
+Mue de ver
+Carte Wormtail
+Morceau de tissu usé
+Page usée
+Parchemin usé
+Parchemin usé
+Kimono usé
+Parchemin magique usé
+Uniforme de prisonnier usé
+Laine tissée
+Carte Wraith
+Carte Wraith Dead
+Boîte emballée
+Carte Wrapped Box
+Masque emballé
+Dentelle d'emballage
+Colère de Valkyrie
+Liasse de papiers froissés
+Serment de mariage écrit
+Requête écrite (A)
+Requête écrite (B)
+Gâteau de Noël
+Œuf de Gobelin de Noël
+Biscuit de Noël
+Pétard de Noël
+Boîte de pétards de Noël
+Cadeau de Noël
+Colis de Noël
+Livre de magie de Yaga
+Pilon de Yaga
+Igname
+Carte Yao Jun
+Fil à tricoter
+Pack de l'année du groove
+Bijou jaune
+Boîte de serre-tête lapin jaune
+Œillet jaune
+Pierre charme jaune
+Clé du croc jaune
+Gemme jaune
+Herbe jaune
+Joyau jaune
+Clé jaune
+Carte-clé jaune
+Boîte de chapeau de mage jaune
+Boîte de chapeau de magicien jaune
+Carte Yellow Novus
+Plaque jaune
+Potion jaune
+Poudre jaune
+Sève de Raffle jaune
+Ruban jaune
+Potion amincissante jaune
+Épice jaune
+Point de souhait jaune
+Baie d'Yggdrasil
+Boîte de couronne d'Yggdrasil
+Poussière d'Yggdrasil
+Feuille d'Yggdrasil
+Graine d'Yggdrasil
+Boîte de graines d'Yggdrasil
+Morceau du cœur d'Ymir
+Yaourt
+Jeune brindille
+Carte Yoyo
+Poupée de Yoyo
+Œuf de Yoyo
+Boîte de tickets d'échange de Yoyo
+Queue de Yoyo
+Chapeau de Yulia
+Accès au livre {0} de la bibliothèque de Yuno
+Z-Incantation fixe
+Z-Clairvoyance
+Z-Immortel
+Z-Gain de kill
+Z-Recul
+Z-Anti-dissipation
+Z-Réincarnation
+Carte Zakudam
+Zargon
+Carte Zealotus
+Œuf de Zealotus
+Masque de Zealotus
+Parchemin de Zealotus
+Carte Zenorc
+Croc de Zenorc
+Parchemin d'œuf de familier Zeny
+Boîte de parchemins d'œuf de familier Zeny
+Zéphyr
+Carte Zerom
+Carte Zhu Po Long
+Carte Zipper Bear
+Zircon
+Pack de couronnes du zodiaque
+Pack de diadèmes du zodiaque
+Carte Zombie
+Carte Zombie Master
+Carte Zombie Prisoner
+Carte Zombie Slaughter
+Boîte de passe de Zonda ({0} jours)
+Zweihander
+[Limité au compte] Pack de fruits Nyangvine I (boîte de pierres {0})
+[Limité au compte] Pack de fruits Nyangvine II (boîte de pierres {0})
+[Limité au compte] Pack de fruits Nyangvine III (boîte de pierres {0})
+Gâteau [ANNIVERSAIRE]
+Carte [ECO] Bricking RX{0} Alma
+Carte [ECO]Minnie Doe Alma
+Carte [ECO]Momo Alma
+Carte [ECO]Salamander Alma
+Carte [ECO]Taini Alma
+Boîte de vieux couvre-chef [Événement]
+Gâteau [JOYEUX]
+[Limité] Pack de fruits Nyangvine (boîte de pierres {0})
+Carte [LoVA] Bahamut
+Carte [LoVA] Hades
+Carte [LoVA] Kima
+Carte [LoVA] Lulu
+Carte [LoVA] Ragnarok
+Carte [LoVA] Realization Bahamut
+Carte [LoVA] Realization Hades
+Carte [LoVA] Realization Kima
+Carte [LoVA] Realization Lulu
+Carte [LoVA] Realization Ragnarok
+[Hors vente] Chewing-gum
+[Hors vente] Boîte de collaboration alimentaire Hanmac I
+[Hors vente] Boîte de collaboration alimentaire Hanmac II
+[Hors vente] Boîte de buffs premium
+[Hors vente] Potion amincissante blanche
+Gâteau [{0}E]
+[{0}] Boîte de tickets d'affinage ultime
+Pilules spéciales aRO
+Ticket de tombola iPod nano
+Boîte de chat actinidia de la fortune {0}
+Boîte d'ombre du {0}e anniversaire
+Pack d'ombre du {0}e anniversaire
+Boîte du Black Friday {0}
+Chaussette de Noël {0}
+Boîte du Cyber Monday {0}
+Fruit {0}
+Ticket de donjon {0} heures
+Boîte J'aime papa {0}
+Œuf de chance {0} {1}
+Boîte de Pagdayaw {0}
+Œuf RWC {0}
+Boîte de potions d'éveil infinies {0} jours
+Boîte de potions de concentration infinies {0} jours
+Diamant {0} carats
+Lunettes {0}D
+Boîte de lunettes {0}D
+Gâteau du {0}e anniversaire
+Participation au {0}e quiz
+Participation au {0}e quiz
+Poitrine de porc de {0}re classe
+Emblème commémoratif {0}er rang
+Participation au {0}er quiz
