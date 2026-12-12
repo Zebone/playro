@@ -1,0 +1,250 @@
+Bâton d'âme d'Herosria
+Baguette d'âme d'Herosria
+Lance d'Herosria
+Bottes de vitesse d'Herosria
+Baguette de sort d'Herosria
+Livre des étoiles d'Herosria
+Tenue d'Herosria
+Queue de renard de Summoner d'Herosria
+Collants d'Herosria
+Violon d'Herosria
+Fouet d'Herosria
+Bâton de sorcellerie d'Herosria
+Baguette de sorcellerie d'Herosria
+Zweihander d'Herosria
+Bâton magique d'Herosria
+Épée à deux mains d'Herosria
+Broche de grand aventurier
+Capuche de grand aventurier
+Sandales de grand aventurier
+Tenue de grand aventurier
+Carte High Priestess
+Hissatsu : floraison tombante
+Armure d'ombre de Frappe Hogogong
+Chaussures d'ombre de Frappe Hogogong
+Chaussures creuses
+Manteau long sacré
+Coquille d'œuf sacrée
+Dague de lumière sacrée
+Lance de lumière sacrée
+Anneau de bouclier sacré (OSM)
+Œuf de l'esprit sacré
+Parchemin de l'esprit sacré
+Manteau long blanc sacré
+Roi cheval
+Collier sablier
+Chat câlin
+Chat siamois câlin
+Lance booster de Cent lances
+Huuma Shuriken aux cent feuilles
+Arc de chasse
+Éclat de Huuma Shuriken
+Huuma Shuriken écarlate
+Huuma Shuriken des pétales dansants
+Tranchant de l'hypocrisie
+Machine de l'hypocrisie
+Boucle d'oreille d'ombre de Canon de Hyunrok
+Pendentif d'ombre de Canon de Hyunrok
+Couronne IDRO
+IDTest munitions
+IDTest munitions
+Soutane d'INT
+Armure de rune de glace
+Bottes de rune de glace
+Manteau de rune de glace
+Robe de chute de glace
+Bâton de stalactite
+Tenue de rune de tempête glacée
+Casquette d'Ignis type K
+Casquette d'Ignis-LT
+Boucle d'oreille d'ombre d'ignition
+Pendentif d'ombre d'ignition
+Arme d'ombre d'ignition
+Épée à deux mains booster de Rupture d'ignition
+Dague antique d'illusion
+Armure d'illusion type A
+Armure d'illusion type A (liée)
+Armure d'illusion type B
+Armure d'illusion type B (liée)
+Baliste d'illusion
+Puce de combat d'illusion L
+Puce de combat d'illusion L (liée)
+Puce de combat d'illusion R
+Puce de combat d'illusion R (liée)
+Bazerald d'illusion
+Booster d'illusion L
+Booster d'illusion L (lié)
+Booster d'illusion R
+Booster d'illusion R (lié)
+Bottes d'illusion
+Brionac d'illusion
+Boucher d'illusion
+Casquette d'illusion
+Cotte de mailles d'illusion
+Bâton de Dea d'illusion
+Guidance de la mort d'illusion
+Doom Slayer d'illusion
+Anguille électrique d'illusion
+Guitare électrique d'illusion
+Aile-moteur d'illusion type A
+Aile-moteur d'illusion type A (liée)
+Aile-moteur d'illusion type B
+Aile-moteur d'illusion type B (liée)
+Excalibur d'illusion
+Fleur fantaisie d'illusion
+Gardien de la porte-DD d'illusion
+Gelerdria d'illusion
+Armure de Goibne d'illusion
+Jambières de Goibne d'illusion
+Heaume de Goibne d'illusion
+Épaulières de Goibne d'illusion
+Lux dorée d'illusion
+Garde d'illusion
+Bandeau sang chaud d'illusion
+Arc de chasseur d'illusion
+Katar du stalactite gelé d'illusion
+Jambe d'illusion type A
+Jambe d'illusion type A (liée)
+Jambe d'illusion type B
+Jambe d'illusion type B (liée)
+Manteau de survie d'illusion
+Bottes militaires d'illusion
+Bracelet de Morphée d'illusion
+Capuche de Morphée d'illusion
+Anneau de Morphée d'illusion
+Châle de Morphée d'illusion
+Ceinture de Morrigane d'illusion
+Heaume de Morrigane d'illusion
+Manteau de Morrigane d'illusion
+Pendentif de Morrigane d'illusion
+Hache d'arme d'illusion
+Robe sainte d'illusion
+Armure de l'océan de Saphien d'illusion
+Garde d'argent d'illusion
+Gant de sprint d'illusion
+Cotte de sprint d'illusion
+Anneau de sprint d'illusion
+Chaussures de sprint d'illusion
+Bâton de survie d'illusion
+Manteau du survivant d'illusion
+Bâton du survivant d'illusion
+Tablette d'illusion
+Tae Goo Lyeon d'illusion
+Bâton épineux des ténèbres d'illusion
+Zéphyr d'illusion
+Plaque d'identité de l'Immortal Corps
+Boîte de {0} ragoûts d'immortalité
+Chapeau d'Imp-LT
+Robe d'Adora de l'empire
+Tenue de visée de l'empire
+Tenue d'assassin de l'empire
+Bottes d'attaque de l'empire
+Manteau d'attaque de l'empire
+Anneau d'attaque de l'empire
+Bottes impériales
+Armure de souffle de l'empire
+Tenue de Canon de chariot de l'empire
+Tenue de Tornade du chariot de l'empire
+Robe d'herbe à chat de l'empire
+Robe écarlate de l'empire
+Robe de Double lumière de l'empire
+Robe de poussière de l'empire
+Robe d'Eswhoo de l'empire
+Robe d'explosion de l'empire
+Tenue fatale de l'empire
+Tenue de Pluie de feu de l'empire
+Robe de givre de l'empire
+Armure de genèse de l'empire
+Armure de chevalier de l'empire
+Tenue de poing de l'empire
+Tenue de kunai de l'empire
+Bottes magiques de l'empire
+Manteau magique de l'empire
+Anneau magique de l'empire
+Tenue lunaire de l'empire
+Tenue de ninja de l'empire
+Robe de Picky de l'empire
+Robe psychique de l'empire
+Tenue de réverbération de l'empire
+Tenue roulante de l'empire
+Tenue sévère de l'empire
+Tenue tranchante de l'empire
+Armure de lance de l'empire
+Tenue de Stalker de l'empire
+Tenue solaire de l'empire
+Robe de Super Novice de l'empire
+Tenue de Super Novice de l'empire
+Tenue de tigre de l'empire
+Armure de tornade de l'empire
+Tenue de croc-en-jambe de l'empire
+Armure de Vulcan de l'empire
+Tenue motorisée améliorée
+Chapeau discret
+Boîte de {0} parchemins d'Augmentation d'agilité
+Sac d'Amistr d'Augmentation d'agilité
+Sac d'Amistr d'Augmentation d'agilité
+Boîte d'ailes de mouche infinies ({0} jours)
+Bouclier d'ombre infini
+Hache à deux mains infinie
+Hache à deux mains infinie
+Cache-œil du soldat blessé
+Dans les abysses
+Chapeau de l'équipe d'enquête
+Lot d'Invidia
+Manteau invisible
+Marteau Ippeki
+Bâton Ippeki
+Poing d'Ira
+Clou en fer-LT
+Bâton de fer-LT
+Couronne de magicien d'Issgard
+Couronne de ranger d'Issgard
+Couronne de guerrier d'Issgard
+Armure d'ombre de Jack
+Bouclier d'ombre de Jack
+Chaussures d'ombre de Jack
+Jack l'éventreur
+Couronne de jade
+Armure de Janus
+Armure de Janus-LT
+Pièce commémorative du Japon
+Anneau de jaspe
+Jejecap JP
+Mur de Jéricho
+Détecteur de joyaux Mk{0}
+Épée à joyau
+Épée sertie de joyaux
+Armure d'ombre de Judex
+Bouclier d'ombre de Judex
+Chaussures d'ombre de Judex
+Balance du juge
+Trancheur du jugement
+Juggernaut
+Juliette de Rachel
+Juliette de Rachel (jRO)
+Lapin géant
+Bonbon sauteur
+Aile de disciple de Juncea
+Armure légère de Jupiter-LT
+Lance de Jupiter
+Juste fini
+Bombardier de la justice
+Boîte d'oridecon HD de Kachua
+Boîte d'oridecon HD de Kachua
+Boîte de cartes Kafra {0}
+Arme d'ombre booster de Kagerou et Oboro
+Armure d'ombre de Kagerou
+Chaussures d'ombre de Kagerou
+Arme d'ombre du paradis avancée de Kagerou et Oboro
+Boucle d'oreille d'ombre de katar
+Pendentif d'ombre de katar
+Arme d'ombre de katar
+Katar écarlate
+Katar du frisson-LT
+Katar de Thanos
+Ken Zen Ichinyo
+Amubando de Kenshi (OSM)
+Ténèbres de Kiel Hyre
+Diadème du roi des esprits
+Insigne céleste du roi Schmidt
+Insigne de puissance divine du roi Schmidt
