@@ -1,0 +1,250 @@
+Investigation
+Siegfried invulnérable
+Main de fer
+Trempe du fer
+Elle draine aussi {0}% de vos HP actuels toutes les {1} secondes. Vous ne pouvez pas parler (chat muet), changer d'équipement, utiliser d'objets de soin ni recevoir de soins tant que cette compétence est active.
+Ne se cumule pas avec les autres compétences de ^000099chant^777777.
+Expertise d'objet
+Jupitel Thunder
+Kaahi
+Contrat Kafra
+Kaina
+Kaite
+Kaizel
+Maîtrise du katar
+Kaupe
+Frappe meurtrière
+Esprit du Chevalier
+Protecteur des terres
+Montée de niveau
+Lex Aeterna
+Trait de foudre
+Décharge de foudre
+Chargeur de foudre
+Berceuse
+Maîtrise de la masse
+Briseur magique
+Baguette magique
+Balle magique
+Magnus Exorcismus
+Mammonite
+Contrôle de marionnette
+Puissance maximale
+Jusqu'à {0} ^0000FFFAW^777777 peuvent être placées.
+Meditatio
+Changement mental
+Cure mentale
+Assaut météore
+Tempête de météores
+Briseur d'esprit
+Image miroir
+Maman, papa, je vous aime !
+Maman, papa, vous me manquez !
+Esprit du Moine
+Cri du monstre
+Clair de lune
+Récupération de HP en mouvement
+M. Kim, l'homme riche
+Leçon de musique
+Frappe musicale
+Frappe napalm
+Vulcain napalm
+Aura du Ninja
+Remarque : compétence exclusive pouvant être lancée via ^000099Abracadabra^777777.^000000
+Puissance d'Odin
+Après utilisation, le lanceur doit attendre {0} minutes avant de réutiliser cette compétence. Utilisable uniquement pendant les sièges de guilde. ^000000
+Célérité à une main
+Survitesse
+Surcharge
+Œil de hibou
+Voix de Pang
+Flèche fantasmagorique
+Ramasser une pierre
+Culture de plantes
+Faire le mort
+Ne m'oublie pas, s'il te plaît
+Pneuma
+Réaction empoisonnée
+Lancer de potion
+Préservation
+Esprit du Prêtre
+Charrette
+Bourbier
+Ragnarok
+Esprit de la renaissance
+Récupération
+Redemptio
+Regain
+Régénération
+Réparation d'arme
+Nécessite une arme de type ^008800katar^777777. ^000000
+Nécessite une arme de type ^008800lance^777777 ^000000.
+Nécessite une arme de type ^008800lance^777777. ^000000
+Nécessite une arme de type ^990099arc^777777.
+Nécessite une arme de type ^990099mitrailleuse Gatling^777777.^000000
+Nécessite une arme de type ^990099lance-grenades^777777.^000000
+Nécessite une ^990099masse^777777 ou un ^990099livre^777777.^000000
+Nécessite une arme de type ^990099revolver^777777.^000000
+Nécessite un ^990099revolver^777777 ou un ^990099fusil^777777.^000000
+Nécessite un ^990099revolver^777777.^000000
+Nécessite une arme de type ^990099fusil^777777.^000000
+Nécessite un ^990099fusil à pompe^777777.^000000
+Nécessite une ^990099hache à deux mains^777777.^000000
+Nécessite une ^990099lance à deux mains^777777 ou
+Nécessite une ^990099dague^777777 ou une ^990099épée à une main^777777.^000000
+Nécessite un ^990099instrument de musique^777777, un ^990099arc^777777 ou un ^990099fouet^777777.
+Nécessite un ^990099fusil^777777 ou un ^990099pistolet^777777.^000000
+Nécessite un ^990099marteau d'oridecon^777777 et
+Recherche sur l'Oridecon
+Repos
+Restauration
+Résurrection de l'Homunculus
+Résurrection
+Orc inversé
+Esprit du Rogue
+Ruwach
+Mur de protection
+Esprit du Sage
+Sanctuaire
+Bouc émissaire
+Cri
+Arme sismique
+Perception
+Entaille d'ombre
+Bouclier boomerang
+Piège à onde de choc
+Rétrécissement
+Explosion de vision
+Sightrasher
+Signum Crucis
+Action simple
+Forme : ^339900Fruits de mer (récupération)^000000
+Forme : ^339900Soutien^bb0000(retour)^000000
+Forme : ^FF0000Plante (offensive)^000000
+Le niveau {0} de la compétence annule l'effet.^000000
+Le niveau de la compétence influe sur le taux de réussite.
+Trempe de la peau
+Lancer de potion condensée
+Ralentissement du poison
+Forge de hache
+Forge de poing américain
+Forge de dague
+Forge de masse
+Forge de lance
+Forge d'épée
+Courant de flocons
+Accélération sonique
+Coup sonique
+Griffe sonique
+Brûlure d'âme
+Échange d'âme
+Destructeur d'âme
+Drain d'âme
+Esprit du Soul Linker
+Frappe d'âme
+Lance boomerang
+Maîtrise de la lance
+Célérité à la lance
+Coup de lance
+Briseur de sort
+Attaque dispersée
+Piège à ressort
+Jet de sable
+Posture^777777 pour utiliser cette compétence, qui va
+Esprit du Star Gladiator
+Récupération d'état
+Vol
+Corps d'acier
+Corbeau d'acier
+Trempe de l'acier
+Malédiction de pierre
+Bourrasque
+Retrait d'armure
+Retrait de casque
+Retrait de bouclier
+Retrait d'arme
+Suffragium
+Rêve d'été
+Invocation de monstre
+Esprit du Super Novice
+Maîtrise de l'épée
+Potion de synthèse
+Boîte parlante
+Dressage de monstre
+Cible : ^6666CCClasses de forgerons^000000
+Cible : ^6666CCEnnemis autour du lanceur^000000
+Cible : ^6666CCDrapeau de guilde^000000
+Cible : ^6666CCSoi-même^000000
+Cible : ^6666CC{0} membre du groupe^000000
+Carte de tarot du destin
+Téléportation
+Tendresse
+Relaxation
+Merci beaucoup !!
+L'Anneau des Nibelungen
+La chance et la durée de l'^663399étourdissement^777777 dépendent
+La chance augmente encore selon le
+La chance de réussite dépend du
+L'élément dépend de la ^990099flèche^777777 équipée.
+L'arme ne peut pas être changée pendant
+Cette compétence n'est utilisable qu'en zone PvP.
+Cette compétence est désactivée pendant la WoE.^000000
+Lancer de flèche
+Lancer de shuriken Huuma
+Lancer de kunai
+Lancer de shuriken
+Lancer de pierre
+Lancer de zenys
+Maîtrise du lancer
+Orage
+Toucher de soin
+Pistage
+Triple action
+Triple attaque
+Vision véritable
+Repousser les morts-vivants
+Célérité à deux mains
+Maîtrise de l'épée à deux mains
+Type : ^339900Désignation^000000
+Danse disgracieuse
+Vente
+Poussière de venin
+Éclaboussure de venin
+Vent violent
+Volcan
+Œil du vautour
+Portail de téléportation
+Boule d'eau
+Évasion aquatique
+Perfection de l'arme
+Accélération d'arme
+Raffinage d'arme
+Recherche en armement
+Quand le niveau {0} de cette compétence est utilisé, vous pouvez utiliser Esma pendant les {1} secondes suivantes.
+Quand ^0000FFPrésence scénique^777777 est apprise,
+Avec une arme de type ^990099masse^777777 équipée,
+Lame de vent
+Marche du vent
+Esprit du Sorcier
+Vous ne récupérez pas naturellement de HP ni de SP pendant {0} minutes après la fin de la compétence (vous pouvez toutefois être soigné ou utiliser des objets). La compétence s'annule si vos HP tombent à {1} ou moins. Utilisable pendant les sièges de guilde. ^000000
+Vous ne pourrez plus utiliser de compétences, recevrez moins
+[Lv {0}] : Permet de changer pour la première classe de métier
+[Lv {0}] : Permet de créer un salon de discussion
+[Lv {0}] : Permet d'utiliser les émotes
+[Lv {0}] : Permet de s'asseoir
+[Lv {0}] : Permet les échanges
+[Lv {0}] : Permet d'utiliser le stockage Kafra
+[Lv {0}] : Permet de former un groupe
+[Lv {0}] : ^777777Portée d'incantation +{1} cases,
+[Lv {0}] : ^777777Réduit le délai après incantation de {1}%.
+[Lv {0}] : ^777777Durée +{1} secondes, dégâts +{2}%^000000
+[Lv {0}] : ^777777Permet {1} points de mémo^000000
+[Lv {0}] : ^777777Confère l'élément Terre^000000
+[Lv {0}] : ^777777Confère l'élément Feu^000000
+[Lv {0}] : ^777777Confère l'élément Sacré^000000
+[Lv {0}] : ^777777Confère l'élément Ombre^000000
+[Lv {0}] : ^777777Confère l'élément Eau^000000
+[Lv {0}] : ^777777Confère l'élément Vent^000000
+[Lv {0}] : ^777777Pendant {1} secondes, ATK et MATK +{2}, DEF et MDEF -{3}.^000000
+[Lv {0}] : ^777777Taux de récupération de HP/SP*{1}^000000
+[Lv {0}] : ^777777Nombre d'attaques +{1},
