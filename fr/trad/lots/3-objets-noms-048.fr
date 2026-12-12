@@ -1,0 +1,250 @@
+Plan de livre de poussière d'étoile de Fides
+Plan de bâton à deux mains de Fides
+Plan d'épée à deux mains de Fides
+Plan de violon de Fides
+Plan de baguette de Fides
+Manuel de terrain
+Boîte de manuels de terrain ({0})
+Manuel de terrain {0}%
+Boîte de {0} manuels de terrain
+Recette de cacao intense {0}
+Certificat magique intense
+Certificat physique intense
+Recette de cacao intense {0}
+Chapeau chat lunaire du combattant
+Chapeau de Filir
+Carte Fillia
+Heaume à nageoire
+Nageoire de Coral Marine
+Sable sec fin
+Beau modèle de queue de renard
+Carte Firafflesia
+Récompense d'activation du feu
+Lot d'amulettes de feu
+Parchemin d'armure de feu
+Armure d'ombre de Trait de feu
+Bouteille de feu
+Guide de création de bouteilles de feu
+Cube d'ombre de souffle de feu
+Carte Fire Claw
+Récompense d'achèvement du feu
+Carte Fire Cotton
+Manteau du dragon de feu
+Convertisseur élémentaire de feu
+Carte Fire Flower
+Immunité au feu
+Pierre magique de feu
+Viande de feu
+Anneau de feu
+Rune de feu
+Boîte de runes de feu ({0})
+Enchantement de rune de feu
+Fragment de rune de feu
+Amélioration de rune de feu
+Carte Fire Spark
+Carte Fire Wind Kite
+Feu du conflit
+Carte Fireloop
+Cristal de terre ferme
+Fermeté
+Boîte de premiers secours
+Cube d'ombre de premier courant explosif
+Thé de première feuille
+Chapeau thé de première feuille
+Trousse de premiers secours
+Bénédiction des poissons
+Œuf de poisson
+Chapeau tête de poisson
+Branchie de monstre poisson
+Épingle poisson
+Poisson en bouche
+Insigne du pêcheur
+Anneau du pêcheur
+Boîte d'anneau du pêcheur II
+Boîte d'anneau du pêcheur {0}
+Chaussures d'ombre du pêcheur
+Bottes du pêcheur
+Cache-nez du pêcheur
+Chapeau de pêcheur
+Chaussures de pêcheur
+Dague du pêcheur
+Cotte du pêcheur
+Chaussures du pêcheur
+Armure d'ombre filet à insectes
+Canne à pêche
+Arme d'ombre de pêche
+Poing de l'esprit vicieux
+Fiole d'acide de flamme
+Carte Flame Anima
+Carte Flame Bull
+Pièce de flamme
+Couronne de flamme
+Armure du dragon de flamme
+Essence de flamme
+Amélioration d'accessoire magique fleur de flamme
+Amélioration d'armure magique fleur de flamme
+Carte Flame Ghost
+Œuf de Flame Golem
+Lumière de flamme
+Manteau de flamme de Naght Sieger
+Parchemin de flamme
+Armure d'ombre de flamme
+Bouclier d'ombre de flamme
+Parchemin du roi esprit des flammes
+Lot de pierres de flamme
+Lance-flammes
+Oreilles ailes de flamme
+Souvenir de Flamel
+Dispositif de réglage de Flamen
+Corne flamboyante
+Cuir flamboyant
+Chapeau de cowboy flamboyant
+Angeling battant
+Étui à balles éclairantes
+Boulet de canon éclairant
+Boîte de boulets de canon éclairants
+Cube d'ombre de Flare Dance
+Sphère éclairante
+Éclair
+Accessoire tape-à-l'œil
+Flasque
+Pierres plates et rondes
+Robe de la flatterie
+Larve charnue
+Flamme de fleur vacillante
+Chapeau d'aviateur
+Chapeau basculant
+Glace flottante
+Pierre flottante du sage
+Œuf de Flora
+Bandeau fleuri
+Couronne de fleurs
+Œuf du jardin fleuri II
+Épingle à cheveux fleur
+Chapeau fleuri
+Pétales de fleurs
+Chapeau Poring fleuri
+Anneau fleuri
+Anneau fleuri de bénédiction
+Chaussures fleuries
+Fleur fantôme
+Morceau de tissu duveteux
+Noyau duveteux
+Œuf de costume duveteux
+Boîte cadeau de costume duveteux
+Braise duveteuse
+Pack d'affinage enrichi duveteux
+Marteau d'affinage d'arme Flush
+Boîte cadeau de costume voletant
+Pack d'affinage HD voletant
+Galapago volant
+Béret de concentration
+Œuf de costume folklorique
+Œuf de costume folklorique ({0})
+Carte Folnir Hre
+Carte Folnir Myrk
+Carte Folnir Nilf
+Chapeau du jour des fous
+Ballon de football
+Effet d'empreinte
+Effet d'empreinte (vêtement)
+Pain de monstre interdit
+Booster de force
+Pack de booster de force
+Pack de booster de force ({0})
+Arme d'ombre de bourreau de force
+Boucle d'oreille d'ombre de force
+Pendentif d'ombre de force
+Arme d'ombre de force
+Parchemin de combinaison d'ombre force et esprit
+Récompense d'activation de la matière étrangère
+Récompense d'achèvement de la matière étrangère
+Orbe magique de la forêt (au-dessus de tout)
+Orbe magique de la forêt (aigu)
+Orbe magique de la forêt (délai après compétence)
+Orbe magique de la forêt (archer)
+Orbe magique de la forêt (assassin)
+Orbe magique de la forêt (berserker)
+Orbe magique de la forêt (incantateur)
+Orbe magique de la forêt (critique)
+Orbe magique de la forêt (bourreau)
+Orbe magique de la forêt (archer expert)
+Orbe magique de la forêt (fatal)
+Orbe magique de la forêt (esprit combatif)
+Orbe magique de la forêt (Firing Shot)
+Orbe magique de la forêt (HP)
+Orbe magique de la forêt (Lucky Strike)
+Orbe magique de la forêt (essence magique)
+Orbe magique de la forêt (force magique)
+Orbe magique de la forêt (défense magique)
+Orbe magique de la forêt (force magique)
+Orbe magique de la forêt (puissance magique)
+Orbe magique de la forêt (magicien)
+Orbe magique de la forêt (tireur d'élite)
+Orbe magique de la forêt (maître archer)
+Orbe magique de la forêt (corps à corps)
+Orbe magique de la forêt (Over Power)
+Orbe magique de la forêt (défense physique)
+Orbe magique de la forêt (force physique)
+Orbe magique de la forêt (puissance physique)
+Orbe magique de la forêt (force de puissance)
+Orbe magique de la forêt (distance)
+Orbe magique de la forêt (SP)
+Orbe magique de la forêt (attaque de taille)
+Orbe magique de la forêt (sort de taille)
+Orbe magique de la forêt (vitesse)
+Orbe magique de la forêt (Spell Buster)
+Orbe magique de la forêt (puissance des sorts)
+Orbe magique de la forêt (sort)
+Orbe magique de la forêt (ténacité)
+Orbe magique de la forêt (guerrier)
+Orbe magique de la forêt (sorcier)
+Orbe de la forêt
+Robe de la forêt
+Chaussures de la forêt
+Bâton de la forêt
+Bâton de la forêt II
+Fourchette-cuillère
+Tenue de soirée
+Bénédiction des informes
+Kunai informe
+Parchemin d'invocation de kunai informe
+Masque de Fortier
+Fortune
+Œuf de la fortune IX
+Œuf de la fortune IX
+Gant de la fortune
+Marque-page trèfle à quatre feuilles
+Boîte de trèfle à quatre feuilles II
+Boîte de trèfle à quatre feuilles III
+Boîte de trèfle à quatre feuilles en bouche II
+Boîte de trèfle à quatre feuilles en bouche R
+Boîte de trèfle à quatre feuilles en bouche R II
+Collier trèfle des quatre saisons
+Brassard de renard
+Queue de renard
+Boîte de queue de renard
+Anneau queue de renard
+Fragment du destin
+Fragment d'amour
+Fragment d'obsession
+Fragment de roche
+Fragment de pierre de Rossata
+Fragment de péché
+Fragments de pollution
+Fleurs parfumées
+Bouclier d'ombre de garde de cadre
+Fraxinus
+Ticket de dirigeable gratuit
+Ticket gratuit pour le vaisseau volant
+Flamme de liberté
+Cube de remodelage du bâton de la liberté
+Buff de gel
+Joyau gelant
+Sphère gelante
+Piège gelant
+Chapeau de noblesse française
+Viande fraîche
+Poires fraîches
+Talisman de thon frais
+Eau douce
