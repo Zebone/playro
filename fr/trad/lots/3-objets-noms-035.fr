@@ -1,0 +1,250 @@
+Sphère aveuglante
+Étui à balles aveuglantes
+Armure d'ombre éclair
+Parchemin de combinaison d'ombre éclair
+Boucle d'oreille d'ombre éclair
+Pendentif d'ombre éclair
+Bouclier d'ombre éclair
+Chaussures d'ombre éclair
+Arme d'ombre éclair
+Chapeau d'amiral sanglant
+Oreilles de papillon de sang
+Suceur de sang
+Oreilles d'aile d'ange sanglante
+Ailes d'ange sanglantes
+Hache sanglante
+Boîte de branches sanglantes ({0})
+Oreilles de papillon sanglant
+Croix sanglante
+Mangeur sanglant
+Peur sanglante
+Boîte de peur sanglante
+Bouclier du chevalier sanglant
+Lettre d'amour sanglante
+Cache-nez sanglant
+Anneau sanglant
+Boîte d'anneau sanglant II
+Boîte d'anneau sanglant {0}
+Parchemin sanglant
+Chaussures d'ombre sanglantes
+Carte Bloody Slasher
+Épée sanglante
+Chapeau d'arara bleu
+Ashura bleu
+Effet d'aura bleue (milieu)
+Effet d'aura bleue (milieu)
+Bonnet bleu
+Livre bleu
+Arc bleu
+Serre-tête lapin bleu
+Empreinte de papillon bleu
+Empreinte de papillon bleu (vêtement)
+Oreilles de chat bleues
+Collier trèfle bleu
+Fragment de cristal bleu
+Morceau de cristal bleu
+Cube de remodelage de bâton de cristal bleu
+Dague bleue
+Énergie dimensionnelle bleue
+Essence dimensionnelle bleue
+Orbe du dragon bleu
+Chat tombant bleu
+Chaton tombant bleu
+Oreilles bleues
+Accessoire oreilles bleues
+Effet d'esprit combatif bleu
+Poisson bleu
+Cœur de flamme bleue
+Gemme de cœur de flamme bleue
+Boîte d'armure magique de flamme bleue
+Boîte de fragments bleus
+Extrait magique frontalier bleu
+Pierre frontalière bleue
+Bourse de gemmes bleues
+Écailles bleues luisantes
+Serre-tête bleu
+Activateur d'herbe bleue
+Parchemin de sélection de costume Trou bleu I
+Parchemin de sélection de costume Trou bleu II
+Parchemin de sélection de costume Trou bleu III
+Parchemin de sélection de costume Trou bleu IV
+Parchemin de sélection de costume Trou bleu V
+Pierre d'illusion bleue
+Fragment de pierre d'illusion bleue
+Katar bleu
+Blue Kindle Hal
+Couteau bleu
+Masse bleue
+Pierre magique bleue
+Blue Mangmo Hal
+Carte Blue Moon Loli Ruri
+Œuf de Loli Ruri lune bleue
+Éclat de lune bleue
+Chapeau de pyjama bleu
+Crayon bleu en bouche
+Carte Blue Pitaya
+Queue de pitaya bleue
+Bulle de Poring bleu
+Épingle à cheveux Poring bleu
+Boîte de potions bleues
+Parchemin de combinaison de ruban arrière bleu
+Ruban bleu
+Robe bleue
+Empreinte d'étoile bleue
+Épée bleue
+Sirop bleu
+Masque de tigre bleu
+Carte bleue Plaisir
+Carte bleue Automne
+Carte bleue Joie
+Carte bleue Lumière
+Carte bleue Milieu
+Rougeur du marié
+Carte Blut Haase
+Boîte de licou d'embarquement [essai]
+Boîte de licou d'embarquement ({0} jours)
+Boîte de licou d'embarquement {0} jours
+Écharpe de garde du corps
+Carte Boiling Marc
+Carte Boiling Phen
+Carte Boiling Piranha
+Carte Boiling Swordfish
+Armure de Boitata
+Parchemin de combinaison de chapeau de Boitata
+Mèche de bombe
+Carte Bone Acidus
+Carte Bone Detardeurus
+Carte Bone Ferus
+Tête d'os
+Plaque d'os
+Parchemin de mort de l'os
+Boucle d'oreille d'ombre osseuse
+Pendentif d'ombre osseux
+Chapeau pile de livres
+Suivi de lecture
+Livre d'un autre monde
+Livre de l'Apocalypse
+Carte Book of Death
+Livre d'exorcisme
+Livre du destin
+Livre de l'origine
+Livre de prières
+Livre de Soyga
+Livre d'étude
+Livre des morts
+Livre de l'esprit vicieux
+Carte Bookworm
+Chapeau Boum Boum
+Cube d'ombre de boomerang
+Manuel de combat avancé booster
+Boîte d'armure booster
+Pack d'amélioration d'armure booster
+Bon d'armure booster
+Manuel de combat booster
+Appel booster
+Pièce booster
+Ticket d'enchantement de costume booster
+Boîte de vêtement de costume booster
+Boîte de casque de costume booster
+Ticket d'enchantement premium de costume booster
+Boîte cadeau booster
+Boîte d'objectif booster
+Ticket de mission booster
+Pierre de modification booster (magique)
+Boîte de remerciement de promotion booster
+Ticket booster
+Pack d'amélioration d'arme booster
+Bon d'arme booster
+Pack d'amélioration d'arme boosté
+Bon d'arme boosté
+Coupon de bottes du bien et du mal
+Bottes de mana
+Aile de téléportation vers la zone frontalière de Cor
+Bork
+Béret de boss
+Queue de pitaya de boss
+Ticket d'entrée de Bossnia
+Cotte botanique
+Grenade-bouteille
+Guide de création de grenades-bouteilles
+Tenue de videur
+Empreinte rebondissante de Krokmou
+Empreinte rebondissante de Krokmou (vêtement)
+Arc du mal
+Arc de la tempête
+Arc de l'esprit vicieux
+Écharpe d'archer
+Boîte de carquois de cristal
+Boîte de carquois de feu
+Boîte de carquois immatériels
+Boîte de carquois de fer
+Boîte de vie
+Boîte de carquois d'oridecon
+Boîte de fruits à tarte
+Boîte de carquois
+Boîte de carquois rouillés
+Boîte de carquois d'ombre
+Boîte de carquois d'argent
+Boîte de carquois d'acier
+Boîte de carquois de pierre
+Boîte de carquois de vent
+Nœud chinois du garçon
+Œuf sélection garçons
+Chapeau soutien-gorge
+Bracelet d'Alna et Airi
+Broche de bradium
+Boucle d'oreille de bradium
+Anneau de bradium
+Bouclier de bradium
+Carte Brain Sucker
+Branche
+Branche d'érable
+Cube d'ombre de marque
+Damascus de l'assassin brave
+Katzbalger de l'Assaulter brave
+Arbalète de combat brave
+Poing de combat brave
+Lariat de combat brave
+Livre de stratégie de combat brave
+Guitare du champ de bataille brave
+Étoile du matin du champ de bataille brave
+Katar du carnage brave
+Lame du gladiateur brave
+Huuma Shuriken frontal brave
+Hache de bataille démente brave
+Pack d'Acolyte Brésil
+Pack d'Archer Brésil
+Insigne du Brésil
+Pack de Magician Brésil
+Pack de Merchant Brésil
+Pack de Swordman Brésil
+Pack de Thief Brésil
+Rubans jumeaux du Brésil
+Armure d'ombre de brise
+Boîte de kit de brassage
+Masque de mariée
+Couronne de la mariée
+Œil brillant
+Cristal brillant intensément
+Gemme de biosphère brillante (boss)
+Gemme de biosphère brillante (Dragon Fishing)
+Gemme de biosphère brillante (Execu-sect)
+Gemme de biosphère brillante (Exor-scissor)
+Gemme de biosphère brillante (Hunting Divine)
+Gemme de biosphère brillante (normal)
+Gemme de biosphère brillante (Vibra-rupt)
+Pierre magique bleue brillante
+Pierre magique pourpre brillante
+Diamant d'Heroria brillant
+Émeraude d'Heroria brillante
+Rubis d'Heroria brillant
+Saphir d'Heroria brillant
+Topaze d'Heroria brillante
+Parchemin de protection brillant
+Extrait de pierre magique fleur de neige brillante
+Pierre de mana fleur de neige brillante
+Pierre magique coucher de soleil brillante
+Pierre magique turquoise brillante
+Carte Brinaranea
+Brionac
+Brisingamen
