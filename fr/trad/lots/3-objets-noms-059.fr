@@ -1,0 +1,250 @@
+Carte Maristella Walther
+Fragment de carte de Maristella Walther
+Marque d'un chasseur exceptionnel
+Serre-tête lapin bordeaux
+Peau de Marraco
+Boîte de certificat de mariage
+Boîte de pacte de mariage
+Merveilleuse baguette queue de renard
+Merveilleuse perruque
+Revolver Mary Jane
+Masamune
+Masque du failli
+Masque de Formic
+Masque du héros
+Masque d'Ifrit
+Parchemin de combinaison de masque d'Ifrit
+Masque de Néron
+Bal masqué
+Cube de remodelage de fusil de l'âme du maître
+Boîte de chapeau du maître
+Cube d'ombre de matériau
+Cube d'ombre de matériau II
+Matjalal
+Matjaltang
+Laisse de Matyr
+MaxHP +{0}%
+Absorption de MaxHP (double)
+Potion d'augmentation de MaxHP (grande)
+Potion d'augmentation de MaxHP (moyenne)
+Potion d'augmentation de MaxHP (petite)
+Absorption de MaxSP (double)
+Potion d'augmentation de MaxSP (grande)
+Potion d'augmentation de MaxSP (petite)
+Boîte de coup d'ombre de mammouth maximal
+Boîte d'armure d'ombre de mammouth maximal
+Boîte de boucle d'oreille d'ombre de mammouth maximal
+Boîte de pendentif d'ombre de mammouth maximal
+Boîte de sélection d'ombre de mammouth maximal
+Boîte de chaussures d'ombre de mammouth maximal
+Grimoire d'ombre de mammouth maximal
+Ticket Yggdrasil de mai {0}
+Parchemin doré de mai
+Parchemin arc-en-ciel de mai
+Couronne de Maya
+Cornet de glace McDonald's
+Armure de combat d'artisan Mechanic
+Bottes de combat de Mechanic
+Carte Mechanic Harword
+Carte Mechanic Harword (jRO)
+Bouclier d'ombre de Mechanic
+Arme d'ombre de Mechanic
+Chapeau plante mécanique
+Cape de médecin
+Robe de médecin
+Sac médicinal
+Talisman lapin moyen
+Talisman feuille moyen
+Potion de soulagement moyenne
+Armure d'ombre de taille moyenne
+Arme d'ombre de taille moyenne
+Talisman thon moyen
+Carte Medjay
+Carte Medjed
+Boîte de sélection d'ombre méga éclair
+Boîte de bouclier d'ombre méga éclair
+Grimoire d'ombre méga éclair
+Boîte de coup d'ombre méga éclair
+Boîte d'arme d'ombre méga éclair
+Jeton mégalithique
+Jeton de Megingjord
+Megingjord
+Jeton de Megingjord
+Boîte de sélection de Meister
+Âme de Meister ((Spark Blaster)
+Âme de Meister (Piétinement à la hache)
+Âme de Meister (Canonnade d'énergie)
+Âme de Meister (Écrasement puissant)
+Âme de Meister (Coup puissant)
+Âme de Meister (Frappe de charge)
+Âme de Meister (Triple laser)
+Carte Melibe Slug
+Pain melon
+Boîte de récompense du festival du melon
+Jus de melon
+Carte Melted Poring
+Œuf commémoratif
+Œuf porte-bonheur commémoratif de Garuda
+Cristal de mémoire (vitesse d'attaque)
+Cristal de mémoire (critique)
+Cristal de mémoire (temps de recharge global)
+Cristal de mémoire (incantation variable)
+Cristal de mémoire (Perfect HIT)
+Fragment de mémoire (admiration)
+Fragment de mémoire (bravoure)
+Fragment de mémoire (liberté)
+Fragment de mémoire (espoir)
+Fragment de mémoire (détente)
+Souvenir des amoureux
+Cube d'ombre de menace
+Destructeur mental
+Bâton mental
+Insigne miaou
+Boîte cadeau d'insigne miaou
+Carte Meow
+Cube de remodelage de queue de renard miaou-miaou
+Anneau de mercenaire type A
+Anneau de mercenaire type B
+Boîte de cartes de Merchant
+Figurine de Merchant
+Manuel de Merchant
+Pack de Merchant
+Boîte de cartes d'ensemble de Merchant
+Boucle d'oreille d'ombre de Merchant
+Pendentif d'ombre de Merchant
+Livre de Merchant
+Mercury Riser
+Parchemin de mercure
+Boîte de mérite (rang bronze)
+Boîte de mérite (rang or)
+Boîte de mérite (rang platine)
+Boîte de mérite (rang argent)
+Livre en métal
+Arc en métal
+Cube de métal
+Dague en métal
+Boîte de détecteur de métaux
+Queue de renard en métal
+Katar en métal
+Lance de cavalerie en métal
+Masse en métal
+Ticket d'affinage en métal
+Revolver en métal
+Bâton en métal
+Hache à deux mains en métal
+Épée à deux mains en métal
+Ticket d'affinage +{0} d'arme en métal
+Boîte d'arme en métal
+Ticket d'échange d'arme en métal
+Cube d'ombre métallique
+Ballon de Metalring
+Plaque de météore
+Dispositif de réglage de Tempête de météores
+Frappe de météore
+Cube de remodelage de frappeur de météore
+Fragment de météorite
+Fragment de météorite du sort
+Fragment de météorite de la sagesse
+Poudre de météorite
+Poudre de météorite du sort
+Poudre de météorite de la sagesse
+Carte Meyer
+Carte Meyer Lugenburg
+Chocolat fait main moyen
+Boîte cadeau spéciale de la fête de la mi-automne
+Murmure de Midas
+Carte Middle Word
+Œuf porte-bonheur de célébration de Midgard
+Œuf du festival de Midgard
+Chapeau serpent de Midgard
+Carte Miguel
+Mikatsuki
+Chapeau de Mike
+Enveloppe de chèque-cadeau à points
+Aile de téléportation vers la base militaire
+Cotte militaire
+Coquille d'œuf de Mimic
+Boîte d'invocation de Mimic ({0})
+Boîte d'invocation de Mimic {0}
+Pierre de l'esprit
+Casque de mineur
+Sac à dos de mineur
+Pioche de mineur
+Gilet de mineur
+Sac à dos de mineur
+Gilet de mineur
+Kit de mini-canon
+Boîte de mini-éventail
+Boîte de poudre magique mini-cœur ({0} jours)
+Boîte de poudre magique mini-cœur ({0} mois)
+Minigun
+Boîte de cristaux de sbires
+Manteau de vison
+Minneas
+Réduction d'incantation mineure (double)
+Pierre d'incantation mineure (double)
+Réduction mineure d'incantation fixe
+Réduction mineure d'incantation fixe
+Carte Minstrel Alphoccio (jRO)
+Carte Minstrel Alphoccio(MVP)
+Carte Minstrel Alphociio(MVP)
+Arc de Minstrel
+Bouclier d'ombre de Minstrel
+Arme d'ombre de Minstrel
+Chapeau de la chanson du ménestrel
+Bandage miracle
+Rose bleue miracle
+Œuf porte-bonheur miracle
+Médicament miracle
+Hache mirage
+Lame mirage
+Fouet-lame mirage
+Livre mirage
+Griffe mirage
+Claymore mirage
+Dague mirage
+Pistolet mirage
+Huuma Shuriken mirage
+Katar mirage
+Lance de cavalerie mirage
+Masse mirage
+Manteau mirage
+Robe mirage
+Chaussures mirage
+Bâton mirage
+Violon mirage
+Baguette mirage
+Aile mirage
+Fée espiègle
+Livre de magie mystérieux
+Couronne de Mistress
+Œuf de Mistress
+Mitre
+Livre de cuisine mixte
+Livre de cuisine mixte
+Boîte de coupons d'échange de poupée Miyabi
+Boîte de coupons d'échange de Miyabi Ningyo
+Mjolnir
+Énergie de Mjolnir
+Trésor de Mjolnir
+Parchemin de combinaison de gémissement de corruption
+Écharpe de la pègre
+Parchemin mobile d'Eden
+Parchemin mobile du paradis
+Déguisement de mafieux
+Chapeau d'entraînement de mannequin
+Fragment de carte de la tempérance
+Boîte de module de modification
+Module de modification (AGI)
+Module de modification (au-dessus de tout)
+Module de modification (délai après compétence)
+Module de modification (puissance d'attaque)
+Module de modification (vitesse d'attaque)
+Module de modification (incantateur)
+Module de modification (critique)
+Module de modification (DEX)
+Module de modification (défense)
+Module de modification (archer expert)
+Module de modification (Fatal Flash)
+Module de modification (fatal)
+Module de modification (Firing Shot)
