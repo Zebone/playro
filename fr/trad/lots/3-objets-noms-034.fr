@@ -1,0 +1,250 @@
+Armure d'ombre de base
+Bouclier d'ombre de base
+Fourrure de chauve-souris
+Mâchoire de chauve-souris
+Sel de bain A
+Sel de bain B
+Sel de bain C
+Carte Bath Manager
+Récompense d'activation de l'administration des bains
+Récompense d'achèvement de l'administration des bains
+Pot cabossé
+Coffre au trésor d'armure de combat en mithril
+Coffre au trésor d'armure de combat
+Bottes de combat
+Coffre au trésor de bottes de combat en mithril
+Coffre au trésor de bottes de combat
+Buff de combat
+Fourche de combat
+Jambières de combat
+Pack limité de manuels de combat
+Manuel de combat {0} heures
+Boîte de manuels de combat {0}%
+Boîte de {0} manuels de combat
+Processeur de combat
+Accélérateur de processeur de combat
+Châle de combat
+Chapeau de recruteur du champ de bataille
+Manuel du champ de bataille
+Bazerald
+Manteau de plage
+Œuf de costume de défilé de plage
+Sandales de plage
+Serviette de plage
+Bécher
+Bonnet
+Ballon ours
+Carte Bear Bug
+Peau d'ours
+Barbe
+Bonbon barbe
+Armure d'ombre du porteur
+Armure d'ombre du porteur II
+Parchemin de combinaison d'ombre du porteur
+Cube d'ombre du porteur
+Boucle d'oreille d'ombre du porteur
+Pendentif d'ombre du porteur
+Pendentif d'ombre du porteur II
+Bouclier d'ombre du porteur
+Chaussures d'ombre du porteur
+Chaussures d'ombre du porteur II
+Boîte de coup d'ombre du porteur
+Arme d'ombre du porteur
+Parchemin de combinaison de chaussures en cuir de bête
+Beaux insignes
+Bel arc
+Belle pince colorée
+Beau pistolet
+Parchemin de bel œuf de familier
+Belle épée
+Boîte de chèque-cadeau beauté
+Toast au bœuf
+Ruche
+Carte Beelzebub
+Plume de Beelzebub
+Aile de Beelzebub
+Boîte d'aile de Beelzebub
+Chapeau bière
+Bible d'Archbishop débutant
+Bon d'échange d'équipement de débutant
+Katar de Guillotine Cross débutant
+Huuma Shuriken de Kagerou/Oboro débutant
+Pack de montée de niveau du débutant
+Masse de Mechanic débutant
+Lance de cavalerie de Royal Guard débutant
+Épée à deux mains de Rune Knight débutant
+Certificat d'arme sûre jusqu'à {0} du débutant
+Dague de Shadow Chaser débutant
+Bâton de Sorcerer débutant
+Queue de renard de Summoner débutant
+Masse de Super Novice débutant
+Poing de Sura débutant
+Bâton de Warlock débutant
+Boîte d'armure du débutant
+Bon d'échange d'équipement du débutant
+Manteau du débutant
+Certificat d'arme sûre jusqu'à {0} du débutant
+Armure d'ombre du débutant
+Boîte d'ombre du débutant
+Boucle d'oreille d'ombre du débutant
+Pendentif d'ombre du débutant
+Bouclier d'ombre du débutant
+Chaussures d'ombre du débutant
+Arme d'ombre du débutant
+Tenue du débutant
+Insigne de Beholder
+Anneau de Beholder
+Boîte d'anneau de Beholder
+Boîte d'anneau de Beholder II
+Chaussures d'ombre de Beholder
+Pièces de cloche
+Pigeon à clochette
+Ruban à clochette
+Écharpe à clochette
+Cloche du vampire
+Carte Bellare
+Arbalète lourde Bellum
+Baguette arc Bellum
+Bible Bellum
+Buster Bellum
+Griffe Bellum
+Claymore Bellum
+Arbalète Bellum
+Damascus Bellum
+Encyclopédie Bellum
+Fléau Bellum
+Glaive Bellum
+Guillotine Bellum
+Jamadhar Bellum
+Katzbalger Bellum
+Balance Bellum
+Lance Bellum
+Assommoir Bellum
+Nœud chinois du garçon bien-aimé
+Nœud chinois de la fille bien-aimée
+Ceinture
+Gardien bienveillant
+Chapeau poupée de Bennit
+Berdiche
+Béret
+Permis magique de Bergman
+Permis physique de Bergman
+Soda aux baies
+Carte Berzebub
+Âme de Bételgeuse
+Fragment d'au-delà de la dimension
+Poche Bgrade
+Bible
+Bifrost
+Grande cellule
+Grande arbalète
+Coiffe de lapin à grandes oreilles
+Carte Big Eggring (jRO)
+Grand cristal magique du labyrinthe
+Grande Scell
+Ailes de Bijofnil
+Guisarme à crochet
+Boîte de matériaux du labo biologique
+Bio-protecteur
+Lot de bio-protecteur A
+Boîte de bio-réacteur
+Boîte de sélection de Biolo
+Âme de Biolo (Acidified Zone)
+Âme de Biolo (Explosion de poussière)
+Âme de Biolo (Poudre explosive)
+Âme de Biolo (Épines chaotiques)
+Âme de Biolo (Poudre mystérieuse)
+Pierre de Biolo II (vêtement)
+Cube d'affinage +{0} de casque du labo biologique
+Boîte de casque du labo biologique
+Cube d'affinage +{0} d'arme du labo biologique
+Gemme de biosphère (Dragon Fishing)
+Gemme de biosphère (Execu-sect)
+Gemme de biosphère (Exor-scissor)
+Gemme de biosphère (Hunting Divine)
+Gemme de biosphère (Vibra-rupt)
+Cage à oiseaux du paradis
+Carte Bird Missile
+Nid d'oiseau
+Chapeau nid d'oiseau
+Boîte cadeau d'anniversaire
+Bénédiction de l'évêque (délai après compétence)
+Bénédiction de l'évêque (vitesse d'attaque)
+Bénédiction de l'évêque (critique)
+Bénédiction de l'évêque (incantation variable)
+Bénédiction de l'évêque (HIT parfait)
+Lot de bison A
+Corne de bison
+Pomme bouchée
+Récompense d'activation du fruit bizarre
+Récompense d'achèvement du fruit bizarre
+Récompense de l'ensemble fruit bizarre {0}
+Gravures sur pierre bizarres
+Carte Black Acidus
+Serre-tête lapin noir
+Masque papillon noir
+Chat noir
+Oreilles de chat noir
+Béret oreilles de chat noir
+Chapeau chat noir
+Parchemin du chat noir
+Tarière du diable noir
+Diamant noir
+Boîte de diamants noirs ({0})
+Parchemin d'invocation de kunai de terre noire
+Oreilles d'elfe noires
+Oreilles de fée noires
+Béret à plume noire
+Boîte de costume du trône du dragon de flamme noire
+Coffre magique de haut rang du dragon de flamme noire
+Coffre magique intermédiaire du dragon de flamme noire
+Coffre magique de bas rang du dragon de flamme noire
+Coffre magique de rang le plus bas du dragon de flamme noire
+Coffre magique suprême du dragon de flamme noire
+Extrait magique frontalier noir
+Fourrure noire
+Black Hal
+Joyau noir
+Bonnet tricoté noir
+Catalogue du marché noir
+Catalogue du marché noir
+Chapeau de musang noir
+Chapeau lapin noir
+Rosaire noir
+Rose noire
+Chapeau Shiba Inu noir
+Morceau d'âme noire
+Chapeau thé noir Kochakaden
+Boîte de thé noir
+Tulipe noire
+Voile noir
+Aile noire
+Bottes à ailes noires
+Broche à ailes noires
+Fragment d'aile noire
+Manteau à ailes noires
+Tenue à ailes noires
+Chapeau de sorcière noire
+Bénédiction du forgeron
+Armure d'ombre de Blacksmith
+Chaussures d'ombre de Blacksmith
+Bénédiction du forgeron
+Boîte de bénédictions du forgeron ({0})
+Parchemin de combinaison de bénédiction du forgeron
+Gant du forgeron
+Cube de remodelage de katar-lame
+Fouet-lame
+Yeux vides
+Soleil ardent
+Accessoire de puissance magique ardente
+Âme ardente
+Apprenti ange béni
+Boîte cadeau de minerai d'armure béni
+Poussière d'Etel bénie
+Robe sacrée bénie
+Cube de remodelage de couteau béni
+Boîte cadeau de minerai d'arme béni
+Œuf porte-bonheur de bénédiction
+Œuf porte-bonheur de bénédiction de Midgard
+Bénédiction de Tyr
+Bénédiction du dieu serpent
