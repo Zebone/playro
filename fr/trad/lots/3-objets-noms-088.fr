@@ -1,0 +1,250 @@
+Robe d'Eswhoo de grâce
+Robe d'explosion de grâce
+Tenue fatale de grâce
+Tenue de Pluie de feu de grâce
+Robe de givre de grâce
+Armure de genèse de grâce
+Armure de chevalier de grâce
+Tenue de poing de grâce
+Tenue de kunai de grâce
+Bottes magiques de grâce
+Manteau magique de grâce
+Anneau magique de grâce
+Tenue lunaire de grâce
+Tenue de ninja de grâce
+Robe de Picky de grâce
+Robe psychique de grâce
+Tenue de réverbération de grâce
+Tenue roulante de grâce
+Tenue sévère de grâce
+Tenue tranchante de grâce
+Armure de lance de grâce
+Tenue de Stalker de grâce
+Tenue solaire de grâce
+Robe de Super Novice de grâce
+Tenue de Super Novice de grâce
+Tenue de tigre de grâce
+Armure de tornade de grâce
+Tenue de croc-en-jambe de grâce
+Armure de Vulcan de grâce
+Gracies Aranea
+Bottes de combat de grand maître
+Boucle d'oreille d'ombre de tombe
+Pendentif d'ombre de tombe
+Arme d'ombre de tombe
+Bâton de gravitation
+Armure grise
+Bottes grises
+Casque gris
+Chapeau de mage gris
+Chapeau de magicien gris
+Manteau gris
+Robe grise
+Bouclier gris
+Bottes du loup gris
+Louveteau gris en bouche
+Boucle d'oreille du loup gris
+Manteau du loup gris
+Collier du loup gris
+Pendentif du loup gris
+Anneau du loup gris
+Robe du loup gris
+Écharpe du loup gris
+Chaussures du loup gris
+Tenue du loup gris
+Armure du grand artilleur
+Bottes du grand héros
+Couronne cérémonielle du grand magicien
+Couronne cérémonielle du grand magicien-LT
+Baguette de la cupidité
+Pince papillon vert
+Boîte d'aile de papillon vert
+Boîte de {0} ailes de papillon vert
+Plastron du dragon vert
+Anneau vert de Kvasir
+Huuma Shuriken broyeur
+Groupe d'étoiles
+Amour éternel du gardien
+Hache du chevalier gardien
+Hache de bataille du chevalier gardien
+Claymore du chevalier gardien
+Épée à joyau du chevalier gardien
+Lance du chevalier gardien
+Processeur gardien
+Sabre du gardien
+Gardien de l'âme
+Gardien. Amour éternel
+Arme d'ombre du paradis avancée de Guillotine Cross
+Arme d'ombre booster de Guillotine Cross
+Guitare de la grande nature
+Guitare de la nature
+Pistolet de Gula
+Dents de Gula
+Livre de base de Gunslinger
+Carte Gym Pass
+HR-S{0}-OS
+HR-S{0}-OSAD
+Armure d'ombre de Taille et tranche
+Chaussures d'ombre de Taille et tranche
+Livre BF moitié {0}
+Arc BF moitié
+Dague BF moitié {0}
+Huuma Shuriken BF moitié {0}
+Katar BF moitié {0}
+Poing BF moitié {0}
+Étoile du matin BF moitié {0}
+Fusil BF moitié {0}
+Fusil à pompe BF moitié {0}
+Lance BF moitié {0}
+Épée BF moitié {0}
+Hache à deux mains BF moitié {0}
+Demi-chèvre majestueuse L
+Demi-Mjolnir
+Anneau de la princesse demi-dragon
+Marteau de Thanos
+Pistolet de l'esprit vicieux
+Armure de vitalité durcie
+Harve
+Chapeau de la fête des moissons
+Bouclier d'ombre hâtif
+Arme d'ombre hâtive
+Ténèbres de la haine
+Huuma de haüyne
+Capuche d'œil de faucon (N-OSM)
+Parchemin de combinaison d'ombre de guérison
+Fouet cœur
+Serre-tête ailes de cœur
+Serre-tête ailes de cœur
+Bâton du feu infernal
+Épée booster de Hell's Tornado
+Heaume de foi II (Archbishop)
+Heaume de foi II (Genetic)
+Heaume de foi II (Guillotine Cross)
+Heaume de foi II (Kagerou et Oboro)
+Heaume de foi II (Mechanic)
+Heaume de foi II (Minstrel et Wanderer)
+Heaume de foi II (ranger)
+Heaume de foi II (Rebellion)
+Heaume de foi II (Royal Guard)
+Heaume de foi II (Rune Knight)
+Heaume de foi II (Shadow Chaser)
+Heaume de foi II (Sorcerer)
+Heaume de foi II (Faucheur d'âmes)
+Heaume de foi II (Star Emperor)
+Heaume de foi II (Summoner)
+Heaume de foi II (Sura)
+Heaume de foi II (Warlock)
+Heaume de foi (Archbishop)
+Heaume de foi (Genetic)
+Heaume de foi (Guillotine Cross)
+Heaume de foi (Kagerou et Oboro)
+Heaume de foi (Mechanic)
+Heaume de foi (Minstrel et Wanderer)
+Heaume de foi (ranger)
+Heaume de foi (Rebellion)
+Heaume de foi (Royal Guard)
+Heaume de foi (Rune Knight)
+Heaume de foi (Shadow Chaser)
+Heaume de foi (Sorcerer)
+Heaume de foi (Faucheur d'âmes)
+Heaume de foi (Star Emperor)
+Heaume de foi (Summoner)
+Heaume de foi (Sura)
+Heaume de foi (Warlock)
+Casque gris
+Insigne du héros
+Bottes du héros-LT
+Jeton héroïque (Abyss Chaser)
+Jeton héroïque (Arch Mage)
+Jeton héroïque (Biolo)
+Jeton héroïque (Cardinal)
+Jeton héroïque (Dragon Knight)
+Jeton héroïque (Elemental Master)
+Jeton héroïque (Hyper Novice)
+Jeton héroïque (Imperial Guard)
+Jeton héroïque (Inquisitor)
+Jeton héroïque (Meister)
+Jeton héroïque (Night Watch)
+Jeton héroïque (Shadow Cross)
+Jeton héroïque (Shinkiro et Shiranui)
+Jeton héroïque (Sky Emperor)
+Jeton héroïque (Soul Ascetic)
+Jeton héroïque (Spirit Handler)
+Jeton héroïque (Troubadour/Trouvère)
+Jeton héroïque (Windhawk)
+Dague alchimique d'Herosria
+Masse alchimique d'Herosria
+Épée alchimique d'Herosria
+Pomme d'archer d'Herosria
+Baguette arc d'Herosria
+Dague d'assassin d'Herosria I
+Dague d'assassin d'Herosria II
+Couteau d'assassin d'Herosria I
+Couteau d'assassin d'Herosria II
+Hache d'Herosria
+Baguette basique d'Herosria
+Épée basique d'Herosria
+Baguette simple d'Herosria
+Béret d'Herosria
+Barrette d'Herosria
+Garde brutale d'Herosria
+Bouclier brutal d'Herosria
+Chaussures d'incantation d'Herosria
+Griffe d'Herosria
+Cape d'Herosria
+Sandales de recharge d'Herosria
+Boucles d'oreilles de recharge d'Herosria
+Garde crânienne d'Herosria
+Bouclier crânien d'Herosria
+Anneau critique d'Herosria
+Chaussures critiques d'Herosria
+Arbalète d'Herosria
+Épée de croisé d'Herosria
+Collier de défenseur d'Herosria
+Livre démoniaque d'Herosria
+Boucle d'oreille d'Herosria
+Livre élémentaire d'Herosria
+Sandales fixes d'Herosria
+Queue de renard d'Herosria
+Modèle de queue de renard d'Herosria
+Armure de plates complète d'Herosria
+Mitrailleuse Gatling d'Herosria
+Hache géante d'Herosria
+Livre du gladiateur d'Herosria
+Épée gardienne d'Herosria
+Guitare d'Herosria
+Heaume d'Herosria
+Baguette sacrée d'Herosria
+Capuche d'Herosria
+Arc de chasseur d'Herosria
+Couteau de chasseur d'Herosria
+Huuma Shuriken d'Herosria
+Katar d'Herosria
+Poing d'Herosria
+Lance de cavalerie d'Herosria
+Lanceur d'Herosria
+Baguette de lien d'Herosria
+Robe magique d'Herosria
+Cotte d'Herosria
+Manteau d'Herosria
+Livre d'arts martiaux d'Herosria
+Masse de moine d'Herosria
+Cache-nez d'Herosria
+Collier d'Herosria
+Dague de ninja d'Herosria I
+Dague de ninja d'Herosria II
+Couteau de ninja d'Herosria I
+Couteau de ninja d'Herosria II
+Épaulière d'Herosria
+Revolver d'Herosria
+Arc rythmique d'Herosria
+Fusil d'Herosria
+Anneau d'Herosria
+Arc de voleur d'Herosria
+Dague de voleur d'Herosria
+Couteau de voleur d'Herosria
+Corde d'Herosria
+Fusil à pompe d'Herosria
+Masse de forgeron d'Herosria
+Chapeau de sorcier d'Herosria
+Livre de sorcellerie d'Herosria
