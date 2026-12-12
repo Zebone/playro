@@ -1,0 +1,250 @@
+Boîte de poudre magique du débutant ({0} mois)
+Bottes de Freya
+Cape de Freya
+Couronne de Freya
+Boîte de couronne de Freya
+Pardessus de Freya
+Anneau R de Freya
+Boîte de couronne de Freya
+Diadème de Fricca
+Poulet frit
+Œuf au plat
+Pâtisserie frite
+Carte Friedrich
+Carte Friedrich S. Heine
+Chapeau de recruteur d'ami
+Épée de Frist
+Chapeau prince grenouille
+Manteau de Froid
+Bouclier de Froid
+Dispositif de réglage de Depuis l'abîme
+Poudre magique frontalière
+Pierre magique frontalière
+Sort frontalier (délai après compétence)
+Sort frontalier (assassin)
+Sort frontalier (berserker)
+Sort frontalier (incantateur)
+Sort frontalier (critique)
+Sort frontalier (bourreau)
+Sort frontalier (combattant)
+Sort frontalier (Firing Shot)
+Sort frontalier (grand mage)
+Sort frontalier (grand sage)
+Sort frontalier (attaque précise)
+Sort frontalier (Lucky Strike)
+Sort frontalier (mage)
+Sort frontalier (force magique)
+Sort frontalier (tempête magique)
+Sort frontalier (magie)
+Sort frontalier (défense magique)
+Sort frontalier (force magique)
+Sort frontalier (tireur d'élite)
+Sort frontalier (corps à corps)
+Sort frontalier (Over Power)
+Sort frontalier (défense physique)
+Sort frontalier (force physique)
+Sort frontalier (force de puissance)
+Sort frontalier (distance)
+Sort frontalier (ranger)
+Sort frontalier (sage)
+Sort frontalier (attaque de taille)
+Sort frontalier (sort de taille)
+Sort frontalier (agent spécial)
+Sort frontalier (force spéciale)
+Sort frontalier (vitesse)
+Sort frontalier (Spell Buster)
+Sort frontalier (sort)
+Sort frontalier (guerrier)
+Réglage frontalier (dague abyssale frontalière)
+Réglage frontalier (bâton arc frontalier)
+Réglage frontalier (sceptre biologique frontalier)
+Réglage frontalier (hache-griffe frontalière)
+Réglage frontalier (épée dragon frontalière)
+Réglage frontalier (livre élémentaire frontalier)
+Réglage frontalier (livre de bataille impérial frontalier)
+Réglage frontalier (hyper baguette frontalière)
+Réglage frontalier (lance impériale frontalière)
+Réglage frontalier (griffe du jugement frontalière)
+Réglage frontalier (fusil de chevalier frontalier)
+Réglage frontalier (hache mécanique frontalière)
+Réglage frontalier (Huuma Shuriken clair de lune frontalier)
+Réglage frontalier (corde musicale frontalière)
+Réglage frontalier (violon musical frontalier)
+Réglage frontalier (baguette sainte frontalière)
+Réglage frontalier (katar d'ombre frontalier)
+Réglage frontalier (bâton d'âme frontalier)
+Réglage frontalier (queue de renard spirituelle frontalière)
+Réglage frontalier (arc du vent frontalier)
+Fragment de givre
+Carte Frost Morbang
+Étoile de givre
+Bombe gelée
+Plastron gelé
+Dispositif de réglage de Frozen Crimson
+Œuf gelé
+Flamme gelée
+Carte Frozen Gargoyle
+Harvan gelé
+Récompense d'activation de la corne gelée
+Récompense d'achèvement de la corne gelée
+Viande gelée
+Boîte d'affinage gelée
+Pierre gelée
+Carapace de ver gelé
+Parfait aux fruits
+Carte Fruit Pom Spider (jRO)
+Coupe glacée aux fruits
+Fruit de la naissance
+Fruit de l'extinction
+Fruit de l'amour
+Carte Fulgor
+Cartouche Full Metal Jacket
+Boîte d'armure d'ombre de pénétration totale
+Boîte de boucle d'oreille d'ombre de pénétration totale
+Boîte de pendentif d'ombre de pénétration totale
+Boîte de sélection d'ombre de pénétration totale
+Boîte de chaussures d'ombre de pénétration totale
+Boîte de coup d'ombre de pénétration totale
+Grimoire d'ombre de tempérament total
+Boîte d'armure d'ombre de tempête totale
+Boîte de boucle d'oreille d'ombre de tempête totale
+Boîte de pendentif d'ombre de tempête totale
+Boîte de sélection d'ombre de tempête totale
+Boîte de chaussures d'ombre de tempête totale
+Boîte de coup d'ombre de tempête totale
+Chapeau funéraire
+Boîte de chapeau d'otarie
+Coupon de couronne furieuse
+Cristal furieux (terre)
+Cristal furieux (feu)
+Cristal furieux (fantôme)
+Cristal furieux (sacré)
+Cristal furieux (neutre)
+Cristal furieux (poison)
+Cristal furieux (ombre)
+Cristal furieux (mort-vivant)
+Cristal furieux (eau)
+Cristal furieux (vent)
+Boîte de double dague furieuse
+Énergie furieuse (ange)
+Énergie furieuse (brute)
+Énergie furieuse (semi-humain)
+Énergie furieuse (démon)
+Énergie furieuse (dragon)
+Énergie furieuse (poisson)
+Énergie furieuse (informe)
+Énergie furieuse (insecte)
+Énergie furieuse (plante)
+Énergie furieuse (mort-vivant)
+Boîte de bouclier-lance furieux
+Pierre d'affinage furieuse
+Coupon d'arme furieuse
+Force d'affinage Furrock
+Récompense d'activation de la fusion
+Récompense d'achèvement de la fusion
+Futsumitama
+Collier de Fuze
+Boîte d'événement G STAR
+Boîte commémorative Ragnarok G-STAR {0}
+Boîte de la boutique RO G-Star
+Sac Bigfoot GM
+Carte Gaia Pol
+Bouclier de Gaïa
+Épée de Gaïa
+Fouet de Gaïa
+Chapeau usé de Gaïa
+Carte Galactor
+Casquette Galapago
+Diadème galactique
+Œuf de costume galactique
+Fiole d'acide de rafale
+Ornement de cheveux de rafale
+Dispositif de réglage de Tempête de vent
+Tunique de rafale
+Carte Galensis
+Chapeau du joueur
+Carte Gan Ceann
+Ganbantein
+Masque de gangster
+Écharpe de gangster
+Carte Garakson
+Récompense d'activation de l'administration du jardin
+Récompense d'achèvement de l'administration du jardin
+Cadeau du festival du jardin
+Loterie de la visite du jardin
+Chaussures de jardinier
+Biscuits du jardinier
+Chaussures du jardinier
+Bouclier d'ombre de Gargantua
+Carte Garling
+Parchemin d'invocation de bébé Garm
+Parchemin d'œuf de familier carte de vêtement
+Boîte de parchemins d'œuf de familier carte de vêtement
+Parchemin de carte de vêtement
+Boîte de parchemins de carte de vêtement
+Œuf porte-bonheur grenat
+Chapeau de Garuda
+Carte Gaster (jRO)
+Carte Gaster
+Pack de collaboration Gatcha Man I
+Pack de collaboration Gatcha Man II
+Pack de collaboration Gatcha Man III
+Pack de collaboration Gatcha Man IV
+Pack de collaboration Gatcha Man V
+Parchemin de sélection de costume Gatcha Man I
+Parchemin de sélection de costume Gatcha Man II
+Parchemin de sélection de costume Gatcha Man III
+Carte Gatchaman
+Gardien de la porte
+Gardien de la porte-DD
+Certificat de l'arène de Geffen
+Championnat de l'arène de Geffen
+Pièce de l'arène de Geffen
+Bon de commande d'accessoire magique de Geffen
+Parchemin d'armure magique de Geffen
+Robe magique de Geffen
+Cube d'affinage +{0} du tournoi magique de Geffen
+Carte Geffen Shoplifter
+Carte Geffen Sneak Thief
+Livre de l'eau de Geffenia
+Armure d'ombre de Geist
+Bouclier d'ombre de Geist
+Chapeau gelato
+Carte Gemini
+Boîte de parchemins de couronne des Gémeaux ({0})
+Boîte de {0} parchemins de couronne des Gémeaux
+Diadème des Gémeaux
+Fragment des Gémeaux
+Yeux de Gemini-S{0} (bleu)
+Armure d'ombre de gemme
+Parchemin de combinaison d'ombre de gemme
+Cube d'ombre de gemme
+Boucle d'oreille d'ombre de gemme
+Boucle d'oreille d'ombre de gemme II
+Pendentif d'ombre de gemme
+Bouclier d'ombre de gemme
+Bouclier d'ombre de gemme II
+Chaussures d'ombre de gemme
+Boîte de coup d'ombre de gemme
+Arme d'ombre de gemme
+Arme d'ombre de gemme II
+Gemme du temps
+Carte Gender Change
+Généalogie du dieu de la terre
+Généalogie du dieu des flammes
+Généalogie du dieu de la glace
+Généalogie du dieu du tonnerre
+Carte General Orc
+Parchemin de combinaison de heaume de général
+Cube d'ombre de genèse
+Genèse de la vie
+Carte Genetic Flamel
+Carte Genetic Flamel (jRO)
+Carte Genetic Flamel(MVP)
+Bouclier d'ombre de Genetic
+Arme d'ombre de Genetic
+Pierre de Genetic II (bas)
+Pierre de Genetic II (milieu)
+Pierre de Genetic II (haut)
+Pierre de Genetic (milieu)
+Pierre de Genetic (milieu)
