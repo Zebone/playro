@@ -1,0 +1,250 @@
+Carte True Flamel Emure
+Carte True Gertie Wi
+Carte True Howard Alt-Eisen
+Carte True Kathryne Keyron
+Carte True Margaretha Sorin
+Carte True Randel Lawrence
+Vrai booster rouge
+Carte True Seyren Windsor
+Carte True Trentini
+Tronc
+Boîte de chapeau toucan
+Boîte de thon {0} jours
+Boîte de thon {0} heure
+Turban
+Pièce de Turbo Track
+Pierre runique Turisus
+Turquoise
+Carte Turtle General
+Carapace de tortue
+Mante du tutoriel
+Smoking
+Heaume à deux cornes
+Bonnet de Père Noël à deux pompons
+Boîte de double pompon par JB
+Effet scintillant
+Effet scintillant (haut)
+Clé du temps tordu
+Pièce UP
+Ua
+Confiture d'ube
+Casquette d'Ulle
+Boîte de casquette d'Ulle
+Boîte ultime V
+Boîte de tickets d'affinage ultime
+Ticket d'affinage ultime
+Élément Mort-vivant (armure)
+Parchemin élémentaire mort-vivant
+Cadeau non livré
+Maillot de corps
+Boîte d'ondine
+Carte Ungoliant
+Boîte de toucher impie
+Poisson non identifié
+Minéral non identifié
+Incantation ininterruptible
+Union de l'organisation
+Union de la tribu
+Bouclier unique
+Épée unique
+Amulette universelle
+Boîte d'amulette universelle
+Boîte illimitée II
+Boîte illimitée II ({0})
+Ensemble illimité de {0} boîtes
+Émeraude malchanceuse
+Carte Unpacked Doll
+Gland pas mûr
+Pomme pas mûre
+Graine d'Yggdrasil pas mûre
+Baie d'Yggdrasil pas mûre
+Sort magique descellé
+Lettre jamais envoyée
+Fragment d'énergie instable
+Boîte de livre amélioré
+Boîte de bottes améliorées
+Boîte d'arc amélioré
+Carte Upgrade Bow Guardian
+Boîte de bouclier rond amélioré
+Boîte de dague améliorée
+Boîte de robe de soirée améliorée
+Boîte de jambière améliorée
+Boîte de garde améliorée
+Boîte de Huuma Shuriken amélioré
+Boîte de katar amélioré
+Boîte de masse améliorée
+Carte Upgrade Maya Purple
+Boîte de revolver amélioré
+Boîte de bouclier amélioré
+Boîte de chaussures améliorées
+Boîte de vêtements de voleur améliorés
+Boîte de collants améliorés
+Boîte de hache à deux mains améliorée
+Boîte de lance à deux mains améliorée
+Boîte de bâton à deux mains amélioré
+Boîte d'épée à deux mains améliorée
+Pierre runique Urj
+Urne
+Plaque de fer usagée
+Carte Uzhas
+Bâtonnet biscuit de VIT
+Pierre de conversion de VIT (bas)
+Potion de réduction de VIT
+Boîte de potions de réduction de VIT
+VIT+{0} AGI-{1}
+VIT+{0} LUK-{1}
+Balmung très puissant VV
+Chapeau de vacances
+Ticket de vacances
+Carte Vadon
+Œuf de la Saint-Valentin
+Pétard de la Saint-Valentin
+Boîte de pétards de la Saint-Valentin
+Boîte d'emblème de la Saint-Valentin
+Fleur du Valhalla
+Idole du Valhalla
+Lot de Valkyrie A
+Heaume de Valkyrie
+Parchemin de mercenaire Valkyrie
+Boîte d'anneau de Valkyrie
+Cadeau de Valkyrie
+Boîte de cadeau de Valkyrie
+Jeton de Valkyrie
+Insigne de bravoure
+Carte Vanberk
+Vane
+Épingle à cheveux de Vane
+Chapeau de Vanilmirth
+Réduction d'incantation variable
+Pierre d'incantation variable (bas)
+Pierre d'incantation variable (haut)
+Chaussures variantes
+Boîte de chaussures variantes
+Carte Vavayaga
+Enclume de Velund
+Bracelet de Velund
+Marteau de Velund
+Carte Venatu
+Venin
+Saignement venimeux
+Canine venimeuse
+Carte Venom Enchanted Chimera
+Carte Venom Kimera
+Couteau venimeux
+Carte Venomous
+Carte Verit
+Pierre runique Verkana
+Vermillon sur la plage
+Bloc très dur
+Jus très rouge
+Plante très molle
+Carte Vesper
+Hache de vétéran
+Marteau de vétéran
+Épée de vétéran
+Carte Vicious Cookie
+Carte Vicious Enchanted Obsidian
+Esprit vicieux du champion
+Bottes de Vidar
+Tenue de justicier
+Vigorgra
+Boîte de chapeau poupée de Vinit
+Carte Violent Coelacanth
+Teintures violettes
+Parchemin violet
+Violon
+Carte Violy
+Couronne de la Vierge
+Parchemin de la Vierge
+Chaussures de l'arbre vital
+Carte Vitata
+Vitata {0}
+Vita {0}
+Couvercle de Vita {0}
+Notation vivante
+Carte Vocal
+Parchemin de vocation
+Balle Vulcan
+Chargeur de balles Vulcan
+Boîte de chapeau poupée W
+WIS Lv {0}
+Jeton de points WPS
+Waghnak
+Carte Wakwak
+Carte Wanderer
+Œuf de Wanderer
+Pierre de Wanderer/Minstrel II (vêtement)
+Pierre de Wanderer/Minstrel II (bas)
+Pierre de Wanderer/Minstrel II (milieu)
+Pierre de Wanderer/Minstrel II (haut)
+Pierre de Wanderer/Minstrel (vêtement)
+Pierre de Wanderer/Minstrel (bas)
+Pierre de Wanderer/Minstrel (milieu)
+Pierre de Wanderer/Minstrel (haut)
+Boîte d'apprivoisement de Wanderer
+Carte Wanderer Trentini(MVP)
+Crâne de Wanderer
+Carte Wandering Wolf
+Boîte de casque du roi loup errant
+Coupon d'œuf de Wanderman
+Parchemin de Wanderman
+Boîte de parchemins de Wanderman ({0})
+Pierre de Wandermins (vêtement)
+Hache de guerre
+Insigne de guerre
+Cocktail de sang de warg
+Carte Warlock Kathryne
+Cube d'ombre de Warlock
+Pierre de Warlock II (vêtement)
+Pierre de Warlock (bas)
+Pierre de Warlock (milieu)
+Pierre de Warlock (haut)
+Coton chaud
+Pierre chaude
+Carte Warrior Lola
+Balmung du guerrier
+Larmes du guerrier
+Jeton du guerrier
+Colère du guerrier
+Carte Waste Stove
+Hors-la-loi des terres désolées
+Boîte de convertisseurs d'eau
+Élément Eau (armure)
+Effet de champ d'eau
+Effet de champ d'eau (bas)
+Nénuphar
+Couronne de nénuphar
+Eau de bénédiction
+Fragment d'énergie faible
+Carte Weakened Fenrir
+Boîte d'arme (hache)
+Boîte d'arme (livre)
+Boîte d'arme (arc)
+Boîte d'arme (dague)
+Boîte d'arme (guitare)
+Boîte d'arme (poing)
+Boîte d'arme (masse)
+Boîte d'arme (lance)
+Boîte d'arme (bâton)
+Boîte d'arme (épée)
+Boîte d'arme (fouet)
+Album de cartes d'arme
+Boîte de parchemins de réparation d'arme ({0})
+Bouquet de mariée
+Robe de mariée
+Alliance
+Voile de mariée
+Mauvaises herbes
+Ver charançon
+Carte Weird Coelacanth
+Pièce bizarre
+Biscuit bien cuit
+Poupée lapin bien mangée
+Baie bien mûre
+Os bien séché
+Album de cartes mouillé
+Baleine
+Roue de l'inconnu
+Boîte d'oreilles noires de Whikebain
+Boîte d'oreilles de chat noir de Whikebine
+Carte Whisper
