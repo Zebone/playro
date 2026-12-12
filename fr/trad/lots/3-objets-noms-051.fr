@@ -1,0 +1,250 @@
+Sort de fleur glaciaire (Lance de plume)
+Sort de fleur glaciaire (Déchaînement explosif)
+Sort de fleur glaciaire (Réverbération)
+Sort de fleur glaciaire (Tir rythmé)
+Sort de fleur glaciaire (Chevauchée de la foudre)
+Sort de fleur glaciaire (Perceur rugissant)
+Sort de fleur glaciaire (Rock Magic)
+Sort de fleur glaciaire (Lame roulante)
+Sort de fleur glaciaire (Floraison de roses)
+Sort de fleur glaciaire (Aller-retour)
+Sort de fleur glaciaire (Impact sauvage)
+Sort de fleur glaciaire (Arme servante)
+Sort de fleur glaciaire (Violente averse)
+Sort de fleur glaciaire (Shadow Spell)
+Sort de fleur glaciaire (Shadow)
+Sort de fleur glaciaire (Rafale aiguisée)
+Sort de fleur glaciaire (Grêle aiguisée)
+Sort de fleur glaciaire (Bouclier boomerang)
+Sort de fleur glaciaire (Ruée de chaîne de bouclier)
+Sort de fleur glaciaire (Pression du bouclier)
+Sort de fleur glaciaire (Tir au bouclier)
+Sort de fleur glaciaire (Lance de tige d'herbe à chat)
+Sort de fleur glaciaire (Coup du filet céleste)
+Sort de fleur glaciaire (Onde sonique)
+Sort de fleur glaciaire (Expansion d'âme)
+Sort de fleur glaciaire (Explosion d'étincelles)
+Sort de fleur glaciaire (Percée en spirale maximale)
+Sort de fleur glaciaire (Tir en spirale)
+Sort de fleur glaciaire (Esprit sauvage)
+Sort de fleur glaciaire (Splash Explosion)
+Sort de fleur glaciaire (Explosion de spores)
+Sort de fleur glaciaire (Star)
+Sort de fleur glaciaire (Storm Buster)
+Sort de fleur glaciaire (Bourrasque)
+Sort de fleur glaciaire (Storm Magic)
+Sort de fleur glaciaire (Entaille de tempête)
+Sort de fleur glaciaire (Sun)
+Sort de fleur glaciaire (Pétale tourbillonnant)
+Sort de fleur glaciaire (Talisman de la Tortue noire)
+Sort de fleur glaciaire (Talisman du Dragon azur)
+Sort de fleur glaciaire (Talisman du Phénix vermillon)
+Sort de fleur glaciaire (Talisman du Tigre blanc)
+Sort de fleur glaciaire (Poussée tellurique)
+Sort de fleur glaciaire (Récolte tellurique)
+Sort de fleur glaciaire (Vague tellurique)
+Sort de fleur glaciaire (Le justicier de la nuit)
+Sort de fleur glaciaire (Concentration tonnante)
+Sort de fleur glaciaire (Orbe tonnant)
+Sort de fleur glaciaire (Canon du tigre)
+Sort de fleur glaciaire (Tir en triangle)
+Sort de fleur glaciaire (Triple laser)
+Sort de fleur glaciaire (Lance de Varetyr)
+Sort de fleur glaciaire (Variable Casting)
+Sort de fleur glaciaire (Marais de venin)
+Sort de fleur glaciaire (Bras Vulcain)
+Sort de fleur glaciaire (Frappe du warg)
+Sort de fleur glaciaire (Feu sauvage)
+Sort de fleur glaciaire (Tranchant de vent)
+Cube d'affinage +{0} d'arme du glacier
+Récompense d'activation d'arme du glacier
+Récompense d'achèvement d'arme du glacier
+Amélioration d'arme du glacier
+Œuf gelé par le glacier
+Essence de clairière
+Rune de clairière
+Boîte de runes de clairière ({0})
+Enchantement de rune de clairière
+Fragment de rune de clairière
+Amélioration de rune de clairière
+Gladius Daemonicus
+Chapeau poupée de Glaris
+Verre
+Boîte cadeau de Glast Heim
+Parfait scintillant
+Veste scintillante
+Rosaire scintillant en forme de serpent
+Récompense d'activation mondiale
+Récompense d'achèvement mondiale
+Packs du festival mondial ({0})
+Œuf de Gloom Under Night
+Chapeau citrouille sombre
+Apocalypse glorieuse
+Baguette arc glorieuse
+Rugissement sanglant glorieux
+Broche glorieuse
+Griffe glorieuse
+Claymore glorieuse
+Couperet glorieux
+Bâton de destruction glorieux
+Boucle d'oreille glorieuse
+Poing glorieux
+Flamberge glorieuse
+Mitrailleuse Gatling glorieuse
+Gladius glorieux
+Lance-grenades glorieux
+Guitare glorieuse
+Vengeur sacré glorieux
+Arc de chasseur glorieux
+Jamadhar glorieux
+Lance de cavalerie glorieuse
+Lariat glorieux
+Anneau glorieux de production en série
+Chaussures glorieuses de production en série
+Tenue glorieuse de production en série
+Étoile du matin glorieuse
+Cache-nez glorieux
+Pistolet glorieux
+Anneau glorieux populaire
+Chaussures glorieuses populaires
+Tenue glorieuse populaire
+Rapière glorieuse
+Fusil glorieux
+Anneau glorieux
+Chaussures glorieuses
+Fusil à pompe glorieux
+Shuriken glorieux
+Lance glorieuse
+Tenue glorieuse
+Tablette glorieuse
+Hache à deux mains glorieuse
+Gloire du dieu serpent
+Épée Gloire au roi
+Gant de Saehrimnir
+Carte Glutto
+Boîte cadeau d'objectif atteint
+Masque de gardien de but
+Carte Goblin King
+Masque de Goblin Leader
+Masque de gobelin
+Cube d'ombre de marteau divin
+Bouclier divin
+Épée divine
+Broche maudite de la déesse de la fortune
+Armure des dieux
+Anneau de Noël en or
+Heaume du dragon d'or
+Orbe du dragon d'or
+Boucle d'oreille en or
+Œuf d'or
+Parchemin de combinaison de chapeau tête de poisson doré
+Chapeau Poring lingot d'or
+Lux dorée
+Anneau PC Café or
+Boîte de salle PC or
+Boîte de bouclier de salle PC or
+Anneau en or
+Anneau d'honneur en or
+Statue en or
+Serre-tête ange doré
+Ailes d'ange dorées
+Bon d'échange d'œuf de familier singe doré
+Pomme dorée {0}
+Armure dorée
+Hache dorée
+Bandana doré
+Serre-tête lapin doré
+Maïs doré
+Diamant doré
+Boîte de diamants dorés
+Boîte de diamants dorés ({0})
+Poisson doré en bouche
+Laurier doré
+Armure du coffre doré
+Chaussures du coffre doré
+Cube de remodelage de lanceur du seigneur doré
+Tenue de ninja dorée
+Chapeau de Savage doré
+Écharpe dorée
+Chaussures dorées
+Statue dorée d'ange
+Épingle à cheveux tulipe dorée
+Ailes dorées
+Hier doré
+Orbe de verge d'or
+Robe de verge d'or
+Chaussures de verge d'or
+Bâton de verge d'or
+Bâton de verge d'or II
+Dague d'orfèvre
+Carte Gony
+Bonne boîte
+Bonne étoile du matin
+Viande de bonne qualité
+Boîte de gashapon de bon Savage
+Bon sort
+Vigueur bienveillante (Abyss Chaser)
+Vigueur bienveillante (Arch Mage)
+Vigueur bienveillante (Biolo)
+Vigueur bienveillante (Cardinal)
+Vigueur bienveillante (Dragon Knight)
+Vigueur bienveillante (Elemental Master)
+Vigueur bienveillante (Hyper Novice)
+Vigueur bienveillante (Imperial Guard)
+Vigueur bienveillante (Inquisitor)
+Vigueur bienveillante (Meister)
+Vigueur bienveillante (Night Watch)
+Vigueur bienveillante (Shadow Cross)
+Vigueur bienveillante (Shinkiro et Shiranui)
+Vigueur bienveillante (Sky Emperor)
+Vigueur bienveillante (Soul Ascetic)
+Vigueur bienveillante (Spirit Handler)
+Vigueur bienveillante (Troubadour et Trouvère)
+Vigueur bienveillante (Windhawk)
+Boîte de bonne arme
+Coupon de bonne arme
+Marteau d'affinage de bonne arme
+Marteau d'affinage des bottes du bien et du mal
+Chapeau modèle gorille
+Corbeau commère
+Œuf de costume gothique
+Œuf gothique II
+Pop-corn au beurre gourmet
+Œuf gourmet
+Chapeau gozarien
+Permis de modification magique de grâce (armure)
+Permis de modification magique de grâce (vêtement)
+Permis de modification physique de grâce (armure)
+Permis de modification physique de grâce (vêtement)
+Ticket d'affinage de grâce
+Grâce de l'esprit
+Grâce du dieu serpent
+Diplôme
+Barbe de grand-père
+Grand maître
+Carte Grand Papilia
+Œuf de grand Peco
+Coiffe de grand Peco
+Parchemin de combinaison de coiffe de grand Peco
+Œuf de grand Pecopeco
+Accorder la vérité de la circulation de la vie
+Carte Grass Fabre (jRO)
+Anneau grille
+Épée du gardien de tombe
+Cube d'ombre de tombe
+Carte Grave Worm
+Œillères du gardien de tombe
+Boîte cadeau duveteuse Gravity
+Abrasif gris (magie)
+Abrasif gris (physique)
+Abrasif gris (distance)
+Serre-tête lapin gris
+Chaton tombant gris
+Carte Gray Icewind
+Œuf d'Icewind gris
+Pétales gris
+Éclat gris
+Bottes à ailes grises
+Récompense d'activation du loup gris
+Carte Gray Wolf
+Récompense d'achèvement du loup gris
