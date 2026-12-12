@@ -1,0 +1,250 @@
+Pierre d'Etel
+Topaze d'Etel
+Chapeau coquille d'œuf éternelle
+Amour éternel
+Diamant d'éther
+Emperium d'éther
+Grenat d'éther
+Etherdeocon
+Etherium
+Lot d'Etran A
+Chemise d'Etran
+Souvenir d'Ettlang
+Boîte de récompense pour erreur d'événement
+Boîte de prix d'événement
+Boîte de ticket d'événement
+Lueur éternelle
+Boule de coton maléfique
+Cube d'ombre de malédiction maléfique
+Armure du dragon maléfique
+Parchemin de combinaison de chapeau de marche maléfique
+Marteau destructeur du pourfendeur du mal
+Arc perceur du pourfendeur du mal
+Katar éventreur du pourfendeur du mal
+Épée trancheuse du pourfendeur du mal
+Dague poignardeuse du pourfendeur du mal
+Bâton vainqueur du pourfendeur du mal
+Chapeau du seigneur serpent maléfique
+Sort maléfique
+Vigueur maléfique (Abyss Chaser)
+Vigueur maléfique (Arch Mage)
+Vigueur maléfique (Biolo)
+Vigueur maléfique (Cardinal)
+Vigueur maléfique (Dragon Knight)
+Vigueur maléfique (Elemental Master)
+Vigueur maléfique (Hyper Novice)
+Vigueur maléfique (Imperial Guard)
+Vigueur maléfique (Inquisitor)
+Vigueur maléfique (Meister)
+Vigueur maléfique (Night Watch)
+Vigueur maléfique (Shadow Cross)
+Vigueur maléfique (Shinkiro et Shiranui)
+Vigueur maléfique (Sky Emperor)
+Vigueur maléfique (Soul Ascetic)
+Vigueur maléfique (Spirit Handler)
+Vigueur maléfique (Troubadour et Trouvère)
+Vigueur maléfique (Windhawk)
+Eau maléfique
+Boîte d'arme maléfique
+Coupon d'arme maléfique
+Marteau d'affinage d'arme maléfique
+Boîte d'oreilles d'aile maléfique
+Ailes maléfiques
+Casquette de l'école des anges évoquée
+Casquette de l'école des diables évoquée
+Ailes d'ange évoluées
+Grosse cloche dorée évoluée
+Chapeau crâne de dragon évolué
+Lapin tombant évolué
+Chaton tombant évolué
+Ailes maléfiques évoluées
+Feuille évoluée
+Heaume de héros orque évolué
+Masque de Whisper évolué
+Arme d'ombre excédentaire
+Jambières d'Excelion
+Bouclier d'Excelion
+Tenue d'Excellion
+Aile d'Excellion
+Boîte de coup d'ombre d'échange
+Manteau Doram exclusif
+Chaussures Doram exclusives
+Tenue Doram exclusive
+Armure d'ombre d'eau bénite du bourreau
+Arme d'ombre du bourreau
+Parchemin de déplacement vers le hall d'exposition
+Exorciseur
+Anneau d'exorcisme
+Bible d'exorcisme
+Robe d'exorciste
+Arme d'ombre d'exorciste
+Cube de remodelage de bible d'exorciste
+Pierre d'EXP (milieu)
+Pierre d'EXP (milieu)
+Insigne d'expérience
+Boîte de sélection d'ombre d'expérience
+Boîte de bouclier d'ombre d'expérience
+Grimoire d'ombre d'expérience
+Boîte de coup d'ombre d'expérience
+Boîte de coup d'ombre d'expérience (arme)
+Boîte d'arme d'ombre d'expérience
+Pierre d'expérience (vêtement)
+Boîte d'arme expérimentale
+Anneau d'expert
+Bouclier d'ombre d'expert
+Chaussures d'ombre d'expert
+Âme d'expert
+Jeton d'exploration
+Chewing-gum explosif
+Parchemin d'invocation de kunai explosif
+Modèle de queue de renard raffiné
+Modèle de queue de renard jaune raffiné
+Cube d'ombre de compétence de classe étendue
+Carte Extra Joker
+Nettoyant pour les yeux
+Cache-œil
+Anneau à pierre d'œil
+Œil de Dullahan
+Yeux d'Ifrit
+Boîte de peinture faciale
+Carte Face Worm
+Carte Face Worm (jRO)
+Carte Face Worm Egg
+Carte Face Worm Egg (jRO)
+Carte Face Worm Larva
+Carte Face Worm Larva (jRO)
+Carte Face Worm Queen
+Carte Face Worm Queen (jRO)
+Coquille d'œuf de Faceworm
+Patte de Faceworm
+Patte de reine Faceworm
+Carte Factory Guard Soul
+Carte Factory Security Guard Soul
+Flamme mourante
+Masque de Fafnir
+Peau de Fafnir
+Pierre runique magique faible
+Tissu de fée
+Oreilles de fée
+Fleur de fée
+Poudre de feuille de fée
+Livre de contes de fées
+Aile de fée
+Puissance magique de fée
+Masque de faucon
+Cache-nez de faucon
+Griffe de fauconnier
+Flûte de fauconnier
+Gant de fauconnier
+Falken Blitz
+Parchemin de combinaison de bénédiction de l'ange déchu
+Carte Fallen Angel Slug
+Boîte d'ailes d'ange déchu
+Parchemin de combinaison d'ailes d'ange déchu
+Carte Fallen One
+Manteau du guerrier déchu
+Récompense d'activation du faux magicien
+Récompense d'achèvement du faux magicien
+Récompense d'activation du faux tireur
+Récompense d'achèvement du faux tireur
+Récompense d'activation du faux guerrier
+Récompense d'achèvement du faux guerrier
+Œuf familier
+Récompense d'activation de la famille
+Récompense d'achèvement de la famille
+Boîte de cristaux de famille
+Chapeau de famille
+Récompense de l'ensemble famille {0}
+Boîte de tickets de quête Famitsu
+Kit de modification d'éventail EX
+Kit de modification d'éventail EX {0}x
+Éventail en bouche
+Casquette de fanatique
+Masque de fanatique
+Boîte de costume de février fantaisie
+Fleur fantaisie
+Mini-couronne fantaisie
+Masque fantôme fantaisie
+Chapeau canette Fanta raisin
+Chapeau canette Fanta orange
+Chapeau Fanta Zero citron
+Tête de citrouille fantastique
+Marque-page du livre fantastique
+Carte Fantasy Book Completion
+Potion de croissance fantastique
+Potion de croissance de métier fantastique
+Pierre de résonance fantastique de l'aube
+Pierre de résonance fantastique de l'illusion
+Boîte de collection de la série fantaisie
+Boîte de parchemins de Cupidité de la série fantaisie
+Farfalle
+Banane de mode
+Chaussures rapides
+Bon d'échange d'œuf de familier rhinocéros gras
+Fatal moyen
+Cube de remodelage du fataliste
+Fatalium moyen
+Cotte du père
+Masque du père
+Lunettes de soleil du père
+Moustache blanche du père
+Os préféré
+Nouilles de fête
+Restes de plumes
+Plume du jugement
+Plume de séraphin
+Boîte spéciale de février
+Carte Feeos
+Œuf de Fei-Chai
+Carte Fei-Chai and Morroc
+Cube d'ombre de feinte
+Boîte de costume fougueux de septembre {0}
+Parchemin d'invocation de kunai au poison cruel
+Carte Fenrir's Power
+Bottes sauvages
+Queue sauvage
+Armure de Ferlock
+Chapeau de Ferlock
+Boîte de biscuit grande roue
+Biscuit Festi
+Serre-tête lapin du festival
+Conserve de célébration du festival
+Sac de nourriture du festival
+Grand diadème du festival
+Nouilles du festival
+Chapeau citrouille du festival
+Collier de fidélité
+Plan d'arc de visée de Fides
+Plan de hache de Fides
+Plan de baliste de Fides
+Plan de bible de Fides
+Plan de corde-chaîne de Fides
+Plan de chakram de Fides
+Plan de griffe de Fides
+Plan de Huuma Shuriken en croix de Fides
+Plan d'arbalète de Fides
+Plan de dague de Fides
+Plan de baguette sombre de Fides
+Plan de modèle de queue de renard de Fides
+Plan de baguette queue de renard de Fides
+Plan de mitrailleuse Gatling de Fides
+Plan de lance gardienne de Fides
+Plan d'épée gardienne de Fides
+Plan de hall de Fides
+Plan de harpe de Fides
+Plan de Huuma Shuriken de Fides
+Plan de katar de Fides
+Plan de poing de Fides
+Plan de lance de cavalerie de Fides
+Plan de lanceur de Fides
+Plan de masse de Fides
+Plan de livre de magie de Fides
+Plan de livre lunaire de Fides
+Plan de livre du poison de Fides
+Plan de rapière de Fides
+Plan de revolver de Fides
+Plan de ruban de Fides
+Plan de fusil de Fides
+Plan de baguette de Fides
+Plan de fusil à pompe de Fides
+Plan de bâton d'âme de Fides
