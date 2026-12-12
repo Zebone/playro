@@ -1,0 +1,250 @@
+Nez de Rudolph
+Épée porteuse de ruine
+Diadème runique
+Serre-tête runique
+Chocolat fait main de Rune
+Heaume runique
+Armure de combat de Rune Knight
+Bottes de combat de Rune Knight
+Carte Rune Knight Seyren (jRO)
+Bouclier d'ombre de Rune Knight
+Arme d'ombre de Rune Knight
+Âme de Rune Knight
+Ticket VIP de Rune Knight
+Livre d'histoire de Rune-Midgard
+Plaque runique
+Anneau runique
+Sceau runique
+Pierre de sort runique
+Tenue runique
+Gravure de tablette runique
+Rune des ténèbres
+Rune des ténèbres
+Bénédiction de Rune-Midgard
+Livre d'histoire de Rune-Midgard
+Bras rouillé
+Capsule de bouteille rouillée
+Pièce commémorative rouillée
+Truelle rouillée
+Carte R{0}-Bestia
+Carte R{0}-{1}-BESTIA
+S-ATK
+Plan S-ATK
+S-Atk
+Plan S-Esquive
+Plan S-Critique
+S-MATK
+Plan S-MATK
+S-Matk
+Plan S-MaxHP
+Plan S-Rapide
+Pierre d'absorption de SP (haut)
+Pierre d'absorption de SP (double)
+Pierre d'absorption de SP (haut)
+Potion d'augmentation de SP (grande)
+Potion d'augmentation de SP (moyenne)
+Potion d'augmentation de SP (petite)
+Boîte de potions de récupération de SP (avancée)
+Boîte de potions de récupération de SP (débutant)
+Boîte de potions de récupération de SP (intermédiaire)
+Boîte de potions de récupération de SP (supérieure)
+Pierre de restauration de SP (vêtement)
+Pierre de restauration de SP (vêtement)
+Pierre de SP (milieu)
+Pierre de SP (milieu)
+Assistance SPL
+Renforcement SPL
+Potion de réduction de SPL
+SPL+{0}
+Cadeau SSVIP
+Assistance STA
+Renforcement STA
+Potion de réduction de STA
+STA+{0}
+Boîte de bâtonnet biscuit de STR
+Bénédiction de STR
+Pierre de conversion de STR (milieu)
+Pierre de conversion de STR (milieu)
+Cadeau SVIP
+Cadeau du {0}e anniversaire SVIP
+Sabbat
+Mouchoir sabbatique
+Sabre de l'esprit vicieux
+Gant de Sabik
+Boîte de chapeau de Saci
+Empreinte de lumière bleue sacrée
+Encens sacré
+Pack de fruits Nyangvine sacré
+Parchemin d'œuf de familier sacré
+Chapeau œuf sacré
+Anneau du sacrifice
+Parchemin d'affinage sûr
+Parchemin de fonte sûre
+Pack sûr pour tout
+Bouclier d'ombre de sauvegarde
+Bottes de sécurité
+Casque de sécurité
+Baguette de sécurité
+Boîte de cartes de Sage
+Armure d'ombre de Sage
+Chaussures d'ombre de Sage
+Boîte de cartes de Sage
+Couronne du Sagittaire
+Fragment du Sagittaire
+Armure d'ombre saharienne
+Bouclier d'ombre saharien
+Chapeau de marin
+Bandana de marin
+Cube de remodelage de masse sainte
+Carte Sakrai
+Regret de Sakrai
+Spectre de Sakrai
+Huuma Shuriken fleur de sakura
+Couronnette sakura
+Serre-tête sakura
+Chapeau thé au lait sakura
+Chapeau brume de sakura
+Boîte cadeau de parchemins de salamandre
+Bannière de soldes
+Boîte de passe Albanais d'étal de vente ({0} heure)
+Cape de sauvetage
+Samambaia
+Parchemin de combinaison de Samambaia
+Masque de samouraï
+Carte Sanare
+Carte Sanctuary Cleaning Chief
+Récompense d'activation de la purification du sanctuaire
+Récompense d'achèvement de la purification du sanctuaire
+Récompense de l'ensemble purification du sanctuaire {0}
+Sable du temps
+Tempête de sable
+Fragment de pierre de Sang
+Cadeau du Père Noël
+Bonnet de Père Noël
+Ballon Poring Père Noël
+Chapeau Poring Père Noël
+Barbe du Père Noël
+Barbe sacrée du Père Noël
+Manteau de Santy (OSM)
+Sac de certification de Sapha
+Tissu de Sapha
+Capuche de Sapha
+Anneau de Sapha
+Chaussures de Sapha
+Lamentation de l'océan de Sapien
+Œuf de saphir
+Poignet de saphir
+Robe de combat de Sarah
+Boucle d'oreille gauche de Sarah
+Carte Sarah's Phantom (jRO)
+Boucle d'oreille droite de Sarah
+Sashimi
+Boîte de chapeau d'os de Satan
+Insigne satanique
+Chaîne satanique
+Heaume satanique
+Anneau satanique
+Boîte d'anneau satanique II
+Boîte d'anneau satanique {0}
+Bouclier d'ombre satanique
+Serre-tête satellite
+Chinchard
+Chapeau de Savage Babe
+Dispositif de réglage de Impact sauvage
+Cube d'ombre de lapin sauvage
+Sauvez le roi
+Scabieuse
+Carte Scabiosa
+Fragment d'armure d'écailles
+Morceau de carte écaillé
+Carte Scalleg
+Chair de Scalleg
+Chapeau de chenapan
+Scalpel
+Talons hauts de Scaraba
+Écharpe
+Cube de remodelage d'arc en cuir de dragon écarlate
+Scarlet Hal
+Ongle écarlate
+Souvenir de Scatleton
+Sachet parfumé
+Parfum du salon
+Cartable
+Œuf école
+Uniforme scolaire
+Jubilé du pin de Schwartzvald
+Jubilé du pin de Schwartzwald
+Journal d'évasion du scientifique
+Armure d'ombre de chasse aux ciseaux
+Arme d'ombre ciseaux
+Épée-ciseaux
+Modèle de main-ciseaux
+Heaume de scooter
+Couronne du Scorpion
+Fragment du Scorpion
+Pince de scorpion
+Pinces de scorpion
+Bouclier du scorpion (OSM)
+Carte Scout Basilisk (jRO)
+Boîte de costume d'anniversaire brouillée
+Récompense d'activation de la casse
+Récompense d'achèvement de la casse
+Griffeur
+Boîte de mégaphone hurlant
+Scutum
+Chapeau de capitaine de navire
+Chapeau chat de mer
+Armure du dragon de mer
+Pied de la sorcière de mer
+Chapeau loutre de mer
+Mini-éventail loutre de mer
+Couteau à fruits de mer
+Protecteur du dieu de la mer
+Boîte de chapeau phoque
+Mini-éventail phoque
+Sceau de la Basilica
+Sceau de la garde continentale
+Sceau de protection
+Clé du sceau du temps
+Carte Sealed Berzebub
+Carte Sealed Boitata
+Album de cartes de boss scellé
+Boîte de coup de cartes de boss scellées
+Convertisseur de carte scellé
+Carte Sealed Contaminated Spider Queen
+Parchemin de Dracula scellé
+Épée maléfique scellée
+Carte Sealed Gloom Under Night
+Boîte de chapeau scellée
+Boîte de chapeau scellée III
+Carte Kiel-D-{0} scellée
+Carte Sealed Lord Of The Death
+Carte Sealed Lord of The Death
+Épée magique scellée
+Épée maximale scellée
+Carte Sealed Nightmare Amon Ra
+Carte Sealed Rigid Muspellskoll
+Pierre runique scellée
+Carte du sceau scellée II
+Carte du sceau scellée III
+Parchemin de Sniper scellé
+Diadème temporel scellé
+Ticket d'échange d'arme scellée
+Carte Sealed Wet
+Bandage de scellement
+Boîte de scellement
+Canne à pêche de Searud
+Épingle à cheveux coquillage
+Œuf du bord de mer II
+Boîte d'énergie saisonnière
+Ceinture d'algues
+Carte Seawind
+Dispositif de réglage de Second Order
+Récompense d'activation secrète
+Récompense d'achèvement secrète
+Document secret
+Récompense d'activation de l'installation secrète
+Récompense d'achèvement de l'installation secrète
+Boîte d'ombre secrète
+Capuche de société secrète
+Carte Secret Wing Leizi
