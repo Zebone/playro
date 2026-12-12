@@ -1,0 +1,250 @@
+la portée de cette compétence.^000000
+du niveau de la compétence ^0000FFCanon des ténèbres^777777,
+du niveau de la compétence ^0000FFMaîtrise des grenades^777777,
+du niveau de la compétence ^0000FFÉtude autonome de la sorcellerie^777777,
+à la cible et aux ennemis alentour {0} fois.
+à la cible et aux ennemis alentour.
+apparaîtra sur la même case.
+{0} ^990099piège en alliage spécial^777777.^000000
+{0} secondes. Au niveau {1}, retire tous les
+{0}+(^0000FFFidus Animus^777777 Lv x{1})%(^00A100Démon/Mort-vivant^777777),
+{0}^CC3399Prérequis : Augmentation de la limite de poids {1} ^000000
+{0}^CC3399Prérequis : Maîtrise ninja {1} ^000000
+(Cette compétence ne retire pas ^0000FFMarque sonore^777777.)
+Récupération d'AP +{0}^000000
+Pluie de flèches
+Glissade arrière
+Bénédiction
+Utilisable uniquement en zone PvP/de siège.
+Accélération du chariot
+Change la zone en {0}x{1} cases.
+Consomme {0} ^990099carburant de Mado Gear^777777.^000000
+Les dégâts augmentent en outre selon
+Diminution d'agilité
+Description : ^000099Lune^777777 - compétence exclusive :
+Description : ^000099Étoile^777777 - compétence exclusive :
+Description : ^000099Soleil^777777 - compétence exclusive :
+Description : ^777777Fait appel à l'esprit de
+Description : ^777777Utilisable uniquement quand ^0000FFPremière
+Description : ^777777Renforce les compétences qui
+Description : ^777777Enchante une zone de {0}x{1} cases
+Description : ^777777Augmente l'^CC6600EXP^777777 obtenue
+Description : ^777777Inflige des dégâts physiques à distance
+Description : ^777777Obtient la puissance de
+Description : ^777777Renforce votre foi en
+Description : ^777777Le lanceur et au moins un
+Description : ^777777Compétence d'aura d'arme.
+Description : ^ee0000 Cette compétence a été retirée par Gravity. ^000000
+Dévotion
+Chaque incantation nécessite {0} ^008800sphère spirituelle^777777. ^000000
+Chaque incantation nécessite {0} ^008800sphères spirituelles^777777. ^000000
+Élément : ^cc5500Terre ^000000
+Augmentation de la limite de poids
+Chaque fois que la barrière touche, elle retire {0} SP. Si vous n'avez pas assez de SP, la barrière disparaît sans infliger de dégâts. ^000000
+Temps d'incantation fixe -{0}%^000000
+Plaisantin glacial
+Chance de gain de HP +{0}%, délai d'incantation de {1} min^000000
+Si l'état ^0000FFApogée^777777 est actif, les dégâts
+Si ^0000FFCommunion avec Chulho^777777 a été apprise,
+Si ^0000FFCommunion avec Hyunrok^777777 a été apprise,
+Augmentation d'agilité
+Augmente le nombre de coups à {0}.
+Augmente l'ATK physique de {0}%.^000000
+Inflige des dégâts physiques au corps à corps à la cible
+Kyrie Eleison
+Magnificat
+Portée : ^777777vision du maître de guilde^000000
+Nécessite une arme de type ^008800revolver^777777. ^000000
+Nécessite une arme de type ^008800revolver^777777 ou ^008800fusil^777777. ^000000
+Nécessite une arme de type ^008800fusil à pompe^777777. ^000000
+Nécessite un ^990099chariot^777777.^000000
+Nécessite un ^990099katar^777777.^000000
+Nécessite une arme de type ^990099fusil à pompe^777777.^000000
+Nécessite un ^990099arc^777777.^000000
+Nécessite un ^990099bouclier^777777.^000000
+Tir précis
+Forme : ^000099Piège caché^000000
+Forme : ^339900Animal (soutien)^000000
+Forme : ^6666CCCompétence de mariage ^000000
+Percée en spirale
+Cible : ^6666CCEnnemis à l'écran^000000
+L'élément des dégâts peut être changé
+Cette compétence échoue automatiquement s'il y a un
+Cette compétence n'est disponible qu'en mode PVP/siège.
+Type : ^339900FAW^000000
+Type : ^FF0000Spécial^000000
+Quand cette compétence est utilisée, elle crée une barrière offensive autour de vous, qui touche {0}x{1} cases centrées sur vous. Elle inflige {2}% de dégâts aux monstres juste à côté de vous et les repousse de {3} cases. Les joueurs ennemis subissent des dégâts aux SP au lieu des HP, sans être repoussés.
+Compétences [Ka-] : ^777777utilisables uniquement sur
+[Lv {0}] : ^777777-{1}% de DEF/MDEF^000000
+[Lv {0}] : ^777777ATK {1}%, chance de brûlure : {2}%^000000
+[Lv {0}] : ^777777Toutes les stats +{1}^000000
+[Lv {0}] : ^777777Vitesse d'attaque +{1}%, HIT -{2}%,
+[Lv {0}] : ^777777Chance +{1}%^000000
+[Lv {0}] : ^777777Chance de réussite {1}%^000000
+[Lv {0}] : ^777777Chance : {1}%, sorts ajoutés :
+[Lv {0}] : ^777777Critique -{1}, esquive parfaite -{2},
+[Lv {0}] : ^777777DEF/MDEF +{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts -{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Dégâts = HP max*{1}^000000
+[Lv {0}] : ^777777Désigne la carte actuelle comme
+[Lv {0}] : ^777777Draine {1} SP, durée : {2} secondes^000000
+[Lv {0}] : ^777777Durée +{1} secondes, dégâts +{2}%,
+[Lv {0}] : ^777777Durée : {1} min, puissance d'attaque +{2}%
+[Lv {0}] : ^777777FLEE +{1}/katar : critique +{2} (^990099katar^777777),
+[Lv {0}] : ^777777FLEE -{1}, temps d'incantation variable +{2}%,
+[Lv {0}] : ^777777MaxHP -{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Déplacement de {1} cases^000000
+[Lv {0}] : ^777777Chance d'annulation {1}%^000000
+[Lv {0}] : ^777777Nombre d'attaques +{1}~{2},
+[Lv {0}] : ^777777Empêche tout déplacement pendant {1} secondes,
+[Lv {0}] : ^777777Récupération de SP : {1}^000000
+[Lv {0}] : ^777777{1} coup, consommation de SP : {2}^000000
+[Lv {0}] : ^777777Durée de {1} min, délai d'incantation de {2} min^000000
+[Lv {0}] : ^777777{1} renvois, temps d'incantation : {2} secondes,
+[Lv {0}] : ^777777{1} SP par seconde, {2}% de déplacement^000000
+[Lv {0}] : ^777777{1} SP, esquive +{2}%^000000
+[Lv {0}] : ^777777{1}% de Grenade de base,
+[Lv {0}] : ^777777{1}% de réduction^000000
+[Lv {0}] :^777777 +{1}% de dégâts, {2}% de chance de drain ^000000
+[Lv {0}] :^777777 +{1}%, chance de base x {2} ^000000
+[Lv {0}] :^777777 Dégâts de l'explosion : HP maximum*{1} ^000000
+[Lv {0}] :^777777 Niveau {1}^000099 Trait de glace, de feu ou de foudre ^000000
+[Lv {0}] :^777777 Niveau {1}^000099 Frappe d'âme ^000000
+[Lv {0}] :^777777 {1} * dégâts d'intimité ^000000
+[Lv {0}] :^777777 Portée de {1} cases, {2}% de dégâts ^000000
+[Lv {0}] :^777777 {1} s, {2} attaques ^000000
+[Lv {0}] :^777777 {1} s/ {2} s ^000000
+[Lv {0}] :^777777 {1}% de chance d'esquive ^000000
+[Lv {0}] :^777777 {1}% de réduction, {2} s ^000000
+^0000FFMarque du jugement^777777, sa durée est rafraîchie.
+niveau de la compétence ^0000FFLeçon^777777.
+^008800Consomme {0} pièces. ^000000
+monstres ^00A100Boss^777777.^000000
+^990099Chaque incantation nécessite {0} piège.^000000
+^CC3399Prérequis : Maîtrise avancée des livres {0}^000000
+^CC3399Prérequis : Maîtrise bionique {0}^000000
+^CC3399Prérequis : Peinture corporelle {0}^000000
+^CC3399Prérequis : Appel des esprits {0}^000000
+^CC3399Prérequis : Remodelage du chariot {0}^000000
+^CC3399Prérequis : Protection divine {0}^000000
+^CC3399Prérequis : Document du Soleil, de la Lune et des étoiles {0}^000000
+^CC3399Prérequis : Combo du dragon {0}^000000
+^CC3399Prérequis : Dressage de dragon {0}^000000
+^CC3399Prérequis : Contrôle élémentaire {0}^000000
+^CC3399Prérequis : Encore {0}^000000
+^CC3399Prérequis : Sentiment du Soleil, de la Lune et des étoiles {0}, Haine du Soleil, de la Lune et des étoiles {1}^000000
+^CC3399Prérequis : Haine du Soleil, de la Lune et des étoiles {0}^000000
+^CC3399Prérequis : Soin {0}^000000
+^CC3399Prérequis : Poussée céleste {0}^000000
+^CC3399Prérequis : Mechanic de base^000000
+^CC3399Prérequis : Mediale Votum {0}, Reparatio {1}^000000
+^CC3399Prérequis : Logique de la nature {0}^000000
+^CC3399Prérequis : Pharmacie {0},\nÉtat spirituel^000000
+^CC3399Prérequis : Recherche de nouveau poison {0}^000000
+^CC3399Prérequis : Bouclier boomerang {0}^000000
+^CC3399Prérequis : Forge de dague {0}^000000
+^CC3399Prérequis : Présence scénique {0}^000000
+^CC3399Prérequis : Retrait d'arme {0}^000000
+la ^CC6600vitesse d'attaque^777777 pendant {0} secondes.
+selon ^0000FFCouleurs de Hyunrok^777777.^000000
+et du niveau de la compétence ^0000FFPrésence scénique^777777.
+attaques, consomme {0} SP/seconde^000000
+selon la moitié de la chance de ^CC6600critique^777777 du lanceur.^000000
+l'incantation nécessite {0} ^990099gemme bleue^777777, mais plusieurs
+lancée via ^000099Abracadabra^777777.^000000
+le ^CC6600niveau de base^777777 et l'^CC6600INT^777777 du lanceur.
+le ^CC6600niveau de base^777777 du lanceur.^000000
+lanceur. Sur les autres joueurs, cette compétence
+l'incantation de cette compétence ne consomme pas de ^990099gemmes^777777
+consomme {0} ^990099kunai^777777s.^000000
+draine continuellement des ^CC6600SP^777777.
+efficacité quand il y a un autre artiste,
+l'élément du ^990099kunai^777777 équipé et
+des dégâts magiques élémentaires à la cible
+les membres de la famille et les autres Soul Linkers^000000
+pendant {0} secondes.^000000
+gagne {0} cumul de l'effet ^0000FFCharge^777777.
+la moitié des ^CC6600dégâts critiques^777777 totaux
+en infligeant des dégâts physiques au corps à corps à la cible
+ils sont appliqués comme dégâts physiques à distance.
+par coup, AoE : {0}x{1} cases^000000
+récupère les ^990099pièges^777777.
+niveau de la compétence. Cependant, la quantité ne peut pas dépasser
+l'état aux membres du groupe.^000000
+le ^CC6600niveau de base^777777 et la ^CC6600CON^777777 du lanceur.
+le ^CC6600niveau de base^777777 du lanceur.
+la valeur maximale déterminée par le niveau de la compétence.^000000
+la cible, en infligeant des dégâts physiques à distance
+ce qui porte le nombre de coups à {0}.
+via ^000099Abracadabra^777777.^000000
+au ^CC6600niveau de base^777777 et à la ^CC6600STR^777777 du lanceur.
+au ^CC6600niveau de base^777777 du lanceur,
+du même groupe, sur l'écran du lanceur.
+tant que cette compétence est active.^000000
+sont augmentés (quel que soit le niveau d'^0000FFApogée^777777).^000000
+n'aura que l'effet de recul et
+avec le niveau de la compétence. La ^CC6600DEX^777777 et la ^CC6600LUK^777777
+dans un rayon de {0}x{1} cases autour de la cible.
+dans un rayon de {0}x{1} cases.
+{0} SP drainés par seconde^000000
+{0} fois à la cible et aux ennemis alentour.
+{0}^CC3399Prérequis : Pique de terre {1} ^000000
+{0}^CC3399Prérequis : Pique de terre {1}^000000
+{0}^CC3399Prérequis : Envenimement {1} ^000000
+{0}^CC3399Prérequis : Pile ou face {1} ^000000
+{0}^CC3399Prérequis : Harmonisation {1}, Ruée du moulin {2},\nChant d'écho {3}^000000
+{0}^CC3399Prérequis : Ruwach {1} ^000000
+{0}^CC3399Prérequis : Action simple {1} ^000000
+{0}^CC3399Prérequis : Forge de dague {1} ^000000
+{0}^CC3399Prérequis : Vol {1} ^000000
+{0}^CC3399Prérequis : Danse swing {1},\nSymphonie des amoureux {2}, Sérénade au clair de lune {3}^000000
+{0}^CC3399Prérequis : Œil du vautour {1} ^000000
+(Ne s'applique pas aux monstres de type ^00A100Boss^777777.)
+(arme automatique fixe)^777777 au sol qui
+(L'effet ^663399Cauchemar^777777 est alors annulé).
+*S'active aussi pendant que la compétence
+Un poème de Bragi
+Un piège sur lequel personne n'a marché
+Coût en AP : ^FF0000{0}~{1}^000000
+Abracadabra
+Démonstration acide
+Terreur acide
+Déclenche une attaque d'ongles à grande vitesse sur une cible.
+Peau d'adamantium
+Adaptation aux circonstances
+Poussée d'adrénaline
+Maîtrise avancée des livres
+Maîtrise avancée du katar
+Esprit de l'Alchimiste
+Alchimie
+Une compétence d'^0000FFensemble^777777 ne peut être activée
+Angelus
+Aqua Benedicta
+Fabrication de flèches
+Vulcain de flèches
+Aspersio
+Assassin Cross du crépuscule
+Esprit de l'Assassin
+Assumptio
+Frappe d'Asura
+Il est possible d'attaquer autant de fois
+Lame d'aura
+Contre-attaque automatique
+Sort automatique
+Disponible dans les {0} secondes suivant
+Maîtrise de la hache
+Coup dans le dos
+Compétence de base
+Basilica
+Mitraillage de bêtes
+Benedictio Sanctissimi Sacramenti
+Bénédiction
+Berserk
+Lancer de Berserk
+Bio-explosion
+Bioéthique
+Biotechnologie
+Esprit du Forgeron
+Arrêt de lame
+Mine explosive
+Bouclier flamboyant
