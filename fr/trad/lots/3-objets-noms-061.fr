@@ -1,0 +1,250 @@
+Béret bleu marine
+Chaton tombant bleu marine
+Collier de la nature
+Cravate
+Cravate d'ivrogne
+Boîte de capuche de nécromancien
+Boîte de capuche de nécromancien
+Manteau de nécromancien
+Tenue de nectar
+Baguette arc de Neev
+Claymore de Neev
+Croix divine de Neev
+Glaive de Neev
+Bâton sacré de Neev
+Huuma Shuriken de Neev
+Fusil de Neev
+Bâton de sorcellerie de Neev
+Neev de mort (DEX)
+Neev de mort (Dex)
+Neev de mort (LUK)
+Neev de mort (Luk)
+Neev d'honneur (LUK)
+Neev d'honneur (Luk)
+Neev de blessure (forme animale)
+Neev de blessure (forme brute)
+Neev de blessure (forme semi-humaine)
+Neev de blessure (forme informe)
+Neev de blessure (forme fantôme)
+Neev de blessure (forme humaine)
+Neev de blessure (joueur)
+Oreilles de chat Kafra
+Miroir à main de Nelem
+Carte Neo Mineral
+Néo cache-nez
+Boîte de néo cache-nez
+Néo anneau crâne
+Boîte de néo anneau crâne
+Boîte de néo bouclier de Valkyrie
+Néo bouclier de Valkyrie
+Boîte de néo bouclier de Valkyrie
+Arc de Népenthès
+Chapeau Nestea
+Manteau neutre
+Anneau neutre
+Boîte d'anneau neutre
+Boîte d'anneau neutre {0}
+Boucle d'oreille d'ombre neutre
+Pendentif d'ombre neutre
+Arme d'ombre neutre
+Arme d'ombre neutre II
+Cristal magique neutralisé
+Boîte des nouveaux départs
+Nouveau pack d'encouragement
+Nouveau pack d'encouragement ({0})
+Boîte de nouveau coupon de teinture de vêtements
+Nouvelle boîte de chapeau II
+Nouvelle boîte de chapeau III
+Nouveau parchemin de chapeau II
+Nouvelle assurance
+Nouvelle boîte de coup de Lapine
+Nouvelle boîte de potions de vie
+Nouvelle boîte de potions de vie ({0})
+Nouveau ukulélé d'Oz
+Nouvel anneau ailé d'Oz
+Pack d'affinage d'armure du nouveau serveur
+Pack de croissance du nouveau serveur
+Pack de croissance du nouveau serveur II
+Boîte de remerciement pour le lancement du nouveau serveur
+Pack mensuel de lancement du nouveau serveur I
+Pack mensuel de lancement du nouveau serveur II
+Pack mensuel de lancement du nouveau serveur III
+Pack Nyangvine du nouveau serveur
+Pack d'affinage d'arme du nouveau serveur
+Nouveau cube d'armure d'ombre
+Nouveau cube d'ombre
+Nouveau cube de boucle d'oreille d'ombre
+Nouveau cube de pendentif d'ombre
+Nouveau cube de bouclier d'ombre
+Nouveau cube de chaussures d'ombre
+Nouvelle boîte de coup d'ombre
+Nouveau cube d'arme d'ombre
+Boîte de coupons de nouveau style
+Parchemin de combinaison de lunettes de soleil new wave
+Dasik du Nouvel An
+Raviolis du Nouvel An
+Œuf du Nouvel An
+Galbi-jjim du Nouvel An
+Cadeau du Nouvel An
+Épingle à cheveux du Nouvel An
+Œuf du Nouvel An II
+Gâteau de riz arc-en-ciel du Nouvel An
+Soupe de gâteau de riz du Nouvel An
+Parchemin du Nouvel An
+Cube d'ombre du Nouvel An {0}
+Gâteau de riz du vent du Nouvel An
+Yugwa du Nouvel An
+Carte du Nouvel An {0}
+Chapeau du Nouvel An
+Cube d'ombre du Nouvel An
+Cube d'ombre du Nouvel An
+Soupe de gâteau de riz du Nouvel An
+Ticket d'échange de chat grignoteur
+Tenue d'ombre de Nidhoggur
+Chapeau lapin de Niflheim
+Pack ciel nocturne de Niflheim
+Pack de tenue de Niflheim I
+Pack de tenue de Niflheim II
+Pack de tenue de Niflheim III
+Document de recherche de Niflheim
+Bingsu du marché de nuit
+Boîte bleue du marché de nuit
+Barbe à papa du marché de nuit
+Glace du marché de nuit
+Âme de Night Watch (Grenade)
+Âme de Night Watch (Chargeur pour un)
+Âme de Night Watch (Chute de minuit)
+Âme de Night Watch (Une seule balle)
+Âme de Night Watch (Tir en spirale)
+Âme de Night Watch (Le justicier de la nuit)
+Âme de Night Watch (Feu sauvage)
+Âme de Night Watch (Tir sauvage)
+Carte Nightmare Piamette
+Nihitsu
+Âme agile
+Boîte de plats de Nine Tail ({0})
+Cutter de ninja
+Manuel de ninja
+Armure d'écailles de ninja
+Parchemin de ninja
+Bouclier d'ombre de Ninja
+Arme d'ombre de Ninja
+Livre de ninja
+Parchemin secret de ninja
+Bandeau NoFear
+Chaussures NoFear
+Sous-vêtements NoFear
+Chapeau de Noé
+Croix noble
+Masque noble
+Parchemin de combinaison de masque noble
+Plume du noble Sendrawash
+Ticket d'affinage de noblesse
+Bruit
+Récompense d'activation du bruit
+Récompense d'achèvement du bruit
+Récompense de l'ensemble bruit {0}
+Nokia {0}
+Pièce du festival des nouilles
+Certificat du fonds de développement du festival des nouilles
+Sève de nouilles
+Nouilles
+Dispositif de réglage de Explosion de midi
+Dispositif d'amélioration automatique normal (magique)
+Dispositif d'amélioration automatique normal (physique)
+Boîte de gashapon de gâteau pas sain
+Casque à notes
+Fusil notoire
+Boîte de costume de novembre Ani Maul
+Boîte de costume de la récolte de novembre
+Boîte cadeau de novembre
+Tenue d'aventurier novice
+Brassard de Novice
+Hache de bataille de Novice
+Boîte de manuel de combat de Novice
+Boîte de manuels de combat de Novice ({0})
+Potion bleue de Novice
+Plastron de Novice
+Livre de combinaison de Novice
+Parchemin de combinaison de Novice
+Arc composite de Novice
+Cutter de Novice
+Fauchon de Novice
+Fausse coquille d'œuf de Novice
+Baguette queue de renard de Novice
+Mitrailleuse Gatling de Novice
+Lance-grenades de Novice
+Garde de Novice
+Masse de Novice
+Main gauche de Novice
+Main gauche de Novice
+Manteau de Novice
+Revolver de Novice
+Fusil de Novice
+Baguette de Novice
+Bouclier d'ombre de Novice
+Chaussures d'ombre de Novice
+Bouclier de Novice
+Chaussures de Novice
+Fusil à pompe de Novice
+Chaussons de Novice
+Balle de Novus
+Coiffe d'infirmière
+Beignet aux noix en bouche
+Carte Nyaise
+Nyangvine
+Pack de costumes Nyangvine à points I
+Pack de costumes Nyangvine à points I (spécial)
+Pack de costumes Nyangvine à points II
+Pack de costumes Nyangvine à points II (spécial)
+Pack de costumes Nyangvine à points III
+Pack de costumes Nyangvine à points III (spécial)
+Pack de costumes Nyangvine à points IV
+Pack de costumes Nyangvine à points V
+Pack de costumes Nyangvine à points VI
+Pack de costumes Nyangvine à points (spécial)
+Boîte de coup de costume Nyangvine
+Coupon de points Nyangvine
+Pack spécial Nyangvine
+Empreinte bleue de Nyar
+Empreinte bleue de Nyar (vêtement)
+Empreinte violette de Nyar
+Empreinte violette de Nyar (vêtement)
+Jeton d'échange OCP
+Cube d'affinage +{0} d'arme OS
+Boîte d'arme OS
+Boîte de casque d'arme OS
+Boîte de modification d'arme OS
+Cube d'ombre d'Oboro
+Observateur
+Dague d'obsidienne
+Encens occulte
+Ticket commémoratif de la semaine de l'océan
+Prospectus de la semaine de l'océan
+Œuf océanique
+Boîte de costume d'octobre
+Boîte de friandises costume d'octobre
+Boîte de récompenses de l'événement d'octobre
+Casquette de l'Oktoberfest
+Patte d'Octopig
+Rappel d'Odin R
+Reliques d'Odin
+Odium
+Parchemin d'Okami
+Vieux tablier
+Vieux manuel de combat
+Vieille sphère aveuglante
+Vieille coquille sanglante
+Vieux chewing-gum
+Vieille couronne du gardien
+Vieille dague
+Vieux bandeau de pilote
+Vieille sphère éclairante
+Vieille sphère gelante
+Vieille culotte verte
+Vieille poudre à canon
+Vieille poudre à canon
+Vieille boîte de chapeau
+Vieille houe
+Vieille sphère de foudre
+Vieux livre de magie
