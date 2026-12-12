@@ -1,0 +1,250 @@
+Extrait de météore de sagesse
+Boîte d'ombre boucle d'oreille sage
+Connaissance du sage
+Boucle d'oreille d'ombre sage
+Enveloppe de carte de souhait
+Boîte de gashapon des souhaits
+Chapeau de sorcière
+Carte Witch Skill
+Pack de costume de la sorcière de l'horloge
+Chapeau citrouille de sorcière
+Chaussures de sorcière
+Baguette de flamme tonnerre de sorcière
+Chapeau de sorcier
+Armure d'ombre de Wizard
+Chaussures d'ombre de Wizard
+Bâton de sorcellerie
+Brassard de loup
+Orbe du loup (Acid Explosion)
+Orbe du loup (délai après compétence)
+Orbe du loup (Aimed Storm)
+Orbe du loup (force totale)
+Orbe du loup (Angle Shot)
+Orbe du loup (Banishing Cannon)
+Orbe du loup (Boost Cannon)
+Orbe du loup (Brand Drive)
+Orbe du loup (Breeze Shooting)
+Orbe du loup (Chemical Fiber Style)
+Orbe du loup (Cloud Buster)
+Orbe du loup (Cluster)
+Orbe du loup (Comet Vortex)
+Orbe du loup (Crazy Cannon)
+Orbe du loup (Crimson Strain)
+Orbe du loup (Crucifixion)
+Orbe du loup (Explosion maudite)
+Orbe du loup (Cutter Break)
+Orbe du loup (Cutter Slasher)
+Orbe du loup (Death Hammer Dance)
+Orbe du loup (Diamond Grave)
+Orbe du loup (Souffle du dragon)
+Orbe du loup (drain de vie)
+Orbe du loup (drain d'âme)
+Orbe du loup (Dreamlike)
+Orbe du loup (Earth Power)
+Orbe du loup (Fatal Flash)
+Orbe du loup (Fatal Raid)
+Orbe du loup (Fire Howling Tail)
+Orbe du loup (Firing Shot)
+Orbe du loup (Flash Fall)
+Orbe du loup (Genesis Pressure)
+Orbe du loup (Gust Hail)
+Orbe du loup (Hell Arrow)
+Orbe du loup (Hell Tornado)
+Orbe du loup (Holy Judex)
+Orbe du loup (Hundred Wave)
+Orbe du loup (Jack Lightning)
+Orbe du loup (Lightning Blaster)
+Orbe du loup (Lucky Strike)
+Orbe du loup (soin magique)
+Orbe du loup (âme magique)
+Orbe du loup (Magnusmus)
+Orbe du loup (Melee Duple)
+Orbe du loup (lune)
+Orbe du loup (Nature)
+Orbe du loup (Over Power)
+Orbe du loup (force de puissance)
+Orbe du loup (Puissance de la vie)
+Orbe du loup (Red Flame Explosion)
+Orbe du loup (Reverb)
+Orbe du loup (récupération de SP) Lv {0}
+Orbe du loup (Sea Power)
+Orbe du loup (Shadow Spell)
+Orbe du loup (Shoo)
+Orbe du loup (Sonic Impact)
+Orbe du loup (Soul Slash)
+Orbe du loup (Sound Metal)
+Orbe du loup (Spa)
+Orbe du loup (Spell Buster)
+Orbe du loup (Storm Buster Trip)
+Orbe du loup (Tiger Empire)
+Orbe du loup (Tornado Swing)
+Orbe du loup (Unlimited Vitality)
+Orbe du loup (Varetyr Wave)
+Orbe du loup (Vulcan Boomerang)
+Orbe du loup (Vulcanstorm)
+Orbe du loup (mage) Lv {0}
+Carte Wolf Roegenburgs
+Gloire de la femme
+Pack de tenue de la merveilleuse forêt
+Baguette queue de renard prodigieuse
+Copeaux de bois
+Goutte de bois
+Nez de gobelin des bois
+Sabots en bois
+Écharpe en laine
+Morceau de bouclier du défenseur de Wootan
+Fourrure du guerrier de Wootan
+Jeton de Wootan
+Boîte spéciale de la bataille mondiale
+Carte World
+Boîte de chapeau de combat de la Coupe du monde
+Boîte de chapeau de combat de la Coupe du monde {0}
+Boîte de chapeau d'honneur de la Coupe du monde
+Parchemin de combinaison de chapeau d'honneur de la Coupe du monde
+Boîte de chapeau de passion de la Coupe du monde
+Boîte de chapeau de passion de la Coupe du monde {0}
+Boîte de chapeau de victoire de la Coupe du monde
+Boîte de chapeau de victoire de la Coupe du monde {0}
+Ticket de tour du monde
+Enveloppe de ticket de tour du monde
+Chapeau arbre-monde
+Boîte de chapeau de combat de la Coupe du monde
+Boîte de chapeau de victoire de la Coupe du monde
+Cœur blessé
+Manteau en tissu d'emballage
+Colère d'Agni pollué
+Colère d'Aqua pollué
+Colère de l'esprit pollué
+Colère de Tera pollué
+Colère de Ventus pollué
+Dragonne
+Wunderkammer
+Épingle à cheveux X
+Boîte de kit de brassage XM
+Boîte d'ensemble hardcore XM
+Boîte d'ensemble chaton XM
+Boîte d'ensemble softcore XM
+Parchemin de Xin Niar
+Œuf de la fête de Noël
+Parchemin de Noël
+Jambières YSF{0}
+Manteau YSF{0}
+Plastron YSF{0}
+Chapeau de Yao Jun
+Bandana jaune
+Casquette de baseball jaune
+Chewing-gum jaune
+Chewing-gum jaune
+Serre-tête lapin jaune
+Empreinte de papillon jaune
+Boîte d'aile de papillon jaune
+Collier trèfle jaune
+Fragment de cristal jaune
+Chaton tombant jaune
+Extrait magique frontalier jaune
+Bourse de gemmes jaunes
+Yellow Kindle Hal
+Yellow Mangmo Hal
+Carte Yellow Pitaya
+Queue de pitaya jaune
+Épingle à cheveux Poring jaune
+Écharpe jaune
+Empreinte d'étoile jaune
+Empreinte d'étoile jaune (vêtement)
+Sirop jaune
+Cœur de la Saint-Valentin jaune
+Boîte de baies d'Yggdrasil ({0})
+Couronne d'Yggdrasil
+Rosée d'Yggdrasil
+Couronne du héraut d'Yggdrasil
+Ticket rétro Yggdrasil I
+Ticket rétro Yggdrasil II
+Boîte de baies d'Yggdrasil {0}
+Yggpy
+Carte Yggring
+Ygnus Stale
+Boucles d'oreilles yin-yang
+Carte Yohan
+Fragment de carte de Yohan
+Châle de Yoichi
+Carte Yordos Executor
+Carte Yordos Investigator
+Carte Yordos Judge
+Carte Yorker Religious Worker
+Carte Yorker Worker
+Carte Yormi
+Carte Yormi Missionary
+Amélioration de Yorscalp
+Échelle de déplacement vers le {0}e étage de Yorscalp
+Échelle de déplacement vers le {0}er étage de Yorscalp
+Carte Yortus Arbiter
+Carte Yortus Bailiff
+Carte Yortus Bishop
+Carte Yortus Conjurator
+Carte Yoscopus Guardian
+Carte Yoscopus Sorcerer
+Récompense d'activation de Yoske Yorker
+Récompense d'achèvement de Yoske Yorker
+Carte Yoster Cleaner
+Carte Yoster Collector
+Carte Yoster Cooker
+Carte Yoster Fixer
+Carte Yoster Negotiator
+Toi en UN
+Parchemin de jeune feuille
+Ticket d'enchantement de jeune feuille de l'arbre-monde
+Lettre du petit frère
+Lettre du petit frère
+Chapeau de Yoyo
+Plan Z-Incantation fixe
+Plan Z-Clairvoyance
+Plan Z-Immortel
+Plan Z-Gain de kill
+Plan Z-Recul
+Plan Z-Anti-dissipation
+Plan Z-Réincarnation
+Chapeau poupée de Zaha
+Zarathoustra
+Collier zélé
+Zelunium
+Boîte de gemmes de zelunium
+Minerai de zelunium
+Couteau à zenys
+Soutien de Zonda
+Pack de soutien de Zonda
+Passe de Zonda
+Boîte de passe de Zonda ({0} jour)
+Masque de Zorro
+[A] Boîte de bouclier-lance furieux
+[A] Boîte de dague à deux mains furieuse
+[A] Coffre de dague radieuse
+[A] Boîte de dague de la faille temporelle
+[A] Boîte de Kurojin de la faille temporelle
+[Limité au compte] Pack tout rouge
+[Limité au compte] Boîte de licou d'embarquement
+[Limité au compte] Pack de cartes d'extension d'emplacement de personnage
+[Limité au compte] Pack de potions de défense
+[Limité au compte] Pack spécial de booster de force
+[Limité au compte] Boîte d'abonnement de gym ({0})
+[Limité au compte] Pack de puissance infinie
+[Limité au compte] Pack spécial de booster de vitesse
+[Limité au compte] Pack de force de vitesse
+[Limité au compte] Pack de vacances d'été {0} I
+[Limité au compte] Pack de vacances d'été {0} II
+[Limité au compte] Pack de vacances d'été {0} III
+[Limité au compte] Pack de vacances d'été {0} IV
+[Succès] Chewing-gum
+[Succès] Boîte de chewing-gums ({0})
+Carte [Blank] Nibble Leon
+[C] Coffre de dague radieuse
+[Doram] Boîte d'âme Doram
+[Doram] Boîte de parrainage spéciale
+[ECO] Pensées de Minnie de Arma
+[ECO] Pensées de Momo Alma
+[ECO] Pensées de Salamander Alma
+[ECO] Les sentiments de Briking RX{0} et Alma
+[ECO] Pensées de Tiny Alma
+[Événement] Outil abrasif
+[Événement] Potion de buff tout-en-un
+[Événement] Potion de soin tout-en-un
+[Événement] Bénédiction d'Ayer
