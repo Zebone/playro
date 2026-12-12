@@ -1,0 +1,250 @@
+du niveau de la compétence ^0000FFMaîtrise des talismans^777777,
+au ^CC6600niveau de base^777777 et à la ^CC6600DEX^777777 du lanceur.^000000
+au ^CC6600niveau de base^777777, au ^CC6600POW^777777
+au ^CC6600niveau de base^777777, au ^CC6600SPL^777777
+(^0000FFMaîtrise^777777 Lv x{0})%/AoE : {1}x{2} cases^000000
+ATK {0}+(^0000FFMaîtrise^777777 Lv x{1})% par coup
+ATK {0}+(^0000FFMaîtrise^777777 Lv x{1})%^000000
+Consomme {0} ^990099gemme bleue^777777.^000000
+Consomme {0} ^990099bonbon protège-cou^777777.^000000
+Les dégâts augmentent quand
+Description : ^777777Cette compétence n'est activée que pendant
+Sous l'état ^0000FFVérité de la terre^777777,
+Sous l'état ^0000FFVérité de la glace^777777,
+Sous l'état ^0000FFVérité du vent^777777,
+MATK {0}+(^0000FFMaîtrise^777777 Lv x{1})%/AoE : {2}x{3} cases^000000
+MATK {0}+(^0000FFMaîtrise^777777 Lv x{1})%^000000
+Rend {0}% des MaxHP^000000
+Rend {0}+(^0000FFMaîtrise^777777 Lv x{1}) HP,
+Cible : ^6666CCAutour du lanceur^000000
+Cible : ^6666CCMembres de la guilde^000000
+Cible : ^6666CCJoueur, mercenaire^000000
+Type : ^FF0000Magique, zone^000000
+Vous devez posséder les matériaux requis et
+[Lv {0}] : ^777777ATK {1}%, les marques stellaires durent {2} s.^000000
+[Lv {0}] : ^777777FLEE +{1}/critique +{2} (^990099katar^777777),
+[Lv {0}] : ^777777Récupération de HP : {1}/AoE : {2}x{3} cases^000000
+[Lv {0}] : ^777777Bonus de Pause joyeuse +{1}%, MaxSP +{2}^000000
+[Lv {0}] :^777777 +{1}% Repos agréable +{2} SP maximum ^000000
+[Lv {0}] :^777777 {1} SP pris, {2} HP soignés ^000000
+[Lv {0}] :^777777 {1} renvoyé ^000000
+[Lv {0}] :^777777 {1}% des HP à la résurrection ^000000
+^0000FFCommunion avec Chulho^777777 : ATK {0}+
+^0000FFRaptor enragé^777777 est actif.
+^990099enclume^777777 pour la fabrication. La chance de réussite
+consomme {0} ^990099carburant de Mado Gear^777777.^000000
+augmente avec le niveau de la compétence. La ^CC6600DEX^777777 et la ^CC6600LUK^777777
+elle inflige davantage de dégâts.
+au ^CC6600niveau de base^777777, à la ^CC6600CON^777777
+au ^CC6600niveau de base^777777 du lanceur.
+{0} ^990099marteau d'acier, d'or ou d'Oridecon^777777.
+{0}^CC3399Prérequis : Protection divine {1} ^000000
+ATK {0}+(^0000FFCompteur de visée^777777 x{1})% par coup
+Consomme {0} ^008800piège^777777. ^000000
+Consomme {0} ^990099flèche^777777s.^000000
+Consomme {0} ^990099peinture faciale^777777.^000000
+Consomme {0} ^990099peinture de surface^777777.^000000
+Description : ^777777Utilisable uniquement
+Description : ^777777Donne {0}% de chance de
+Description : ^777777Permet de forger
+Description : ^777777Inflige des dégâts physiques au corps à corps
+Durée : {0} minutes^000000
+Élément : ^0000BBEau ^000000
+Inflige davantage de dégâts sous
+Nécessite un ^008800bouclier^777777. ^000000
+Nécessite un ^990099pinceau de maquillage^777777.
+Nécessite un ^990099pinceau^777777.
+Forme : ^FF0000Offensive ^000000^777777, type Es- ^000000
+Type : ^000099Piège^000000
+Compétences [Es-] : ^777777utilisables uniquement sur les monstres.^000000
+[Lv {0}] : ^777777ATK {1}%,
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFOmbre suprême^777777) par coup
+[Lv {0}] : ^777777Chance : {1}%^000000
+[Lv {0}] : ^777777MATK {1}%,
+[Lv {0}] : ^777777Rend {1}+(^0000FFMaîtrise^777777 Lv x{2}) HP,
+[Lv {0}] : ^777777{1}% de dégâts^000000
+[Lv {0}] :^777777 Dure {1} s ^000000
+La magie de type \"Es\" ne s'utilise que sur les monstres. Utilisée sur un personnage joueur, elle n'a aucun effet et le lanceur est étourdi pendant {0} s (non réduit par la Vit). ^000000
+^CC3399Prérequis : Berceuse du sommeil profond {0}^000000
+^CC3399Prérequis : Sentiment du Soleil, de la Lune et des étoiles {0}^000000
+^CC3399Prérequis : Maîtrise des livres magiques {0}^000000
+^CC3399Prérequis : Mirage {0}^000000
+^CC3399Prérequis : Maîtrise ninja {0}^000000
+^CC3399Prérequis : P.F.I {0}, Visée intensive {1}^000000
+^CC3399Prérequis : Pharmacie {0}^000000
+^CC3399Prérequis : Étude autonome de la sorcellerie {0}^000000
+^CC3399Prérequis : Pharmacie spéciale {0}^000000
+^CC3399Prérequis : Recherche sur les pièges {0}^000000
+^CC6600HP^777777 toutes les {0} secondes, si la cible est équipée
+selon le ^0000FFVent doux^777777 utilisé.
+du niveau de la compétence ^0000FFÉtude autonome des tactiques^777777,
+{0} ^990099fiole vide^777777, {1} ^990099eau bénite^777777,
+{0}^CC3399Prérequis : Pharmacie {1} ^000000
+ {0}% de chance de soigner l'ennemi^000000
+ {0}% de chance de soigner le maître
+ {0}% de chance de se soigner
+((^0000FFTalisman^777777+^0000FFMaîtrise de l'âme^777777 Lv)x{0})%^000000
+(^0000FFCompteur de visée^777777 x{0})% par coup/AoE : {1}x{2} cases
+(^0000FFCompteur de visée^777777 x{0})% par coup/AoE : {1}x{2} cases^000000
+(^0000FFCompteur de visée^777777 x{0})%/AoE : {1}x{2} cases
+(^0000FFCompteur de visée^777777 x{0})%/AoE : {1}x{2} cases^000000
+(^0000FFMaîtrise de l'épée magique^777777 Lv x{0})%^000000
+({0} +{1}% des MaxSP) SP^000000
+({0}% normal + {1}% explosif)^000000
++{0}% de vitesse d'attaque, +{1}% de dégâts à distance^000000
++{0}% de dégâts magiques, INT +{1}^000000
++{0}% de récupération de SP^000000
++{0}% de tolérance^000000
+-{0}% de coût en SP de la magie Fantôme^000000
+-{0}% de temps d'incantation variable,
+Coût en AP : max. {0} toutes les {1} secondes^000000
+Coût en AP : ^FF0000AP {0}^000000
+Récupération d'AP : ^0054FF{0} (Lv {1}~{2}), {3} (Lv {4}~{5})^000000
+ATK +{0}, MATK +{1}, durée : {2} secondes,
+ATK {0}+(^0000FFCompteur de visée^777777 x{1})% par coup^000000
+AoE - Revolver : {0}x{1} cases/fusil : {2}x{3} cases^000000
+AoE - Fusil à pompe : {0}x{1} cases/Gatling : {2}x{3} cases/
+AoE : losange ({0} cases)
+AoE : {0}x{1} cases/ étoiles filantes par chute : {2}^000000
+AoE : {0}x{1} cases/touche jusqu'à {2} cibles^000000
+AoE : {0}x{1} cases/S.MATK +{2} pendant {3} secondes^000000
+Chance d'embrasement : {0}%^000000
+Chance de brûlure : {0}%^000000
+Utilisable uniquement en WoE et en PVP.
+Délai d'incantation : {0} secondes^000000
+Lanceur : MATK {0}+(^0000FFMaîtrise^777777 Lv x{1})% par coup
+Chance de récupération d'AP : {0}%^000000
+Chance {0}%, durée : {1} secondes^000000
+Chance de concrétion : {0}%^000000
+Consomme {0}% des SP de la cible ranimée^000000
+Consomme {0} SP par seconde^000000
+Consomme {0} ^990099revêtement scintillant^777777.^000000
+Consomme {0} ^990099piège^777777.^000000
+Consomme {0} ^990099pièges^777777.^000000
+Consomme {0}% des HP/{1}% des SP toutes les {2} secondes^000000
+Coût : ^FF0000{0}^000000
+Critique +{0}/durée : {1} secondes^000000
+Dégâts +(^0000FFLeçon^777777 Lv)^000000
+Dégâts +{0}, coût en SP -{1}%^000000
+Dégâts subis +{0}%/durée : {1} secondes^000000
+Description : ^000099Espace^777777 - compétence exclusive :
+Description : ^777777Concentre la magie élémentaire
+Description : ^777777Chantée par le lanceur et
+Dégâts de Souffle du dragon - Eau +{0}%^000000
+Draine {0}% des SP par seconde^000000
+Durée {0} secondes^000000
+Durée : {0} secondes, délai d'incantation : {1} secondes^000000
+Chaque incantation nécessite {0} ^008800revêtement scintillant^777777. ^000000
+Durée de l'effet : {0} secondes^000000
+Élément : ^777777Sacré ^000000
+Zone de chute : {0}x{1} cases/zone d'explosion : {2}x{3} cases^000000
+Lance-grenades : {0}x{1} cases^000000
+HIT -{0}%/case^000000
+Taux de récupération de HP +{0}%^000000
+Dégâts magiques d'élément Sacré +{0}%^000000
+Résistance au Sacré +{0}%^000000
+En état de ^0000FFFolie^777777, l'effet
+Si la compétence est utilisée en état de ^0000FFsurcharge^777777,
+Augmente la vitesse de déplacement^000000
+Inflige davantage de dégâts quand le lanceur est
+Recul : {0} cases^000000
+MATK {0}+((^0000FFMaîtrise^777777 Lv x{1}) x^990099énergie d'âme^777777)%
+MATK {0}+(^0000FFFidus Animus^777777 Lv x{1})% par coup^000000
+MATK {0}+(^0000FFMaîtrise des talismans^777777 Lv x{1})%^000000
+Niveau max :{0}
+Dégâts physiques au corps à corps et à distance +{0}%/
+Vitesse de déplacement +{0}%, durée : {1} secondes^000000
+Vitesse de déplacement +{0}%/durée : {1} secondes^000000
+Vitesse de déplacement +{0}%^000000
+P.ATK et S.MATK +{0},
+P.ATK/S.MATK/H.PLUS +{0}^000000
+Dégâts physiques +{0}%^000000
+Dégâts physiques subis -{0}%/
+Portée : {0} cases^000000
+Chance de refroidissement rapide : {0}%^000000
+Rend {0}% des MaxHP et {1}% des MaxSP/
+Rend {0}% des MaxHP/AoE : {1}x{2} cases^000000
+Rend {0}% des MaxHP/AoE : {1}x{2} cases^000000
+La réduction dure {0} secondes^000000
+Résistance -{0}%^000000
+Rend {0} HP par seconde^000000
+Consommation de SP +{0}%^000000
+Consommation de SP : {0}%^000000
+SP : {0}+(^0000FFMaîtrise des talismans^777777 Lv x{1})
+Chance d'empoisonnement grave : {0}%^000000
+Forme : ^339900Plante (soutien)^000000
+Forme : ^339900Fruits de mer (soutien)^000000
+Durée de la marque sonique : {0} secondes^000000
+Durée de l'onde sonore : {0} secondes^000000
+L'élément de l'attaque dépend du
+Chance de torrent : {0}%^000000
+Chance de déclenchement {0}%, durée : {1} secondes^000000
+Déclenché par ^0000FFIntégration élémentaire^777777.^000000
+Type : ^000099Compétence de danse^000000
+Type : ^000099Compétence de chant^000000
+Type : ^FF0000Magique, affaiblissement^000000
+Chance de Morsure de warg {0}%^000000
+[Niveau {0}] :^777777 Taux de remise {1}% ^000000
+[Lv {0}] - {1} - {2} s / {3} s ^000000
+[Lv {0}] : ^777777+{1} INT, +{2} STR^000000
+[Lv {0}] : ^777777+{1}% de vitesse d'attaque +(^0000FFLeçon^777777 Lv), -{2}% de temps d'incantation fixe^000000
+[Lv {0}] : ^777777+{1}% de dégâts, {2} zenys^000000
+[Lv {0}] : ^777777+{1}% de résistance élémentaire,
+[Lv {0}] : ^777777+{1}% de résistance, +%{2} physique/
+[Lv {0}] : ^777777-{1}% de vitesse de déplacement^000000
+[Lv {0}] : ^777777-{1}% de consommation de SP^000000
+[Lv {0}] : ^777777AGI +{1}/DEX +{2}/FLEE +{3}^000000
+[Lv {0}] : ^777777AGI/DEX -{1}%, durée : {2} secondes^000000
+[Lv {0}] : ^777777Drain d'AP : {1}, chance : {2}%^000000
+[Lv {0}] : ^777777ASPD +{1}, HIT -{2}^000000
+[Lv {0}] : ^777777ASPD +{1}, coup parfait +{2}%,
+[Lv {0}] : ^777777ATK +{1} +(^0000FFLeçon^777777 Lv)^000000
+[Lv {0}] : ^777777ATK +{1}, DEF +{2}^000000
+[Lv {0}] : ^777777ATK +{1}, HIT +{2}, durée : {3} secondes^000000
+[Lv {0}] : ^777777ATK +{1}, MaxHP +{2}, MaxSP +{3},
+[Lv {0}] : ^777777ATK +{1}, P.ATK +{2},
+[Lv {0}] : ^777777ATK +{1}, HIT parfait +{2},
+[Lv {0}] : ^777777ATK {1} +(^0000FFRemodelage du chariot^777777 Lv x{2})%^000000
+[Lv {0}] : ^777777ATK {1}% + poids de la hache, portée : {2} cases^000000
+[Lv {0}] : ^777777ATK {1}% par coup, durée : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}% par coup, FLEE +{2},
+[Lv {0}] : ^777777ATK {1}% par coup/ {2}% de chance de {3} coups^000000
+[Lv {0}] : ^777777ATK {1}%(^00A100joueur^777777)/{2}%(^00A100monstre^777777),
+[Lv {0}] : ^777777ATK {1}%, morsure : pendant {2} s
+[Lv {0}] : ^777777ATK {1}%, chance de saignement {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'aveuglement et d'étourdissement : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, durée de la marque : {2} secondes,
+[Lv {0}] : ^777777ATK {1}%, bris : {2}%, saignement : {3}%^000000
+[Lv {0}] : ^777777ATK {1}%, temps de recharge : {2} secondes^000000
+[Lv {0}] : ^777777ATK {1}%, critique +{2}%^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'aveuglement profond : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, HIT +{2}, portée : {3} cases^000000
+[Lv {0}] : ^777777ATK {1}%, HIT +{2}/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777ATK {1}%, HIT -{2}/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'immobilisation : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, dégâts physiques +{2}%^000000
+[Lv {0}] : ^777777ATK {1}%, chance d'étourdissement : {2}%,
+[Lv {0}] : ^777777ATK {1}%, chance de malchance : {2}%^000000
+[Lv {0}] : ^777777ATK {1}%, {2}% de chance^000000
+[Lv {0}] : ^777777ATK {1}%/{2}% (zone),
+[Lv {0}] : ^777777ATK {1}%/{2}% (secondaire)
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFPoursuite^777777)
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFPoursuite^777777) par coup
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFAura draconique^777777) par coup^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFSecousse tellurique^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFRenforcé^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEnragé^777777)/
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFInspiration^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFEntaille lunaire^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFSymphonie mystique^777777) par coup
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFOleum Sanctum^777777),
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFMarque sonore^777777) par coup^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^0000FFVigueur^777777) par coup^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^990099instrument/fouet^777777)^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^990099poing^777777),
+[Lv {0}] : ^777777ATK {1}%/{2}%(^990099fusil^777777), saignement : {3}%^000000
+[Lv {0}] : ^777777ATK {1}%/{2}%(^990099épée à deux mains^777777)/
+[Lv {0}] : ^777777ATK {1}% :
+[Lv {0}] : ^777777ATK {1}+(STR x{2})%/AoE : {3}x{4} cases^000000
+[Lv {0}] : ^777777ATK {1}+(^0000FFPiège avancé^777777 x{2})%
+[Lv {0}] : ^777777ATK {1}+(^0000FFMaîtrise bionique^777777 Lv x{2})% par coup^000000
