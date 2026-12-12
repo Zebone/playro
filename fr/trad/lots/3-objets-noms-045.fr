@@ -1,0 +1,250 @@
+Feuille d'écologie dimensionnelle (froid extrême)
+Feuille d'écologie dimensionnelle (usine et temple)
+Feuille d'écologie dimensionnelle (usine et vallée)
+Feuille d'écologie dimensionnelle (usine)
+Feuille d'écologie dimensionnelle (jungle et mort)
+Feuille d'écologie dimensionnelle (jungle et vallée)
+Feuille d'écologie dimensionnelle (jungle)
+Feuille d'écologie dimensionnelle (âme et mort)
+Feuille d'écologie dimensionnelle (âme et temple)
+Feuille d'écologie dimensionnelle (âme)
+Feuille d'écologie dimensionnelle (temple)
+Feuille d'écologie dimensionnelle (vallée)
+Feuille d'écologie dimensionnelle (venin et froid extrême)
+Feuille d'écologie dimensionnelle (venin et volcan)
+Feuille d'écologie dimensionnelle (venin)
+Feuille d'écologie dimensionnelle (volcan)
+Boîte d'enchantement dimensionnel
+Carte Dimensional Factory East
+Carte Dimensional Factory North
+Carte Dimensional Factory South
+Carte Dimensional Factory West
+Fragment de carte du givre dimensionnel
+Fragment de décoration de joyau dimensionnel
+Fragment de joyau dimensionnel
+Carte Dimensional Jungle East
+Carte Dimensional Jungle North
+Carte Dimensional Jungle South
+Carte Dimensional Jungle West
+Parchemin de magie dimensionnelle
+Carte Dimensional Sanctuary East
+Carte Dimensional Sanctuary South
+Carte Dimensional Sanctuary West
+Carte Dimensional Soul East
+Carte Dimensional Soul North
+Carte Dimensional Soul South
+Carte Dimensional Soul West
+Récompense d'activation du pas dimensionnel
+Récompense d'achèvement du pas dimensionnel
+Récompense de l'ensemble pas dimensionnel {0}
+Réglage dimensionnel (lanceur d'agent)
+Réglage dimensionnel (arbalète Beargun)
+Réglage dimensionnel (livre de la lune rouge)
+Réglage dimensionnel (arc à aile démoniaque)
+Réglage dimensionnel (esprits élémentaires)
+Réglage dimensionnel (Espetar)
+Réglage dimensionnel (corne de la reine Faceworm)
+Réglage dimensionnel (bandage fidèle)
+Réglage dimensionnel (Falx)
+Réglage dimensionnel (Gaig)
+Réglage dimensionnel (queue de renard à l'ail)
+Réglage dimensionnel (rythme Huuma Shuriken)
+Réglage dimensionnel (Jack O Rush)
+Réglage dimensionnel (jour du jugement)
+Réglage dimensionnel (Khopesh)
+Réglage dimensionnel (fouet aiguille)
+Réglage dimensionnel (ancre sous-marine)
+Réglage dimensionnel (Vida Nocturno)
+Réglage dimensionnel (Was)
+Réglage dimensionnel (Wepawet)
+Carte Dimensional Valley East
+Carte Dimensional Valley North
+Carte Dimensional Valley South
+Carte Dimensional Valley West
+Fragment de carte du venin dimensionnel
+Fragment de carte du volcan dimensionnel
+Hyper épée dimensionnelle
+Dispositif d'affinage d'arme dimensionnelle
+Carte Diosa
+Heaume de Dip Schmidt
+Raviolis au souffle de feu direct
+Parchemin d'incrédulité
+Œuf de Disguise
+Boîte d'invocation de Disguise ({0})
+Boîte d'invocation de Disguise {0}
+Carte Disguiser
+Essence disparate d'énergie magique
+Fragment de rune disparate
+Rune disparate de puissance magique
+Carte Dispol
+Carte Distorted God
+Hache de diva
+Lame de diva
+Fouet-lame de diva
+Livre de diva
+Griffe de diva
+Claymore de diva
+Dague de diva
+Pistolet de diva
+Huuma Shuriken de diva
+Katar de diva
+Lance de cavalerie de diva
+Masse de diva
+Manteau de diva
+Robe de diva
+Chaussures de diva
+Bâton de diva
+Violon de diva
+Baguette de diva
+Aile de diva
+Lunettes de plongée
+Coiffe d'infirmière ange divin
+Moustaches de chat divin
+Tissu divin
+Boîte cadeau de costume divin
+Chapeau de garde divin
+Empreinte de lumière divine
+Empreinte de lumière divine (vêtement)
+Offrande divine
+Puissance divine
+Armure d'ombre divine
+Bouclier d'ombre divin
+Chaussures d'ombre divines
+Bandeau de docteur
+Serre-tête de docteur
+Dossier de documents
+Parchemin de combinaison d'officier chien
+Chapeau de Dokkaebi
+Perruque de Dokkaebi
+Carte Dolor
+Chapeau de Dolor
+Masque de Dolor Thanatos
+Carte Dolorian
+Boîte de preuve d'éleveur de Domovoy
+Boîte de Don Cristal Chino
+Boîte de participation au don
+Liste des donateurs Baldur {0}
+Liste des donateurs Odin {0}
+Liste des donateurs Sakray {0}
+Liste des donateurs Thor {0}
+Beignet en bouche
+Ballon Doram
+Chapeau tête de Doram
+Bouclier d'ombre magique Doram
+Arme d'ombre magique Doram
+Bouclier d'ombre physique Doram
+Arme d'ombre physique Doram
+Cube d'ombre Doram
+Âme Doram
+Chapeau poupée de Dorothy
+Double lien
+Dispositif de réglage de Double coup de bowling
+Œuf de gashapon double bonheur
+Boîte d'œufs de gashapon double bonheur
+Récompense d'activation des composants douteux
+Récompense d'achèvement des composants douteux
+Récompense de l'ensemble composants douteux {0}
+Tiare de Douce
+Masque d'Arhat dragon
+Bénédiction des dragons
+Sachet du festival des bateaux-dragons
+Souffle du dragon
+Cocktail souffle du dragon {0}
+Carte Dragon Clam
+Heaume griffe de dragon
+Heaume du général dragon
+Biscuits tête de dragon
+Heaume du dragon
+Arme d'ombre tueuse de dragons
+Âme de Dragon Knight (Souffle draconique)
+Âme de Dragon Knight (Percée draconique)
+Âme de Dragon Knight (Taille et tranche)
+Âme de Dragon Knight (Broyeur de folie)
+Âme de Dragon Knight (Arme servante)
+Âme de Dragon Knight (Entaille de tempête)
+Cache-œil du chevalier dragon
+Cotte de dragon
+Manteau de dragon
+Boîte d'anneau du dragon II
+Boîte d'anneau du dragon {0}
+Cartouche de missile queue de dragon
+Trésor du dragon
+Veste de dragon
+Boîte de sélection de costume du guerrier dragon
+Aile de dragon
+Boule de dragon jaune
+Monocle libellule
+Œuf de costume draconique
+Cube de remodelage de pourfendeur draconique
+Insigne de Dragoon
+Bouclier d'ombre de Dragoon
+Chaussures d'ombre de Dragoon
+Manteau de Drake
+Morceau de carte de Drake
+Métal de rêve
+Chapeau habillé
+Coupon élégant
+Gangu de glace séché
+Feuille séchée
+Carte Dried Rafflesia
+Feuille d'Yggdrasil séchée
+Vagabond
+Katar foreuse
+Alicel tombant
+Boto tombant
+Chat tombant
+Domovoi tombant
+Incarnation of Morocc tombant
+Parchemin de combinaison d'Incarnation of Morocc tombant
+Chaton tombant
+Boîte de chaton tombant
+Équipage Neko tombant
+Parchemin de combinaison d'équipage Neko tombant
+Nine Tail tombant
+Nine Tail tombant
+Panda tombant
+Permeter tombant
+Rebelle tombant
+Rebellion tombant
+Wild Rose tombant
+Chapeau tortue tombant
+Parchemin de Rebelle tombant
+Ballon de Drops
+Épingle à cheveux Drosera
+Joyau somnolent
+Pierre de Druid (bas)
+Pierre de Druid (milieu)
+Pierre de Druid (haut)
+Pack de mise à jour de Druid
+Brindille sèche
+Gemme feuille de vent sec
+Carte Dudulson
+Empreinte de ravioli
+Effet d'empreinte de ravioli (vêtement)
+Raviolis
+Ticket de voyage en donjon
+Cube d'ombre de Double lumière
+Boîte de sélection d'ombre durable
+Boîte de bouclier d'ombre durable
+Grimoire d'ombre durable
+Boîte de coup d'ombre durable
+Boîte d'arme d'ombre durable
+Durga
+Crépuscule
+Feu de poussière
+Cube d'ombre de poussière
+Cygne mourant
+Dynite
+Sac de pièces de rang E
+Carte E-EA{0}L
+Carte EA{0}S
+Protège-cartes ECOxRO
+Carte EL A{0}T
+Conseiller d'EXP
+Surcadenceur d'EXP
+Parchemin de combinaison d'ombre d'EXP
+Perle d'aigle
+Yeux d'aigle
+Aile d'aigle
+Cure-oreille
+Cache-oreilles
