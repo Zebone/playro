@@ -1,0 +1,250 @@
+Cristal de Varmundt (mort) Lv {0}
+Cristal de Varmundt (flamme) Lv {0}
+Cristal de Varmundt (clairière) Lv {0}
+Cristal de Varmundt (glace) Lv {0}
+Fermeté de Varmundt Lv {0}
+Fragment de Varmundt (CON) Lv {0}
+Fragment de Varmundt (CRT) Lv {0}
+Fragment de Varmundt (POW) Lv {0}
+Fragment de Varmundt (SPL) Lv {0}
+Fragment de Varmundt (STA) Lv {0}
+Fragment de Varmundt (WIS) Lv {0}
+Esprit de Varmundt Lv {0}
+Force de Varmundt Lv {0}
+Chaleur du dieu serpent (ATK) Lv {0}
+Chaleur du dieu serpent (ATK) Lv{0}
+Chaleur du dieu serpent (DEF) Lv {0}
+Chaleur du dieu serpent (DEF) Lv{0}
+Chaleur du dieu serpent (MATK) Lv {0}
+Chaleur du dieu serpent (MATK) Lv{0}
+Orbe de guerrier Lv {0}
+Parchemin de téléportation WoE
+Aile de papillon jaune
+Pièce du {0}e anniversaire
+Adamantin Lv{0}
+Boîte de Light Epsilon
+Anneau
+Boîte d'arc de Rudra
+Eau bénite brillante
+Boîte de poissons superbes ({0})
+Boîte de diadème de la Vierge
+ASPD+{0}
+Abrasif
+Histoire d'aventure vol. {0}
+Boîte de chapeau d'Alice
+Parchemin en langue ancienne
+Boîte d'esprit angélique
+Boîte d'ange de bénédiction
+Boîte de couronne de reine fourmi
+Enclume
+Archevêque Lv {0}
+Fruits de mer variés
+Asura
+Insigne d'autorité
+Thé rouge d'automne
+Manuel du débutant {0}
+Boîte de ruban à clochette
+Boîte de gros pains ({0})
+Grande potion de défense
+Boîte de grandes potions de défense ({0})
+Boîte de grandes potions de défense {0}
+Grande potion de défense magique
+Boîte de grandes potions de défense magique ({0})
+Boîte de grandes potions de défense magique {0}
+Carte Bijou
+Carte vierge
+Étui à munitions de sang
+Fleur de sang vol. {0}
+Boîte de boulet de fer sanglant
+Boîte de lance sanglante
+Boîte de chapeau d'arara bleu
+Aile de papillon bleu
+Boîte de chat tombant bleu
+Steak bombardier
+Épée brisée
+Broche
+Boîte de broche
+Boîte de serre-tête lapin
+CRI+{0}
+Invocateur de mercenaire pape décontracté
+Carte Celine Kimi
+Pierre de Champion (bas)
+Pierre de Champion (milieu)
+Pierre de Champion (haut)
+Boîte de ruban charmant
+Boîte de chapeau poussin
+Gâteau mousse au chocolat
+Soupe de palourdes
+Pierre de Clown/Gypsy (bas)
+Pierre de Clown/Gypsy (milieu)
+Pierre de Clown/Gypsy (haut)
+Miroir convexe
+Costume chapeau de vache
+Costume chapeau Cintamani du dragon
+Costume collection de cheveux (bleu rouge jaune vert)
+Pierre de Creator (bas)
+Pierre de Creator (milieu)
+Pierre de Creator (haut)
+Boîte de heaume croissant
+Morceau d'écusson
+Morceau d'écusson {0}
+Critique Lv {0}
+Boîte de casquette couronne
+Carte Cutie
+Boîte de coutelas
+Carte DR{0}
+Dague de riposte
+Œuf du festival Dano
+Défense de Yorscalp Lv {0}
+Délai après attaque {0} Lv
+Boîte de prince du désert
+Boîte de diadème
+Liste des donateurs Iris {0}
+Liste des donateurs Keias {0}
+Liste des donateurs Loki {0}
+Fondue suisse double croûte
+Boîte de crâne de dragon
+Boîte de lapin tombant
+Boîte de chapeau de Duneyrr
+Boucle d'oreille
+Réacteur d'élément Terre
+Réacteur de résistance à la Terre
+Boîte d'elunium
+Oreilles d'elfe
+Carte Elvira
+Boîte de potions énergisantes
+Boîte de potions énergisantes II
+Elunium enrichi
+Oridecon enrichi
+Boîte cadeau de l'épisode {0}
+Boîte toute-puissante d'événement
+Oreilles d'aile maléfique
+Boîte de poisson bleu évolué
+Boîte de paire de rubans rouges évolués
+Boîte de pipe évoluée
+Boîte de bourreau
+Expérience+{0}%
+Boîte de feux d'artifice extravagants
+Fausse carte Valkyrie
+Boîte de chapeau de famille
+Boîte de perruque fantastique
+Fatal Lv {0}
+Fatal {0} Lv
+Boîte d'ailes de Filir
+Réacteur d'élément Feu
+Réacteur de résistance au Feu
+Pétard
+Boîte de chapeau tête de poisson
+Pierre de flamme
+Flee+{0}
+Œuf de la fortune
+Bracelet spirituel de Freya
+Diadème spirituel de Freya
+Robe spirituelle de Freya
+Sandales spirituelles de Freya
+Écharpe spirituelle de Freya
+Bouclier spirituel de Freya
+Pattes de sauterelle frites
+Queues de singe frites
+Queues de scorpion frites
+Patate douce frite
+Soupe à l'encre de seiche et aux œufs de grenouille
+Carte Frozen Wolf
+Mélange de fruits
+Carte GC{0}
+Boîte d'écharpe de gangster
+Grande aile de mouche
+Boîte de grandes ailes de mouche {0}
+Boîte cadeau ?
+Pain d'épices
+Verre d'illusion
+Papier scintillant
+Boîte de déesse de bénédiction
+Boîte de poudre magique Gogo
+Boîte de poudre magique Gogo {0} jours
+Boîte de clés dorées ({0})
+Tisane au jus de raisin
+Bénédiction de la tombe {0}
+Boîte de chapeau de Deviruchi gris
+Bière verte
+Aile de papillon vert
+Carte Green Cenere
+Salade verte
+Boîte de {0} bradium HD
+Boîte de carnium HD ({0})
+Boîte de {0} carnium HD
+HIT +{0}
+Absorption de HP {0} {1}
+Coupon de coiffure
+Boîte de bâton de soin
+Carte Heart Hunter
+Boîte de heaume des abysses
+Boîte d'hibiscus
+Pierre de High Wizard (bas)
+Pierre de High Wizard (milieu)
+Pierre de High Wizard (haut)
+Hit+{0}
+Œuf sacré
+Boîte de chapeau de marcheur sacré
+Jus de raisin au miel
+Tisane au miel
+Pâtisserie au miel
+Carte Immortal Corps
+Carte Immortal Cursed Knight
+Carte Immortal Wind Ghost
+Boîte d'accessoire d'Incubus
+Intelligence de Yorscalp Lv {0}
+Lettre d'invitation
+Pièce de fer à travailler
+Pack groove de juillet
+Boîte de Poring sauteur
+Carte Kafra
+Boîte de chapeau bouilloire
+Ketupat
+Carte Kick Step
+Krathong
+Boîte de Lacma
+Lance de cavalerie
+Boîte de grandes potions de défense magique ({0})
+Boîte de grandes potions de défense physique ({0})
+Lion
+Boîte de couronne du Lion
+Boîte de diadème du Lion
+Pièce de percée niveau {0}
+Soin niveau {0}
+Boîte de couronne de la Balance
+Boîte de diadème de la Balance
+Balle de foudre
+Cœur nostalgique
+Pierre de Lord Knight (bas)
+Pierre de Lord Knight (milieu)
+Pierre de Lord Knight (haut)
+Carte Lord of The Dead
+Carte perdue {0}
+Carte perdue {0}
+Boîte de poudre magique ange de l'amour {0} jours
+Boîte de fruits d'actinidia porte-bonheur II ({0})
+Boîte de fruits d'actinidia porte-bonheur III ({0})
+Boîte de fruits d'actinidia porte-bonheur ({0})
+Crêpe de la dame de Lutie
+Boîte d'yeux magiques
+Pierre magique
+Boîte de rubans jumeaux de jeune fille
+Chèvre majestueuse
+Boîte d'accessoire de Marionette
+Vin de fruit de Mastela
+Pierre de Mechanic (vêtement)
+Potion de vie moyenne
+Boîte de potions de vie moyennes {0}
+Mégaphone
+Fragment de métal
+Boîte de mini-hélice
+Jus mélangé
+Pièce de monstre
+Boîte de chapeau de Moonlight Flower
+Boîte d'épée au clair de lune
+Teinture mystérieuse
+Neuralyseur
+Gâteau de riz du Nouvel An
+Boîte de parchemin de ninja
+Boîte de Nyangvine ({0})
